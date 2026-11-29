@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Nov. 29): Tall Tale (Tunnel Tess and the Mountain That Wouldn't Budge) + Grammar Clinic</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#fff8f0;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .senses{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .senses .side{border-radius:14px;padding:10px 16px;background:#fff3e0}
+  .ts{background:#ffcc80;border-radius:5px;padding:1px 3px}
+  .ev{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+  .ex{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .cs{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .legend span{display:inline-block;margin:4px 8px 4px 0;font-size:.85em}
+  .model{font-family:Georgia,"Times New Roman",serif;font-size:1.05em;line-height:1.9}
+  .row{padding:10px 6px;border-bottom:1px dashed #ddd}
+  .row.right{background:#f1f8e9} .row.wrong{background:#fff5f5}
+  select{font-size:.9em;padding:5px 8px;border-radius:8px;border:2px solid #ffb74d;font-family:inherit}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .bad-sent{font-family:Consolas,"Courier New",monospace;background:#ffebee;padding:6px 10px;border-radius:8px;display:inline-block;margin:6px 0}
+  input.fix{width:100%;box-sizing:border-box;font-size:1em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;font-family:inherit}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;font-family:inherit}
+  .go{background:#ef6c00;color:#fff} .go:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037}
+  .blue{background:#1e88e5;color:#fff}
+  .purple{background:#8e24aa;color:#fff}
+  .grey{background:#cfd8dc;color:#263238}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:300px;font-size:1.05em;line-height:1.7;font-family:Georgia,"Times New Roman",serif;padding:14px;border:3px solid #ffb74d;border-radius:12px}
+  textarea:focus{outline:none;border-color:#ef6c00}
+  .counter{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0;font-weight:bold}
+  .meter{flex:1;min-width:200px;height:18px;background:#e0e0e0;border-radius:9px;overflow:hidden}
+  .meter div{height:100%;width:0;background:#ffb300;transition:width .2s}
+  .checklist label{display:block;padding:6px 4px;cursor:pointer}
+  .checklist input{transform:scale(1.4);margin-right:10px}
+  .prompts label{display:block;background:#fff3e0;border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:.85em}
+  .flow span.st{background:#e3f2fd;border:2px solid #1e88e5;border-radius:8px;padding:4px 10px;font-weight:bold;color:#0d47a1}
+  .flow span.ar{color:#1e88e5;font-weight:bold}
+  .prompts input{transform:scale(1.3);margin-right:8px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .w5{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:10px 0}
+  .w5 label{display:block;font-weight:bold;color:#e65100}
+  .w5 input{width:100%;box-sizing:border-box;font-size:.95em;padding:6px 10px;border:2px solid #ffb74d;border-radius:8px;font-family:inherit}
+  #printArea{display:none}
+  @media print{
+    body{background:#fff;font-size:14pt}
+    .wrap,#scoreBox{display:none !important}
+    #printArea{display:block;font-family:Georgia,serif;line-height:1.8}
+    #printArea h1{font-size:18pt;margin:0 0 6pt}
+    #printArea .meta{font-size:11pt;color:#444}
+    #printArea .text{white-space:pre-wrap;border-top:1px solid #999;padding-top:10pt;margin-top:10pt}
+    #printArea .lines{margin-top:24pt;border-top:1px solid #999;padding-top:6pt;font-size:11pt}
+  }
+  .hero{background:#bbdefb;border-radius:5px;padding:1px 3px}
+  .hy{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .real{background:#d7ccc8;border-radius:5px;padding:1px 3px}
+  .pq{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>✍️ Writing Week 63: Tall Tale — Tunnel Tess and the Mountain That Wouldn't Budge 🤠⛏️</h1>
+<p>Yesterday you wrote a mystery story. Today, Ace, you'll write in one of North America's most fun (and most ridiculous!) storytelling traditions: the <strong>tall tale</strong>. Tall tales were told around campfires in logging camps, railway camps and mining towns. Workers bragged about heroes like Paul Bunyan, a lumberjack so huge his footprints became lakes, and John Henry, the steel-driver who raced a steam drill through a mountain tunnel. A tall tale stretches the truth until it snaps, and it's the perfect genre for today's reading skill, because a great tall tale makes readers <em>visualize</em> something impossible. Today's genre is the <strong>tall tale</strong>, and your hero is a tunnel digger!</p>
+
+<h2>Part 1: The Lesson</h2>
+<div class="box">
+  <h3 style="margin-top:0">The six building blocks of a tall tale 🤠</h3>
+  <p>A tall tale is a story told as if it were true, by a narrator who keeps a straight face while saying the silliest things.</p>
+  <div class="flow"><span class="st">Meet the hero</span><span class="ar">→</span><span class="st">Amazing childhood</span><span class="ar">→</span><span class="st">The big problem</span><span class="ar">→</span><span class="st">Impossible feats</span><span class="ar">→</span><span class="st">Problem solved</span><span class="ar">→</span><span class="st">"And that's why…"</span></div>
+  <div class="senses">
+    <div class="side"><strong>1. A larger-than-life hero:</strong> stronger, faster, bigger or cleverer than any real person, often with an amazing birth or childhood.</div>
+    <div class="side"><strong>2. Hyperbole:</strong> huge, impossible exaggeration. <em>She was so strong she could lift a mountain with one finger.</em> Hyperbole is the engine of every tall tale.</div>
+    <div class="side"><strong>3. A big problem:</strong> a challenge no ordinary person could solve: a mountain in the way, a flood, a terrible winter.</div>
+    <div class="side"><strong>4. Real setting and details:</strong> real places, real jobs and real facts mixed in, which makes the exaggerations even funnier.</div>
+    <div class="side"><strong>5. Humour:</strong> silly comparisons, jokes and a narrator who talks to the audience (<em>"Now, folks, I wouldn't lie to you…"</em>).</div>
+    <div class="side"><strong>6. An "and that's why…" ending:</strong> many tall tales end by "explaining" how something real came to be: a lake, a canyon, a hot spring.</div>
+  </div>
+  <h3>Five habits of great tall-tale tellers</h3>
+  <ul>
+    <li><strong>Keep a straight face:</strong> tell the wildest parts as if they were ordinary facts.</li>
+    <li><strong>Make hyperbole specific:</strong> not "she was very strong" but "she could carry a loaded freight train up Rogers Pass before breakfast."</li>
+    <li><strong>Use comparatives and superlatives:</strong> <em>bigger, faster, the strongest, the most stubborn</em>. Tall tales love "the -est."</li>
+    <li><strong>Mix in real facts:</strong> a real place, a real tool or a real fact from today's reading makes the story feel "true."</li>
+    <li><strong>Help us visualize:</strong> use measurements, comparisons and sound words so the reader can <em>see</em> the impossible.</li>
+  </ul>
+  <p><strong>Tall-tale rule:</strong> the bigger the lie, the straighter the face!</p>
+</div>
+
+<div class="box tipbox">
+  <h3 style="margin-top:0">Mini-lesson: grammar for tall-tale tellers 🖋️</h3>
+  <p><strong>Comparatives and superlatives:</strong> use <em>-er</em> / <em>more</em> to compare two things, and <em>-est</em> / <em>most</em> for three or more. Never use both! ✅ <em>Tess was <u>stronger</u> than a bulldozer.</em> ✅ <em>She was the <u>strongest</u> digger in Canada.</em> ❌ <em>the most strongest</em>. Irregular ones: <em>good → better → best</em>, <em>bad → worse → worst</em>, <em>far → farther → farthest</em>.</p>
+  <p><strong>than vs. then:</strong> <em>than</em> compares (<em>bigger <u>than</u> a moose</em>). <em>then</em> tells time (<em>She dug, <u>then</u> she napped.</em>).</p>
+  <p><strong>Hyphens in compound adjectives:</strong> when a number + unit comes <em>before</em> a noun, join them with a hyphen and keep the unit singular: ✅ <em>a <u>57-kilometre</u> tunnel</em>, <em>a <u>two-storey</u> shovel</em>. After the noun, no hyphen: ✅ <em>The tunnel is 57 kilometres long.</em></p>
+  <p><strong>Canadian spelling:</strong> <em>metre, kilometre, centre, colour, neighbour, favourite</em>. Her <em>favourite</em> shovel was a <em>metre</em> wide.</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Model tall tale: "Tunnel Tess and the Mountain That Wouldn't Budge" (about 430 words)</h3>
+  <p class="legend"><span class="hero">The hero</span><span class="hy">Hyperbole</span><span class="real">Real setting / fact</span><span class="pq">"And that's why…" ending</span></p>
+  <div class="model">
+  <p>Now, folks, I wouldn't stretch the truth, so listen close. <span class="hero">Tess Pickering was the greatest tunnel digger who ever swung a shovel in British Columbia.</span> <span class="hy">The day she was born, she chewed straight through the bottom of her crib, then through the floor, and the doctor found her in the basement asking for a bigger spoon.</span> By age six, she was digging tunnels to school so she wouldn't have to wear boots in the snow.</p>
+  <p>When Tess grew up, the railway came calling. <span class="real">Up in the Selkirk Mountains, near Rogers Pass, snow piles up deeper than almost anywhere in Canada, and avalanches thunder down the slopes every winter.</span> The trains kept getting buried. "We need a tunnel," said the railway boss, "straight through Mount Stubborn. But it's the hardest, most stubborn rock in the world. Our best drills just bounce off."</p>
+  <p>"Well," said Tess, rolling up her sleeves, "I'll have it done by supper."</p>
+  <p>She picked up her favourite shovel, <span class="hy">a two-storey-tall scoop forged from the anchor of an old steamship</span>, and set to work. <span class="hy">She dug so fast that the rock chips flew out behind her and piled up into three brand-new hills, which the town still uses for tobogganing.</span> At lunch, she ate forty-two sandwiches and complained that her neighbour had forgotten the pickles.</p>
+  <p>But halfway through, Mount Stubborn fought back. The rock got hotter and hotter. <span class="real">Rock really does get warmer the deeper you dig, and deep tunnels can feel hotter than a sauna.</span> <span class="hy">Soon it was so hot that Tess's sandwiches toasted themselves in her lunch box and her shovel glowed like a campfire.</span></p>
+  <p>Did Tess quit? Not a chance. She took a deep breath, the biggest breath anyone has ever taken, and blew. <span class="hy">She blew so hard that the hot air shot clear out the far side of the mountain and melted the snow off every peak for a hundred kilometres.</span> Then she dug the last 8 kilometres before the sun went down, and the first train chugged through that night, tooting its whistle in thanks.</p>
+  <p><span class="pq">And that's why, to this day, there are hot springs bubbling up in the mountains of British Columbia. That's leftover heat from Mount Stubborn, still leaking out of the ground where Tess dug too deep. And whenever a train whistles as it enters a tunnel, folks around here say it's saying, "Thank you, Tess!"</span></p>
+  </div>
+  <p><strong>Notice:</strong> the narrator talks straight to the audience ("Now, folks…") and keeps a straight face. The <strong>hero</strong> has an amazing childhood. The <strong>hyperbole</strong> is specific and easy to visualize (a two-storey shovel, sandwiches that toast themselves). <strong>Real facts</strong> from today's reading (avalanches at Rogers Pass, rock getting hotter as you go deeper) make the story feel "true." The <strong>big problem</strong> gets harder halfway through, and the ending "explains" something real: BC's hot springs.</p>
+</div>
+
+<h2>Part 2: Name That Tall-Tale Part</h2>
+<div class="box">
+  <p>Each sentence comes from a student's tall tale called <strong>"Burrowing Bill and the Muddy River."</strong> Choose which <strong>building block</strong> each sentence shows best.</p>
+  <div id="labelRows"></div>
+  <div class="btnrow"><button type="button" class="go" id="checkLabels">Check my answers</button></div>
+  <div class="fb" id="labelFb"></div>
+</div>
+
+<h2>Part 3: Grammar Clinic 📏</h2>
+<div class="box tipbox">A tall-tale teller can stretch the truth, but never the grammar! <strong>Section A:</strong> pick the correct choice. <strong>Section B:</strong> type the sentence again with <em>all</em> mistakes fixed. We use <strong>Canadian spelling</strong> (metre, kilometre, centre, favourite). Today, watch <strong>comparatives and superlatives</strong>, <strong>than / then</strong>, <strong>hyphens in compound adjectives</strong>, <strong>capital letters</strong> and <strong>Canadian spelling</strong>.</div>
+<h3>Section A: Pick the correct choice</h3>
+<div id="gmc"></div>
+<h3>Section B: Fix the sentence</h3>
+<p>Retype the whole sentence correctly, with capital letters and punctuation. Each one has <strong>at least two</strong> mistakes.</p>
+<div id="gfix"></div>
+
+<h2>Part 4: Your Turn to Write</h2>
+<div class="box">
+  <h3 style="margin-top:0">Step 1: Choose your hero</h3>
+  <p>Pick <strong>one</strong> prompt. Use today's reading (and math!) for at least one real fact. Plan in the boxes first, then write.</p>
+  <div class="prompts" id="prompts">
+    <label><input type="radio" name="prompt" value="Option A: Drillin' Dana and the Road Under the Sea" checked> 🌊 <strong>Option A: Drillin' Dana and the Road Under the Sea.</strong> Dana wants to visit her cousin across the ocean, so she digs a tunnel under the sea, with whales knocking on the walls and a giant octopus trying to hold her back. End by explaining something real about the ocean (why the sea is salty? why waves crash on the shore?).</label>
+    <label><input type="radio" name="prompt" value="Option B: Mole-Boy Mateo and the Granite Giant"> ⛰️ <strong>Option B: Mole-Boy Mateo and the Granite Giant.</strong> A boy who could dig before he could walk must bore through the hardest mountain in the world before winter traps a town. Use real tunnel facts (a TBM, a conveyor, segments, heat deep underground). End by explaining something real, like why caves echo or why mountains have caves at all.</label>
+    <label><input type="radio" name="prompt" value="Option C: My Own Tunnel Hero"> 🚇 <strong>Option C: My Own Tunnel Hero.</strong> Invent your own larger-than-life tunnel digger (maybe a hero who digs a subway under Vancouver in one afternoon). Set the story in a real Canadian place and end by "explaining" something real, like why trains whistle before tunnels or why the Fraser River is brown.</label>
+  </div>
+  <p><strong>Plan your tall tale:</strong> jot a few words in each box. (These notes save with your writing.)</p>
+  <div class="w5" id="w5">
+    <div><label for="w5who">My title and my hero's name</label><input id="w5who" type="text" autocomplete="off"></div>
+    <div><label for="w5place">Real setting (place + time)</label><input id="w5place" type="text" autocomplete="off"></div>
+    <div><label for="w5facts">My hero's amazing birth or childhood</label><input id="w5facts" type="text" autocomplete="off"></div>
+    <div><label for="w5senses">The big problem (and how it gets worse)</label><input id="w5senses" type="text" autocomplete="off"></div>
+    <div><label for="w5feel">Three hyperboles + one real fact</label><input id="w5feel" type="text" autocomplete="off"></div>
+    <div><label for="w5closing">"And that's why…" ending</label><input id="w5closing" type="text" autocomplete="off"></div>
+  </div>
+
+  <h3>Step 2: Write your tall tale</h3>
+  <p><strong>Goal:</strong> <strong>350 to 600 words</strong>. Introduce your <strong>larger-than-life hero</strong> with an amazing birth or childhood, set the story in a <strong>real place</strong>, give your hero a <strong>big problem</strong> that gets harder halfway through, and use at least <strong>five hyperboles</strong> that are specific enough to picture. Include at least <strong>one real fact</strong> from today's lessons, at least <strong>three comparatives or superlatives</strong> (bigger, the strongest, the most stubborn), and finish with an <strong>"and that's why…" ending</strong>. Then add <strong>2–3 sentences to Dad</strong> about which hyperbole you think is funniest and why. Bonus: use two words from today's spelling list correctly! Extra bonus: tell your tall tale out loud to Dad with a perfectly straight face.</p>
+  <p><button type="button" class="hint" id="templateBtn">📋 Add the layout for me</button></p>
+  <label for="essay"><strong>Write here, Ace:</strong></label>
+  <textarea id="essay" placeholder="TITLE: ...&#10;&#10;(Meet the hero) Now, folks, ...&#10;(The big problem) ...&#10;(Impossible feats) ...&#10;(And that's why...) ..."></textarea>
+  <div class="counter">
+    <span id="wc">0 words</span>
+    <span id="sc">0 sentences</span>
+    <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+  </div>
+  <div class="fb" id="wcMsg">Aim for 350 to 600 words.</div>
+  <p style="font-size:.8em;color:#607d8b" id="saveNote">Your writing is saved automatically in this browser as you type.</p>
+
+  <h3>Self-check before you finish ✅</h3>
+  <div class="checklist" id="checklist">
+    <label><input type="checkbox"> My <strong>hero</strong> is larger than life, with an amazing birth or childhood.</label>
+    <label><input type="checkbox"> My story is set in a <strong>real place</strong> and includes at least <strong>one real fact</strong> from today.</label>
+    <label><input type="checkbox"> My hero faces a <strong>big problem</strong> that gets harder before it's solved.</label>
+    <label><input type="checkbox"> I used at least <strong>five specific hyperboles</strong> that a reader can picture.</label>
+    <label><input type="checkbox"> My story ends with an <strong>"and that's why…"</strong> explanation of something real.</label>
+    <label><input type="checkbox"> I checked <strong>comparatives and superlatives</strong> (no "most strongest"), <strong>than / then</strong>, <strong>hyphens</strong> (a 57-kilometre tunnel) and <strong>Canadian spelling</strong> (metre, kilometre, favourite).</label>
+  </div>
+  <div class="btnrow">
+    <button type="button" class="blue" id="downloadBtn">⬇️ Download my writing (for Dad)</button>
+    <button type="button" class="purple" id="printBtn">🖨️ Print my writing</button>
+    <button type="button" class="grey" id="clearBtn">Start over</button>
+  </div>
+  <div class="fb" id="doneMsg"></div>
+</div>
+
+<div id="scoreBox"><span id="scoreText"></span><span>Tall tale told, Ace! 🤠⛏️</span></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+var NAME="Ace";
+var PRAISE=["Nice work, Ace!","Correct! Great editing eye!","Yes! That answer is rock-solid! ⛏️","Excellent, writer Ace!","Breakthrough! 🚇"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+var LABELS=["Larger-than-life hero", "The big problem", "Real setting or fact", "Hyperbole", "Humour", "\"And that's why…\" ending"];
+var LABEL_ITEMS=[
+ {s:"Let me tell you about Burrowing Bill, who could dig a hole faster than a dog could sniff out a bone, and who was born holding a tiny shovel.", a:"Larger-than-life hero"},
+ {s:"That spring, the people of New Westminster needed a road under the river, but the river was wide, the mud was deep and every hole they dug filled right up with water.", a:"The big problem"},
+ {s:"The Fraser River starts high in the Rocky Mountains and flows all the way to the Pacific Ocean near Vancouver.", a:"Real setting or fact"},
+ {s:"Bill dug so fast that the mud flew out of the hole and landed in Saskatchewan.", a:"Hyperbole"},
+ {s:"When a salmon swam into the tunnel and asked for directions, Bill pointed to the exit and told it to stay in its own lane.", a:"Humour"},
+ {s:"And that's why, to this day, the Fraser River is the colour of chocolate milk: it's still full of the mud Bill stirred up.", a:"\"And that's why…\" ending"}
+];
+var labelScore=0, labelChecked=false;
+function buildLabels(){
+  var box=document.getElementById("labelRows");
+  LABEL_ITEMS.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="row"; d.id="lr"+i;
+    var sel='<select id="ls'+i+'" aria-label="Job of sentence '+(i+1)+'"><option value="">- choose -</option>';
+    LABELS.forEach(function(l){sel+='<option>'+l+'</option>';});
+    sel+='</select>';
+    d.innerHTML='<strong>'+(i+1)+'.</strong> '+it.s+'<br>'+sel+' <span id="lm'+i+'"></span>';
+    box.appendChild(d);
+  });
+}
+function checkLabels(){
+  var sc=0;
+  LABEL_ITEMS.forEach(function(it,i){
+    var ok=document.getElementById("ls"+i).value===it.a; if(ok)sc++;
+    document.getElementById("lr"+i).className="row "+(ok?"right":"wrong");
+    document.getElementById("lm"+i).textContent=ok?"✅":"❌";
+  });
+  labelScore=sc; labelChecked=true;
+  var fb=document.getElementById("labelFb");
+  if(sc===LABEL_ITEMS.length){fb.className="fb good";fb.textContent="🌟 "+sc+" / "+LABEL_ITEMS.length+". "+pick(PRAISE)+" You know exactly how a tall tale is built!";}
+  else{fb.className="fb bad";fb.textContent=sc+" / "+LABEL_ITEMS.length+". Hint: the amazing main character = hero; what must be fixed = the big problem; a true place or fact = real setting; an impossible exaggeration = hyperbole; a joke = humour; explaining how something real came to be = the ending.";}
+  updateScore();
+}
+
+var GMC=[
+ {q:"Which sentence uses a <strong>superlative</strong> correctly?",
+  o:["Tess was the most strongest digger in Canada.", "Tess was the strongest digger in Canada.", "Tess was the strongerest digger in Canada.", "Tess was the more strong digger in Canada."], a:1,
+  e:"For three or more, add <strong>-est</strong> to short adjectives: <em>strongest</em>. Never use <em>most</em> and <em>-est</em> together."},
+ {q:"Which word correctly completes the sentence? <em>\"Her shovel was bigger ____ a school bus.\"</em>",
+  o:["then", "that", "than", "them"], a:2,
+  e:"<strong>Than</strong> is for comparing. <strong>Then</strong> is for time: <em>She dug, then she ate lunch.</em>"},
+ {q:"Which phrase uses a <strong>hyphen</strong> correctly?",
+  o:["a 57 kilometre tunnel", "a 57-kilometres tunnel", "a 57-kilometre-tunnel", "a 57-kilometre tunnel"], a:3,
+  e:"When a number and a unit work together as one adjective <em>before</em> a noun, join them with a hyphen and keep the unit singular: <em>a 57-kilometre tunnel</em>."},
+ {q:"Which sentence uses the <strong>irregular</strong> comparison correctly?",
+  o:["That was the best tunnel anyone had ever dug.", "That was the goodest tunnel anyone had ever dug.", "That was the most good tunnel anyone had ever dug.", "That was the bestest tunnel anyone had ever dug."], a:0,
+  e:"<em>Good → better → best</em>. Irregular adjectives change completely instead of adding -er or -est."},
+ {q:"Which sentence uses <strong>Canadian spelling</strong> correctly?",
+  o:["Her favorite shovel was a meter wide.", "Her favourite shovel was a meter wide.", "Her favorite shovel was a metre wide.", "Her favourite shovel was a metre wide."], a:3,
+  e:"Canadian spelling: <strong>favourite</strong> (with a u) and <strong>metre</strong> (re, not er), just like centre and kilometre."}
+];
+var gmcState=GMC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildGMC(){
+  var box=document.getElementById("gmc");
+  GMC.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="g"+i;
+    var h='<div><strong>'+(i+1)+'.</strong> '+it.q+'</div>';
+    it.o.forEach(function(o,j){h+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>';});
+    h+='<div class="fb" id="gfb'+i+'"></div>';
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=gmcState[i], it=GMC[i];
+    if(st.done)return;
+    var ok=j===it.a; if(!st.answered){st.answered=true;st.firstRight=ok;}
+    var fb=document.getElementById("gfb"+i);
+    if(ok){st.done=true;b.classList.add("sel-right");document.getElementById("g"+i).className="box q right";fb.className="fb good";fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+it.e+'</span>';}
+    else{b.classList.add("sel-wrong");document.getElementById("g"+i).className="box q wrong";fb.className="fb bad";fb.textContent="❌ Not quite, Ace. Look closely and try again.";}
+    updateScore();
+  });
+}
+
+var GFIX=[
+ {bad:"tess was the most strongest digger in the hole world",
+  ok:["Tess was the strongest digger in the whole world."],
+  hint:"Capitalize the name Tess. Use strongest (not most strongest). The word meaning entire is whole, not hole. End with a period."},
+ {bad:"she dug a nine kilometre tunnel in one afternoon",
+  ok:["She dug a nine-kilometre tunnel in one afternoon.","She dug a 9-kilometre tunnel in one afternoon."],
+  hint:"Capitalize She. Nine + kilometre come before the noun tunnel, so join them with a hyphen. End with a period."},
+ {bad:"the tunnel was longer then the river and wider then a hockey rink",
+  ok:["The tunnel was longer than the river and wider than a hockey rink."],
+  hint:"Capitalize The. You're comparing, so use than (twice!), not then. End with a period."}
+];
+
+var gfixState=GFIX.map(function(){return{tries:0,correct:false,firstRight:false};});
+function norm(s){return s.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g," ").trim();}
+function checkFixAnswer(i,val){var v=norm(val);return GFIX[i].ok.some(function(a){return norm(a)===v;});}
+function buildGFix(){
+  var box=document.getElementById("gfix");
+  GFIX.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Fix: <span class="bad-sent">'+it.bad+'</span></div>'+
+     '<input class="fix" type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Corrected sentence '+(i+1)+'">'+
+     '<div class="btnrow"><button type="button" class="go" data-act="check" data-i="'+i+'">Check</button><button type="button" class="hint" data-act="hint" data-i="'+i+'">Hint 💡</button><button type="button" class="grey" data-act="show" data-i="'+i+'" style="display:none">Show answer</button></div>'+
+     '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i"), act=b.getAttribute("data-act"), fb=document.getElementById("ffb"+i);
+    if(act==="hint"){fb.className="fb";fb.style.color="#5d4037";fb.textContent="💡 "+GFIX[i].hint;return;}
+    fb.style.color="";
+    if(act==="show"){fb.className="fb";fb.innerHTML='Answer: <em>'+GFIX[i].ok[0]+'</em>'+(GFIX[i].ok.length>1?' (other correct versions are accepted too)':'');return;}
+    fixCheck(i);
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList.contains("fix"))fixCheck(+e.target.id.slice(2));});
+}
+function fixCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=gfixState[i];
+  fb.style.color="";
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the corrected sentence first, Ace!";return;}
+  st.tries++;
+  if(checkFixAnswer(i,val)){ if(st.tries===1)st.firstRight=true; st.correct=true; document.getElementById("f"+i).className="box q right"; fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE); }
+  else { st.correct=false; document.getElementById("f"+i).className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite. Check every capital letter, apostrophe, comma, and spelling. Try again!"; if(st.tries>=2)document.querySelector('#f'+i+' [data-act=show]').style.display="inline-block"; }
+  updateScore();
+}
+
+function updateScore(){
+  var g=0; gmcState.forEach(function(s){if(s.firstRight)g++;});
+  var f=0; gfixState.forEach(function(s){if(s.correct)f++;});
+  var total=LABEL_ITEMS.length+GMC.length+GFIX.length, got=labelScore+g+f;
+  document.getElementById("scoreText").textContent="Score: "+got+" / "+total+"  (labels "+(labelChecked?labelScore:"-")+"/"+LABEL_ITEMS.length+" · grammar A "+g+"/"+GMC.length+" · grammar B "+f+"/"+GFIX.length+")";
+}
+
+var W5=["who","place","facts","senses","feel","closing"];
+function w5Save(){try{localStorage.setItem(KEY+"-5w",JSON.stringify(W5.map(function(k){return document.getElementById("w5"+k).value;})));}catch(e){}}
+function w5Restore(){try{var d=JSON.parse(localStorage.getItem(KEY+"-5w")||"null");if(d)d.forEach(function(x,i){document.getElementById("w5"+W5[i]).value=x;});}catch(e){}}
+function w5Summary(){return W5.map(function(k){return k.charAt(0).toUpperCase()+k.slice(1)+": "+document.getElementById("w5"+k).value;}).join("\n");}
+function addTemplate(){
+  var t=document.getElementById("essay");
+  var tpl="TITLE: ...\nHero: ...   Real setting: ...\n\n(Meet the hero: an amazing birth or childhood) Now, folks, ...\n\n(The big problem) ...\n\n(The hero gets to work: hyperbole!) ...\n\n(The problem gets harder) ...\n\n(The impossible solution) ...\n\n(And that\u2019s why...) ...\n\nNote to Dad: My funniest hyperbole is ... because ...\n\nby "+NAME;
+  if(t.value.trim()&&!confirm("Add the tall-tale layout below what you've already written?"))return;
+  t.value=(t.value.trim()?t.value.replace(/\s+$/,"")+"\n\n":"")+tpl; updateCount(); t.focus();
+}
+var KEY="ace-writing-2026-11-29";
+function countWords(t){var m=t.trim().match(/[A-Za-zÀ-ÿ0-9]+(?:['’\-][A-Za-zÀ-ÿ0-9]+)*/g);return m?m.length:0;}
+function countSentences(t){var m=t.match(/[^.!?]*[A-Za-z0-9][^.!?]*[.!?]+/g);return m?m.length:0;}
+function currentPrompt(){var r=document.querySelector('input[name=prompt]:checked');return r?r.value:"";}
+function updateCount(){
+  var t=document.getElementById("essay").value, w=countWords(t), s=countSentences(t);
+  document.getElementById("wc").textContent=w+(w===1?" word":" words");
+  document.getElementById("sc").textContent=s+(s===1?" sentence":" sentences");
+  var bar=document.getElementById("meterBar"); bar.style.width=Math.min(100,w/600*100)+"%";
+  var msg=document.getElementById("wcMsg");
+  if(w<350){bar.style.background="#ffb300";msg.className="fb";msg.textContent=w===0?"Aim for 350 to 600 words.":"Keep going, Ace! "+(350-w)+" more words to reach the goal.";}
+  else if(w<=600){bar.style.background="#43a047";msg.className="fb good";msg.textContent="🎯 You're in the target zone! Nice work, Ace!";}
+  else{bar.style.background="#1e88e5";msg.className="fb";msg.textContent="Wow, that's a tall tale AND a long tale! Great tall tales keep moving. Could you cut any part that doesn't add a hyperbole, the problem or a laugh?";}
+  try{localStorage.setItem(KEY,JSON.stringify({text:t,prompt:currentPrompt(),checks:checkStates()}));}catch(e){document.getElementById("saveNote").textContent="(This browser can't auto-save here, so use the Download button before closing!)";}
+}
+function checkStates(){return Array.prototype.map.call(document.querySelectorAll("#checklist input"),function(c){return c.checked;});}
+function checklistText(){
+  return Array.prototype.map.call(document.querySelectorAll("#checklist label"),function(l){return (l.querySelector("input").checked?"[x] ":"[ ] ")+l.textContent.trim();}).join("\n");
+}
+function buildReport(){
+  var t=document.getElementById("essay").value;
+  return "Writing Week 63: "+NAME+"\nDate: "+new Date().toLocaleString("en-CA")+"\nPrompt: "+currentPrompt()+
+    "\nWords: "+countWords(t)+"   Sentences: "+countSentences(t)+"\nPlanning notes:\n"+w5Summary()+
+    "\n\n----- "+NAME+"'s writing -----\n\n"+t+"\n\n----- Self-check -----\n"+checklistText()+
+    "\n\n----- Parent feedback -----\n\n\n";
+}
+function download(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  var blob=new Blob([buildReport().replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=NAME+"-writing-2026-11-29"+".txt";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
+  var dm=document.getElementById("doneMsg"); dm.className="fb good"; dm.textContent="📄 Saved! Look in your Downloads folder and show Dad. Great job finishing, Ace!";
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function printIt(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  document.getElementById("printArea").innerHTML="<h1>Writing Week 63: "+NAME+"</h1><div class='meta'>"+esc(new Date().toLocaleString("en-CA"))+"<br><strong>Prompt:</strong> "+esc(currentPrompt())+"<br>Words: "+countWords(t)+" · Sentences: "+countSentences(t)+"</div><div class='text'>"+esc(t)+"</div><div class='lines'><strong>Self-check:</strong><br>"+esc(checklistText()).replace(/\n/g,"<br>")+"</div><div class='lines'><strong>Parent feedback:</strong><br><br><br><br></div>";
+  window.print();
+}
+function restore(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d)return;
+    document.getElementById("essay").value=d.text||"";
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=prompt]"),function(r){r.checked=(r.value===d.prompt);});
+    if(!document.querySelector("input[name=prompt]:checked"))document.querySelector("input[name=prompt]").checked=true;
+    var cs=document.querySelectorAll("#checklist input"); (d.checks||[]).forEach(function(v,i){if(cs[i])cs[i].checked=v;});
+  }catch(e){}
+}
+buildLabels(); buildGMC(); buildGFix(); restore(); w5Restore(); updateCount(); updateScore();
+W5.forEach(function(k){document.getElementById("w5"+k).addEventListener("input",w5Save);});
+document.getElementById("templateBtn").addEventListener("click",addTemplate);
+document.getElementById("checkLabels").addEventListener("click",checkLabels);
+document.getElementById("essay").addEventListener("input",updateCount);
+document.getElementById("checklist").addEventListener("change",function(){updateCount(); if(checkStates().every(Boolean)){var dm=document.getElementById("doneMsg");dm.className="fb good";dm.textContent="✅ All boxes checked! Now download or print it for Dad. Awesome work, Ace!";}});
+document.getElementById("prompts").addEventListener("change",updateCount);
+document.getElementById("downloadBtn").addEventListener("click",download);
+document.getElementById("printBtn").addEventListener("click",printIt);
+document.getElementById("clearBtn").addEventListener("click",function(){ if(confirm("Erase your writing and start over?")){document.getElementById("essay").value="";Array.prototype.forEach.call(document.querySelectorAll("#checklist input"),function(c){c.checked=false;});document.getElementById("doneMsg").textContent="";updateCount();} });
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
