@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Nov. 30): Award Acceptance Speech (Thank You for This Honour) + Grammar Clinic</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#fff8f0;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .senses{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .senses .side{border-radius:14px;padding:10px 16px;background:#fff3e0}
+  .ts{background:#ffcc80;border-radius:5px;padding:1px 3px}
+  .ev{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+  .ex{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .cs{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .legend span{display:inline-block;margin:4px 8px 4px 0;font-size:.85em}
+  .model{font-family:Georgia,"Times New Roman",serif;font-size:1.05em;line-height:1.9}
+  .row{padding:10px 6px;border-bottom:1px dashed #ddd}
+  .row.right{background:#f1f8e9} .row.wrong{background:#fff5f5}
+  select{font-size:.9em;padding:5px 8px;border-radius:8px;border:2px solid #ffb74d;font-family:inherit}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .bad-sent{font-family:Consolas,"Courier New",monospace;background:#ffebee;padding:6px 10px;border-radius:8px;display:inline-block;margin:6px 0}
+  input.fix{width:100%;box-sizing:border-box;font-size:1em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;font-family:inherit}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;font-family:inherit}
+  .go{background:#ef6c00;color:#fff} .go:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037}
+  .blue{background:#1e88e5;color:#fff}
+  .purple{background:#8e24aa;color:#fff}
+  .grey{background:#cfd8dc;color:#263238}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:300px;font-size:1.05em;line-height:1.7;font-family:Georgia,"Times New Roman",serif;padding:14px;border:3px solid #ffb74d;border-radius:12px}
+  textarea:focus{outline:none;border-color:#ef6c00}
+  .counter{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0;font-weight:bold}
+  .meter{flex:1;min-width:200px;height:18px;background:#e0e0e0;border-radius:9px;overflow:hidden}
+  .meter div{height:100%;width:0;background:#ffb300;transition:width .2s}
+  .checklist label{display:block;padding:6px 4px;cursor:pointer}
+  .checklist input{transform:scale(1.4);margin-right:10px}
+  .prompts label{display:block;background:#fff3e0;border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:.85em}
+  .flow span.st{background:#e3f2fd;border:2px solid #1e88e5;border-radius:8px;padding:4px 10px;font-weight:bold;color:#0d47a1}
+  .flow span.ar{color:#1e88e5;font-weight:bold}
+  .prompts input{transform:scale(1.3);margin-right:8px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .w5{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:10px 0}
+  .w5 label{display:block;font-weight:bold;color:#e65100}
+  .w5 input{width:100%;box-sizing:border-box;font-size:.95em;padding:6px 10px;border:2px solid #ffb74d;border-radius:8px;font-family:inherit}
+  #printArea{display:none}
+  @media print{
+    body{background:#fff;font-size:14pt}
+    .wrap,#scoreBox{display:none !important}
+    #printArea{display:block;font-family:Georgia,serif;line-height:1.8}
+    #printArea h1{font-size:18pt;margin:0 0 6pt}
+    #printArea .meta{font-size:11pt;color:#444}
+    #printArea .text{white-space:pre-wrap;border-top:1px solid #999;padding-top:10pt;margin-top:10pt}
+    #printArea .lines{margin-top:24pt;border-top:1px solid #999;padding-top:6pt;font-size:11pt}
+  }
+  .thx{background:#bbdefb;border-radius:5px;padding:1px 3px}
+  .jr{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .rd{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .cl{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>✍️ Writing Week 64: Award Acceptance Speech — Thank You for This Honour 🏅🎤</h1>
+<p>Yesterday you wrote a tall tale. Today, Ace, you'll write something meant to be <em>heard</em>: an <strong>award acceptance speech</strong>. In today's reading, Frederick Banting won the Nobel Prize and had to decide how to share the credit. Every year, scientists, athletes, actors, authors and students stand up to accept an award, and the best speakers do much more than say "thanks." They tell a short story, give real credit to the people who helped, and leave the audience with a big idea to remember. This connects to today's reading skill too: a speech shows the audience your <em>character</em>, so every word you choose is evidence of who you are. Today's genre is the <strong>acceptance speech</strong>!</p>
+
+<h2>Part 1: The Lesson</h2>
+<div class="box">
+  <h3 style="margin-top:0">The six building blocks of an acceptance speech 🎤</h3>
+  <p>An acceptance speech is a short, formal-but-warm speech given when someone receives an honour. It is written for the <em>ear</em>, not the eye.</p>
+  <div class="flow"><span class="st">Greet the audience</span><span class="ar">→</span><span class="st">Thank &amp; give credit</span><span class="ar">→</span><span class="st">Tell the journey</span><span class="ar">→</span><span class="st">The turning point</span><span class="ar">→</span><span class="st">The bigger meaning</span><span class="ar">→</span><span class="st">Memorable closing</span></div>
+  <div class="senses">
+    <div class="side"><strong>1. Greeting and direct address:</strong> speak to the people in the room. <em>Principal Okafor, teachers, families and friends…</em></div>
+    <div class="side"><strong>2. Specific thanks and credit:</strong> name real people and say <em>exactly</em> what they did. "Thanks, Mom" is nice; "Thanks, Mom, for driving me to the library every Saturday" is powerful.</div>
+    <div class="side"><strong>3. The journey:</strong> a short story of how you got here, including a struggle or a failure. Audiences love an honest moment.</div>
+    <div class="side"><strong>4. Rhetorical devices:</strong> tools that make speeches stick: the <em>rule of three</em> (three items in a row), <em>repetition</em>, a <em>rhetorical question</em> and <em>direct address</em> ("you").</div>
+    <div class="side"><strong>5. The bigger meaning:</strong> why the award matters beyond you: what you learned, who it helps, what it stands for.</div>
+    <div class="side"><strong>6. A memorable closing:</strong> end with a strong, short line the audience can remember, often linking back to your opening, and a final thank-you.</div>
+  </div>
+  <h3>Five habits of great speech writers</h3>
+  <ul>
+    <li><strong>Be humble, not fake-humble:</strong> accept the honour gracefully, then share the spotlight.</li>
+    <li><strong>Keep sentences speakable:</strong> mix short punchy sentences with longer ones, and read every line out loud.</li>
+    <li><strong>Use the rule of three:</strong> <em>"We failed, we argued, and we tried again."</em> Three feels complete to the ear.</li>
+    <li><strong>Show, don't list:</strong> one vivid moment (a blank screen at midnight, a test tube that cracked) beats ten general statements.</li>
+    <li><strong>Mind the clock:</strong> a great acceptance speech is short: about two to three minutes when spoken.</li>
+  </ul>
+  <p><strong>Speech rule:</strong> the award is about you, but the speech is about everyone who helped.</p>
+</div>
+
+<div class="box tipbox">
+  <h3 style="margin-top:0">Mini-lesson: grammar for speech writers 🖋️</h3>
+  <p><strong>Commas in direct address:</strong> when you speak <em>to</em> someone by name, set the name off with commas. ✅ <em>Thank you<u>,</u> Ms. Chen<u>,</u> for believing in me.</em> ✅ <em>Friends<u>,</u> this award belongs to all of us.</em> Without the comma, "Let's thank Dad" and "Let's thank, Dad" mean different things!</p>
+  <p><strong>Pronoun case in pairs:</strong> cover up the other person to test it. ✅ <em>My partner and <u>I</u> built the model.</em> (<em>I</em> built it.) ✅ <em>The judges gave the prize to Sam and <u>me</u>.</em> (gave it to <em>me</em>). ❌ <em>Me and Sam built it.</em> ❌ <em>between you and I</em> → ✅ <em>between you and me</em>.</p>
+  <p><strong>who vs. whom:</strong> use <em>who</em> for the person doing the action (like <em>he</em>), and <em>whom</em> for the person receiving it (like <em>him</em>). ✅ <em>Mr. Ali, <u>who</u> taught me chemistry…</em> (<em>he</em> taught) ✅ <em>the friend to <u>whom</u> I owe everything</em> (I owe <em>him</em>).</p>
+  <p><strong>Canadian spelling:</strong> <em>honour, honoured, colour, favourite, centre, practise (verb), practice (noun)</em>. It's an <em>honour</em> to stand at the <em>centre</em> of this stage.</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Model speech: "Thank You for This Honour" (about 400 words)</h3>
+  <p class="legend"><span class="thx">Greeting / thanks &amp; credit</span><span class="jr">The journey</span><span class="rd">Rhetorical device</span><span class="cl">Bigger meaning / memorable closing</span></p>
+  <div class="model">
+  <p><span class="thx">Principal Okafor, judges, teachers, families and friends, thank you.</span> When they called my name a minute ago, my knees turned to jelly, so please forgive me if I hold on to this podium very tightly.</p>
+  <p>Our project, "Sugar Detectives," started with my best friend, Sam. Last year, Sam was diagnosed with type 1 diabetes. He came back to school with a glucose monitor on his arm and a lot of questions from kids who didn't understand. <span class="rd">Some kids stared. Some kids whispered. Some kids asked if they could catch it.</span> (You can't.) So Sam and I decided to build something that would help our classmates understand.</p>
+  <p><span class="jr">It wasn't easy. Our first model of a pancreas fell apart the night before the school fair. Our first video was so boring that my little sister fell asleep in the middle of it. I wanted to quit, but Sam said, "Insulin took a whole summer of failures. We can survive one bad video."</span> <span class="jr">So we started again. We learned how insulin works like a key that unlocks the body's cells, we interviewed a nurse from Children's Hospital, and we built a model that lights up when "sugar" enters the "cells."</span></p>
+  <p><span class="thx">I want to thank Ms. Chen, who stayed after school every Tuesday to help us test our circuit. I want to thank my dad, who drove us to the library more times than he can count. And most of all, I want to thank Sam, without whom there would be no project.</span> The judges gave this award to Sam and me, but Sam taught everyone, including me, what courage looks like.</p>
+  <p><span class="rd">Why does this matter?</span> <span class="cl">Because a hundred years ago, a team in Toronto discovered insulin and gave it to the world for one dollar. They believed knowledge should be shared. That's what we tried to do in our own small way: we turned questions into understanding, and whispers into friendship.</span></p>
+  <p><span class="cl">So the next time you see someone who is different, don't stare and don't whisper. Ask, listen and learn. Thank you for this honour, and thank you, Sam, for being my partner in every sense of the word.</span></p>
+  </div>
+  <p><strong>Notice:</strong> the speaker <strong>greets</strong> the audience and uses humour to connect (jelly knees!). The <strong>journey</strong> includes honest failures. <strong>Thanks</strong> are specific (Tuesdays after school, rides to the library). <strong>Rhetorical devices</strong> make it stick: the rule of three ("Some kids stared. Some kids whispered. Some kids asked…"), repetition ("I want to thank…") and a rhetorical question ("Why does this matter?"). The <strong>bigger meaning</strong> links to history, and the <strong>closing</strong> gives the audience something to do and ends with a final thank-you.</p>
+</div>
+
+<h2>Part 2: Name That Speech Part</h2>
+<div class="box">
+  <p>Each sentence comes from a student's speech accepting the <strong>"Community Champion Award"</strong> for organizing a walkathon that raised money for diabetes research. Choose which <strong>building block</strong> each sentence shows best.</p>
+  <div id="labelRows"></div>
+  <div class="btnrow"><button type="button" class="go" id="checkLabels">Check my answers</button></div>
+  <div class="fb" id="labelFb"></div>
+</div>
+
+<h2>Part 3: Grammar Clinic 🎤</h2>
+<div class="box tipbox">A great speech can win an award, but only if the grammar is award-worthy too! <strong>Section A:</strong> pick the correct choice. <strong>Section B:</strong> type the sentence again with <em>all</em> mistakes fixed. We use <strong>Canadian spelling</strong> (honour, colour, centre, favourite). Today, watch <strong>commas in direct address</strong>, <strong>pronoun case in pairs</strong> (Sam and I / Sam and me), <strong>who / whom</strong>, <strong>capital letters</strong> and <strong>Canadian spelling</strong>.</div>
+<h3>Section A: Pick the correct choice</h3>
+<div id="gmc"></div>
+<h3>Section B: Fix the sentence</h3>
+<p>Retype the whole sentence correctly, with capital letters and punctuation. Each one has <strong>at least two</strong> mistakes.</p>
+<div id="gfix"></div>
+
+<h2>Part 4: Your Turn to Write</h2>
+<div class="box">
+  <h3 style="margin-top:0">Step 1: Choose your award</h3>
+  <p>Pick <strong>one</strong> prompt. Use today's reading (and math!) for at least one real fact or idea. Plan in the boxes first, then write.</p>
+  <div class="prompts" id="prompts">
+    <label><input type="radio" name="prompt" value="Option A: Be Frederick Banting at the Nobel Prize ceremony" checked> 🏅 <strong>Option A: Be Frederick Banting.</strong> It's 1923, and you're accepting the Nobel Prize. Write the speech you think Banting <em>should</em> have given: thank the team (including Best and Collip!), tell the story of the hot summer of 1921 and Leonard Thompson, and explain why you chose to sell the patent for one dollar. Stay true to the facts in today's passage.</label>
+    <label><input type="radio" name="prompt" value="Option B: Accept the Young Scientist Award"> 🔬 <strong>Option B: Accept the Young Scientist Award.</strong> Imagine you, Ace, have just won a major science award for a discovery or invention that helps people's health. Invent the project, tell the story of how you got there (including a failure!), and thank the people who helped. Connect your work to the insulin story.</label>
+    <label><input type="radio" name="prompt" value="Option C: My Own Award"> 🏆 <strong>Option C: My Own Award.</strong> Accept an award for something real or imagined from your own life: a hockey championship, a reading challenge, a kindness award, an art prize. Make your thanks specific, tell an honest story of the journey and end with a bigger meaning the audience will remember.</label>
+  </div>
+  <p><strong>Plan your speech:</strong> jot a few words in each box. (These notes save with your writing.)</p>
+  <div class="w5" id="w5">
+    <div><label for="w5who">My award and who I am in this speech</label><input id="w5who" type="text" autocomplete="off"></div>
+    <div><label for="w5place">Who's in the audience (my greeting)</label><input id="w5place" type="text" autocomplete="off"></div>
+    <div><label for="w5facts">Three people to thank + exactly what they did</label><input id="w5facts" type="text" autocomplete="off"></div>
+    <div><label for="w5senses">The journey: one struggle or failure + the turning point</label><input id="w5senses" type="text" autocomplete="off"></div>
+    <div><label for="w5feel">Rhetorical devices I'll use (rule of three, repetition, question)</label><input id="w5feel" type="text" autocomplete="off"></div>
+    <div><label for="w5closing">The bigger meaning + my memorable last line</label><input id="w5closing" type="text" autocomplete="off"></div>
+  </div>
+
+  <h3>Step 2: Write your speech</h3>
+  <p><strong>Goal:</strong> <strong>300 to 500 words</strong> (about two to three minutes spoken). Open by <strong>greeting the audience</strong>, give <strong>specific thanks</strong> to at least <strong>three people</strong>, tell the <strong>story of your journey</strong> with at least one struggle and a turning point, and explain the <strong>bigger meaning</strong> of the award. Use at least <strong>three rhetorical devices</strong> (rule of three, repetition, a rhetorical question, direct address), at least <strong>two commas in direct address</strong>, at least <strong>one pronoun pair</strong> used correctly (my team and I / to my team and me), and finish with a <strong>memorable closing line</strong>. Then add <strong>2–3 sentences to Dad</strong> about which line you think the audience will remember most and why. Bonus: use two words from today's spelling list correctly! Extra bonus: perform your speech for Dad, standing up, with eye contact.</p>
+  <p><button type="button" class="hint" id="templateBtn">📋 Add the layout for me</button></p>
+  <label for="essay"><strong>Write here, Ace:</strong></label>
+  <textarea id="essay" placeholder="TITLE: ...&#10;&#10;(Greeting) ..., thank you.&#10;(The journey) ...&#10;(Thanks and credit) I want to thank ...&#10;(Bigger meaning and closing) ..."></textarea>
+  <div class="counter">
+    <span id="wc">0 words</span>
+    <span id="sc">0 sentences</span>
+    <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+  </div>
+  <div class="fb" id="wcMsg">Aim for 300 to 500 words.</div>
+  <p style="font-size:.8em;color:#607d8b" id="saveNote">Your writing is saved automatically in this browser as you type.</p>
+
+  <h3>Self-check before you finish ✅</h3>
+  <div class="checklist" id="checklist">
+    <label><input type="checkbox"> I <strong>greeted the audience</strong> and spoke directly to them.</label>
+    <label><input type="checkbox"> I thanked at least <strong>three people</strong> and said <strong>exactly</strong> what each one did.</label>
+    <label><input type="checkbox"> I told the <strong>story of my journey</strong>, including a struggle and a turning point.</label>
+    <label><input type="checkbox"> I used at least <strong>three rhetorical devices</strong> (rule of three, repetition, rhetorical question, direct address).</label>
+    <label><input type="checkbox"> I explained the <strong>bigger meaning</strong> and ended with a <strong>memorable closing line</strong>.</label>
+    <label><input type="checkbox"> I checked <strong>commas in direct address</strong> (Thank you, Ms. Chen, for…), <strong>pronoun pairs</strong> (Sam and I / Sam and me), <strong>who / whom</strong> and <strong>Canadian spelling</strong> (honour, centre, favourite).</label>
+    <label><input type="checkbox"> I read my speech <strong>out loud</strong> and fixed any sentence that was hard to say.</label>
+  </div>
+  <div class="btnrow">
+    <button type="button" class="blue" id="downloadBtn">⬇️ Download my writing (for Dad)</button>
+    <button type="button" class="purple" id="printBtn">🖨️ Print my writing</button>
+    <button type="button" class="grey" id="clearBtn">Start over</button>
+  </div>
+  <div class="fb" id="doneMsg"></div>
+</div>
+
+<div id="scoreBox"><span id="scoreText"></span><span>Speech delivered, Ace! 🎤🏅</span></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+var NAME="Ace";
+var PRAISE=["Nice work, Ace!","Correct! Great editing eye!","Yes! That answer deserves an award! 🏅","Excellent, writer Ace!","Bravo! 👏"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+var LABELS=["Greeting and direct address", "Specific thanks and credit", "The journey", "Rhetorical device", "The bigger meaning", "Memorable closing"];
+var LABEL_ITEMS=[
+ {s:"Mayor Desai, members of the Diabetes Canada team, and everyone who laced up their sneakers on that rainy Saturday, good evening.", a:"Greeting and direct address"},
+ {s:"I want to thank Mr. Romano, who printed 400 posters for free at his shop, and my grandmother, who made 12 dozen oatmeal cookies for the finish line.", a:"Specific thanks and credit"},
+ {s:"In September, only six people signed up, and I almost cancelled the whole walk; then our class made a video, and by October we had 300 walkers.", a:"The journey"},
+ {s:"We walked through the rain, we walked through the wind, and we walked through the mud.", a:"Rhetorical device"},
+ {s:"This award isn't really about a walk; it's about a community deciding that no family should face diabetes alone.", a:"The bigger meaning"},
+ {s:"So keep walking, keep asking questions and keep hoping, because one day the Flame of Hope will go out, and we'll all be there to cheer.", a:"Memorable closing"}
+];
+var labelScore=0, labelChecked=false;
+function buildLabels(){
+  var box=document.getElementById("labelRows");
+  LABEL_ITEMS.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="row"; d.id="lr"+i;
+    var sel='<select id="ls'+i+'" aria-label="Job of sentence '+(i+1)+'"><option value="">- choose -</option>';
+    LABELS.forEach(function(l){sel+='<option>'+l+'</option>';});
+    sel+='</select>';
+    d.innerHTML='<strong>'+(i+1)+'.</strong> '+it.s+'<br>'+sel+' <span id="lm'+i+'"></span>';
+    box.appendChild(d);
+  });
+}
+function checkLabels(){
+  var sc=0;
+  LABEL_ITEMS.forEach(function(it,i){
+    var ok=document.getElementById("ls"+i).value===it.a; if(ok)sc++;
+    document.getElementById("lr"+i).className="row "+(ok?"right":"wrong");
+    document.getElementById("lm"+i).textContent=ok?"✅":"❌";
+  });
+  labelScore=sc; labelChecked=true;
+  var fb=document.getElementById("labelFb");
+  if(sc===LABEL_ITEMS.length){fb.className="fb good";fb.textContent="🌟 "+sc+" / "+LABEL_ITEMS.length+". "+pick(PRAISE)+" You know exactly how an acceptance speech is built!";}
+  else{fb.className="fb bad";fb.textContent=sc+" / "+LABEL_ITEMS.length+". Hint: speaking to the people in the room = greeting; naming helpers and what they did = thanks; the story of how you got there = journey; three in a row = rhetorical device; why it matters = bigger meaning; the final line = closing.";}
+  updateScore();
+}
+
+var GMC=[
+ {q:"Which sentence uses commas correctly for <strong>direct address</strong>?",
+  o:["Thank you Ms. Chen for helping us.", "Thank you, Ms. Chen for helping us.", "Thank you, Ms. Chen, for helping us.", "Thank, you Ms. Chen, for helping us."], a:2,
+  e:"When you speak <em>to</em> someone by name in the middle of a sentence, put a comma <strong>before and after</strong> the name: <em>Thank you, Ms. Chen, for…</em>"},
+ {q:"Which sentence uses <strong>pronoun case</strong> correctly?",
+  o:["Sam and me built the model.", "Me and Sam built the model.", "Sam and I built the model.", "Sam and myself built the model."], a:2,
+  e:"Cover up \"Sam and\": <em>I built the model</em>, not <em>me built the model</em>. So: <strong>Sam and I</strong>."},
+ {q:"Which word correctly completes the sentence? <em>\"The judges gave the award to Sam and ____.\"</em>",
+  o:["I", "me", "myself", "mine"], a:1,
+  e:"Cover up \"Sam and\": <em>gave the award to <strong>me</strong></em>. After a word like <em>to</em>, use the object form."},
+ {q:"Which sentence uses <strong>who / whom</strong> correctly?",
+  o:["Ms. Chen, whom stayed after school, helped us test the circuit.", "Ms. Chen, who stayed after school, helped us test the circuit.", "Ms. Chen, which stayed after school, helped us test the circuit.", "Ms. Chen, whose stayed after school, helped us test the circuit."], a:1,
+  e:"Ms. Chen is <em>doing</em> the staying (<em>she</em> stayed), so use <strong>who</strong>. Use <em>whom</em> only for the person receiving the action."},
+ {q:"Which sentence uses <strong>Canadian spelling</strong> correctly?",
+  o:["It is an honor to stand at the center of this stage.", "It is an honour to stand at the center of this stage.", "It is an honor to stand at the centre of this stage.", "It is an honour to stand at the centre of this stage."], a:3,
+  e:"Canadian spelling: <strong>honour</strong> (with a u) and <strong>centre</strong> (re, not er), just like colour and metre."}
+];
+var gmcState=GMC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildGMC(){
+  var box=document.getElementById("gmc");
+  GMC.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="g"+i;
+    var h='<div><strong>'+(i+1)+'.</strong> '+it.q+'</div>';
+    it.o.forEach(function(o,j){h+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>';});
+    h+='<div class="fb" id="gfb'+i+'"></div>';
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=gmcState[i], it=GMC[i];
+    if(st.done)return;
+    var ok=j===it.a; if(!st.answered){st.answered=true;st.firstRight=ok;}
+    var fb=document.getElementById("gfb"+i);
+    if(ok){st.done=true;b.classList.add("sel-right");document.getElementById("g"+i).className="box q right";fb.className="fb good";fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+it.e+'</span>';}
+    else{b.classList.add("sel-wrong");document.getElementById("g"+i).className="box q wrong";fb.className="fb bad";fb.textContent="❌ Not quite, Ace. Look closely and try again.";}
+    updateScore();
+  });
+}
+
+var GFIX=[
+ {bad:"thank you dad for driving me and sam to the library",
+  ok:["Thank you, Dad, for driving Sam and me to the library.","Thank you, Dad, for driving me and Sam to the library."],
+  hint:"Capitalize Thank and the names Dad and Sam (Dad is used as a name here). Set Dad off with commas before and after. End with a period."},
+ {bad:"it is a great honor for my partner and i to accept this award",
+  ok:["It is a great honour for my partner and me to accept this award."],
+  hint:"Capitalize It. Canadian spelling: honour. After for, use the object form: cover up \"my partner and\" and you'd say \"for me.\" End with a period."},
+ {bad:"i want to thank ms chen whom taught me everything",
+  ok:["I want to thank Ms. Chen, who taught me everything."],
+  hint:"Capitalize I and Ms. Chen, and add a period after Ms. Ms. Chen is doing the teaching (she taught), so use who. Put a comma before who. End with a period."}
+];
+
+var gfixState=GFIX.map(function(){return{tries:0,correct:false,firstRight:false};});
+function norm(s){return s.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g," ").trim();}
+function checkFixAnswer(i,val){var v=norm(val);return GFIX[i].ok.some(function(a){return norm(a)===v;});}
+function buildGFix(){
+  var box=document.getElementById("gfix");
+  GFIX.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Fix: <span class="bad-sent">'+it.bad+'</span></div>'+
+     '<input class="fix" type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Corrected sentence '+(i+1)+'">'+
+     '<div class="btnrow"><button type="button" class="go" data-act="check" data-i="'+i+'">Check</button><button type="button" class="hint" data-act="hint" data-i="'+i+'">Hint 💡</button><button type="button" class="grey" data-act="show" data-i="'+i+'" style="display:none">Show answer</button></div>'+
+     '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i"), act=b.getAttribute("data-act"), fb=document.getElementById("ffb"+i);
+    if(act==="hint"){fb.className="fb";fb.style.color="#5d4037";fb.textContent="💡 "+GFIX[i].hint;return;}
+    fb.style.color="";
+    if(act==="show"){fb.className="fb";fb.innerHTML='Answer: <em>'+GFIX[i].ok[0]+'</em>'+(GFIX[i].ok.length>1?' (other correct versions are accepted too)':'');return;}
+    fixCheck(i);
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList.contains("fix"))fixCheck(+e.target.id.slice(2));});
+}
+function fixCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=gfixState[i];
+  fb.style.color="";
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the corrected sentence first, Ace!";return;}
+  st.tries++;
+  if(checkFixAnswer(i,val)){ if(st.tries===1)st.firstRight=true; st.correct=true; document.getElementById("f"+i).className="box q right"; fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE); }
+  else { st.correct=false; document.getElementById("f"+i).className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite. Check every capital letter, apostrophe, comma, and spelling. Try again!"; if(st.tries>=2)document.querySelector('#f'+i+' [data-act=show]').style.display="inline-block"; }
+  updateScore();
+}
+
+function updateScore(){
+  var g=0; gmcState.forEach(function(s){if(s.firstRight)g++;});
+  var f=0; gfixState.forEach(function(s){if(s.correct)f++;});
+  var total=LABEL_ITEMS.length+GMC.length+GFIX.length, got=labelScore+g+f;
+  document.getElementById("scoreText").textContent="Score: "+got+" / "+total+"  (labels "+(labelChecked?labelScore:"-")+"/"+LABEL_ITEMS.length+" · grammar A "+g+"/"+GMC.length+" · grammar B "+f+"/"+GFIX.length+")";
+}
+
+var W5=["who","place","facts","senses","feel","closing"];
+function w5Save(){try{localStorage.setItem(KEY+"-5w",JSON.stringify(W5.map(function(k){return document.getElementById("w5"+k).value;})));}catch(e){}}
+function w5Restore(){try{var d=JSON.parse(localStorage.getItem(KEY+"-5w")||"null");if(d)d.forEach(function(x,i){document.getElementById("w5"+W5[i]).value=x;});}catch(e){}}
+function w5Summary(){return W5.map(function(k){return k.charAt(0).toUpperCase()+k.slice(1)+": "+document.getElementById("w5"+k).value;}).join("\n");}
+function addTemplate(){
+  var t=document.getElementById("essay");
+  var tpl="TITLE: ...\nAward: ...   Audience: ...\n\n(Greeting and direct address) ..., thank you.\n\n(The journey: how it started) ...\n\n(The struggle and the turning point) ...\n\n(Specific thanks and credit) I want to thank ..., who ...\n\n(The bigger meaning) Why does this matter? ...\n\n(Memorable closing) ... Thank you for this honour.\n\nNote to Dad: The line I think the audience will remember most is ... because ...\n\nby "+NAME;
+  if(t.value.trim()&&!confirm("Add the speech layout below what you've already written?"))return;
+  t.value=(t.value.trim()?t.value.replace(/\s+$/,"")+"\n\n":"")+tpl; updateCount(); t.focus();
+}
+var KEY="ace-writing-2026-11-30";
+function countWords(t){var m=t.trim().match(/[A-Za-zÀ-ÿ0-9]+(?:['’\-][A-Za-zÀ-ÿ0-9]+)*/g);return m?m.length:0;}
+function countSentences(t){var m=t.match(/[^.!?]*[A-Za-z0-9][^.!?]*[.!?]+/g);return m?m.length:0;}
+function currentPrompt(){var r=document.querySelector('input[name=prompt]:checked');return r?r.value:"";}
+function updateCount(){
+  var t=document.getElementById("essay").value, w=countWords(t), s=countSentences(t);
+  document.getElementById("wc").textContent=w+(w===1?" word":" words");
+  document.getElementById("sc").textContent=s+(s===1?" sentence":" sentences");
+  var bar=document.getElementById("meterBar"); bar.style.width=Math.min(100,w/500*100)+"%";
+  var msg=document.getElementById("wcMsg");
+  if(w<300){bar.style.background="#ffb300";msg.className="fb";msg.textContent=w===0?"Aim for 300 to 500 words.":"Keep going, Ace! "+(300-w)+" more words to reach the goal.";}
+  else if(w<=500){bar.style.background="#43a047";msg.className="fb good";msg.textContent="🎯 You're in the target zone! Nice work, Ace!";}
+  else{bar.style.background="#1e88e5";msg.className="fb";msg.textContent="That's a long speech! The audience might start checking the clock. Could you cut any part that doesn't thank someone, tell the journey or share the big idea?";}
+  try{localStorage.setItem(KEY,JSON.stringify({text:t,prompt:currentPrompt(),checks:checkStates()}));}catch(e){document.getElementById("saveNote").textContent="(This browser can't auto-save here, so use the Download button before closing!)";}
+}
+function checkStates(){return Array.prototype.map.call(document.querySelectorAll("#checklist input"),function(c){return c.checked;});}
+function checklistText(){
+  return Array.prototype.map.call(document.querySelectorAll("#checklist label"),function(l){return (l.querySelector("input").checked?"[x] ":"[ ] ")+l.textContent.trim();}).join("\n");
+}
+function buildReport(){
+  var t=document.getElementById("essay").value;
+  return "Writing Week 64: "+NAME+"\nDate: "+new Date().toLocaleString("en-CA")+"\nPrompt: "+currentPrompt()+
+    "\nWords: "+countWords(t)+"   Sentences: "+countSentences(t)+"\nPlanning notes:\n"+w5Summary()+
+    "\n\n----- "+NAME+"'s writing -----\n\n"+t+"\n\n----- Self-check -----\n"+checklistText()+
+    "\n\n----- Parent feedback -----\n\n\n";
+}
+function download(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  var blob=new Blob([buildReport().replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=NAME+"-writing-2026-11-30"+".txt";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
+  var dm=document.getElementById("doneMsg"); dm.className="fb good"; dm.textContent="📄 Saved! Look in your Downloads folder and show Dad. Great job finishing, Ace!";
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function printIt(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  document.getElementById("printArea").innerHTML="<h1>Writing Week 64: "+NAME+"</h1><div class='meta'>"+esc(new Date().toLocaleString("en-CA"))+"<br><strong>Prompt:</strong> "+esc(currentPrompt())+"<br>Words: "+countWords(t)+" · Sentences: "+countSentences(t)+"</div><div class='text'>"+esc(t)+"</div><div class='lines'><strong>Self-check:</strong><br>"+esc(checklistText()).replace(/\n/g,"<br>")+"</div><div class='lines'><strong>Parent feedback:</strong><br><br><br><br></div>";
+  window.print();
+}
+function restore(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d)return;
+    document.getElementById("essay").value=d.text||"";
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=prompt]"),function(r){r.checked=(r.value===d.prompt);});
+    if(!document.querySelector("input[name=prompt]:checked"))document.querySelector("input[name=prompt]").checked=true;
+    var cs=document.querySelectorAll("#checklist input"); (d.checks||[]).forEach(function(v,i){if(cs[i])cs[i].checked=v;});
+  }catch(e){}
+}
+buildLabels(); buildGMC(); buildGFix(); restore(); w5Restore(); updateCount(); updateScore();
+W5.forEach(function(k){document.getElementById("w5"+k).addEventListener("input",w5Save);});
+document.getElementById("templateBtn").addEventListener("click",addTemplate);
+document.getElementById("checkLabels").addEventListener("click",checkLabels);
+document.getElementById("essay").addEventListener("input",updateCount);
+document.getElementById("checklist").addEventListener("change",function(){updateCount(); if(checkStates().every(Boolean)){var dm=document.getElementById("doneMsg");dm.className="fb good";dm.textContent="✅ All boxes checked! Now download or print it for Dad. Awesome work, Ace!";}});
+document.getElementById("prompts").addEventListener("change",updateCount);
+document.getElementById("downloadBtn").addEventListener("click",download);
+document.getElementById("printBtn").addEventListener("click",printIt);
+document.getElementById("clearBtn").addEventListener("click",function(){ if(confirm("Erase your writing and start over?")){document.getElementById("essay").value="";Array.prototype.forEach.call(document.querySelectorAll("#checklist input"),function(c){c.checked=false;});document.getElementById("doneMsg").textContent="";updateCount();} });
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
