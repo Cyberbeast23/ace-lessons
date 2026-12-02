@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Dec. 2): Dramatic Monologue (A Dinosaur Parent Speaks) + Grammar Clinic</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#fff8f0;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .senses{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .senses .side{border-radius:14px;padding:10px 16px;background:#fff3e0}
+  .ts{background:#ffcc80;border-radius:5px;padding:1px 3px}
+  .ev{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+  .ex{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .cs{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .legend span{display:inline-block;margin:4px 8px 4px 0;font-size:.85em}
+  .model{font-family:Georgia,"Times New Roman",serif;font-size:1.05em;line-height:1.9}
+  .row{padding:10px 6px;border-bottom:1px dashed #ddd}
+  .row.right{background:#f1f8e9} .row.wrong{background:#fff5f5}
+  select{font-size:.9em;padding:5px 8px;border-radius:8px;border:2px solid #ffb74d;font-family:inherit}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .bad-sent{font-family:Consolas,"Courier New",monospace;background:#ffebee;padding:6px 10px;border-radius:8px;display:inline-block;margin:6px 0}
+  input.fix{width:100%;box-sizing:border-box;font-size:1em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;font-family:inherit}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;font-family:inherit}
+  .go{background:#ef6c00;color:#fff} .go:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037}
+  .blue{background:#1e88e5;color:#fff}
+  .purple{background:#8e24aa;color:#fff}
+  .grey{background:#cfd8dc;color:#263238}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:300px;font-size:1.05em;line-height:1.7;font-family:Georgia,"Times New Roman",serif;padding:14px;border:3px solid #ffb74d;border-radius:12px}
+  textarea:focus{outline:none;border-color:#ef6c00}
+  .counter{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0;font-weight:bold}
+  .meter{flex:1;min-width:200px;height:18px;background:#e0e0e0;border-radius:9px;overflow:hidden}
+  .meter div{height:100%;width:0;background:#ffb300;transition:width .2s}
+  .checklist label{display:block;padding:6px 4px;cursor:pointer}
+  .checklist input{transform:scale(1.4);margin-right:10px}
+  .prompts label{display:block;background:#fff3e0;border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:.85em}
+  .flow span.st{background:#e3f2fd;border:2px solid #1e88e5;border-radius:8px;padding:4px 10px;font-weight:bold;color:#0d47a1}
+  .flow span.ar{color:#1e88e5;font-weight:bold}
+  .prompts input{transform:scale(1.3);margin-right:8px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .w5{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:10px 0}
+  .w5 label{display:block;font-weight:bold;color:#e65100}
+  .w5 input{width:100%;box-sizing:border-box;font-size:.95em;padding:6px 10px;border:2px solid #ffb74d;border-radius:8px;font-family:inherit}
+  #printArea{display:none}
+  @media print{
+    body{background:#fff;font-size:14pt}
+    .wrap,#scoreBox{display:none !important}
+    #printArea{display:block;font-family:Georgia,serif;line-height:1.8}
+    #printArea h1{font-size:18pt;margin:0 0 6pt}
+    #printArea .meta{font-size:11pt;color:#444}
+    #printArea .text{white-space:pre-wrap;border-top:1px solid #999;padding-top:10pt;margin-top:10pt}
+    #printArea .lines{margin-top:24pt;border-top:1px solid #999;padding-top:6pt;font-size:11pt}
+  }
+  .spk{background:#bbdefb;border-radius:5px;padding:1px 3px}
+  .stg{background:#ffe0b2;border-radius:5px;padding:1px 3px;font-style:italic}
+  .inr{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .fin{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>✍️ Writing Week 66: Dramatic Monologue — A Dinosaur Parent Speaks 🦕🥚</h1>
+<p>Yesterday you wrote a fable. Today, Ace, you'll step onto a stage and <em>become</em> someone else. A <strong>dramatic monologue</strong> is a speech given by <strong>one character</strong>, speaking out loud to a listener who doesn't answer back. Actors perform monologues in plays, and poets and storytellers have written them for hundreds of years. As the character talks, the audience slowly discovers who they are, where they are, what is happening and how they feel, without a narrator ever explaining it. In today's reading, scientists pieced together the secret family life of dinosaurs from bones and eggs. Today, you'll give one of those dinosaurs (or one of those scientists!) a voice.</p>
+
+<h2>Part 1: The Lesson</h2>
+<div class="box">
+  <h3 style="margin-top:0">The six building blocks of a dramatic monologue 🎭</h3>
+  <p>A monologue is written in the <strong>first person</strong> (I, me, my) and usually in the <strong>present tense</strong>, because the character is speaking <em>right now</em>.</p>
+  <div class="flow"><span class="st">The speaker</span><span class="ar">→</span><span class="st">The listener</span><span class="ar">→</span><span class="st">The moment</span><span class="ar">→</span><span class="st">Stage directions</span><span class="ar">→</span><span class="st">Inner feelings</span><span class="ar">→</span><span class="st">The final line</span></div>
+  <div class="senses">
+    <div class="side"><strong>1. The speaker:</strong> one clear voice. We figure out who is talking from the clues in their words: <em>"I've sat on these eggs for eleven nights now…"</em></div>
+    <div class="side"><strong>2. The listener:</strong> the speaker talks <em>to</em> someone or something that never answers: their babies, the moon, a rival, the scientists who dug them up.</div>
+    <div class="side"><strong>3. The moment:</strong> something is happening <em>right now</em>: a storm is coming, an egg is cracking, a predator is near. That's what makes it dramatic.</div>
+    <div class="side"><strong>4. Stage directions:</strong> short notes in <em>(brackets and italics)</em> telling the actor what to do: <em>(She spreads her arms over the nest.)</em> They are written in the present tense and in the third person.</div>
+    <div class="side"><strong>5. Inner feelings:</strong> the speaker reveals fears, hopes, memories and secrets. The audience should feel what the character feels.</div>
+    <div class="side"><strong>6. The final line:</strong> a strong last sentence: a decision, a surprise, a promise or a question that stays with the audience.</div>
+  </div>
+  <h3>Five habits of great monologue writers</h3>
+  <ul>
+    <li><strong>Start in the middle of the action:</strong> no "Hello, my name is…". Jump right in: <em>"Shh, little ones. Do you hear that?"</em></li>
+    <li><strong>Show, don't tell:</strong> instead of "I am a worried mother," let the speaker <em>sound</em> worried: <em>"Where is that wind coming from? Stay down. Stay <u>down</u>."</em></li>
+    <li><strong>Use real facts in a natural way:</strong> a Maiasaura mother wouldn't say "I am a hadrosaur from 76 million years ago," but she might say <em>"Your teeth are getting worn from all those leaves I bring you."</em></li>
+    <li><strong>Vary the rhythm:</strong> mix long, flowing sentences with short punchy ones. Use dashes and ellipses for pauses. Ask questions.</li>
+    <li><strong>Make it performable:</strong> read it aloud as you write. If you run out of breath or stumble, fix the sentence.</li>
+  </ul>
+  <p><strong>Monologue rule:</strong> by the end, the audience should know <em>who</em> the speaker is, <em>who</em> they're talking to, <em>what</em> is happening and <em>how</em> the speaker feels, even though no narrator ever told them.</p>
+</div>
+
+<div class="box tipbox">
+  <h3 style="margin-top:0">Mini-lesson: grammar for performers 🖋️</h3>
+  <p><strong>Commas with direct address:</strong> when a speaker talks <em>to</em> someone by name, set the name off with a comma (or two). ✅ <em>Listen<u>,</u> little ones<u>,</u> the wind is changing.</em> ✅ <em>Moon<u>,</u> are you watching?</em> ✅ <em>Stay close to me<u>,</u> Biscuit.</em> Without the comma, the meaning can change: "Let's eat<u>,</u> Grandpa!" vs. "Let's eat Grandpa!" 😱</p>
+  <p><strong>I or me?</strong> Use <em>I</em> when you are doing the action (the subject) and <em>me</em> when the action is done to you (the object). Test it by taking the other person out. ✅ <em>My sister and <u>I</u> hatched on the same day.</em> (<em>I</em> hatched.) ✅ <em>The storm surprised my sister and <u>me</u>.</em> (The storm surprised <em>me</em>.) Polite tip: put yourself last.</p>
+  <p><strong>Dashes and ellipses for pauses:</strong> a dash ( — ) shows a sudden break or interruption: <em>I was about to sleep when — wait, what was that?</em> An ellipsis ( … ) shows a trailing-off or a hesitant pause: <em>Maybe tomorrow… maybe the day after.</em> Use them to help an actor know how to speak the lines, but don't overuse them!</p>
+  <p><strong>Canadian spelling:</strong> <em>neighbour, centre, colour, honour, favourite, grey, metre</em>. The nest was two <em>metres</em> wide, and my <em>neighbour's</em> nest was seven <em>metres</em> away.</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Model monologue: "Good Mother" (about 300 words)</h3>
+  <p class="legend"><span class="spk">Speaker, listener &amp; moment</span><span class="stg">Stage directions</span><span class="inr">Inner feelings</span><span class="fin">The final line</span></p>
+  <div class="model">
+  <p><span class="stg">(Dawn on a muddy plain. A Maiasaura mother stands beside a bowl-shaped nest of mud and plants. Inside, a dozen babies squeak and climb over each other.)</span></p>
+  <p><span class="spk">Shh, shh, little ones. Yes, I see you. I see all twelve of you. You're hungry again? You ate a whole pile of leaves yesterday! Look at your teeth — already worn down flat from chewing.</span></p>
+  <p><span class="stg">(She lowers her head and nudges the smallest baby back into the middle of the nest.)</span></p>
+  <p><span class="spk">Not you, Pip. You stay in the centre. Your legs are still too soft to climb that rim, and I'm not chasing you through the ferns again.</span></p>
+  <p><span class="inr">Here's a secret, babies: every morning, I'm afraid to leave. The neighbour's nest is just seven metres away, and she promises to watch you while I gather food… but I've seen the small, quick hunters with the big eyes who creep along the river at dusk. I've seen what they do to a nest left alone. And the river — the river is rising. Last spring, it swallowed three nests at the edge of the colony. Three whole families, gone in one night.</span></p>
+  <p><span class="stg">(She lifts her head and stares toward the hills.)</span></p>
+  <p><span class="inr">Still, look at you. Two weeks ago you were the size of my foot. Now Pip is almost as long as my tail is wide. One day, you'll be nine metres long, and you'll stand right here and build a nest of your own.</span></p>
+  <p><span class="stg">(She steps over the rim and turns back one last time.)</span></p>
+  <p><span class="fin">Stay together. Stay quiet. And when you hear my footsteps coming back, all twelve of you had better be here — because that's a promise, little ones. I always come back.</span></p>
+  </div>
+  <p><strong>Notice:</strong> the <strong>speaker</strong> (a Maiasaura mother) and the <strong>listener</strong> (her babies) are clear from the first lines, without anyone saying "I am a Maiasaura." The <strong>moment</strong> is a single morning when she must leave to find food. <strong>Stage directions</strong> in brackets tell an actor what to do. Real facts from the reading (worn teeth, soft leg bones, nests seven metres apart, a nesting colony) appear naturally, in her own words. Her <strong>inner feelings</strong> (fear of predators and floods, pride in her babies) make us care. And the <strong>final line</strong> is a promise that stays with the audience. Notice the commas with direct address (<em>Not you, Pip.</em>), and the dashes and ellipses that show an actor where to pause.</p>
+</div>
+
+<h2>Part 2: Name That Monologue Part</h2>
+<div class="box">
+  <p>Each sentence comes from a monologue called <strong>"First Night."</strong> A newly hatched titanosaur, alone on a sandy plain in ancient Patagonia, speaks to the moon. Choose which <strong>building block</strong> each sentence shows best.</p>
+  <div id="labelRows"></div>
+  <div class="btnrow"><button type="button" class="go" id="checkLabels">Check my answers</button></div>
+  <div class="fb" id="labelFb"></div>
+</div>
+
+<h2>Part 3: Grammar Clinic 🥚</h2>
+<div class="box tipbox">A great monologue deserves great grammar! <strong>Section A:</strong> pick the correct choice. <strong>Section B:</strong> type the sentence again with <em>all</em> mistakes fixed. We use <strong>Canadian spelling</strong> (neighbour, centre, metre, colour). Today, watch <strong>commas with direct address</strong>, <strong>I or me</strong>, <strong>dashes and ellipses</strong>, <strong>capital letters</strong> and <strong>Canadian spelling</strong>.</div>
+<h3>Section A: Pick the correct choice</h3>
+<div id="gmc"></div>
+<h3>Section B: Fix the sentence</h3>
+<p>Retype the whole sentence correctly, with capital letters and punctuation. Each one has <strong>at least two</strong> mistakes.</p>
+<div id="gfix"></div>
+
+<h2>Part 4: Your Turn to Write</h2>
+<div class="box">
+  <h3 style="margin-top:0">Step 1: Choose your monologue</h3>
+  <p>Pick <strong>one</strong> prompt. Use at least <strong>two real facts</strong> from today's reading. Plan in the boxes first, then write.</p>
+  <div class="prompts" id="prompts">
+    <label><input type="radio" name="prompt" value="Option A: The oviraptorid on her nest as a sandstorm approaches" checked> 🌪️ <strong>Option A: The Last Watch.</strong> You are the oviraptorid parent sitting on a ring of eggs in the Gobi Desert. A sandstorm is rolling in. Speak to your eggs. What do you tell them? What do you remember, hope and fear? Will you stay or run? (You decide how much to reveal at the end.)</label>
+    <label><input type="radio" name="prompt" value="Option B: Oviraptor speaks to the scientists who called it a thief"> ⚖️ <strong>Option B: I Am Not a Thief!</strong> You are Oviraptor, and you've just found out that scientists called you "egg thief" for seventy years. Speak directly to Henry Fairfield Osborn and the 1920s expedition (or to a museum crowd today). Defend yourself with the evidence, show your feelings, and end with a line no one will forget.</label>
+    <label><input type="radio" name="prompt" value="Option C: A fossil hunter or a lone hatchling"> 🔦 <strong>Option C: Your Own Voice.</strong> Be a young fossil hunter who has just spotted a fragment of eggshell at Devil's Coulee in Alberta, speaking to the rock (or to a friend who isn't listening), <em>or</em> be a titanosaur hatchling alone on its first day, speaking to its missing mother. Or invent your own speaker from today's reading.</label>
+  </div>
+  <p><strong>Plan your monologue:</strong> jot a few words in each box. (These notes save with your writing.)</p>
+  <div class="w5" id="w5">
+    <div><label for="w5who">The speaker (who am I?)</label><input id="w5who" type="text" autocomplete="off"></div>
+    <div><label for="w5place">The listener (who am I talking to?)</label><input id="w5place" type="text" autocomplete="off"></div>
+    <div><label for="w5facts">The moment (what's happening right now?)</label><input id="w5facts" type="text" autocomplete="off"></div>
+    <div><label for="w5senses">Two real facts I'll use</label><input id="w5senses" type="text" autocomplete="off"></div>
+    <div><label for="w5feel">My inner feelings (fears, hopes, secrets)</label><input id="w5feel" type="text" autocomplete="off"></div>
+    <div><label for="w5closing">My final line</label><input id="w5closing" type="text" autocomplete="off"></div>
+  </div>
+
+  <h3>Step 2: Write your monologue</h3>
+  <p><strong>Goal:</strong> <strong>250 to 450 words</strong>. Give your monologue a <strong>title</strong>. Begin with an opening <strong>stage direction</strong> that sets the scene, then write in the <strong>first person</strong> and <strong>present tense</strong>. Include at least <strong>three stage directions</strong> in (brackets), at least <strong>two real facts</strong> from the reading, at least <strong>two commas with direct address</strong>, at least one <strong>dash</strong> or <strong>ellipsis</strong>, one question, and a strong <strong>final line</strong>. When you're done, perform it for Dad!</p>
+  <p><button type="button" class="hint" id="templateBtn">📋 Add the layout for me</button></p>
+  <label for="essay"><strong>Write here, Ace:</strong></label>
+  <textarea id="essay" placeholder="TITLE: ...&#10;&#10;(Opening stage direction: where, when, who is on stage) ...&#10;&#10;(Speaker talks to the listener, starting in the middle of the moment) ..., ...!&#10;(Stage direction) ...&#10;(Inner feelings) ...&#10;(Final line) ..."></textarea>
+  <div class="counter">
+    <span id="wc">0 words</span>
+    <span id="sc">0 sentences</span>
+    <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+  </div>
+  <div class="fb" id="wcMsg">Aim for 250 to 450 words.</div>
+  <p style="font-size:.8em;color:#607d8b" id="saveNote">Your writing is saved automatically in this browser as you type.</p>
+
+  <h3>Self-check before you finish ✅</h3>
+  <div class="checklist" id="checklist">
+    <label><input type="checkbox"> The audience can tell <strong>who is speaking</strong> and <strong>who they're talking to</strong>, without a narrator explaining it.</label>
+    <label><input type="checkbox"> I started <strong>in the middle of the moment</strong>, and something is happening <strong>right now</strong>.</label>
+    <label><input type="checkbox"> I wrote in the <strong>first person</strong> and kept the speech in the <strong>present tense</strong>.</label>
+    <label><input type="checkbox"> I included at least <strong>three stage directions</strong> in (brackets).</label>
+    <label><input type="checkbox"> I used at least <strong>two real facts</strong> from today's reading, in the speaker's own words.</label>
+    <label><input type="checkbox"> I used <strong>commas with direct address</strong>, checked <strong>I / me</strong>, used a <strong>dash or ellipsis</strong> and used <strong>Canadian spelling</strong>.</label>
+    <label><input type="checkbox"> My <strong>final line</strong> is strong, and I read the whole monologue out loud to check how it sounds.</label>
+  </div>
+  <div class="btnrow">
+    <button type="button" class="blue" id="downloadBtn">⬇️ Download my writing (for Dad)</button>
+    <button type="button" class="purple" id="printBtn">🖨️ Print my writing</button>
+    <button type="button" class="grey" id="clearBtn">Start over</button>
+  </div>
+  <div class="fb" id="doneMsg"></div>
+</div>
+
+<div id="scoreBox"><span id="scoreText"></span><span>Monologue finished, Ace! 🎭🦕</span></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+var NAME="Ace";
+var PRAISE=["Nice work, Ace!","Correct! Great editing eye!","Yes! Take a bow! 🎭","Excellent, writer Ace!","Egg-cellent! 🥚"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+var LABELS=["The speaker", "The listener", "The moment", "Stage directions", "Inner feelings", "The final line"];
+var LABEL_ITEMS=[
+ {s:"I'm small, I know: just a few kilograms of titanosaur, the newest of a thousand brothers and sisters buried in this warm sand.", a:"The speaker"},
+ {s:"You up there, Moon, round and white, you're the only one watching over me tonight.", a:"The listener"},
+ {s:"Right now I'm halfway out of my shell, the sun has just gone down, and something is rustling in the bushes.", a:"The moment"},
+ {s:"(He pushes his nose through a crack in the shell and shakes off a flake of sand.)", a:"Stage directions"},
+ {s:"I'm scared of the dark, and I miss a mother I've never even met, but I'm more scared of staying still.", a:"Inner feelings"},
+ {s:"So watch me, Moon: tomorrow I take my first step toward becoming the biggest animal you have ever seen.", a:"The final line"}
+];
+var labelScore=0, labelChecked=false;
+function buildLabels(){
+  var box=document.getElementById("labelRows");
+  LABEL_ITEMS.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="row"; d.id="lr"+i;
+    var sel='<select id="ls'+i+'" aria-label="Job of sentence '+(i+1)+'"><option value="">- choose -</option>';
+    LABELS.forEach(function(l){sel+='<option>'+l+'</option>';});
+    sel+='</select>';
+    d.innerHTML='<strong>'+(i+1)+'.</strong> '+it.s+'<br>'+sel+' <span id="lm'+i+'"></span>';
+    box.appendChild(d);
+  });
+}
+function checkLabels(){
+  var sc=0;
+  LABEL_ITEMS.forEach(function(it,i){
+    var ok=document.getElementById("ls"+i).value===it.a; if(ok)sc++;
+    document.getElementById("lr"+i).className="row "+(ok?"right":"wrong");
+    document.getElementById("lm"+i).textContent=ok?"✅":"❌";
+  });
+  labelScore=sc; labelChecked=true;
+  var fb=document.getElementById("labelFb");
+  if(sc===LABEL_ITEMS.length){fb.className="fb good";fb.textContent="🌟 "+sc+" / "+LABEL_ITEMS.length+". "+pick(PRAISE)+" You know exactly how a monologue is built!";}
+  else{fb.className="fb bad";fb.textContent=sc+" / "+LABEL_ITEMS.length+". Hint: who is talking = speaker; who they are talking to = listener; what is happening right now = moment; notes in brackets for the actor = stage directions; fears, hopes and secrets = inner feelings; the strong last sentence = final line.";}
+  updateScore();
+}
+
+var GMC=[
+ {q:"Which sentence uses commas with <strong>direct address</strong> correctly?",
+  o:["Listen little ones the wind is changing.", "Listen, little ones the wind is changing.", "Listen little ones, the wind is changing.", "Listen, little ones, the wind is changing."], a:3,
+  e:"<em>Little ones</em> is the name of the listeners, so set it off with a comma on <strong>both</strong> sides when it's in the middle of a sentence."},
+ {q:"Which word correctly completes the sentence? <em>\"The sandstorm buried my nest and ____.\"</em>",
+  o:["I", "me", "myself", "mine"], a:1,
+  e:"Take away \"my nest and\": <em>The sandstorm buried <strong>me</strong>.</em> The storm did the action to you, so use the object pronoun <strong>me</strong>."},
+ {q:"Which sentence uses a <strong>dash</strong> to show a sudden interruption?",
+  o:["I was almost asleep when — wait, what was that noise?", "I was almost — asleep when wait, what was that noise?", "I was almost asleep when wait — what was that — noise?", "I — was almost asleep when wait, what was that noise?"], a:0,
+  e:"The dash comes right where the thought breaks off suddenly, just before the speaker notices the noise."}
+];
+var gmcState=GMC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildGMC(){
+  var box=document.getElementById("gmc");
+  GMC.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="g"+i;
+    var h='<div><strong>'+(i+1)+'.</strong> '+it.q+'</div>';
+    it.o.forEach(function(o,j){h+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>';});
+    h+='<div class="fb" id="gfb'+i+'"></div>';
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=gmcState[i], it=GMC[i];
+    if(st.done)return;
+    var ok=j===it.a; if(!st.answered){st.answered=true;st.firstRight=ok;}
+    var fb=document.getElementById("gfb"+i);
+    if(ok){st.done=true;b.classList.add("sel-right");document.getElementById("g"+i).className="box q right";fb.className="fb good";fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+it.e+'</span>';}
+    else{b.classList.add("sel-wrong");document.getElementById("g"+i).className="box q wrong";fb.className="fb bad";fb.textContent="❌ Not quite, Ace. Look closely and try again.";}
+    updateScore();
+  });
+}
+
+var GFIX=[
+ {bad:"mother and me watched the river rise from the centre of the colony",
+  ok:["Mother and I watched the river rise from the centre of the colony."],
+  hint:"Capitalize Mother (it begins the sentence). Take away \"Mother and\": I watched, not me watched. Canadian spelling is centre. End with a period."},
+ {bad:"stay close to me pip our neighbors nest is seven meters away",
+  ok:["Stay close to me, Pip. Our neighbour's nest is seven metres away.","Stay close to me, Pip! Our neighbour's nest is seven metres away.","Stay close to me, Pip; our neighbour's nest is seven metres away.","Stay close to me, Pip! Our neighbour's nest is seven metres away!","Stay close to me, Pip. Our neighbour's nest is seven metres away!"],
+  hint:"Capitalize Stay and the name Pip, and put a comma before Pip (direct address). Start a new sentence with Our. The nest belongs to the neighbour, so it needs an apostrophe: neighbour's. Canadian spelling: neighbour, metres."},
+ {bad:"moon are you watching my sister and i tonight",
+  ok:["Moon, are you watching my sister and me tonight?"],
+  hint:"Capitalize Moon and add a comma after it (direct address). Take away \"my sister and\": are you watching me, not I. It's a question, so end with a question mark."}
+];
+
+var gfixState=GFIX.map(function(){return{tries:0,correct:false,firstRight:false};});
+function norm(s){return s.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g," ").trim();}
+function checkFixAnswer(i,val){var v=norm(val);return GFIX[i].ok.some(function(a){return norm(a)===v;});}
+function buildGFix(){
+  var box=document.getElementById("gfix");
+  GFIX.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Fix: <span class="bad-sent">'+it.bad+'</span></div>'+
+     '<input class="fix" type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Corrected sentence '+(i+1)+'">'+
+     '<div class="btnrow"><button type="button" class="go" data-act="check" data-i="'+i+'">Check</button><button type="button" class="hint" data-act="hint" data-i="'+i+'">Hint 💡</button><button type="button" class="grey" data-act="show" data-i="'+i+'" style="display:none">Show answer</button></div>'+
+     '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i"), act=b.getAttribute("data-act"), fb=document.getElementById("ffb"+i);
+    if(act==="hint"){fb.className="fb";fb.style.color="#5d4037";fb.textContent="💡 "+GFIX[i].hint;return;}
+    fb.style.color="";
+    if(act==="show"){fb.className="fb";fb.innerHTML='Answer: <em>'+GFIX[i].ok[0]+'</em>'+(GFIX[i].ok.length>1?' (other correct versions are accepted too)':'');return;}
+    fixCheck(i);
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList.contains("fix"))fixCheck(+e.target.id.slice(2));});
+}
+function fixCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=gfixState[i];
+  fb.style.color="";
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the corrected sentence first, Ace!";return;}
+  st.tries++;
+  if(checkFixAnswer(i,val)){ if(st.tries===1)st.firstRight=true; st.correct=true; document.getElementById("f"+i).className="box q right"; fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE); }
+  else { st.correct=false; document.getElementById("f"+i).className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite. Check every capital letter, apostrophe, comma, and spelling. Try again!"; if(st.tries>=2)document.querySelector('#f'+i+' [data-act=show]').style.display="inline-block"; }
+  updateScore();
+}
+
+function updateScore(){
+  var g=0; gmcState.forEach(function(s){if(s.firstRight)g++;});
+  var f=0; gfixState.forEach(function(s){if(s.correct)f++;});
+  var total=LABEL_ITEMS.length+GMC.length+GFIX.length, got=labelScore+g+f;
+  document.getElementById("scoreText").textContent="Score: "+got+" / "+total+"  (labels "+(labelChecked?labelScore:"-")+"/"+LABEL_ITEMS.length+" · grammar A "+g+"/"+GMC.length+" · grammar B "+f+"/"+GFIX.length+")";
+}
+
+var W5=["who","place","facts","senses","feel","closing"];
+function w5Save(){try{localStorage.setItem(KEY+"-5w",JSON.stringify(W5.map(function(k){return document.getElementById("w5"+k).value;})));}catch(e){}}
+function w5Restore(){try{var d=JSON.parse(localStorage.getItem(KEY+"-5w")||"null");if(d)d.forEach(function(x,i){document.getElementById("w5"+W5[i]).value=x;});}catch(e){}}
+function w5Summary(){return W5.map(function(k){return k.charAt(0).toUpperCase()+k.slice(1)+": "+document.getElementById("w5"+k).value;}).join("\n");}
+function addTemplate(){
+  var t=document.getElementById("essay");
+  var tpl="TITLE: ...\n\n(Opening stage direction: where and when, who is on stage, what they are doing) ...\n\n(The speaker starts talking to the listener, in the middle of the moment) ..., ...! ...\n\n(Stage direction) ...\n\n(A real fact, in the speaker\u2019s own words) ...\n\n(Inner feelings: a fear, a hope or a secret) ... \u2014 ...\n\n(Stage direction) ...\n\n(Final line) ...\n\nNote to Dad: The hardest line to perform was ...\n\nby "+NAME;
+  if(t.value.trim()&&!confirm("Add the monologue layout below what you've already written?"))return;
+  t.value=(t.value.trim()?t.value.replace(/\s+$/,"")+"\n\n":"")+tpl; updateCount(); t.focus();
+}
+var KEY="ace-writing-2026-12-02";
+function countWords(t){var m=t.trim().match(/[A-Za-zÀ-ÿ0-9]+(?:['’\-][A-Za-zÀ-ÿ0-9]+)*/g);return m?m.length:0;}
+function countSentences(t){var m=t.match(/[^.!?]*[A-Za-z0-9][^.!?]*[.!?]+/g);return m?m.length:0;}
+function currentPrompt(){var r=document.querySelector('input[name=prompt]:checked');return r?r.value:"";}
+function updateCount(){
+  var t=document.getElementById("essay").value, w=countWords(t), s=countSentences(t);
+  document.getElementById("wc").textContent=w+(w===1?" word":" words");
+  document.getElementById("sc").textContent=s+(s===1?" sentence":" sentences");
+  var bar=document.getElementById("meterBar"); bar.style.width=Math.min(100,w/450*100)+"%";
+  var msg=document.getElementById("wcMsg");
+  if(w<250){bar.style.background="#ffb300";msg.className="fb";msg.textContent=w===0?"Aim for 250 to 450 words.":"Keep going, Ace! "+(250-w)+" more words to reach the goal.";}
+  else if(w<=450){bar.style.background="#43a047";msg.className="fb good";msg.textContent="🎯 You're in the target zone! Nice work, Ace!";}
+  else{bar.style.background="#1e88e5";msg.className="fb";msg.textContent="That's a long monologue! An actor has to perform this in one breath-taking go. Could you cut any line that doesn't reveal the speaker, the moment or a feeling?";}
+  try{localStorage.setItem(KEY,JSON.stringify({text:t,prompt:currentPrompt(),checks:checkStates()}));}catch(e){document.getElementById("saveNote").textContent="(This browser can't auto-save here, so use the Download button before closing!)";}
+}
+function checkStates(){return Array.prototype.map.call(document.querySelectorAll("#checklist input"),function(c){return c.checked;});}
+function checklistText(){
+  return Array.prototype.map.call(document.querySelectorAll("#checklist label"),function(l){return (l.querySelector("input").checked?"[x] ":"[ ] ")+l.textContent.trim();}).join("\n");
+}
+function buildReport(){
+  var t=document.getElementById("essay").value;
+  return "Writing Week 66: "+NAME+"\nDate: "+new Date().toLocaleString("en-CA")+"\nPrompt: "+currentPrompt()+
+    "\nWords: "+countWords(t)+"   Sentences: "+countSentences(t)+"\nPlanning notes:\n"+w5Summary()+
+    "\n\n----- "+NAME+"'s writing -----\n\n"+t+"\n\n----- Self-check -----\n"+checklistText()+
+    "\n\n----- Parent feedback -----\n\n\n";
+}
+function download(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  var blob=new Blob([buildReport().replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=NAME+"-writing-2026-12-02"+".txt";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
+  var dm=document.getElementById("doneMsg"); dm.className="fb good"; dm.textContent="📄 Saved! Look in your Downloads folder and show Dad. Great job finishing, Ace!";
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function printIt(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  document.getElementById("printArea").innerHTML="<h1>Writing Week 66: "+NAME+"</h1><div class='meta'>"+esc(new Date().toLocaleString("en-CA"))+"<br><strong>Prompt:</strong> "+esc(currentPrompt())+"<br>Words: "+countWords(t)+" · Sentences: "+countSentences(t)+"</div><div class='text'>"+esc(t)+"</div><div class='lines'><strong>Self-check:</strong><br>"+esc(checklistText()).replace(/\n/g,"<br>")+"</div><div class='lines'><strong>Parent feedback:</strong><br><br><br><br></div>";
+  window.print();
+}
+function restore(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d)return;
+    document.getElementById("essay").value=d.text||"";
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=prompt]"),function(r){r.checked=(r.value===d.prompt);});
+    if(!document.querySelector("input[name=prompt]:checked"))document.querySelector("input[name=prompt]").checked=true;
+    var cs=document.querySelectorAll("#checklist input"); (d.checks||[]).forEach(function(v,i){if(cs[i])cs[i].checked=v;});
+  }catch(e){}
+}
+buildLabels(); buildGMC(); buildGFix(); restore(); w5Restore(); updateCount(); updateScore();
+W5.forEach(function(k){document.getElementById("w5"+k).addEventListener("input",w5Save);});
+document.getElementById("templateBtn").addEventListener("click",addTemplate);
+document.getElementById("checkLabels").addEventListener("click",checkLabels);
+document.getElementById("essay").addEventListener("input",updateCount);
+document.getElementById("checklist").addEventListener("change",function(){updateCount(); if(checkStates().every(Boolean)){var dm=document.getElementById("doneMsg");dm.className="fb good";dm.textContent="✅ All boxes checked! Now download or print it for Dad. Awesome work, Ace!";}});
+document.getElementById("prompts").addEventListener("change",updateCount);
+document.getElementById("downloadBtn").addEventListener("click",download);
+document.getElementById("printBtn").addEventListener("click",printIt);
+document.getElementById("clearBtn").addEventListener("click",function(){ if(confirm("Erase your writing and start over?")){document.getElementById("essay").value="";Array.prototype.forEach.call(document.querySelectorAll("#checklist input"),function(c){c.checked=false;});document.getElementById("doneMsg").textContent="";updateCount();} });
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

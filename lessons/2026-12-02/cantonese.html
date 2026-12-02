@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cantonese (Dec. 2): Nests, Eggs &amp; Babies (竇、蛋同寶寶)</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .char{font-size:2.2em;font-weight:bold;color:#e65100;line-height:1.2}
+  .jyut{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:2px 8px;border-radius:8px;font-size:1.05em}
+  .card{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;align-items:center;border-left:8px solid #ef6c00;padding-left:14px}
+  .card .meta{grid-column:2}
+  .ex{margin-top:8px;background:#fff3e0;border-radius:10px;padding:8px 12px;font-size:.95em}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .vrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 6px;border-bottom:1px dashed #eee}
+  .vrow .w{font-weight:bold;min-width:120px;font-size:1.3em}
+  .vrow.right{background:#f1f8e9} .vrow.wrong{background:#fff5f5}
+  select{font-size:.95em;padding:6px 8px;border-radius:8px;border:2px solid #ffb74d;max-width:100%;font-family:inherit}
+  .mark{font-size:1.2em;min-width:30px}
+  button.main{font-size:1em;padding:10px 20px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ef6c00;color:#fff;margin-top:10px}
+  button.main:hover{background:#e65100}
+  input[type=text]{font-size:1.05em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;width:220px;font-family:inherit}
+  button.check{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ef6c00;color:#fff}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffca28;color:#3e2723}
+  #final{display:none;text-align:center;border:4px solid #43a047;font-size:1.1em}
+  .tone{font-size:.85em;color:#ef6c00}
+
+  .audio-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 4px}
+  button.speak,button.record,button.play-mine,button.play-model,button.audio-ctrl{
+    font-size:1.05em;padding:14px 18px;min-height:52px;min-width:52px;
+    border:none;border-radius:14px;cursor:pointer;font-weight:bold;font-family:inherit;
+    touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+  }
+  button.speak,button.play-model,button.audio-ctrl.hear{background:#ef6c00;color:#fff}
+  button.speak:hover,button.play-model:hover,button.audio-ctrl.hear:hover{background:#e65100}
+  button.speak.playing{background:#43a047}
+  button.record{background:#e53935;color:#fff}
+  button.record:hover{background:#c62828}
+  button.record.recording{background:#ffca28;color:#3e2723;animation:pulse 1s infinite}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+  button.play-mine{background:#00897b;color:#fff}
+  button.play-mine:hover{background:#00695c}
+  button.play-mine:disabled{opacity:.45;cursor:not-allowed}
+  button.audio-ctrl.stop{background:#546e7a;color:#fff}
+  button.audio-ctrl.stop:hover{background:#37474f}
+  .practice{margin-top:14px;padding-top:12px;border-top:2px dashed #ffcc80}
+  .practice-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .rec-status{margin-top:8px;font-weight:bold;color:#ef6c00;font-size:.95em}
+  .rec-status.rec-on{color:#c62828}
+  .mic-msg{margin-top:8px;background:#fff3e0;border-left:6px solid #ef6c00;border-radius:10px;padding:10px 14px;font-size:.95em;color:#e65100}
+  .box[data-audio]{position:relative}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>🗣️ Cantonese Week 66: Nests, Eggs &amp; Babies 竇、蛋同寶寶 (Hong Kong)</h1>
+<p>Ace, you already know numbers up to 100, plus greetings, family, food, school, body parts, colours, sky &amp; space words, what to say at the doctor's, nature words, question words, music words, trains &amp; travel, brain &amp; sleep words, bees &amp; gardens, electricity &amp; lights, land, people &amp; respect, ice, snow &amp; giant animals, community, rules &amp; voting, weather &amp; storms, germ-fighter words, ancient China words, flight words, gold rush words, kitchen &amp; flavour words, cartoon &amp; movie words, fossil &amp; sea-creature words, emergency &amp; hospital words, map &amp; direction words, robot words, sports words, night &amp; Halloween words, ancient sea reptile words, money &amp; shopping words, bike &amp; riding words, eye &amp; seeing words, dinosaur &amp; fossil words, night-sky words, Viking explorer words, fire-safety words, art &amp; invention words, tide &amp; seashore words, digestion &amp; eating words, clean water words, history &amp; mountain words, stargazing words, fins-to-feet words, origami &amp; shape words, ice hockey &amp; team words, canoe &amp; fur-trade words, snowy mountain &amp; rescue words, healthy-teeth words, skyscraper &amp; building words, ancient-civilization words, pterosaur words, garbage &amp; recycling words, mushroom &amp; mould words, Arctic explorer &amp; shipwreck words, chocolate &amp; sweet-treat words, tunnel &amp; underground words, science &amp; medicine words, and octopus &amp; sea-life words. Today, while your other lessons explore <strong>dinosaur eggs, nests and babies</strong>, you'll learn <strong>nest, egg and baby words</strong>: nest, to lay eggs, to sit on eggs, eggshell, to hatch, baby, to take care of and to grow up. You already know 恐龍 (hung2 lung4, dinosaur), 蛋 (daan2, egg), 媽媽 (maa4 maa1, mom) and 爸爸 (baa4 baa1, dad), so now you can tell the whole story of a dinosaur family, from the first egg to the day the baby grows up, all in Cantonese! We use <strong>Traditional Chinese</strong> characters and Jyutping with tone numbers, the Hong Kong way.</p>
+
+<div class="box tipbox">
+  <strong>How to read Jyutping (sounds):</strong>
+  <ul>
+    <li>Letters show the sound. Numbers show the <strong>tone</strong> (the musical pitch): 1 high, 2 rising, 3 mid, 4 low/falling, 5 low rising, 6 low.</li>
+    <li>Today's words use <strong>four of the six tones</strong>! 孵 <span class="jyut">fu1</span> is tone 1 (high and flat), 寶 <span class="jyut">bou2</span> is tone 2 (rising), 竇 <span class="jyut">dau3</span> is tone 3 (middle and flat) and 大 <span class="jyut">daai6</span> is tone 6 (low and flat). Here's a tricky one: 蛋 is <span class="jyut">daan2</span> (rising) when it means "an egg" in 生蛋 and 孵蛋, but <span class="jyut">daan6</span> (low and flat) in 蛋殼, eggshell. Listen closely to the model and hear the difference!</li>
+    <li><strong>Listening/speaking tip:</strong> Say each word out loud three times while looking at the characters. Tap Hear model, then Record and compare!</li>
+  </ul>
+</div>
+
+<h2>Part 1: Learn Today's Words</h2>
+<div class="box tipbox" style="background:#fff3e0;border-left-color:#ef6c00"><strong>Listen &amp; practise:</strong> Tap <em>Hear model</em> to hear the word (Hong Kong voice). Then tap <em>Record</em>, say it out loud, and compare with <em>Play my try</em> + <em>Play model</em>. Recordings stay on this device only for this visit — nothing is uploaded.</div>
+<div class="audio-bar">
+  <button type="button" class="audio-ctrl hear" id="playAll">🔊 Play all words</button>
+  <button type="button" class="audio-ctrl stop" id="stopAudio">⏹️ Stop</button>
+  <span class="tone">Plays every word with English first (greetings + family + food + school + body + colours + sky &amp; space + numbers 11–100 + at the doctor + nature + question words + music + trains &amp; travel + brain &amp; sleep + bees &amp; gardens + electricity &amp; lights).</span>
+</div>
+<div id="cards"></div>
+
+<div class="box tipbox">
+  <strong>Nest detective tips for Ace:</strong>
+  <ul>
+    <li>竇 <span class="jyut">dau3</span> = a nest or den, the everyday Hong Kong word. A bird's nest is 雀仔竇 <span class="jyut">zoek3 zai2 dau3</span>, and Cantonese speakers even call a messy bedroom a 狗竇 <span class="jyut">gau2 dau3</span>, a "dog's den"! 😄</li>
+    <li>生蛋 <span class="jyut">saang1 daan2</span> = to lay eggs: 生 (to give birth, to make) + 蛋 (egg). 孵蛋 <span class="jyut">fu1 daan2</span> = to sit on eggs and keep them warm until they hatch, exactly what the oviraptorid was doing in the Gobi Desert!</li>
+    <li>蛋殼 <span class="jyut">daan6 hok3</span> = eggshell: 蛋 (egg) + 殼 (shell). 破殼 <span class="jyut">po3 hok3</span> = to hatch: 破 (to break) + 殼 (shell), so hatching is literally "breaking the shell." Same 殼 in both words!</li>
+    <li>寶寶 <span class="jyut">bou2 bou2</span> = baby. 寶 means treasure, so a baby is a "treasure treasure." That's how Maiasaura parents must have felt!</li>
+    <li>照顧 <span class="jyut">ziu3 gu3</span> = to take care of, to look after. 長大 <span class="jyut">zoeng2 daai6</span> = to grow up: 長 (to grow) + 大 (big). Careful: 長 is <span class="jyut">zoeng2</span> when it means "to grow," but <span class="jyut">coeng4</span> when it means "long"!</li>
+  </ul>
+</div>
+
+<h2>Part 2: Match the Meaning</h2>
+<div class="box">
+  <p>Match each Cantonese phrase to its English meaning.</p>
+  <div id="vmatch"></div>
+  <button type="button" class="main" id="checkMatch">Check my matching</button>
+  <div class="fb" id="matchFb"></div>
+</div>
+
+<h2>Part 3: What Would You Say?</h2>
+<p>Click the best Cantonese phrase for each situation. Only your <strong>first click</strong> counts toward your score.</p>
+<div id="mc"></div>
+
+<h2>Part 4: Type the Jyutping</h2>
+<p>Look at the Chinese characters and type the Jyutping (with tone numbers). Spelling must match, including the numbers. Example: <span class="jyut">jin1</span></p>
+<div id="fill"></div>
+
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText"></span>
+  <button type="button" id="finishBtn">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script src="../../audio/cantonese/player.js"></script>
+<script>
+var WORDS = [
+ {zh:"竇", jy:"dau3", audio:"510-dau3-nest.mp3", en:"nest, den",
+  ex_zh:"恐龍媽媽喺竇入面。", ex_jy:"hung2 lung4 maa4 maa1 hai2 dau3 jap6 min6.", ex_en:"The dinosaur mom is in the nest."},
+ {zh:"生蛋", jy:"saang1 daan2", audio:"511-saang1-daan2-lay-eggs.mp3", en:"to lay eggs",
+  ex_zh:"雞乸每日生蛋。", ex_jy:"gai1 naa2 mui5 jat6 saang1 daan2.", ex_en:"The hen lays an egg every day."},
+ {zh:"孵蛋", jy:"fu1 daan2", audio:"512-fu1-daan2-sit-on-eggs.mp3", en:"to sit on eggs (to keep them warm until they hatch)",
+  ex_zh:"佢坐喺竇度孵蛋。", ex_jy:"keoi5 co5 hai2 dau3 dou6 fu1 daan2.", ex_en:"She sits on the nest to keep the eggs warm."},
+ {zh:"蛋殼", jy:"daan6 hok3", audio:"513-daan6-hok3-eggshell.mp3", en:"eggshell",
+  ex_zh:"蛋殼好薄。", ex_jy:"daan6 hok3 hou2 bok6.", ex_en:"The eggshell is very thin."},
+ {zh:"破殼", jy:"po3 hok3", audio:"514-po3-hok3-hatch.mp3", en:"to hatch (to break out of the shell)",
+  ex_zh:"小恐龍破殼喇！", ex_jy:"siu2 hung2 lung4 po3 hok3 laa3!", ex_en:"The little dinosaur has hatched!"},
+ {zh:"寶寶", jy:"bou2 bou2", audio:"515-bou2-bou2-baby.mp3", en:"baby",
+  ex_zh:"媽媽好錫寶寶。", ex_jy:"maa4 maa1 hou2 sek3 bou2 bou2.", ex_en:"Mom loves the baby very much."},
+ {zh:"照顧", jy:"ziu3 gu3", audio:"516-ziu3-gu3-take-care-of.mp3", en:"to take care of, to look after",
+  ex_zh:"爸爸照顧我。", ex_jy:"baa4 baa1 ziu3 gu3 ngo5.", ex_en:"Dad takes care of me."},
+ {zh:"長大", jy:"zoeng2 daai6", audio:"517-zoeng2-daai6-grow-up.mp3", en:"to grow up",
+  ex_zh:"我長大想做科學家。", ex_jy:"ngo5 zoeng2 daai6 soeng2 zou6 fo1 hok6 gaa1.", ex_en:"When I grow up, I want to be a scientist."}
+];
+
+var PRAISE=["Nice work, Ace!","正確！ Correct!","Yes! 好叻! 🌟","Excellent, Ace!","好犀利！ Awesome! 🥚"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function shuffled(arr,seed){var a=arr.slice(),s=seed;for(var i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;var j=Math.floor(s/233280*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+function buildCards(){
+  var box=document.getElementById("cards");
+  WORDS.forEach(function(w,i){
+    var d=document.createElement("div"); d.className="box";
+    if(w.audio){ d.setAttribute("data-audio", w.audio); d.setAttribute("data-audio-label", w.zh+" "+w.jy); }
+    d.innerHTML='<div class="card">'+
+      '<div class="char">'+(i+1)+'. '+w.zh+'</div>'+
+      '<div class="meta"><div><span class="jyut">'+w.jy+'</span> <span class="tone">← tap Hear model, then Record</span></div>'+
+      '<div><strong>'+w.en+'</strong></div></div></div>'+
+      '<div class="ex"><strong>Example:</strong> '+w.ex_zh+'<br><span class="jyut">'+w.ex_jy+'</span><br><em>'+w.ex_en+'</em></div>'+
+      '<div class="practice"></div>';
+    box.appendChild(d);
+  });
+}
+
+var matchScore=0, matchChecked=false;
+function buildMatch(){
+  var m=document.getElementById("vmatch");
+  var order=shuffled(WORDS.map(function(w){return w.jy;}),16);
+  WORDS.forEach(function(w,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vm"+i;
+    var sel='<select id="vsel'+i+'" aria-label="Meaning of '+w.zh+'"><option value="">- choose English -</option>';
+    order.forEach(function(jy){
+      var en=WORDS.find(function(x){return x.jy===jy;}).en;
+      sel+='<option value="'+jy+'">'+en+'</option>';
+    });
+    sel+='</select>';
+    row.innerHTML='<span class="mark" id="vmk'+i+'"></span><span class="w">'+w.zh+'</span><span class="jyut">'+w.jy+'</span>'+sel;
+    m.appendChild(row);
+  });
+}
+function checkMatch(){
+  var score=0, blank=0;
+  WORDS.forEach(function(w,i){
+    var v=document.getElementById("vsel"+i).value, ok=(v===w.jy);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vm"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vmk"+i).textContent=ok?"✅":"❌";
+  });
+  matchScore=score; matchChecked=true;
+  var fb=document.getElementById("matchFb");
+  if(score===WORDS.length){ fb.className="fb good"; fb.textContent="🌟 "+score+" / "+WORDS.length+". Perfect matching, Ace!"; }
+  else { fb.className="fb bad"; fb.textContent=score+" / "+WORDS.length+" correct"+(blank?" ("+blank+" blank)":"")+". Fix the ❌ ones and check again."; }
+  updateScore();
+}
+
+var MC = [
+ {q:"A Maiasaura mother built this bowl-shaped place out of mud and plants, about two metres across, to hold her eggs.",
+  o:["竇", "長大", "寶寶", "破殼"], a:0,
+  e:"竇 (dau3) = nest, den. 恐龍媽媽喺竇入面 = The dinosaur mom is in the nest."},
+ {q:"A titanosaur mother did this in warm sand, putting thousands of grapefruit-sized eggs into the ground.",
+  o:["照顧", "生蛋", "蛋殼", "寶寶"], a:1,
+  e:"生蛋 (saang1 daan2) = to lay eggs. 雞乸每日生蛋 = The hen lays an egg every day."},
+ {q:"The oviraptorid sat right on top of its eggs with its arms spread out, keeping them warm and safe. It was…",
+  o:["長大", "破殼", "孵蛋", "竇"], a:2,
+  e:"孵蛋 (fu1 daan2) = to sit on eggs. 佢坐喺竇度孵蛋 = She sits on the nest to keep the eggs warm."},
+ {q:"This outside layer of an egg is covered in thousands of tiny pores that let the baby breathe.",
+  o:["寶寶", "照顧", "生蛋", "蛋殼"], a:3,
+  e:"蛋殼 (daan6 hok3) = eggshell. 蛋殼好薄 = The eggshell is very thin."},
+ {q:"After months inside the egg, the baby dinosaur finally cracks through and wriggles out. It…",
+  o:["破殼", "竇", "孵蛋", "長大"], a:0,
+  e:"破殼 (po3 hok3) = to hatch, literally \"break the shell.\" 小恐龍破殼喇！ = The little dinosaur has hatched!"},
+ {q:"This word for a little one literally means \"treasure treasure.\"",
+  o:["蛋殼", "寶寶", "生蛋", "照顧"], a:1,
+  e:"寶寶 (bou2 bou2) = baby. 媽媽好錫寶寶 = Mom loves the baby very much."},
+ {q:"Maiasaura parents may have brought food to the nest and protected their babies for weeks. They…",
+  o:["破殼", "蛋殼", "照顧", "竇"], a:2,
+  e:"照顧 (ziu3 gu3) = to take care of. 爸爸照顧我 = Dad takes care of me."},
+ {q:"A 50-centimetre Maiasaura hatchling could become nine metres long in about eight years. It…",
+  o:["孵蛋", "寶寶", "生蛋", "長大"], a:3,
+  e:"長大 (zoeng2 daai6) = to grow up. 我長大想做科學家 = When I grow up, I want to be a scientist."}
+];
+var mcState=MC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildMC(){
+  var box=document.getElementById("mc");
+  MC.forEach(function(item,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="mc"+i;
+    var html="<div><strong>"+(i+1)+".</strong> "+item.q+"</div>";
+    item.o.forEach(function(opt,j){ html+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+". "+opt+"</button>"; });
+    html+='<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML=html; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=mcState[i], item=MC[i];
+    if(st.done)return;
+    var right=(j===item.a);
+    if(!st.answered){ st.answered=true; st.firstRight=right; }
+    var fb=document.getElementById("mcfb"+i), card=document.getElementById("mc"+i);
+    if(right){ st.done=true; b.classList.add("sel-right"); card.className="box q right"; fb.className="fb good"; fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+item.e+"</span>"; }
+    else { b.classList.add("sel-wrong"); card.className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite, Ace. Think about nests, laying eggs, sitting on eggs, eggshells, hatching, babies, taking care and growing up, and try again."; }
+    updateScore();
+  });
+}
+
+var FILL = [
+ {zh:"竇", a:"dau3"},
+ {zh:"生蛋", a:"saang1 daan2"},
+ {zh:"孵蛋", a:"fu1 daan2"},
+ {zh:"蛋殼", a:"daan6 hok3"},
+ {zh:"破殼", a:"po3 hok3"},
+ {zh:"寶寶", a:"bou2 bou2"},
+ {zh:"照顧", a:"ziu3 gu3"},
+ {zh:"長大", a:"zoeng2 daai6"}
+];
+var fillState=FILL.map(function(){return{correct:false,tries:0};});
+function normJy(s){return String(s).trim().toLowerCase().replace(/\s+/g," ");}
+function buildFill(){
+  var box=document.getElementById("fill");
+  FILL.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Type Jyutping for <span class="char" style="font-size:1.4em">'+it.zh+'</span></div>'+
+      '<div class="row"><input type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Jyutping '+it.zh+'">'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button></div><div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON"||!b.classList.contains("check"))return;
+    fillCheck(+b.getAttribute("data-i"));
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.tagName==="INPUT")fillCheck(+e.target.id.slice(2));});
+}
+function fillCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=fillState[i];
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the Jyutping first, Ace!";return;}
+  st.tries++;
+  if(normJy(val)===normJy(FILL[i].a)||(FILL[i].alt&&normJy(val)===normJy(FILL[i].alt))){
+    st.correct=true; document.getElementById("f"+i).className="box q right";
+    fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE)+(st.tries===1?" (first try!)":"");
+  } else {
+    st.correct=false; document.getElementById("f"+i).className="box q wrong";
+    fb.className="fb bad"; fb.textContent="❌ Not quite. Check letters, spaces, and tone numbers. Answer looks like: po3 hok3";
+  }
+  updateScore();
+}
+
+function scores(){
+  var mc=0; mcState.forEach(function(s){if(s.firstRight)mc++;});
+  var f=0; fillState.forEach(function(s){if(s.correct)f++;});
+  return {match:matchScore, mc:mc, fill:f};
+}
+function updateScore(){
+  var s=scores();
+  document.getElementById("scoreText").textContent="Match: "+(matchChecked?s.match:"-")+"/"+WORDS.length+" · Situations: "+s.mc+"/"+MC.length+" · Jyutping: "+s.fill+"/"+FILL.length;
+}
+function finish(){
+  if(!matchChecked) checkMatch();
+  var s=scores(), total=WORDS.length+MC.length+FILL.length, got=s.match+s.mc+s.fill, pct=Math.round(100*got/total);
+  var msg = pct===100 ? "🏆 完美！ Perfect score, Ace! You're a Cantonese-speaking dinosaur nest expert!" :
+            pct>=80 ? "🌟 Fantastic work, Ace! Tonight, tell Dad: 爸爸，多謝你照顧我！ (baa4 baa1, do1 ze6 nei5 ziu3 gu3 ngo5! Dad, thank you for taking care of me!)" :
+            pct>=60 ? "💪 Solid effort! Review the cards and try the ❌ ones again." :
+                      "🌱 New words take practice! Look at Part 1 again, say each phrase three times, then retry.";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+got+" / "+total+" ("+pct+"%)</h2>"+
+    "<p>Matching: "+s.match+"/"+WORDS.length+" · Situations (first try): "+s.mc+"/"+MC.length+" · Jyutping typing: "+s.fill+"/"+FILL.length+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#ef6c00'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+buildCards(); buildMatch(); buildMC(); buildFill(); updateScore();
+if(window.AceCantoneseAudio) AceCantoneseAudio.wireLesson({playAllBtn:"#playAll",stopBtn:"#stopAudio"});
+document.getElementById("checkMatch").addEventListener("click",checkMatch);
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
