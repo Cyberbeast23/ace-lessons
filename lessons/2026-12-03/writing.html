@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Dec. 3): Newspaper Editorial (Fireworks or Drones?) + Grammar Clinic</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#fff8f0;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .senses{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .senses .side{border-radius:14px;padding:10px 16px;background:#fff3e0}
+  .ts{background:#ffcc80;border-radius:5px;padding:1px 3px}
+  .ev{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+  .ex{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .cs{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .legend span{display:inline-block;margin:4px 8px 4px 0;font-size:.85em}
+  .model{font-family:Georgia,"Times New Roman",serif;font-size:1.05em;line-height:1.9}
+  .row{padding:10px 6px;border-bottom:1px dashed #ddd}
+  .row.right{background:#f1f8e9} .row.wrong{background:#fff5f5}
+  select{font-size:.9em;padding:5px 8px;border-radius:8px;border:2px solid #ffb74d;font-family:inherit}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .bad-sent{font-family:Consolas,"Courier New",monospace;background:#ffebee;padding:6px 10px;border-radius:8px;display:inline-block;margin:6px 0}
+  input.fix{width:100%;box-sizing:border-box;font-size:1em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;font-family:inherit}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;font-family:inherit}
+  .go{background:#ef6c00;color:#fff} .go:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037}
+  .blue{background:#1e88e5;color:#fff}
+  .purple{background:#8e24aa;color:#fff}
+  .grey{background:#cfd8dc;color:#263238}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:300px;font-size:1.05em;line-height:1.7;font-family:Georgia,"Times New Roman",serif;padding:14px;border:3px solid #ffb74d;border-radius:12px}
+  textarea:focus{outline:none;border-color:#ef6c00}
+  .counter{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0;font-weight:bold}
+  .meter{flex:1;min-width:200px;height:18px;background:#e0e0e0;border-radius:9px;overflow:hidden}
+  .meter div{height:100%;width:0;background:#ffb300;transition:width .2s}
+  .checklist label{display:block;padding:6px 4px;cursor:pointer}
+  .checklist input{transform:scale(1.4);margin-right:10px}
+  .prompts label{display:block;background:#fff3e0;border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:.85em}
+  .flow span.st{background:#e3f2fd;border:2px solid #1e88e5;border-radius:8px;padding:4px 10px;font-weight:bold;color:#0d47a1}
+  .flow span.ar{color:#1e88e5;font-weight:bold}
+  .prompts input{transform:scale(1.3);margin-right:8px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .w5{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:10px 0}
+  .w5 label{display:block;font-weight:bold;color:#e65100}
+  .w5 input{width:100%;box-sizing:border-box;font-size:.95em;padding:6px 10px;border:2px solid #ffb74d;border-radius:8px;font-family:inherit}
+  #printArea{display:none}
+  @media print{
+    body{background:#fff;font-size:14pt}
+    .wrap,#scoreBox{display:none !important}
+    #printArea{display:block;font-family:Georgia,serif;line-height:1.8}
+    #printArea h1{font-size:18pt;margin:0 0 6pt}
+    #printArea .meta{font-size:11pt;color:#444}
+    #printArea .text{white-space:pre-wrap;border-top:1px solid #999;padding-top:10pt;margin-top:10pt}
+    #printArea .lines{margin-top:24pt;border-top:1px solid #999;padding-top:6pt;font-size:11pt}
+  }
+  .spk{background:#bbdefb;border-radius:5px;padding:1px 3px}
+  .stg{background:#ffe0b2;border-radius:5px;padding:1px 3px;font-style:italic}
+  .inr{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .fin{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>✍️ Writing Week 67: Newspaper Editorial — Fireworks or Drones? 🎆📰</h1>
+<p>Yesterday you gave a dinosaur a voice on stage. Today, Ace, you'll write for a newspaper. An <strong>editorial</strong> is an opinion article in a newspaper or news website. It's different from a news report: a news report tells readers <em>what happened</em> and keeps the reporter's opinion out of it, but an editorial tells readers <em>what the writer thinks should happen</em>, and then tries to convince them, using facts. Editorials are short, sharp and connected to something in the news <em>right now</em>, and they end by asking readers or leaders to do something. In today's reading, you learned that fireworks are amazing chemistry, but that they also have effects on air, pets and wildlife, and some towns are trying drone light shows instead. That's exactly the kind of debate editorial writers love!</p>
+
+<h2>Part 1: The Lesson</h2>
+<div class="box">
+  <h3 style="margin-top:0">The six building blocks of an editorial 📰</h3>
+  <p>An editorial is written in a <strong>confident, formal voice</strong>. It is about a <strong>real, current issue</strong>, and it takes <strong>one clear side</strong>.</p>
+  <div class="flow"><span class="st">Headline</span><span class="ar">→</span><span class="st">News hook</span><span class="ar">→</span><span class="st">Position</span><span class="ar">→</span><span class="st">Reasons &amp; evidence</span><span class="ar">→</span><span class="st">The other side</span><span class="ar">→</span><span class="st">Call to action</span></div>
+  <div class="senses">
+    <div class="side"><strong>1. Headline:</strong> a short, punchy title that hints at your opinion: <em>"Let the Drones Fly"</em> or <em>"Keep the Boom in New Year's."</em></div>
+    <div class="side"><strong>2. News hook:</strong> the opening ties the topic to something happening <em>now</em>: a council vote next week, a news story, a holiday coming up.</div>
+    <div class="side"><strong>3. Position:</strong> one clear sentence that says exactly what you think should happen. No sitting on the fence!</div>
+    <div class="side"><strong>4. Reasons &amp; evidence:</strong> two or three reasons, each backed up with a fact, a number, an example or an expert. Facts persuade; shouting doesn't.</div>
+    <div class="side"><strong>5. The other side:</strong> fairly explain what people who disagree would say, then answer it: <em>"Some people say… However…"</em></div>
+    <div class="side"><strong>6. Call to action:</strong> the ending tells readers or leaders exactly what to do: vote, write a letter, come to a meeting, try something new.</div>
+  </div>
+  <h3>Five habits of great editorial writers</h3>
+  <ul>
+    <li><strong>Hook with the news, not with "I think":</strong> start with what's happening. <em>"On Tuesday, town council will decide…"</em></li>
+    <li><strong>Be fair to the other side:</strong> readers trust a writer who shows they understand both sides. Never call the other side silly names.</li>
+    <li><strong>Use facts, not just feelings:</strong> <em>"Loud bangs frighten pets"</em> is stronger with evidence: <em>"Many animal shelters say more pets go missing on fireworks nights than at almost any other time of year."</em> (Only use facts you know are true or that come from your reading.)</li>
+    <li><strong>Keep a formal tone:</strong> no slang (<em>"fireworks are lit"</em> 😉), no texting words, no ALL CAPS. Write like a newspaper.</li>
+    <li><strong>Short paragraphs:</strong> newspaper paragraphs are often only two to four sentences long, so readers can move fast.</li>
+  </ul>
+  <p><strong>Editorial rule:</strong> a reader who disagrees with you should finish your editorial thinking, "Hmm, that's a fair point," even if they don't change their mind.</p>
+</div>
+
+<div class="box tipbox">
+  <h3 style="margin-top:0">Mini-lesson: grammar for persuaders 🖋️</h3>
+  <p><strong>Commas after introductory words and phrases:</strong> when a sentence starts with a transition word or a short phrase that sets things up, put a comma after it. ✅ <em>However<u>,</u> drones are quieter.</em> ✅ <em>In fact<u>,</u> blue is the hardest colour to make.</em> ✅ <em>For example<u>,</u> many dogs hide during the show.</em> ✅ <em>After the last shell bursts<u>,</u> the smoke hangs over the lake.</em></p>
+  <p><strong>Subject–verb agreement with tricky subjects:</strong> find the <em>real</em> subject and ignore the "of" phrase in between. ✅ <em>The <u>crowd</u> of families <u>is</u> cheering.</em> (One crowd.) ✅ <em>A <u>box</u> of sparklers <u>costs</u> five dollars.</em> ✅ <em>The <u>colours</u> in the sky <u>are</u> amazing.</em> (Many colours.)</p>
+  <p><strong>Formal vs. informal word choice:</strong> editorials sound serious and fair. ❌ <em>Fireworks are, like, super awesome and drones are lame.</em> ✅ <em>Fireworks connect us to a tradition that is more than a thousand years old.</em></p>
+  <p><strong>Canadian spelling:</strong> <em>colour, neighbour, centre, theatre, favourite, honour, metre, licence (noun)</em>. Our <em>neighbour's</em> dog hides under the bed when the <em>colourful</em> show starts in the town <em>centre</em>.</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Model editorial: "Let the Drones Share the Sky" (about 300 words)</h3>
+  <p class="legend"><span class="spk">Headline &amp; news hook</span><span class="stg">Position, reasons &amp; evidence</span><span class="inr">The other side &amp; my answer</span><span class="fin">Call to action</span></p>
+  <div class="model">
+  <p><span class="spk"><strong>Let the Drones Share the Sky</strong></span></p>
+  <p><span class="spk">Next Tuesday, town council will vote on how to celebrate New Year's Eve. For twenty years, the night has ended with fireworks over the harbour. This year, council is considering something new: a drone light show.</span></p>
+  <p><span class="stg">This newspaper believes council should replace half of this year's fireworks with drones and try a mixed show.</span></p>
+  <p><span class="stg">First, a mixed show would be kinder to animals. Every firework ends with a powerful bang, and those booms terrify many dogs and send sleeping birds flying in the dark. Drones are almost silent. Second, it would be cleaner. Fireworks leave smoke in the air for hours, and leftover chemicals can end up in the harbour. Drones are battery-powered and can be used again next year. Finally, drones can do something fireworks cannot: they can draw shapes, words and even a moving picture that stays in the sky for minutes.</span></p>
+  <p><span class="inr">Some residents say nothing can replace real fireworks, which have lit up celebrations for more than a thousand years. That is a fair point. The chemistry of a deep blue burst is a small miracle, and traditions matter. However, a mixed show keeps the tradition alive while cutting the noise and the smoke in half. In fact, it lets families enjoy the best of both.</span></p>
+  <p><span class="fin">Council members, vote yes on Tuesday for a mixed show. Residents, come to the meeting at the town centre at 7 p.m. and tell council what you think. The sky is big enough for both.</span></p>
+  </div>
+  <p><strong>Notice:</strong> the <strong>headline</strong> hints at the opinion. The <strong>news hook</strong> (a council vote next Tuesday) shows why the topic matters <em>now</em>. The <strong>position</strong> is one clear sentence. Each <strong>reason</strong> has evidence, and the transitions <em>First, Second, Finally</em> keep it organized. The writer is fair to <strong>the other side</strong> ("That is a fair point") before answering it with <em>However</em>. The <strong>call to action</strong> tells two groups exactly what to do. Notice the commas after <em>First, However</em> and <em>In fact</em>, and that the writer uses "this newspaper believes" instead of "I think," just like real editorial writers do.</p>
+</div>
+
+<h2>Part 2: Name That Editorial Part</h2>
+<div class="box">
+  <p>Each sentence comes from an editorial called <strong>"Keep the Boom in New Year's,"</strong> written by a student who wants to <em>keep</em> traditional fireworks. Choose which <strong>building block</strong> each sentence shows best.</p>
+  <div id="labelRows"></div>
+  <div class="btnrow"><button type="button" class="go" id="checkLabels">Check my answers</button></div>
+  <div class="fb" id="labelFb"></div>
+</div>
+
+<h2>Part 3: Grammar Clinic 🎆</h2>
+<div class="box tipbox">A great editorial deserves great grammar! <strong>Section A:</strong> pick the correct choice. <strong>Section B:</strong> type the sentence again with <em>all</em> mistakes fixed. We use <strong>Canadian spelling</strong> (colour, neighbour, centre, theatre). Today, watch <strong>commas after introductory words</strong>, <strong>subject–verb agreement</strong>, <strong>formal word choice</strong>, <strong>capital letters</strong>, <strong>apostrophes</strong> and <strong>Canadian spelling</strong>.</div>
+<h3>Section A: Pick the correct choice</h3>
+<div id="gmc"></div>
+<h3>Section B: Fix the sentence</h3>
+<p>Retype the whole sentence correctly, with capital letters and punctuation. Each one has <strong>at least two</strong> mistakes.</p>
+<div id="gfix"></div>
+
+<h2>Part 4: Your Turn to Write</h2>
+<div class="box">
+  <h3 style="margin-top:0">Step 1: Choose your editorial</h3>
+  <p>Pick <strong>one</strong> prompt. Use at least <strong>two real facts</strong> from today's reading. Plan in the boxes first, then write.</p>
+  <div class="prompts" id="prompts">
+    <label><input type="radio" name="prompt" value="Option A: Should our town switch from fireworks to a drone light show?" checked> 🚁 <strong>Option A: Fireworks or Drones?</strong> Your town council will vote next week on whether to replace the New Year's Eve fireworks with a drone light show. Take a side (all fireworks, all drones or a mix) and convince your readers. You may NOT copy the model's side and reasons word for word. Find your own!</label>
+    <label><input type="radio" name="prompt" value="Option B: Should backyard fireworks be banned, leaving only professional shows?"> 🧯 <strong>Option B: Backyard Ban?</strong> Some towns allow families to set off small fireworks at home; others allow only professional shows run by trained, licensed crews. Should your town ban backyard fireworks? Use what you learned about black powder, safety and the effects of fireworks to argue your side.</label>
+    <label><input type="radio" name="prompt" value="Option C: My own editorial about science or my community"> 🧪 <strong>Option C: Your Own Issue.</strong> Write an editorial about a different issue connected to today's topic: Should every Grade 5 class get to do real chemistry experiments (like flame tests) with a trained teacher? Should your school hold a science night? Or pick a real issue in your own community.</label>
+  </div>
+  <p><strong>Plan your editorial:</strong> jot a few words in each box. (These notes save with your writing.)</p>
+  <div class="w5" id="w5">
+    <div><label for="w5who">Headline</label><input id="w5who" type="text" autocomplete="off"></div>
+    <div><label for="w5place">News hook (what's happening right now?)</label><input id="w5place" type="text" autocomplete="off"></div>
+    <div><label for="w5facts">My position (one clear sentence)</label><input id="w5facts" type="text" autocomplete="off"></div>
+    <div><label for="w5senses">Reasons + evidence (two real facts I'll use)</label><input id="w5senses" type="text" autocomplete="off"></div>
+    <div><label for="w5feel">The other side + my answer</label><input id="w5feel" type="text" autocomplete="off"></div>
+    <div><label for="w5closing">My call to action</label><input id="w5closing" type="text" autocomplete="off"></div>
+  </div>
+
+  <h3>Step 2: Write your editorial</h3>
+  <p><strong>Goal:</strong> <strong>250 to 450 words</strong> in <strong>short paragraphs</strong> (two to four sentences each). Start with a <strong>headline</strong>, then a <strong>news hook</strong>, then your <strong>position</strong> in one clear sentence. Give at least <strong>two reasons</strong>, each with <strong>evidence</strong>, and include at least <strong>two real facts</strong> from the reading. Explain <strong>the other side</strong> fairly and answer it, and finish with a <strong>call to action</strong>. Use at least <strong>three transition words</strong> with commas (<em>First, However, In fact, For example, Finally</em>). When you're done, read it to Dad as if you were on the evening news!</p>
+  <p><button type="button" class="hint" id="templateBtn">📋 Add the layout for me</button></p>
+  <label for="essay"><strong>Write here, Ace:</strong></label>
+  <textarea id="essay" placeholder="HEADLINE: ...&#10;&#10;(News hook) Next week, ...&#10;&#10;(Position) This newspaper believes ...&#10;&#10;(Reasons and evidence) First, ... Second, ...&#10;&#10;(The other side) Some people say ... However, ...&#10;&#10;(Call to action) ..."></textarea>
+  <div class="counter">
+    <span id="wc">0 words</span>
+    <span id="sc">0 sentences</span>
+    <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+  </div>
+  <div class="fb" id="wcMsg">Aim for 250 to 450 words.</div>
+  <p style="font-size:.8em;color:#607d8b" id="saveNote">Your writing is saved automatically in this browser as you type.</p>
+
+  <h3>Self-check before you finish ✅</h3>
+  <div class="checklist" id="checklist">
+    <label><input type="checkbox"> My <strong>headline</strong> is short and hints at my opinion, and my opening is a <strong>news hook</strong> about something happening now.</label>
+    <label><input type="checkbox"> My <strong>position</strong> is one clear sentence, and I stayed on that side the whole way through.</label>
+    <label><input type="checkbox"> I gave at least <strong>two reasons</strong>, each backed up with <strong>evidence</strong>, including <strong>two real facts</strong> from today's reading.</label>
+    <label><input type="checkbox"> I explained <strong>the other side</strong> fairly before answering it.</label>
+    <label><input type="checkbox"> I ended with a clear <strong>call to action</strong> that tells readers or leaders what to do.</label>
+    <label><input type="checkbox"> I used a <strong>formal tone</strong> (no slang), <strong>commas after introductory words</strong>, correct <strong>subject–verb agreement</strong> and <strong>Canadian spelling</strong>.</label>
+    <label><input type="checkbox"> I kept my paragraphs <strong>short</strong>, and I read the whole editorial out loud to check how it sounds.</label>
+  </div>
+  <div class="btnrow">
+    <button type="button" class="blue" id="downloadBtn">⬇️ Download my writing (for Dad)</button>
+    <button type="button" class="purple" id="printBtn">🖨️ Print my writing</button>
+    <button type="button" class="grey" id="clearBtn">Start over</button>
+  </div>
+  <div class="fb" id="doneMsg"></div>
+</div>
+
+<div id="scoreBox"><span id="scoreText"></span><span>Editorial finished, Ace! 📰🎆</span></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+var NAME="Ace";
+var PRAISE=["Nice work, Ace!","Correct! Great editing eye!","Yes! Hold the front page! 📰","Excellent, writer Ace!","That answer is a blast! 🎆"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+var LABELS=["Headline", "News hook", "Position", "Reasons & evidence", "The other side", "Call to action"];
+var LABEL_ITEMS=[
+ {s:"Keep the Boom in New Year's", a:"Headline"},
+ {s:"With only four weeks until New Year's Eve, town council is talking about cancelling our fireworks show for the first time in thirty years.", a:"News hook"},
+ {s:"This newspaper believes the fireworks show should stay exactly as it is.", a:"Position"},
+ {s:"For example, the colours in a firework come from real chemistry, as metals like strontium and copper glow red and blue, so every show is a free science lesson for thousands of kids.", a:"Reasons & evidence"},
+ {s:"Some people argue that the loud bangs frighten pets; however, owners can keep their pets indoors with music playing during the twenty-minute show.", a:"The other side"},
+ {s:"Write to your council member this week and tell them to keep the boom in New Year's!", a:"Call to action"}
+];
+var labelScore=0, labelChecked=false;
+function buildLabels(){
+  var box=document.getElementById("labelRows");
+  LABEL_ITEMS.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="row"; d.id="lr"+i;
+    var sel='<select id="ls'+i+'" aria-label="Job of sentence '+(i+1)+'"><option value="">- choose -</option>';
+    LABELS.forEach(function(l){sel+='<option>'+l+'</option>';});
+    sel+='</select>';
+    d.innerHTML='<strong>'+(i+1)+'.</strong> '+it.s+'<br>'+sel+' <span id="lm'+i+'"></span>';
+    box.appendChild(d);
+  });
+}
+function checkLabels(){
+  var sc=0;
+  LABEL_ITEMS.forEach(function(it,i){
+    var ok=document.getElementById("ls"+i).value===it.a; if(ok)sc++;
+    document.getElementById("lr"+i).className="row "+(ok?"right":"wrong");
+    document.getElementById("lm"+i).textContent=ok?"✅":"❌";
+  });
+  labelScore=sc; labelChecked=true;
+  var fb=document.getElementById("labelFb");
+  if(sc===LABEL_ITEMS.length){fb.className="fb good";fb.textContent="🌟 "+sc+" / "+LABEL_ITEMS.length+". "+pick(PRAISE)+" You know exactly how an editorial is built!";}
+  else{fb.className="fb bad";fb.textContent=sc+" / "+LABEL_ITEMS.length+". Hint: the short title = headline; why the topic matters right now = news hook; one clear sentence saying what should happen = position; a reason backed by a fact = reasons & evidence; what people who disagree say, and an answer = the other side; telling readers what to do = call to action.";}
+  updateScore();
+}
+
+var GMC=[
+ {q:"Which sentence uses a comma after an <strong>introductory word</strong> correctly?",
+  o:["However drones, cannot make a booming sound.", "However, drones cannot make a booming sound.", "However drones cannot, make a booming sound.", "However drones cannot make a booming sound."], a:1,
+  e:"<em>However</em> introduces the sentence, so it is followed by a comma: <em>However, drones…</em>"},
+ {q:"Which word correctly completes the sentence? <em>\"The box of red stars ____ on the top shelf.\"</em>",
+  o:["are", "were", "is", "be"], a:2,
+  e:"The real subject is <strong>box</strong> (one box), not <em>stars</em>. Ignore \"of red stars\": <em>The box <strong>is</strong> on the top shelf.</em>"},
+ {q:"Which sentence has the best <strong>formal tone</strong> for an editorial?",
+  o:["Fireworks are totally lit and drones are SO boring!!!", "Honestly, like, who even cares about the smoke?", "Drones r way better lol.", "The smoke from fireworks can make the air smoggy for hours."], a:3,
+  e:"A formal editorial uses calm, clear language and facts, with no slang, no texting words, no ALL CAPS and no piles of exclamation marks."}
+];
+var gmcState=GMC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildGMC(){
+  var box=document.getElementById("gmc");
+  GMC.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="g"+i;
+    var h='<div><strong>'+(i+1)+'.</strong> '+it.q+'</div>';
+    it.o.forEach(function(o,j){h+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>';});
+    h+='<div class="fb" id="gfb'+i+'"></div>';
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=gmcState[i], it=GMC[i];
+    if(st.done)return;
+    var ok=j===it.a; if(!st.answered){st.answered=true;st.firstRight=ok;}
+    var fb=document.getElementById("gfb"+i);
+    if(ok){st.done=true;b.classList.add("sel-right");document.getElementById("g"+i).className="box q right";fb.className="fb good";fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+it.e+'</span>';}
+    else{b.classList.add("sel-wrong");document.getElementById("g"+i).className="box q wrong";fb.className="fb bad";fb.textContent="❌ Not quite, Ace. Look closely and try again.";}
+    updateScore();
+  });
+}
+
+var GFIX=[
+ {bad:"in fact the color purple is the hardest color to make",
+  ok:["In fact, the colour purple is the hardest colour to make.","In fact, the colour purple is the hardest colour to make!"],
+  hint:"Capitalize In (it begins the sentence) and put a comma after the introductory phrase In fact. Canadian spelling: colour (twice!). End with a period."},
+ {bad:"the crowd of families were cheering near the town center",
+  ok:["The crowd of families was cheering near the town centre.","The crowd of families was cheering near the town centre!"],
+  hint:"Capitalize The. The real subject is crowd (one crowd), so use was, not were. Canadian spelling: centre. End with a period."},
+ {bad:"for example our neighbors dog hides under the bed every new years eve",
+  ok:["For example, our neighbour's dog hides under the bed every New Year's Eve.","For example, our neighbour's dog hides under the bed every New Year's Eve!"],
+  hint:"Capitalize For and add a comma after For example. The dog belongs to the neighbour, so it needs an apostrophe: neighbour's (Canadian spelling). New Year's Eve is a holiday, so it needs capitals and an apostrophe."}
+];
+
+var gfixState=GFIX.map(function(){return{tries:0,correct:false,firstRight:false};});
+function norm(s){return s.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g," ").trim();}
+function checkFixAnswer(i,val){var v=norm(val);return GFIX[i].ok.some(function(a){return norm(a)===v;});}
+function buildGFix(){
+  var box=document.getElementById("gfix");
+  GFIX.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Fix: <span class="bad-sent">'+it.bad+'</span></div>'+
+     '<input class="fix" type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Corrected sentence '+(i+1)+'">'+
+     '<div class="btnrow"><button type="button" class="go" data-act="check" data-i="'+i+'">Check</button><button type="button" class="hint" data-act="hint" data-i="'+i+'">Hint 💡</button><button type="button" class="grey" data-act="show" data-i="'+i+'" style="display:none">Show answer</button></div>'+
+     '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i"), act=b.getAttribute("data-act"), fb=document.getElementById("ffb"+i);
+    if(act==="hint"){fb.className="fb";fb.style.color="#5d4037";fb.textContent="💡 "+GFIX[i].hint;return;}
+    fb.style.color="";
+    if(act==="show"){fb.className="fb";fb.innerHTML='Answer: <em>'+GFIX[i].ok[0]+'</em>'+(GFIX[i].ok.length>1?' (other correct versions are accepted too)':'');return;}
+    fixCheck(i);
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList.contains("fix"))fixCheck(+e.target.id.slice(2));});
+}
+function fixCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=gfixState[i];
+  fb.style.color="";
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the corrected sentence first, Ace!";return;}
+  st.tries++;
+  if(checkFixAnswer(i,val)){ if(st.tries===1)st.firstRight=true; st.correct=true; document.getElementById("f"+i).className="box q right"; fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE); }
+  else { st.correct=false; document.getElementById("f"+i).className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite. Check every capital letter, apostrophe, comma, and spelling. Try again!"; if(st.tries>=2)document.querySelector('#f'+i+' [data-act=show]').style.display="inline-block"; }
+  updateScore();
+}
+
+function updateScore(){
+  var g=0; gmcState.forEach(function(s){if(s.firstRight)g++;});
+  var f=0; gfixState.forEach(function(s){if(s.correct)f++;});
+  var total=LABEL_ITEMS.length+GMC.length+GFIX.length, got=labelScore+g+f;
+  document.getElementById("scoreText").textContent="Score: "+got+" / "+total+"  (labels "+(labelChecked?labelScore:"-")+"/"+LABEL_ITEMS.length+" · grammar A "+g+"/"+GMC.length+" · grammar B "+f+"/"+GFIX.length+")";
+}
+
+var W5=["who","place","facts","senses","feel","closing"];
+function w5Save(){try{localStorage.setItem(KEY+"-5w",JSON.stringify(W5.map(function(k){return document.getElementById("w5"+k).value;})));}catch(e){}}
+function w5Restore(){try{var d=JSON.parse(localStorage.getItem(KEY+"-5w")||"null");if(d)d.forEach(function(x,i){document.getElementById("w5"+W5[i]).value=x;});}catch(e){}}
+function w5Summary(){return W5.map(function(k){return k.charAt(0).toUpperCase()+k.slice(1)+": "+document.getElementById("w5"+k).value;}).join("\n");}
+function addTemplate(){
+  var t=document.getElementById("essay");
+  var tpl="HEADLINE: ...\n\n(News hook: what is happening right now?) ...\n\n(Position: one clear sentence) This newspaper believes ...\n\n(Reason 1 + evidence) First, ...\n\n(Reason 2 + evidence) Second, ...\n\n(The other side) Some people say ... That is a fair point. However, ...\n\n(Call to action) ...\n\nNote to Dad: My strongest piece of evidence was ...\n\nby "+NAME;
+  if(t.value.trim()&&!confirm("Add the editorial layout below what you've already written?"))return;
+  t.value=(t.value.trim()?t.value.replace(/\s+$/,"")+"\n\n":"")+tpl; updateCount(); t.focus();
+}
+var KEY="ace-writing-2026-12-03";
+function countWords(t){var m=t.trim().match(/[A-Za-zÀ-ÿ0-9]+(?:['’\-][A-Za-zÀ-ÿ0-9]+)*/g);return m?m.length:0;}
+function countSentences(t){var m=t.match(/[^.!?]*[A-Za-z0-9][^.!?]*[.!?]+/g);return m?m.length:0;}
+function currentPrompt(){var r=document.querySelector('input[name=prompt]:checked');return r?r.value:"";}
+function updateCount(){
+  var t=document.getElementById("essay").value, w=countWords(t), s=countSentences(t);
+  document.getElementById("wc").textContent=w+(w===1?" word":" words");
+  document.getElementById("sc").textContent=s+(s===1?" sentence":" sentences");
+  var bar=document.getElementById("meterBar"); bar.style.width=Math.min(100,w/450*100)+"%";
+  var msg=document.getElementById("wcMsg");
+  if(w<250){bar.style.background="#ffb300";msg.className="fb";msg.textContent=w===0?"Aim for 250 to 450 words.":"Keep going, Ace! "+(250-w)+" more words to reach the goal.";}
+  else if(w<=450){bar.style.background="#43a047";msg.className="fb good";msg.textContent="🎯 You're in the target zone! Nice work, Ace!";}
+  else{bar.style.background="#1e88e5";msg.className="fb";msg.textContent="That's a long editorial! Newspaper editors love short, sharp writing. Could you cut any sentence that doesn't support your position?";}
+  try{localStorage.setItem(KEY,JSON.stringify({text:t,prompt:currentPrompt(),checks:checkStates()}));}catch(e){document.getElementById("saveNote").textContent="(This browser can't auto-save here, so use the Download button before closing!)";}
+}
+function checkStates(){return Array.prototype.map.call(document.querySelectorAll("#checklist input"),function(c){return c.checked;});}
+function checklistText(){
+  return Array.prototype.map.call(document.querySelectorAll("#checklist label"),function(l){return (l.querySelector("input").checked?"[x] ":"[ ] ")+l.textContent.trim();}).join("\n");
+}
+function buildReport(){
+  var t=document.getElementById("essay").value;
+  return "Writing Week 67: "+NAME+"\nDate: "+new Date().toLocaleString("en-CA")+"\nPrompt: "+currentPrompt()+
+    "\nWords: "+countWords(t)+"   Sentences: "+countSentences(t)+"\nPlanning notes:\n"+w5Summary()+
+    "\n\n----- "+NAME+"'s writing -----\n\n"+t+"\n\n----- Self-check -----\n"+checklistText()+
+    "\n\n----- Parent feedback -----\n\n\n";
+}
+function download(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  var blob=new Blob([buildReport().replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=NAME+"-writing-2026-12-03"+".txt";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
+  var dm=document.getElementById("doneMsg"); dm.className="fb good"; dm.textContent="📄 Saved! Look in your Downloads folder and show Dad. Great job finishing, Ace!";
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function printIt(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  document.getElementById("printArea").innerHTML="<h1>Writing Week 67: "+NAME+"</h1><div class='meta'>"+esc(new Date().toLocaleString("en-CA"))+"<br><strong>Prompt:</strong> "+esc(currentPrompt())+"<br>Words: "+countWords(t)+" · Sentences: "+countSentences(t)+"</div><div class='text'>"+esc(t)+"</div><div class='lines'><strong>Self-check:</strong><br>"+esc(checklistText()).replace(/\n/g,"<br>")+"</div><div class='lines'><strong>Parent feedback:</strong><br><br><br><br></div>";
+  window.print();
+}
+function restore(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d)return;
+    document.getElementById("essay").value=d.text||"";
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=prompt]"),function(r){r.checked=(r.value===d.prompt);});
+    if(!document.querySelector("input[name=prompt]:checked"))document.querySelector("input[name=prompt]").checked=true;
+    var cs=document.querySelectorAll("#checklist input"); (d.checks||[]).forEach(function(v,i){if(cs[i])cs[i].checked=v;});
+  }catch(e){}
+}
+buildLabels(); buildGMC(); buildGFix(); restore(); w5Restore(); updateCount(); updateScore();
+W5.forEach(function(k){document.getElementById("w5"+k).addEventListener("input",w5Save);});
+document.getElementById("templateBtn").addEventListener("click",addTemplate);
+document.getElementById("checkLabels").addEventListener("click",checkLabels);
+document.getElementById("essay").addEventListener("input",updateCount);
+document.getElementById("checklist").addEventListener("change",function(){updateCount(); if(checkStates().every(Boolean)){var dm=document.getElementById("doneMsg");dm.className="fb good";dm.textContent="✅ All boxes checked! Now download or print it for Dad. Awesome work, Ace!";}});
+document.getElementById("prompts").addEventListener("change",updateCount);
+document.getElementById("downloadBtn").addEventListener("click",download);
+document.getElementById("printBtn").addEventListener("click",printIt);
+document.getElementById("clearBtn").addEventListener("click",function(){ if(confirm("Erase your writing and start over?")){document.getElementById("essay").value="";Array.prototype.forEach.call(document.querySelectorAll("#checklist input"),function(c){c.checked=false;});document.getElementById("doneMsg").textContent="";updateCount();} });
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading (Dec. 3): Painting the Sky: The Chemistry of Fireworks</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .passage{font-family:Georgia,"Times New Roman",serif;font-size:1.1em;line-height:1.8}
+  .passage h3{text-align:center;font-family:"Segoe UI",Verdana,sans-serif;color:#e65100;font-size:1.4em;margin:4px 0 14px}
+  .passage p{text-indent:1.5em;margin:0 0 14px}
+  mark.v{background:#fff59d;padding:0 3px;border-radius:4px;font-weight:bold}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .q{border-left:8px solid #ffcc80}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .tag{display:inline-block;font-size:.7em;background:#ef6c00;color:#fff;border-radius:8px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{color:#e65100;font-weight:normal}
+  select{font-size:.95em;padding:6px 8px;border-radius:8px;border:2px solid #ffb74d;max-width:100%;font-family:inherit}
+  .vrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 6px;border-bottom:1px dashed #eee}
+  .vrow .w{font-weight:bold;min-width:140px}
+  .vrow.right{background:#f1f8e9} .vrow.wrong{background:#fff5f5}
+  .mark{font-size:1.2em;min-width:30px}
+  button.main{font-size:1em;padding:10px 20px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ef6c00;color:#fff;margin-top:10px}
+  button.main:hover{background:#e65100}
+  button.sec{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffe082;color:#5d4037}
+  textarea{width:100%;box-sizing:border-box;font-size:1em;font-family:inherit;padding:10px;border:2px solid #ffb74d;border-radius:10px;min-height:120px}
+  #model{display:none;background:#fff3e0;border-radius:10px;padding:10px 14px;margin-top:10px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffca28;color:#3e2723}
+  #final{display:none;text-align:center;border:4px solid #43a047;font-size:1.1em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>📖 Reading Week 67: Painting the Sky: The Chemistry of Fireworks</h1>
+
+<div class="box tipbox">
+  <strong>Before you read, Ace:</strong> Yesterday you made connections. Today you'll practise a skill that scientists, historians and detectives all use: <strong>tracing cause-and-effect chains</strong>. A <strong>cause</strong> is <em>why</em> something happens. An <strong>effect</strong> is <em>what</em> happens as a result. In science writing, causes and effects often link together like dominoes: one effect becomes the cause of the next thing.
+  <ul>
+    <li><strong>🔍 Spot the signal words:</strong> <em>because, since, due to</em> (point to a cause) · <em>so, as a result, therefore, consequently, which means, that is why, this causes</em> (point to an effect) · <em>if… then</em> (a cause that may lead to an effect).</li>
+    <li><strong>⛓️ Follow the chain:</strong> A → B → C → D. Ask, "And what did <em>that</em> cause?" Keep going until you reach the end of the chain.</li>
+    <li><strong>🔀 Watch for many causes, one effect:</strong> sometimes an effect needs <em>several</em> causes working together, like a fire, which needs fuel <em>and</em> oxygen <em>and</em> heat.</li>
+    <li><strong>⚠️ Not every "before" is a "because":</strong> just because one thing happened first doesn't mean it <em>caused</em> the next thing. Look for the author to <em>explain how</em> one thing leads to the other.</li>
+    <li><strong>Chain stops:</strong> today's passage has three orange ⛓️ boxes. When you reach one, stop and trace the chain it asks about, link by link, in your head or on scrap paper.</li>
+    <li><strong>Word detective:</strong> Latin <strong>rudis</strong> = "rough, unskilled," so something <strong>rudimentary</strong> is basic and simple, only a first rough version · Latin <strong>eludere</strong> = "to escape," so something <strong>elusive</strong> is hard to catch or reach · Greek <strong>choreia</strong> = "dance" + <strong>graphein</strong> = "to write," so to <strong>choreograph</strong> is to plan the moves of a dance (or a show) · Latin <strong>praecidere</strong> = "to cut off sharply," so something <strong>precise</strong> is exact</li>
+    <li><strong>Words in <mark class="v">yellow</mark></strong> are vocabulary words. Use the sentence around them (the <em>context</em>) to figure out what they mean.</li>
+  </ul>
+</div>
+
+<div class="box passage" id="passage">
+<h3>Painting the Sky: The Chemistry of Fireworks</h3>
+<p>The countdown reaches zero. Somewhere in the dark, there is a soft <em>thump</em>, and a spark races upward, trailing a faint tail. For a moment, nothing happens. Then the sky splits open into a giant red flower, and a second later, a BOOM rolls over the crowd and rattles in your chest. Thousands of people say the same word at the same time: "Whoa." It looks like magic, but every part of that moment, from the thump to the colour to the boom, was planned by chemists. A firework is really a chemistry experiment that has been packed into a ball, launched into the sky and set to go off at exactly the right second.</p>
+<p><strong>An accident in an ancient lab.</strong> The story of fireworks begins in China. More than two thousand years ago, people noticed that green bamboo stalks thrown onto a fire would sometimes explode with a loud crack. The heat made the air and sap trapped inside the hollow stems expand until the stalk burst. Because people believed the noise scared away evil spirits, they began throwing bamboo onto fires during celebrations on purpose. These "firecrackers" were <mark class="v">rudimentary</mark>: no colours, no rockets, just a pop and some sparks.</p>
+<p>Then, more than a thousand years ago, Chinese alchemists, early experimenters who mixed substances hoping to discover a potion for living forever, stirred together three ingredients: saltpetre (potassium nitrate), charcoal and sulphur. Instead of a potion for a long life, they got something that burned with terrifying speed. They had invented <strong>black powder</strong>, which is also called gunpowder. When people packed black powder into bamboo tubes and paper tubes, the first true fireworks were born. Over the following centuries, the knowledge travelled along trade routes to the Middle East and Europe.</p>
+<p><strong>The fire triangle.</strong> Why does black powder burn so fast? Any fire needs three things: <em>fuel</em> to burn, <em>oxygen</em> to burn it with and enough <em>heat</em> to get started. Scientists call this the fire triangle. Take away any one side, and the fire goes out. A campfire gets its oxygen slowly from the air around it, so it burns slowly. Black powder is different. The charcoal is the fuel, and the potassium nitrate is an <strong>oxidizer</strong>, a chemical that releases its own oxygen when it is heated. The sulphur lowers the temperature needed to start the reaction, so the powder catches easily and burns even faster. Since the oxygen is mixed right in with the fuel, the powder doesn't have to wait for air. As a result, it burns in a fraction of a second, producing a huge amount of hot gas all at once. Hot gas takes up far more space than the solid powder did, so it pushes outward with tremendous force. That push is what throws a firework into the sky, and it's also why black powder is so <mark class="v">hazardous</mark>: in the wrong hands, it can burn or injure people in an instant.</p>
+<p style="text-indent:0;border:2px dashed #d84315;background:#fbe9e7;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">⛓️ <strong>Chain stop #1:</strong> Trace the chain from "the oxidizer is mixed right in with the fuel" all the way to "the firework is thrown into the sky." How many links can you find? Which signal words helped you?</p>
+<p><strong>Where does the colour come from?</strong> For hundreds of years, fireworks came in only a few colours: orange, gold and white. The sparks were simply bits of glowing-hot charcoal and iron, the same orange glow you see in a campfire or on a hot stove element. Real colours were <mark class="v">elusive</mark>. Firework makers knew that certain powders made flames change colour, but their mixtures didn't burn hot enough to make those colours bright.</p>
+<p>That changed in the 1800s. A French chemist had discovered a powerful new oxidizer called potassium chlorate, which burns much hotter than saltpetre. Firework makers, especially in Italy, began mixing it with metal compounds. Suddenly, the sky could turn crimson, emerald and violet. The secret is in the metals, and it works like this. When a metal compound is heated in a flame, its tiny particles called <strong>electrons</strong> soak up energy and jump to a higher "energy level." But electrons can't stay up there. They drop back down almost instantly, and when they fall, they give off the extra energy as a burst of light. Each element's electrons drop by its own particular amounts, so each element gives off its own particular colours. Strontium glows red. Sodium (part of ordinary table salt) glows yellow-orange. Barium glows green, and copper glows blue. Calcium gives orange, and magnesium burns a dazzling white. The brighter the flame needs to be, the higher the <mark class="v">intensity</mark> of the heat must be.</p>
+<p>This light "fingerprint" is so dependable that scientists use it far beyond fireworks. Astronomers split the light from distant stars into a rainbow called a <strong>spectrum</strong>. By reading the colour fingerprints in that spectrum, they can tell which elements a star is made of, without ever going there. In a way, every fireworks show is a small copy of the chemistry happening in the stars.</p>
+<p style="text-indent:0;border:2px dashed #d84315;background:#fbe9e7;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">⛓️ <strong>Chain stop #2:</strong> Trace the chain from "a metal compound is heated" to "you see a red burst." Then explain: why could firework makers in the 1600s not make a bright red firework, even if they had strontium?</p>
+<p><strong>The trouble with blue.</strong> Ask any pyrotechnician (a fireworks expert) which colour is hardest to make, and you'll probably hear the same answer: blue. Blue light comes from copper compounds, but only in a narrow range of temperatures. If the flame is too cool, the blue is dim and weak. If it's too hot, the copper compound breaks apart before it can glow, so the blue washes out into a pale, whitish light. Therefore, a chemist has to balance the recipe very carefully to keep the temperature in the "blue zone." And because purple is made by mixing red strontium with blue copper, a good purple is even harder. That's why, the next time you see a deep, rich blue in the sky, you can be sure someone worked very hard on it.</p>
+<p><strong>Inside a shell.</strong> Most big fireworks are <strong>aerial shells</strong>, round or cylinder-shaped packages launched from a tube called a mortar. At the bottom of each shell is a <em>lift charge</em> of black powder. When the lift charge is lit, it explodes inside the mortar, and the trapped hot gas blasts the shell upward. At the same moment, the flame lights a <em>time-delay fuse</em>, which burns slowly as the shell climbs. The fuse is cut to a <mark class="v">precise</mark> length, so it reaches the centre of the shell just as the shell reaches the top of its climb. There, it lights the <em>bursting charge</em>. The bursting charge explodes, which breaks the shell apart and lights dozens of small pellets called <strong>stars</strong> packed around it. The stars fly outward in every direction, each one burning with its own colour. The way the stars are arranged inside the shell decides the shape you see: stars packed in a ball make a round "peony," and stars laid out in a ring make a ring in the sky. Some shells even hold stars arranged in a smiley face or a heart, although you only see the shape properly if you're looking from the right side.</p>
+<p style="text-indent:0;border:2px dashed #d84315;background:#fbe9e7;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">⛓️ <strong>Chain stop #3:</strong> This is the longest chain in the passage! List every link from "the lift charge is lit" to "a red ring of stars appears in the sky." Which link would break the whole chain if the fuse were cut too long?</p>
+<p><strong>A show to the second.</strong> Today, big shows are no longer lit by hand with a flare. A computer sends an electric signal to a tiny igniter in each mortar, so the crew can stand safely far away. Because each shell takes a few seconds to climb, the computer has to launch it a few seconds <em>before</em> the moment it should burst. This allows designers to <mark class="v">choreograph</mark> a show to music, with shells bursting exactly on the drumbeat. At Montréal's international fireworks competition, which has been held since 1985, teams from around the world spend months planning a half-hour show down to a fraction of a second.</p>
+<p><strong>The other side of the sky.</strong> Fireworks have effects that last after the last spark fades. The smoke can make the air smoggy for hours, and some chemicals in the powder and the leftover bits can end up in lakes and soil. The loud booms frighten many dogs, and they can cause wild birds to fly away from their roosts in a panic in the dark. Every year, people are injured, often because a firework was lit too close or went off sooner than expected. As a result, some towns now ban backyard fireworks and allow only professional shows. Others are trying "quiet" fireworks with smaller bangs, or replacing some fireworks with drone light shows, in which hundreds of lit-up drones fly into shapes in the sky.</p>
+<p>Not everyone agrees about which choice is best. Some people say nothing can replace the boom and glitter of real fireworks, which have been part of celebrations for more than a thousand years. Others say it's time for new traditions. Either way, the next time a red flower opens in the night sky, you'll know the chain behind it: a fuse, a lift charge, a time delay, a burst, a shower of heated metal compounds and millions of tiny electrons, all falling back down at once and painting the sky with light.</p>
+<p style="text-indent:0;font-size:.8em;color:#546e7a;text-align:right">About 1 550 words, including three chain stops.</p>
+</div>
+
+<h2>Part 1: Comprehension</h2>
+<p>Click the best answer. You'll find out right away if you're correct. Only your <strong>first click</strong> counts toward your score, but you can keep trying to find the right answer.</p>
+<div id="mc"></div>
+
+<h2>Part 2: Think Deeper (not scored)</h2>
+<div class="box">
+  <p><strong>Build a cause-and-effect chain!</strong> Choose <strong>one</strong> chain from the passage (how black powder launches a shell, how a metal makes a colour, or how a shell makes a shape in the sky) and write it as <strong>at least five links</strong>, using an arrow ( → ) or a signal word (<em>because, so, as a result, which causes, therefore</em>) between each link. Then write <strong>two to three sentences</strong> about one effect in the passage that has <strong>more than one cause</strong>, and explain why <em>all</em> the causes are needed.</p>
+  <textarea id="openAns" placeholder="My chain: ... → ... → ... → ... → ...&#10;&#10;An effect with more than one cause: ... happens because ... and ... and ... If one of these were missing, ..."></textarea>
+  <p><button type="button" class="sec" id="showModel">Compare with a model answer</button></p>
+  <div id="model"><strong>Model answer:</strong><br><strong>My chain (how a shell makes a red ring):</strong> The computer sends a signal and the lift charge is lit → the lift charge explodes and makes hot gas, <em>so</em> the shell blasts out of the mortar → at the same time the time-delay fuse catches fire and burns as the shell climbs → the fuse reaches the bursting charge at the top of the climb, <em>which causes</em> the shell to break apart → the bursting charge lights the strontium stars that were packed in a ring → the heat gives the electrons in the strontium extra energy, and when they fall back down they give off red light → <em>as a result</em>, a red ring appears in the sky.<br><br><strong>An effect with more than one cause:</strong> Black powder burns in a fraction of a second because it has fuel (charcoal), its own oxygen (from the oxidizer, potassium nitrate) and sulphur to help it catch at a lower temperature. All three are needed because of the fire triangle: if there were no oxidizer, the charcoal would have to wait for oxygen from the air, so it would burn slowly like a campfire instead of all at once.</div>
+</div>
+
+<h2>Part 3: Vocabulary</h2>
+<div class="box">
+  <h3 style="margin-top:0">A. Match each word to its meaning</h3>
+  <p>Choose the meaning that fits how the word is used in the passage.</p>
+  <div id="vmatch"></div>
+  <h3>B. Fill in the blank</h3>
+  <p>Choose the vocabulary word that best completes each sentence.</p>
+  <div id="vfill"></div>
+  <button type="button" class="main" id="checkVocab">Check my vocabulary</button>
+  <div class="fb" id="vocabFb"></div>
+</div>
+
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText"></span>
+  <button type="button" id="finishBtn">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var MC = [
+ {q:"Why did people in ancient China first start throwing bamboo onto fires during celebrations?", tag:"Cause and effect",
+  o:["Bamboo burned longer than wood.", "They wanted to cook the bamboo to eat it.", "They believed the loud cracks scared away evil spirits.", "The bamboo made coloured flames."],
+  a:2, e:"The passage says, \"Because people believed the noise scared away evil spirits, they began throwing bamboo onto fires during celebrations on purpose.\" Notice the signal word <em>because</em>."},
+ {q:"What made the bamboo stalks explode?", tag:"Cause and effect",
+  o:["Heat made the air and sap trapped inside the hollow stems expand until the stalks burst.", "The bamboo was filled with black powder.", "Alchemists painted the stalks with sulphur.", "Lightning struck the fire."],
+  a:0, e:"The heat caused the trapped air and sap to expand, and that pressure caused the stalk to burst: a two-link chain."},
+ {q:"What were the Chinese alchemists actually trying to make when they invented black powder?", tag:"Details",
+  o:["A weapon for the army", "A potion for living forever", "Coloured paint", "A medicine for coughs"],
+  a:1, e:"They were \"hoping to discover a potion for living forever,\" but got something that burned with terrifying speed instead."},
+ {q:"According to the passage, which job does the <strong>potassium nitrate</strong> do in black powder?", tag:"Details",
+  o:["It is the fuel that burns.", "It makes the colour red.", "It lowers the temperature needed to start the fire.", "It is an oxidizer: it releases its own oxygen when heated."],
+  a:3, e:"Charcoal is the fuel, sulphur lowers the starting temperature, and potassium nitrate is the oxidizer that supplies oxygen."},
+ {q:"Which of these is a case of <strong>several causes working together</strong> to make one effect?", tag:"Multiple causes",
+  o:["A fire needs fuel, oxygen and heat all at once to burn.", "Bamboo was thrown onto fires during celebrations.", "Montréal has held a fireworks competition since 1985.", "Sodium glows yellow-orange."],
+  a:0, e:"The fire triangle is the passage's main example of one effect (fire) that needs three causes. Take away any side and the fire goes out."},
+ {q:"Why does black powder burn so much faster than a campfire?", tag:"Cause-and-effect chain",
+  o:["It is made of wood that is very dry.", "It is always lit with a computer.", "Its oxygen is mixed right in with the fuel, so it doesn't have to wait for air.", "It is packed in bamboo."],
+  a:2, e:"\"Since the oxygen is mixed right in with the fuel, the powder doesn't have to wait for air. As a result, it burns in a fraction of a second.\""},
+ {q:"Based on the context, what does <strong>elusive</strong> mean in the sentence \"Real colours were elusive\"?", tag:"Context clues",
+  o:["Very cheap", "Hard to achieve or get hold of", "Too bright to look at", "Against the law"],
+  a:1, e:"The next sentence explains that firework makers knew about colour powders but couldn't make them bright, so bright colours were hard to reach."},
+ {q:"What change in the 1800s finally <strong>caused</strong> fireworks to have bright colours?", tag:"Cause and effect",
+  o:["Fireworks began to be launched by computers.", "Firework makers moved from China to Italy.", "People started using drones instead.", "A hotter-burning oxidizer, potassium chlorate, was mixed with metal compounds."],
+  a:3, e:"Potassium chlorate burned much hotter, and the extra heat made the metal compounds glow brightly."},
+ {q:"Put the links in the colour chain in the correct order.", tag:"Sequencing a chain",
+  o:["Light is given off → electrons fall back down → electrons jump up → compound is heated", "Compound is heated → electrons soak up energy and jump up → electrons fall back down → light of a certain colour is given off", "Electrons fall back down → compound is heated → light is given off → electrons jump up", "Compound is heated → light is given off → electrons jump up → electrons fall back down"],
+  a:1, e:"Heat comes first, then the electrons jump to a higher energy level, then they drop back and release the energy as coloured light."},
+ {q:"According to the passage, what happens if a blue firework's flame is <strong>too hot</strong>?", tag:"If… then",
+  o:["The copper compound breaks apart before it can glow, so the blue washes out into a pale, whitish light.", "The firework turns bright red.", "The blue becomes darker and richer.", "The shell flies higher."],
+  a:0, e:"Too hot → the copper compound breaks apart → no blue glow → a whitish light. Blue only works in a narrow \"blue zone.\""},
+ {q:"Why does the time-delay fuse have to be cut to a <strong>precise</strong> length?", tag:"Cause-and-effect chain",
+  o:["So the shell will be lighter.", "So that the crowd can hear the thump.", "So it lights the bursting charge just as the shell reaches the top of its climb.", "So the stars will be arranged in a ring."],
+  a:2, e:"If the fuse were too long, the shell would burst on its way down (or on the ground); if too short, it would burst too low. The timing link holds the whole chain together."},
+ {q:"Why must the computer launch each shell a few seconds <em>before</em> the music beat it should burst on?", tag:"Drawing conclusions",
+  o:["Because computers are slow.", "Because the crowd needs a warning.", "Because shells burst in the mortar.", "Because each shell takes a few seconds to climb before it bursts."],
+  a:3, e:"\"Because each shell takes a few seconds to climb, the computer has to launch it a few seconds before the moment it should burst.\""},
+ {q:"Which statement <strong>best</strong> expresses the main idea of the whole passage?", tag:"Main idea",
+  o:["Blue is the hardest firework colour to make.", "Fireworks are a chain of carefully planned chemical causes and effects, from ancient China to today, and they have effects on people and nature too.", "All fireworks should be banned.", "Black powder was invented by accident."],
+  a:1, e:"The passage follows the chemistry of fireworks, launch, colour and shape, through history, and ends with their effects on the environment and animals. The other choices are details or an opinion the passage doesn't take."}
+];
+
+var VOCAB = ["rudimentary", "hazardous", "elusive", "intensity", "precise", "choreograph"];
+var DEFS = {
+ rudimentary:"very basic and simple; only a first, rough version",
+ hazardous:"dangerous; likely to cause harm",
+ elusive:"hard to find, catch or achieve",
+ intensity:"how strong, powerful or extreme something is",
+ precise:"exact and accurate in every detail",
+ choreograph:"to carefully plan the moves and timing of a dance or a show"
+};
+var FILL = [
+ {s:"The coach will ____ our team's warm-up so that everyone moves at exactly the same time.", a:"choreograph"},
+ {s:"My first robot was pretty ____: a box with two wheels and a single switch.", a:"rudimentary"},
+ {s:"Wet, icy roads make driving ____ in the winter.", a:"hazardous"},
+ {s:"The spirit bear is so ____ that many people live in its forest for years without ever seeing one.", a:"elusive"}
+];
+var FILL_OPTIONS = ["rudimentary", "hazardous", "elusive", "intensity", "precise", "choreograph"];
+
+var PRAISE=["Nice work, Ace!","Correct! You followed the chain! ⛓️","Yes! You read like a chemist! 🧪","Excellent thinking, Ace!","Sharp reading! That answer is a blast! 🎆"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function shuffled(arr,seed){var a=arr.slice(),s=seed;for(var i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;var j=Math.floor(s/233280*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+var mcState=MC.map(function(){return {answered:false,firstRight:false,done:false};});
+var vocabScore=0, vocabChecked=false;
+var VOCAB_TOTAL=VOCAB.length+FILL.length;
+
+function buildMC(){
+  var box=document.getElementById("mc");
+  MC.forEach(function(item,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="mc"+i;
+    var html="<div><strong>"+(i+1)+".</strong> "+item.q+(item.tag?'<span class="tag">'+item.tag+'</span>':"")+"</div>";
+    item.o.forEach(function(opt,j){ html+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+". "+opt+"</button>"; });
+    html+='<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML=html; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    answerMC(+b.getAttribute("data-i"),+b.getAttribute("data-j"),b);
+  });
+}
+function answerMC(i,j,btn){
+  var st=mcState[i], item=MC[i], fb=document.getElementById("mcfb"+i), card=document.getElementById("mc"+i);
+  if(st.done) return;
+  var right=(j===item.a);
+  if(!st.answered){ st.answered=true; st.firstRight=right; }
+  if(right){
+    st.done=true; btn.classList.add("sel-right"); card.className="box q right";
+    fb.className="fb good"; fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+item.e+"</span>";
+  } else {
+    btn.classList.add("sel-wrong"); card.className="box q wrong";
+    fb.className="fb bad"; fb.innerHTML="❌ Not quite, Ace. Look back at the passage and try another answer.";
+  }
+  updateScore();
+}
+function buildVocab(){
+  var m=document.getElementById("vmatch");
+  var defOrder=shuffled(VOCAB,44);
+  VOCAB.forEach(function(w,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vm"+i;
+    var sel='<select id="vsel'+i+'" aria-label="Meaning of '+w+'"><option value="">- choose a meaning -</option>';
+    defOrder.forEach(function(k){ sel+='<option value="'+k+'">'+DEFS[k]+'</option>'; });
+    sel+="</select>";
+    row.innerHTML='<span class="mark" id="vmk'+i+'"></span><span class="w">'+w+'</span>'+sel;
+    m.appendChild(row);
+  });
+  var f=document.getElementById("vfill");
+  FILL.forEach(function(item,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vf"+i;
+    var sel='<select id="fsel'+i+'" aria-label="Blank '+(i+1)+'"><option value="">- choose -</option>';
+    FILL_OPTIONS.forEach(function(w){ sel+='<option value="'+w+'">'+w+'</option>'; });
+    sel+="</select>";
+    var parts=item.s.split("____");
+    row.innerHTML='<span class="mark" id="vfk'+i+'"></span><span>'+(i+1)+'. '+parts[0]+sel+parts[1]+'</span>';
+    f.appendChild(row);
+  });
+}
+function checkVocab(){
+  var score=0, blank=0;
+  VOCAB.forEach(function(w,i){
+    var v=document.getElementById("vsel"+i).value, ok=(v===w);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vm"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vmk"+i).textContent=ok?"✅":"❌";
+  });
+  FILL.forEach(function(item,i){
+    var v=document.getElementById("fsel"+i).value, ok=(v===item.a);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vf"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vfk"+i).textContent=ok?"✅":"❌";
+  });
+  vocabScore=score; vocabChecked=true;
+  var fb=document.getElementById("vocabFb");
+  if(score===VOCAB_TOTAL){ fb.className="fb good"; fb.textContent="🌟 "+score+" / "+VOCAB_TOTAL+". Perfect! Your vocabulary is lighting up the sky, Ace! 🎆✨"; }
+  else { fb.className="fb bad"; fb.textContent=score+" / "+VOCAB_TOTAL+" correct"+(blank?" ("+blank+" left blank)":"")+". Fix the ❌ ones and check again. Try finding the word in the passage for clues!"; }
+  updateScore();
+}
+function scores(){
+  var mc=0,answered=0; mcState.forEach(function(s){ if(s.firstRight) mc++; if(s.answered) answered++; });
+  return {mc:mc,answered:answered,vocab:vocabScore};
+}
+function updateScore(){
+  var s=scores();
+  document.getElementById("scoreText").textContent="Comprehension: "+s.mc+" / "+MC.length+" · Vocabulary: "+(vocabChecked?s.vocab:"-")+" / "+VOCAB_TOTAL;
+}
+function finish(){
+  if(!vocabChecked) checkVocab();
+  var s=scores(), total=MC.length+VOCAB_TOTAL, got=s.mc+s.vocab, pct=Math.round(100*got/total);
+  var msg = pct===100 ? "🏆 A perfect score! Outstanding reading, Ace!" :
+            pct>=80 ? "🌟 Fantastic work, Ace! You read like a Grade 7 student!" :
+            pct>=60 ? "💪 Solid effort, Ace! Reread the paragraphs for the questions you missed." :
+                      "🌱 This was a challenging passage. Read it once more, slowly, and try again. You've got this, Ace!";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+got+" / "+total+" ("+pct+"%)</h2>"+
+    "<p>Comprehension (first tries): "+s.mc+" / "+MC.length+(s.answered<MC.length?" (you skipped "+(MC.length-s.answered)+")":"")+"<br>Vocabulary: "+s.vocab+" / "+VOCAB_TOTAL+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+buildMC(); buildVocab(); updateScore();
+document.getElementById("checkVocab").addEventListener("click",checkVocab);
+document.getElementById("finishBtn").addEventListener("click",finish);
+document.getElementById("showModel").addEventListener("click",function(){document.getElementById("model").style.display="block";});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
