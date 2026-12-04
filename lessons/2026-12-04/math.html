@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math (Dec. 4): A Path Between the Seas! Canal Engineer's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .example{border-left:8px solid #ef6c00}
+  .example h3{margin:0 0 6px;color:#e65100}
+  .step{margin:4px 0 4px 10px}
+  code,.mono{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:1px 6px;border-radius:5px}
+  .q{border-left:8px solid #90a4ae}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .qnum{font-weight:bold;color:#e65100}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  input[type=text]{font-size:1.05em;padding:8px 12px;border:2px solid #ffcc80;border-radius:10px;width:190px}
+  input[type=text]:focus{outline:none;border-color:#ef6c00;box-shadow:0 0 0 3px #ffe0b2}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold}
+  .check{background:#ef6c00;color:#fff} .check:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037} .hint:hover{background:#ffd54f}
+  .sol{background:#ce93d8;color:#311b92}
+  .unit{color:#546e7a}
+  .fb{margin-top:8px;font-weight:bold;min-height:1em}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .hints{margin-top:8px;color:#e65100;background:#fff3e0;border-radius:10px;padding:0 12px}
+  .hints p{margin:6px 0;padding:6px 0}
+  .solution{margin-top:8px;background:#f3e5f5;border-radius:10px;padding:8px 12px;display:none}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{background:#ffca28;color:#3e2723}
+  #final{display:none;font-size:1.15em;text-align:center;border:4px solid #43a047}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>🚢 Math Week 68: A Path Between the Seas! Canal Engineer's Math Lab</h1>
+<p>Ace, imagine slicing a continent in half so that ships can sail from the Atlantic Ocean to the Pacific Ocean in a single day instead of spending weeks going all the way around South America. That's exactly what the <strong>Panama Canal</strong> does. Building it took more than thirty years, two countries, tens of thousands of workers and some of the most daring engineering math in history. Today you're on the engineering team. You'll use <strong>percents of a whole, rates and time, the volume of a rectangular prism, unit conversions with litres, integers above and below sea level, a two-step equation, the area of a trapezoid, a scale drawing, work rates, percent decrease, order of operations, mean vs. median and probability</strong>.</p>
+<div class="box tipbox"><strong>Real-life note:</strong> the big ideas here are real (the locks really lift ships about 26 m, and gravity really does all the work of filling them), but many of the numbers are rounded or made up for practice. 🌎</div>
+
+<h2>Part 1: Learn the Moves</h2>
+
+<div class="box tipbox">
+  <strong>The 4-Step Problem Solver (a canal engineer's checklist):</strong>
+  <ol>
+    <li><strong>Read</strong>: What is the question actually asking? Underline the numbers and units (km, m, m², m³, L, h, days, %, $, cm on a map).</li>
+    <li><strong>Plan</strong>: Do the units match? Change hours to days, cm on a map to real km, or m³ to litres <em>before</em> you finish.</li>
+    <li><strong>Solve</strong>: Do one step at a time and write each step down.</li>
+    <li><strong>Check</strong>: Is my answer reasonable? A canal isn't 8 000 km long, and a cargo ship doesn't cross an ocean in an hour!</li>
+  </ol>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 1: What percent of the whole?</h3>
+  <p class="step">A hike is 25 km long. A shortcut cuts off 10 km. What percent of the hike is saved? Percent = part ÷ whole × 100 = 10 ÷ 25 × 100 = <strong>40%</strong>. Always divide by the <em>whole</em> (the original) amount.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 2: Rates, time and changing units</h3>
+  <p class="step">Time = distance ÷ speed. A boat travels 600 km at 20 km/h: 600 ÷ 20 = 30 h. To change hours to days, divide by 24: 30 ÷ 24 = <strong>1.25 days</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 3: Volume of a rectangular prism, then litres</h3>
+  <p class="step">Volume = length × width × height. A tank 4 m long, 2.5 m wide and 1.5 m deep holds 4 × 2.5 × 1.5 = <strong>15 m³</strong>. Each cubic metre holds 1 000 L, so that's 15 × 1 000 = <strong>15 000 L</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 4: Integers above and below sea level</h3>
+  <p class="step">Sea level is 0. A diver at −8 m (8 m below the surface) rides up 20 m. Start at −8 and add 20: −8 + 20 = <strong>12 m</strong> above sea level. On a number line, moving up means adding.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 5: A two-step equation</h3>
+  <p class="step">Ana climbs 3 equal flights of stairs and then a 2 m ladder, rising 11 m in all. Let x be the height of one flight: 3x + 2 = 11 → 3x = 9 → <strong>x = 3 m</strong>. Check: 3 × 3 + 2 = 11 ✓.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 6: Area of a trapezoid (NEW!)</h3>
+  <p class="step">A <strong>trapezoid</strong> has two parallel sides (the bases). Area = (base 1 + base 2) ÷ 2 × height. With bases 10 m and 6 m and a height of 4 m: (10 + 6) ÷ 2 × 4 = 8 × 4 = <strong>32 m²</strong>. You're really finding the average of the two bases and treating it like a rectangle.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 7: Scale drawings</h3>
+  <p class="step">A map scale of <strong>1 : 100 000</strong> means 1 cm on the map is 100 000 cm in real life. 100 000 cm = 1 000 m = 1 km. So 7 cm on the map is <strong>7 km</strong>. Multiply by the scale, then change the units.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 8: Work rates</h3>
+  <p class="step">One snowplough clears 15 km of road per hour. How long do 4 ploughs take to clear 300 km? Together they clear 4 × 15 = 60 km per hour. 300 ÷ 60 = <strong>5 hours</strong>. Combine the rate first, then divide.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 9: Percent decrease</h3>
+  <p class="step">A class had 25 colds in October and 10 in November. Decrease = 25 − 10 = 15. Percent decrease = 15 ÷ <em>25</em> × 100 = <strong>60%</strong>. Divide by the <em>starting</em> amount.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 10: Order of operations with money</h3>
+  <p class="step">A trip costs $40 a day for food plus $15 a day for a bus pass, for 6 days, minus a $50 gift card: (40 + 15) × 6 − 50 = 55 × 6 − 50 = 330 − 50 = <strong>$280</strong>. Brackets first, then multiply, then subtract.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 11: Mean vs. median</h3>
+  <p class="step">Data: 4, 5, 5, 6, 15. Median (middle value in order) = <strong>5</strong>. Mean = (4 + 5 + 5 + 6 + 15) ÷ 5 = 35 ÷ 5 = <strong>7</strong>. One unusually big value (15) pulls the mean up, but barely moves the median.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 12: Probability with &quot;not&quot;</h3>
+  <p class="step">A bag has 5 red, 3 blue and 2 green tiles (10 in all). P(not red) = (3 + 2) ÷ 10 = 0.5 = <strong>50%</strong>. Count what you want, divide by the total, then multiply by 100.</p>
+</div>
+
+<h2>Part 2: The Challenge (15 problems)</h2>
+<p>Type your answer and press <strong>Check</strong> (or Enter). Negative numbers like <span class="mono">-35</span>, fractions like <span class="mono">3/4</span>, mixed numbers like <span class="mono">1 3/4</span>, or decimals like <span class="mono">1.75</span> are fine. Don't type the units or % signs, and you may use spaces or commas in big numbers (1 000 000). Stuck? Press <strong>Hint</strong>. After 2 tries, you can see a full solution.</p>
+
+<div id="questions"></div>
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText">Score: 0 / 15 correct</span>
+  <button id="finishBtn" type="button">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var NAME = "Ace";
+var TABLE = '';
+var QUESTIONS = [
+ {t:"Before the canal, a ship sailing from New York to San Francisco had to go all the way around the tip of South America, about <strong>21 000 km</strong>. Through the Panama Canal, the trip is about <strong>8 400 km</strong>. What <strong>percent</strong> of the long route's distance does the canal save?", a:"60", u:"%",
+  h:["First find how many km are saved: 21 000 − 8 400.","12 600 km saved. Percent = 12 600 ÷ 21 000 × 100."],
+  s:"21 000 − 8 400 = 12 600 km saved. 12 600 ÷ 21 000 = 0.6 = 60% of the trip, gone!"},
+ {t:"A cargo ship travels at an average speed of <strong>30 km/h</strong>, day and night. Using the distances from Question 1, how many <strong>days</strong> shorter is the trip through the canal?", a:"17.5", u:"days",
+  h:["Time = distance ÷ speed. Long way: 21 000 ÷ 30. Canal: 8 400 ÷ 30.","700 h − 280 h = 420 h. Change hours to days: ÷ 24."],
+  s:"21 000 ÷ 30 = 700 h. 8 400 ÷ 30 = 280 h. 700 − 280 = 420 h. 420 ÷ 24 = 17.5 days shorter."},
+ {t:"A lock chamber is like a giant concrete bathtub, about <strong>320 m</strong> long and <strong>33.5 m</strong> wide. To lift a ship one step, the water in the chamber rises <strong>8.5 m</strong>. What volume of water, in <strong>m³</strong>, must flow in?", a:"91120", u:"m³",
+  h:["The new water is a rectangular prism: length × width × height.","320 × 33.5 = 10 720. Now multiply by 8.5."],
+  s:"320 × 33.5 = 10 720 m² of water surface. 10 720 × 8.5 = 91 120 m³ of water for one step."},
+ {t:"Every time a ship goes through the original locks, about <strong>197 million litres</strong> of fresh water flow out to the sea. An Olympic swimming pool holds about <strong>2 500 000 L</strong>. How many Olympic pools of water is that?", a:"78.8", u:"pools",
+  h:["197 million = 197 000 000.","197 000 000 ÷ 2 500 000 = 197 ÷ 2.5."],
+  s:"197 000 000 ÷ 2 500 000 = 197 ÷ 2.5 = 78.8 Olympic pools, for just ONE ship!"},
+ {t:"A big ship waiting at the Atlantic entrance sits deep in the water: its bottom (the keel) is <strong>12 m below</strong> sea level (−12 m). The three Gatun Locks then raise the water it floats on by <strong>26 m</strong>. Where is the keel now, compared with sea level? (Give a positive number for above, negative for below.)", a:"14", u:"m",
+  h:["Start at −12 and move up 26.","−12 + 26 = ?"],
+  s:"−12 + 26 = 14. The keel is now 14 m ABOVE sea level, even though the ship is still floating!"},
+ {t:"On the Pacific side, ships are lowered <strong>26 m</strong> back to sea level. The Pedro Miguel Lock lowers them <strong>9.5 m</strong>, and the Miraflores Locks lower them the rest of the way in <strong>2 equal steps</strong>. Write and solve an equation: how many metres is <strong>each</strong> Miraflores step?", a:"8.25", u:"m",
+  h:["Let x = one Miraflores step: 2x + 9.5 = 26.","Subtract 9.5 from both sides, then divide by 2."],
+  s:"2x + 9.5 = 26 → 2x = 16.5 → x = 8.25 m. Check: 2 × 8.25 + 9.5 = 16.5 + 9.5 = 26 ✓."},
+ {t:"A cross-section (a slice) of one stretch of the canal is shaped like a <strong>trapezoid</strong>: <strong>150 m</strong> wide at the water's surface, <strong>90 m</strong> wide at the bottom and <strong>14 m</strong> deep. What is the area of the cross-section?", a:"1680", u:"m²",
+  h:["Area of a trapezoid = (base 1 + base 2) ÷ 2 × height.","(150 + 90) ÷ 2 = 120. Now multiply by 14."],
+  s:"(150 + 90) ÷ 2 × 14 = 120 × 14 = 1 680 m²."},
+ {t:"Diggers had to remove all the rock and dirt for a <strong>2 km</strong> stretch with the cross-section from Question 7. How many <strong>m³</strong> of earth is that? (Hint: volume = cross-section area × length, in metres.)", a:"3360000", u:"m³",
+  h:["2 km = 2 000 m.","1 680 × 2 000 = ?"],
+  s:"2 km = 2 000 m. 1 680 × 2 000 = 3 360 000 m³ of earth, just for 2 km!"},
+ {t:"In 1908, one steam shovel could dig about <strong>1 200 m³</strong> of earth in a day. How many days would <strong>40</strong> steam shovels working together take to dig the <strong>3 360 000 m³</strong> from Question 8?", a:"70", u:"days",
+  h:["First find what all 40 shovels dig in one day: 40 × 1 200.","48 000 m³ per day. Now 3 360 000 ÷ 48 000."],
+  s:"40 × 1 200 = 48 000 m³ per day. 3 360 000 ÷ 48 000 = 70 days."},
+ {t:"After the canal's chief doctor began a war on mosquitoes (draining puddles, screening windows and spraying oil on standing water), the number of workers in hospital with malaria at one camp fell from <strong>1 400</strong> in a month to <strong>280</strong>. What was the <strong>percent decrease</strong>?", a:"80", u:"%",
+  h:["Decrease = 1 400 − 280.","1 120 ÷ 1 400 × 100 (divide by the ORIGINAL amount)."],
+  s:"1 400 − 280 = 1 120. 1 120 ÷ 1 400 = 0.8 = 80% fewer patients."},
+ {t:"On a map with a scale of <strong>1 : 500 000</strong>, the canal measures <strong>16.4 cm</strong> from ocean to ocean. How long is the real canal, in <strong>kilometres</strong>?", a:"82", u:"km",
+  h:["Real length = 16.4 × 500 000 cm.","8 200 000 cm. There are 100 000 cm in 1 km."],
+  s:"16.4 × 500 000 = 8 200 000 cm = 82 000 m = 82 km."},
+ {t:"A cargo ship pays a canal toll of <strong>$450 000</strong>. Sailing around South America instead would take <strong>9</strong> extra days, costing <strong>$60 000</strong> a day in fuel plus <strong>$25 000</strong> a day for the crew. How many dollars does the ship <strong>save</strong> by paying the toll?", a:"315000", u:"$",
+  h:["Cost of the long way: (60 000 + 25 000) × 9.","765 000 − 450 000 = ?"],
+  s:"(60 000 + 25 000) × 9 = 85 000 × 9 = 765 000. 765 000 − 450 000 = $315 000 saved."},
+ {t:"Seven ships took these times, in hours, to cross the canal: <strong>9, 11, 8, 10, 14, 9, 9</strong>. How many hours <strong>greater</strong> is the <strong>mean</strong> than the <strong>median</strong>?", a:"1", u:"hour",
+  h:["Put the times in order to find the median (the middle value).","Order: 8, 9, 9, 9, 10, 11, 14. Mean = total ÷ 7."],
+  s:"In order: 8, 9, 9, 9, 10, 11, 14, so the median is 9. Total = 70, so the mean = 70 ÷ 7 = 10. 10 − 9 = 1 hour. (The slow 14-hour ship pulls the mean up.)"},
+ {t:"<strong>40</strong> ships are waiting to enter the canal: <strong>14</strong> container ships, <strong>10</strong> oil tankers, <strong>8</strong> bulk carriers (grain or ore), <strong>6</strong> car carriers and <strong>2</strong> cruise ships. If one ship is chosen at random, what is the probability, as a <strong>percent</strong>, that it is <strong>not</strong> a tanker and <strong>not</strong> a bulk carrier?", a:"55", u:"%",
+  h:["Ships that are not tankers or bulk carriers: 14 + 6 + 2.","22 ÷ 40 = ? Then multiply by 100."],
+  s:"14 + 6 + 2 = 22 ships. 22 ÷ 40 = 0.55 = 55%."},
+ {t:"The new, bigger locks that opened in 2016 have water-saving basins that <strong>reuse 60%</strong> of the water each time. If one trip through a new lock would use <strong>300 million litres</strong> without the basins, how many <strong>million litres</strong> still flow out to sea with them?", a:"120", u:"million L",
+  h:["If 60% is reused, what percent is NOT reused?","40% of 300 million = 0.40 × 300."],
+  s:"100% − 60% = 40% flows out. 0.40 × 300 = 120 million litres."}
+];
+
+var PRAISE = ["Nice work, Ace!","Correct! Full speed ahead! 🚢","Yes! You're locked in! 🔒","Excellent, Ace. That was a tough one!","Right on course! 🧭","Brilliant engineering, Ace!","Smooth sailing, Engineer Ace! 🌊"];
+var ENCOURAGE = ["Not quite. Check your steps and try again!","Close call. Try again, Ace! Maybe use a hint?","Hmm, not yet. Re-read the question carefully.","Keep going, Ace. Mistakes help your brain grow!"];
+
+function parseAnswer(str){
+  if(str===undefined||str===null) return NaN;
+  var s=String(str).trim().toLowerCase();
+  s=s.replace(/[\u2212\u2013]/g,"-");
+  s=s.replace(/(\d),(?=\d{3}(\D|$))/g,"$1");
+  s=s.replace(/[^0-9.\/\- ]/g," ").replace(/\s+/g," ").trim();
+  s=s.replace(/\s*\/\s*/g,"/");
+  var m;
+  if((m=s.match(/^(-?\d+) (\d+)\/(\d+)$/))){ var w=parseFloat(m[1]),n=parseFloat(m[2]),d=parseFloat(m[3]); if(d===0)return NaN; return w<0? w-n/d : w+n/d; }
+  if((m=s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/))){ var d2=parseFloat(m[2]); if(d2===0)return NaN; return parseFloat(m[1])/d2; }
+  s=s.replace(/ /g,"");
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return parseFloat(s);
+  return NaN;
+}
+function isCorrect(input,key){
+  var a=parseAnswer(input), k=parseAnswer(key);
+  if(isNaN(a)) return false;
+  var isInt=Math.abs(k-Math.round(k))<1e-12;
+  var tol=isInt?1e-9:0.005;
+  return Math.abs(a-k)<=tol;
+}
+
+function isRomanCorrect(input,key){ return String(input).replace(/\s+/g,"").toUpperCase()===key; }
+var state=[];
+function render(){
+  var box=document.getElementById("questions");
+  QUESTIONS.forEach(function(q,i){
+    state.push({correct:false,tries:0,hints:0});
+    var d=document.createElement("div");
+    d.className="box q"; d.id="q"+i;
+    d.innerHTML='<div><span class="qnum">'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text"'+(q.r?' placeholder="e.g. MMXXVI"':'')+' id="in'+i+'" aria-label="Answer to question '+(i+1)+'" autocomplete="off"> <span class="unit">'+q.u+'</span>'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i");
+    if(b.className==="check") check(i);
+    else if(b.className==="hint") hint(i);
+    else if(b.className==="sol") document.getElementById("sol"+i).style.display="block";
+  });
+  box.addEventListener("keydown",function(e){
+    if(e.key==="Enter"&&e.target.tagName==="INPUT"){ check(+e.target.id.slice(2)); }
+  });
+}
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function check(i){
+  var val=document.getElementById("in"+i).value;
+  var fb=document.getElementById("fb"+i), card=document.getElementById("q"+i);
+  if(val.trim()===""){fb.className="fb bad";fb.textContent="Type an answer first, Ace!";return;}
+  var isR=!!QUESTIONS[i].r;
+  if(isR&&!/^[ivxlcdm\s]+$/i.test(val)){fb.className="fb bad";fb.textContent="Use only Roman numeral letters: I, V, X, L, C, D, M.";return;}
+  if(!isR&&isNaN(parseAnswer(val))){fb.className="fb bad";fb.textContent="I can't read that as a number. Try something like 42, 3.5, 3/4 or 1 3/4.";return;}
+  state[i].tries++;
+  if(isR?isRomanCorrect(val,QUESTIONS[i].a):isCorrect(val,QUESTIONS[i].a)){
+    state[i].correct=true; card.className="box q right"; fb.className="fb good";
+    fb.textContent="✅ "+pick(PRAISE)+(state[i].tries===1?" (first try!)":"");
+  } else {
+    state[i].correct=false; card.className="box q wrong"; fb.className="fb bad";
+    fb.textContent="❌ "+pick(ENCOURAGE);
+    if(state[i].tries>=2) card.querySelector(".sol").style.display="inline-block";
+  }
+  updateScore();
+}
+function hint(i){
+  var q=QUESTIONS[i], s=state[i], hb=document.getElementById("hints"+i);
+  if(s.hints<q.h.length){
+    var p=document.createElement("p"); p.textContent="💡 Hint "+(s.hints+1)+": "+q.h[s.hints]; hb.appendChild(p); s.hints++;
+  }
+  if(s.hints>=q.h.length) document.querySelector("#q"+i+" .hint").disabled=true;
+  updateScore();
+}
+function counts(){
+  var c=0,first=0,h=0;
+  state.forEach(function(s){ if(s.correct){c++; if(s.tries===1)first++;} h+=s.hints; });
+  return {correct:c,first:first,hints:h};
+}
+function updateScore(){
+  var k=counts();
+  document.getElementById("scoreText").textContent="Score: "+k.correct+" / "+QUESTIONS.length+" correct · hints used: "+k.hints;
+}
+function finish(){
+  var k=counts(), n=QUESTIONS.length, pct=Math.round(100*k.correct/n);
+  var msg;
+  if(pct===100) msg="🏆 PERFECT SCORE! Incredible work, Ace. You'd be chief engineer of the Panama Canal! 🚢🌎";
+  else if(pct>=85) msg="🌟 Outstanding, Ace! That's a Grade 6–7 level performance!";
+  else if(pct>=65) msg="💪 Great effort, Ace! Review the ones you missed and try them again.";
+  else if(pct>=40) msg="👍 Good start, Ace! These problems are tough. Use the hints and solutions to learn the tricks, then try again.";
+  else msg="🌱 These are challenge problems, well above grade level. Every great engineer started as a beginner! Go through the worked examples and try again, Ace!";
+  var f=document.getElementById("final");
+  f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+k.correct+" / "+n+" ("+pct+"%)</h2>"+
+    "<p>Correct on the first try: "+k.first+" · Hints used: "+k.hints+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+render();
+updateScore();
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

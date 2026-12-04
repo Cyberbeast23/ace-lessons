@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Dec. 4): Historical Fiction Diary (Letters from the Big Ditch) + Grammar Clinic</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#fff8f0;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .senses{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .senses .side{border-radius:14px;padding:10px 16px;background:#fff3e0}
+  .ts{background:#ffcc80;border-radius:5px;padding:1px 3px}
+  .ev{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+  .ex{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .cs{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .legend span{display:inline-block;margin:4px 8px 4px 0;font-size:.85em}
+  .model{font-family:Georgia,"Times New Roman",serif;font-size:1.05em;line-height:1.9}
+  .row{padding:10px 6px;border-bottom:1px dashed #ddd}
+  .row.right{background:#f1f8e9} .row.wrong{background:#fff5f5}
+  select{font-size:.9em;padding:5px 8px;border-radius:8px;border:2px solid #ffb74d;font-family:inherit}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .bad-sent{font-family:Consolas,"Courier New",monospace;background:#ffebee;padding:6px 10px;border-radius:8px;display:inline-block;margin:6px 0}
+  input.fix{width:100%;box-sizing:border-box;font-size:1em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;font-family:inherit}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;font-family:inherit}
+  .go{background:#ef6c00;color:#fff} .go:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037}
+  .blue{background:#1e88e5;color:#fff}
+  .purple{background:#8e24aa;color:#fff}
+  .grey{background:#cfd8dc;color:#263238}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:300px;font-size:1.05em;line-height:1.7;font-family:Georgia,"Times New Roman",serif;padding:14px;border:3px solid #ffb74d;border-radius:12px}
+  textarea:focus{outline:none;border-color:#ef6c00}
+  .counter{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0;font-weight:bold}
+  .meter{flex:1;min-width:200px;height:18px;background:#e0e0e0;border-radius:9px;overflow:hidden}
+  .meter div{height:100%;width:0;background:#ffb300;transition:width .2s}
+  .checklist label{display:block;padding:6px 4px;cursor:pointer}
+  .checklist input{transform:scale(1.4);margin-right:10px}
+  .prompts label{display:block;background:#fff3e0;border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:.85em}
+  .flow span.st{background:#e3f2fd;border:2px solid #1e88e5;border-radius:8px;padding:4px 10px;font-weight:bold;color:#0d47a1}
+  .flow span.ar{color:#1e88e5;font-weight:bold}
+  .prompts input{transform:scale(1.3);margin-right:8px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .w5{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:10px 0}
+  .w5 label{display:block;font-weight:bold;color:#e65100}
+  .w5 input{width:100%;box-sizing:border-box;font-size:.95em;padding:6px 10px;border:2px solid #ffb74d;border-radius:8px;font-family:inherit}
+  #printArea{display:none}
+  @media print{
+    body{background:#fff;font-size:14pt}
+    .wrap,#scoreBox{display:none !important}
+    #printArea{display:block;font-family:Georgia,serif;line-height:1.8}
+    #printArea h1{font-size:18pt;margin:0 0 6pt}
+    #printArea .meta{font-size:11pt;color:#444}
+    #printArea .text{white-space:pre-wrap;border-top:1px solid #999;padding-top:10pt;margin-top:10pt}
+    #printArea .lines{margin-top:24pt;border-top:1px solid #999;padding-top:6pt;font-size:11pt}
+  }
+  .spk{background:#bbdefb;border-radius:5px;padding:1px 3px}
+  .stg{background:#ffe0b2;border-radius:5px;padding:1px 3px;font-style:italic}
+  .inr{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .fin{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>✍️ Writing Week 68: Historical Fiction Diary — Letters from the Big Ditch 🚢📔</h1>
+<p>Yesterday you wrote an editorial for a newspaper. Today, Ace, you'll travel back in time. <strong>Historical fiction</strong> is a story with made-up characters set in a <em>real</em> time and place, full of true details. A <strong>historical fiction diary</strong> is written as if a person living back then wrote it, one day at a time, in their own private notebook. The events in the background are true (the mosquitoes, the dynamite, the landslides, the steam shovels), but the diary writer and their thoughts come from <em>your</em> imagination. Historians love real diaries because they show what big events <em>felt</em> like to ordinary people. Today you'll write one that makes a reader feel what it was like to help build the Panama Canal.</p>
+
+<h2>Part 1: The Lesson</h2>
+<div class="box">
+  <h3 style="margin-top:0">The six building blocks of a historical diary entry 📔</h3>
+  <p>A diary is written in the <strong>first person</strong> (<em>I, me, we</em>), usually in the <strong>past tense</strong> (about what happened today), in a <strong>personal, honest voice</strong>. Each entry has the same building blocks.</p>
+  <div class="flow"><span class="st">Date &amp; place</span><span class="ar">→</span><span class="st">Opening hook</span><span class="ar">→</span><span class="st">Historical details</span><span class="ar">→</span><span class="st">Sensory details</span><span class="ar">→</span><span class="st">Thoughts &amp; feelings</span><span class="ar">→</span><span class="st">Looking ahead</span></div>
+  <div class="senses">
+    <div class="side"><strong>1. Date &amp; place:</strong> every entry starts with a real date and place, punctuated correctly: <em>Tuesday, March 6, 1906, Culebra, Panama.</em></div>
+    <div class="side"><strong>2. Opening hook:</strong> jump straight into the most important or surprising thing that happened today: <em>"The mountain moved again."</em></div>
+    <div class="side"><strong>3. Historical details:</strong> true facts from the time that only someone who was there would know: steam shovels, the mosquito inspectors, the mules, the Chagres River.</div>
+    <div class="side"><strong>4. Sensory details:</strong> what you saw, heard, smelled, felt and even tasted: the boom of dynamite, the smell of oil on puddles, sticky heat.</div>
+    <div class="side"><strong>5. Thoughts &amp; feelings:</strong> the private things you'd never say out loud: fear, pride, homesickness, questions.</div>
+    <div class="side"><strong>6. Looking ahead:</strong> end with a worry, hope or plan for tomorrow, so the reader wants to turn the page.</div>
+  </div>
+  <h3>Five habits of great historical fiction writers</h3>
+  <ul>
+    <li><strong>Get the facts right:</strong> use real dates, places and events. If a diary writer in 1906 mentions a cellphone, the spell is broken! Today's reading is your fact bank.</li>
+    <li><strong>Know what your character <em>doesn't</em> know:</strong> a worker in 1906 doesn't know the canal will open in 1914. Let your character wonder and worry about the future.</li>
+    <li><strong>Show time passing:</strong> write <strong>three short entries</strong> on different dates, so the reader sees things change (for example, before and after the war on mosquitoes).</li>
+    <li><strong>Mix the big and the small:</strong> a giant landslide <em>and</em> a letter from home. Small personal details make the big events feel real.</li>
+    <li><strong>Keep your tenses steady:</strong> tell what happened today in the past tense, and don't slide into the present tense by accident.</li>
+  </ul>
+  <p><strong>Diary rule:</strong> by the last entry, your reader should feel as if they had stood in the Culebra Cut with you, and should know at least three true things about the canal they didn't know before.</p>
+</div>
+
+<div class="box tipbox">
+  <h3 style="margin-top:0">Mini-lesson: grammar for time travellers 🖋️</h3>
+  <p><strong>Commas in dates and places:</strong> put a comma between the day of the week and the date, between the date and the year, and between a town and its country. If the sentence keeps going, add a comma <em>after</em> the year or country too. ✅ <em>Friday<u>,</u> August 15<u>,</u> 1914</em> ✅ <em>Colón<u>,</u> Panama</em> ✅ <em>On May 2<u>,</u> 1906<u>,</u> the rain began.</em> ✅ <em>We sailed from Bridgetown<u>,</u> Barbados<u>,</u> in January.</em></p>
+  <p><strong>Keep your verb tense consistent:</strong> if you start telling today's events in the past tense, stay there. ❌ <em>The whistle blew, and everyone <u>runs</u> for cover.</em> ✅ <em>The whistle blew, and everyone <u>ran</u> for cover.</em> (It's fine to use the present tense for feelings <em>right now</em>, as you write: <em>"I am still shaking as I write this."</em>)</p>
+  <p><strong>Tricky irregular past-tense verbs:</strong> dig → <em>dug</em> · swing → <em>swung</em> · slide → <em>slid</em> · rise → <em>rose</em> · bite → <em>bit</em> · shake → <em>shook</em> · sink → <em>sank</em> · lead → <em>led</em>. ❌ <em>The shovel swinged.</em> ✅ <em>The shovel swung.</em></p>
+  <p><strong>Canadian spelling:</strong> <em>neighbour, colour, favourite, harbour, honour, labour, metre, centre, travelled</em>. Even though the canal's builders were American, <em>your</em> diary uses Canadian spelling!</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Model diary: "Letters from the Big Ditch" (three entries, about 330 words)</h3>
+  <p class="legend"><span class="spk">Date, place &amp; opening hook</span><span class="stg">Historical details</span><span class="inr">Sensory details, thoughts &amp; feelings</span><span class="fin">Looking ahead</span></p>
+  <div class="model">
+  <p><span class="spk"><strong>Monday, January 8, 1906, Culebra, Panama</strong><br>I have never been so hot in my life, and I have lived on Barbados for all of my fourteen years.</span> <span class="stg">I came with my uncle on the steamer to work as a water boy in the Culebra Cut. All day I carry buckets along the tracks to the drill men, while the steam shovels scoop up rock and drop it onto the dirt trains.</span> <span class="inr">The noise never stops: hissing steam, clanging buckets and, every few hours, a boom of dynamite that shakes the ground under my feet.</span> <span class="fin">Tomorrow my uncle starts on the dynamite crew. I wish he didn't.</span></p>
+  <p><span class="spk"><strong>Thursday, May 24, 1906, Culebra, Panama</strong><br>A man with a spray can walked into our barracks today and poured oil into our rain barrel.</span> <span class="stg">He is one of Dr. Gorgas's mosquito inspectors. They put screens on every window, and they say the tiny mosquito, not "bad air," is what makes men sick with fever.</span> <span class="inr">The barrel smells terrible now, but I sleep better behind the screens. Last year, three men from our ship died of fever. This year, nobody I know has caught it.</span></p>
+  <p><span class="spk"><strong>Saturday, October 13, 1906, Culebra, Panama</strong><br>The mountain moved again.</span> <span class="stg">After a week of rain, a whole hillside slid into the cut and buried the tracks and two steam shovels. The engineers say it will take a month to dig it all out.</span> <span class="inr">I stood at the edge and stared at the brown mud where we had worked for months. I felt like crying, but my uncle just picked up his shovel. "Then we dig it again," he said.</span> <span class="fin">Some days I wonder if ships will ever really sail through this ditch. If they do, I hope someone remembers the water boy from Barbados.</span></p>
+  </div>
+  <p><strong>Notice:</strong> every entry begins with a <strong>date and place</strong> with commas in the right spots. Each <strong>opening hook</strong> grabs you right away. The <strong>historical details</strong> are true (steam shovels, dirt trains, Gorgas's mosquito inspectors, oil in the barrels, landslides in the Culebra Cut, workers from Barbados). The <strong>sensory details</strong> (hissing steam, the smell of oil) put you there, and the <strong>thoughts and feelings</strong> make you care. The three dates show <strong>time passing</strong>, and the character doesn't know how the story ends, so the last entry <strong>looks ahead</strong> with a hope. Notice that the writer stays in the past tense for what happened (<em>walked, poured, slid, buried, stood</em>) and uses the present tense only for feelings and facts that are true as the writer writes (<em>"I wish he didn't"</em>).</p>
+</div>
+
+<h2>Part 2: Name That Diary Part</h2>
+<div class="box">
+  <p>Each sentence comes from a historical fiction diary called <strong>"The Mule Driver's Notebook,"</strong> written by a student imagining life as a worker at the Gatun Locks in 1914. Choose which <strong>building block</strong> each sentence shows best.</p>
+  <div id="labelRows"></div>
+  <div class="btnrow"><button type="button" class="go" id="checkLabels">Check my answers</button></div>
+  <div class="fb" id="labelFb"></div>
+</div>
+
+<h2>Part 3: Grammar Clinic 🚢</h2>
+<div class="box tipbox">A great diary deserves great grammar! <strong>Section A:</strong> pick the correct choice. <strong>Section B:</strong> type the sentence again with <em>all</em> mistakes fixed. We use <strong>Canadian spelling</strong> (neighbour, colour, favourite, harbour). Today, watch <strong>commas in dates and places</strong>, <strong>consistent verb tense</strong>, <strong>irregular past-tense verbs</strong>, <strong>capital letters</strong>, <strong>apostrophes</strong> and <strong>Canadian spelling</strong>.</div>
+<h3>Section A: Pick the correct choice</h3>
+<div id="gmc"></div>
+<h3>Section B: Fix the sentence</h3>
+<p>Retype the whole sentence correctly, with capital letters and punctuation. Each one has <strong>at least two</strong> mistakes.</p>
+<div id="gfix"></div>
+
+<h2>Part 4: Your Turn to Write</h2>
+<div class="box">
+  <h3 style="margin-top:0">Step 1: Choose your diary writer</h3>
+  <p>Pick <strong>one</strong> prompt. Use at least <strong>three true historical details</strong> from today's reading. Plan in the boxes first, then write.</p>
+  <div class="prompts" id="prompts">
+    <label><input type="radio" name="prompt" value="Option A: A young worker in the Culebra Cut, 1906 to 1913" checked> ⛏️ <strong>Option A: In the Cut.</strong> You're a young worker who has come from a Caribbean island (or from somewhere else in the world) to help dig the Culebra Cut. Write three entries on three different dates that show the dynamite, the steam shovels, the landslides and how life changed after the war on mosquitoes. Do NOT copy the model's character or events. Invent your own!</label>
+    <label><input type="radio" name="prompt" value="Option B: A mosquito inspector working for Dr. Gorgas, 1904 to 1906"> 🦟 <strong>Option B: Mosquito Inspector.</strong> You work on Dr. Gorgas's teams, going house to house to drain puddles, oil barrels and fix screens. Not everyone believes that mosquitoes spread disease! Write three entries that show the work, the doubters and what happens to the number of sick workers.</label>
+    <label><input type="radio" name="prompt" value="Option C: A passenger or crew member on the first ships through the canal, August 1914"> 🚢 <strong>Option C: The First Crossing.</strong> You're aboard one of the first ships through the canal in August 1914. Write three entries: entering the first lock, crossing Gatun Lake and reaching the Pacific, while news of the war in Europe arrives.</label>
+  </div>
+  <p><strong>Plan your diary:</strong> jot a few words in each box. (These notes save with your writing.)</p>
+  <div class="w5" id="w5">
+    <div><label for="w5who">Who am I? (name, age, where I'm from, my job)</label><input id="w5who" type="text" autocomplete="off"></div>
+    <div><label for="w5place">My three dates &amp; places</label><input id="w5place" type="text" autocomplete="off"></div>
+    <div><label for="w5facts">Three true historical details I'll use</label><input id="w5facts" type="text" autocomplete="off"></div>
+    <div><label for="w5senses">Sensory details (sights, sounds, smells, feelings)</label><input id="w5senses" type="text" autocomplete="off"></div>
+    <div><label for="w5feel">My private thoughts &amp; feelings</label><input id="w5feel" type="text" autocomplete="off"></div>
+    <div><label for="w5closing">How my last entry looks ahead</label><input id="w5closing" type="text" autocomplete="off"></div>
+  </div>
+
+  <h3>Step 2: Write your diary</h3>
+  <p><strong>Goal:</strong> <strong>three entries</strong>, <strong>250 to 450 words</strong> in all. Start each entry with a <strong>date and place</strong> (with commas in the right spots!) and an <strong>opening hook</strong>. Include at least <strong>three true historical details</strong>, plenty of <strong>sensory details</strong> and your character's <strong>private thoughts and feelings</strong>. Show <strong>time passing</strong> between entries, keep your <strong>verb tenses</strong> steady, and end your last entry by <strong>looking ahead</strong>. When you're done, read it to Dad in your character's voice!</p>
+  <p><button type="button" class="hint" id="templateBtn">📋 Add the layout for me</button></p>
+  <label for="essay"><strong>Write here, Ace:</strong></label>
+  <textarea id="essay" placeholder="(Date, place) Monday, ___ __, 190_, ______, Panama&#10;(Opening hook) ...&#10;(Historical details) ...&#10;(Sensory details, thoughts and feelings) ...&#10;&#10;(Entry 2: date, place) ...&#10;&#10;(Entry 3: date, place) ...&#10;(Looking ahead) ..."></textarea>
+  <div class="counter">
+    <span id="wc">0 words</span>
+    <span id="sc">0 sentences</span>
+    <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+  </div>
+  <div class="fb" id="wcMsg">Aim for 250 to 450 words.</div>
+  <p style="font-size:.8em;color:#607d8b" id="saveNote">Your writing is saved automatically in this browser as you type.</p>
+
+  <h3>Self-check before you finish ✅</h3>
+  <div class="checklist" id="checklist">
+    <label><input type="checkbox"> I wrote <strong>three entries</strong> on <strong>different dates</strong>, and each starts with a <strong>date and place</strong> with commas in the right spots.</label>
+    <label><input type="checkbox"> Each entry has an <strong>opening hook</strong> that jumps straight into something important or surprising.</label>
+    <label><input type="checkbox"> I used at least <strong>three true historical details</strong> from today's reading, and nothing from the future (no cellphones!).</label>
+    <label><input type="checkbox"> I included <strong>sensory details</strong> and my character's private <strong>thoughts and feelings</strong>.</label>
+    <label><input type="checkbox"> My last entry <strong>looks ahead</strong> with a worry, hope or plan.</label>
+    <label><input type="checkbox"> I kept my <strong>verb tenses</strong> consistent, used the right <strong>irregular past-tense verbs</strong> (dug, swung, slid, rose) and used <strong>Canadian spelling</strong>.</label>
+    <label><input type="checkbox"> I read the whole diary out loud in my character's voice to check how it sounds.</label>
+  </div>
+  <div class="btnrow">
+    <button type="button" class="blue" id="downloadBtn">⬇️ Download my writing (for Dad)</button>
+    <button type="button" class="purple" id="printBtn">🖨️ Print my writing</button>
+    <button type="button" class="grey" id="clearBtn">Start over</button>
+  </div>
+  <div class="fb" id="doneMsg"></div>
+</div>
+
+<div id="scoreBox"><span id="scoreText"></span><span>Diary finished, Ace! 📔🚢</span></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+var NAME="Ace";
+var PRAISE=["Nice work, Ace!","Correct! Great editing eye!","Yes! Full steam ahead! 🚂","Excellent, writer Ace!","Locked in! 🔒🚢"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+var LABELS=["Date & place", "Opening hook", "Historical detail", "Sensory detail", "Thoughts & feelings", "Looking ahead"];
+var LABEL_ITEMS=[
+ {s:"Wednesday, September 2, 1914, Gatun Locks, Panama", a:"Date & place"},
+ {s:"Today a ship as tall as a church floated up past my head like a cork in a bathtub.", a:"Opening hook"},
+ {s:"My mule is an electric locomotive that runs on a track beside the lock, and its steel cable keeps the ship from scraping the walls.", a:"Historical detail"},
+ {s:"The gates groaned as they swung open, and warm water rushed into the chamber with a roar that smelled of mud and rust.", a:"Sensory detail"},
+ {s:"I was so proud of my steady hands that I almost forgot how nervous I had been all morning.", a:"Thoughts & feelings"},
+ {s:"Tomorrow they say a ship carrying soldiers' supplies will pass through, and I hope I can keep it safe.", a:"Looking ahead"}
+];
+var labelScore=0, labelChecked=false;
+function buildLabels(){
+  var box=document.getElementById("labelRows");
+  LABEL_ITEMS.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="row"; d.id="lr"+i;
+    var sel='<select id="ls'+i+'" aria-label="Job of sentence '+(i+1)+'"><option value="">- choose -</option>';
+    LABELS.forEach(function(l){sel+='<option>'+l+'</option>';});
+    sel+='</select>';
+    d.innerHTML='<strong>'+(i+1)+'.</strong> '+it.s+'<br>'+sel+' <span id="lm'+i+'"></span>';
+    box.appendChild(d);
+  });
+}
+function checkLabels(){
+  var sc=0;
+  LABEL_ITEMS.forEach(function(it,i){
+    var ok=document.getElementById("ls"+i).value===it.a; if(ok)sc++;
+    document.getElementById("lr"+i).className="row "+(ok?"right":"wrong");
+    document.getElementById("lm"+i).textContent=ok?"✅":"❌";
+  });
+  labelScore=sc; labelChecked=true;
+  var fb=document.getElementById("labelFb");
+  if(sc===LABEL_ITEMS.length){fb.className="fb good";fb.textContent="🌟 "+sc+" / "+LABEL_ITEMS.length+". "+pick(PRAISE)+" You know exactly how a historical diary is built!";}
+  else{fb.className="fb bad";fb.textContent=sc+" / "+LABEL_ITEMS.length+". Hint: when and where = date & place; the first grabbing sentence = opening hook; a true fact from the time = historical detail; sounds, smells and sights = sensory detail; private emotions = thoughts & feelings; tomorrow's hope or worry = looking ahead.";}
+  updateScore();
+}
+
+var GMC=[
+ {q:"Which diary heading uses commas <strong>correctly</strong>?",
+  o:["Tuesday March 6, 1906 Culebra Panama", "Tuesday, March 6 1906, Culebra Panama", "Tuesday, March 6, 1906, Culebra, Panama", "Tuesday, March, 6, 1906 Culebra, Panama"], a:2,
+  e:"Commas go between the day and the date, between the date and the year, and between the town and the country: <em>Tuesday, March 6, 1906, Culebra, Panama.</em>"},
+ {q:"Which word keeps the verb tense <strong>consistent</strong>? <em>\"The dynamite exploded, and rocks ____ into the air.\"</em>",
+  o:["fly", "flew", "flies", "will fly"], a:1,
+  e:"<em>Exploded</em> is past tense, so the second verb should be past tense too: <em>rocks <strong>flew</strong> into the air.</em>"},
+ {q:"Which sentence uses the correct <strong>past tense</strong> of the verb?",
+  o:["Last night the Chagres River rised two metres.", "Last night the Chagres River risen two metres.", "Last night the Chagres River raised two metres.", "Last night the Chagres River rose two metres."], a:3,
+  e:"<em>Rise</em> is irregular: rise → <strong>rose</strong> → (has) risen. <em>Rised</em> isn't a word, and <em>raised</em> means lifting something else up."}
+];
+var gmcState=GMC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildGMC(){
+  var box=document.getElementById("gmc");
+  GMC.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="g"+i;
+    var h='<div><strong>'+(i+1)+'.</strong> '+it.q+'</div>';
+    it.o.forEach(function(o,j){h+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>';});
+    h+='<div class="fb" id="gfb'+i+'"></div>';
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=gmcState[i], it=GMC[i];
+    if(st.done)return;
+    var ok=j===it.a; if(!st.answered){st.answered=true;st.firstRight=ok;}
+    var fb=document.getElementById("gfb"+i);
+    if(ok){st.done=true;b.classList.add("sel-right");document.getElementById("g"+i).className="box q right";fb.className="fb good";fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+it.e+'</span>';}
+    else{b.classList.add("sel-wrong");document.getElementById("g"+i).className="box q wrong";fb.className="fb bad";fb.textContent="❌ Not quite, Ace. Look closely and try again.";}
+    updateScore();
+  });
+}
+
+var GFIX=[
+ {bad:"on monday may 14 1906 we dug in the culebra cut",
+  ok:["On Monday, May 14, 1906, we dug in the Culebra Cut.","On Monday, May 14, 1906, we dug in the Culebra Cut!"],
+  hint:"Capitalize On, Monday, May, Culebra and Cut (it's a place name). Put commas after Monday, after 14 and after 1906 (because the sentence keeps going). End with a period."},
+ {bad:"yesterday the steam shovel swinged around and the mud slides back down",
+  ok:["Yesterday the steam shovel swung around, and the mud slid back down.","Yesterday, the steam shovel swung around, and the mud slid back down.","Yesterday the steam shovel swung around and the mud slid back down.","Yesterday, the steam shovel swung around and the mud slid back down.","Yesterday the steam shovel swung around, and the mud slid back down!","Yesterday, the steam shovel swung around, and the mud slid back down!"],
+  hint:"Capitalize Yesterday. The past tense of swing is swung (not swinged). It happened yesterday, so slides must become slid to keep the tense consistent. A comma before and is a good idea because it joins two complete sentences. End with a period."},
+ {bad:"my neighbors favorite color is the blue of gatun lake",
+  ok:["My neighbour's favourite colour is the blue of Gatun Lake.","My neighbour's favourite colour is the blue of Gatun Lake!"],
+  hint:"Capitalize My, Gatun and Lake (a place name). The favourite colour belongs to the neighbour, so add an apostrophe: neighbour's. Canadian spelling: neighbour, favourite, colour. End with a period."}
+];
+
+var gfixState=GFIX.map(function(){return{tries:0,correct:false,firstRight:false};});
+function norm(s){return s.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g," ").trim();}
+function checkFixAnswer(i,val){var v=norm(val);return GFIX[i].ok.some(function(a){return norm(a)===v;});}
+function buildGFix(){
+  var box=document.getElementById("gfix");
+  GFIX.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Fix: <span class="bad-sent">'+it.bad+'</span></div>'+
+     '<input class="fix" type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Corrected sentence '+(i+1)+'">'+
+     '<div class="btnrow"><button type="button" class="go" data-act="check" data-i="'+i+'">Check</button><button type="button" class="hint" data-act="hint" data-i="'+i+'">Hint 💡</button><button type="button" class="grey" data-act="show" data-i="'+i+'" style="display:none">Show answer</button></div>'+
+     '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i"), act=b.getAttribute("data-act"), fb=document.getElementById("ffb"+i);
+    if(act==="hint"){fb.className="fb";fb.style.color="#5d4037";fb.textContent="💡 "+GFIX[i].hint;return;}
+    fb.style.color="";
+    if(act==="show"){fb.className="fb";fb.innerHTML='Answer: <em>'+GFIX[i].ok[0]+'</em>'+(GFIX[i].ok.length>1?' (other correct versions are accepted too)':'');return;}
+    fixCheck(i);
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList.contains("fix"))fixCheck(+e.target.id.slice(2));});
+}
+function fixCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=gfixState[i];
+  fb.style.color="";
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the corrected sentence first, Ace!";return;}
+  st.tries++;
+  if(checkFixAnswer(i,val)){ if(st.tries===1)st.firstRight=true; st.correct=true; document.getElementById("f"+i).className="box q right"; fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE); }
+  else { st.correct=false; document.getElementById("f"+i).className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite. Check every capital letter, apostrophe, comma, and spelling. Try again!"; if(st.tries>=2)document.querySelector('#f'+i+' [data-act=show]').style.display="inline-block"; }
+  updateScore();
+}
+
+function updateScore(){
+  var g=0; gmcState.forEach(function(s){if(s.firstRight)g++;});
+  var f=0; gfixState.forEach(function(s){if(s.correct)f++;});
+  var total=LABEL_ITEMS.length+GMC.length+GFIX.length, got=labelScore+g+f;
+  document.getElementById("scoreText").textContent="Score: "+got+" / "+total+"  (labels "+(labelChecked?labelScore:"-")+"/"+LABEL_ITEMS.length+" · grammar A "+g+"/"+GMC.length+" · grammar B "+f+"/"+GFIX.length+")";
+}
+
+var W5=["who","place","facts","senses","feel","closing"];
+function w5Save(){try{localStorage.setItem(KEY+"-5w",JSON.stringify(W5.map(function(k){return document.getElementById("w5"+k).value;})));}catch(e){}}
+function w5Restore(){try{var d=JSON.parse(localStorage.getItem(KEY+"-5w")||"null");if(d)d.forEach(function(x,i){document.getElementById("w5"+W5[i]).value=x;});}catch(e){}}
+function w5Summary(){return W5.map(function(k){return k.charAt(0).toUpperCase()+k.slice(1)+": "+document.getElementById("w5"+k).value;}).join("\n");}
+function addTemplate(){
+  var t=document.getElementById("essay");
+  var tpl="(Entry 1) ________day, ________ __, 19__, ____________, Panama\n(Opening hook) ...\n(Historical details) ...\n(Sensory details, thoughts and feelings) ...\n\n(Entry 2) ________day, ________ __, 19__, ____________, Panama\n(Opening hook) ...\n...\n\n(Entry 3) ________day, ________ __, 19__, ____________, Panama\n(Opening hook) ...\n...\n(Looking ahead) ...\n\nNote to Dad: The most surprising true detail I used was ...\n\nby "+NAME;
+  if(t.value.trim()&&!confirm("Add the diary layout below what you've already written?"))return;
+  t.value=(t.value.trim()?t.value.replace(/\s+$/,"")+"\n\n":"")+tpl; updateCount(); t.focus();
+}
+var KEY="ace-writing-2026-12-04";
+function countWords(t){var m=t.trim().match(/[A-Za-zÀ-ÿ0-9]+(?:['’\-][A-Za-zÀ-ÿ0-9]+)*/g);return m?m.length:0;}
+function countSentences(t){var m=t.match(/[^.!?]*[A-Za-z0-9][^.!?]*[.!?]+/g);return m?m.length:0;}
+function currentPrompt(){var r=document.querySelector('input[name=prompt]:checked');return r?r.value:"";}
+function updateCount(){
+  var t=document.getElementById("essay").value, w=countWords(t), s=countSentences(t);
+  document.getElementById("wc").textContent=w+(w===1?" word":" words");
+  document.getElementById("sc").textContent=s+(s===1?" sentence":" sentences");
+  var bar=document.getElementById("meterBar"); bar.style.width=Math.min(100,w/450*100)+"%";
+  var msg=document.getElementById("wcMsg");
+  if(w<250){bar.style.background="#ffb300";msg.className="fb";msg.textContent=w===0?"Aim for 250 to 450 words.":"Keep going, Ace! "+(250-w)+" more words to reach the goal.";}
+  else if(w<=450){bar.style.background="#43a047";msg.className="fb good";msg.textContent="🎯 You're in the target zone! Nice work, Ace!";}
+  else{bar.style.background="#1e88e5";msg.className="fb";msg.textContent="That's a long diary! Real diary entries are often quick notes written at the end of a tiring day. Could you cut any sentence that doesn't add a true detail, a sense or a feeling?";}
+  try{localStorage.setItem(KEY,JSON.stringify({text:t,prompt:currentPrompt(),checks:checkStates()}));}catch(e){document.getElementById("saveNote").textContent="(This browser can't auto-save here, so use the Download button before closing!)";}
+}
+function checkStates(){return Array.prototype.map.call(document.querySelectorAll("#checklist input"),function(c){return c.checked;});}
+function checklistText(){
+  return Array.prototype.map.call(document.querySelectorAll("#checklist label"),function(l){return (l.querySelector("input").checked?"[x] ":"[ ] ")+l.textContent.trim();}).join("\n");
+}
+function buildReport(){
+  var t=document.getElementById("essay").value;
+  return "Writing Week 68: "+NAME+"\nDate: "+new Date().toLocaleString("en-CA")+"\nPrompt: "+currentPrompt()+
+    "\nWords: "+countWords(t)+"   Sentences: "+countSentences(t)+"\nPlanning notes:\n"+w5Summary()+
+    "\n\n----- "+NAME+"'s writing -----\n\n"+t+"\n\n----- Self-check -----\n"+checklistText()+
+    "\n\n----- Parent feedback -----\n\n\n";
+}
+function download(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  var blob=new Blob([buildReport().replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=NAME+"-writing-2026-12-04"+".txt";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
+  var dm=document.getElementById("doneMsg"); dm.className="fb good"; dm.textContent="📄 Saved! Look in your Downloads folder and show Dad. Great job finishing, Ace!";
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function printIt(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  document.getElementById("printArea").innerHTML="<h1>Writing Week 68: "+NAME+"</h1><div class='meta'>"+esc(new Date().toLocaleString("en-CA"))+"<br><strong>Prompt:</strong> "+esc(currentPrompt())+"<br>Words: "+countWords(t)+" · Sentences: "+countSentences(t)+"</div><div class='text'>"+esc(t)+"</div><div class='lines'><strong>Self-check:</strong><br>"+esc(checklistText()).replace(/\n/g,"<br>")+"</div><div class='lines'><strong>Parent feedback:</strong><br><br><br><br></div>";
+  window.print();
+}
+function restore(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d)return;
+    document.getElementById("essay").value=d.text||"";
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=prompt]"),function(r){r.checked=(r.value===d.prompt);});
+    if(!document.querySelector("input[name=prompt]:checked"))document.querySelector("input[name=prompt]").checked=true;
+    var cs=document.querySelectorAll("#checklist input"); (d.checks||[]).forEach(function(v,i){if(cs[i])cs[i].checked=v;});
+  }catch(e){}
+}
+buildLabels(); buildGMC(); buildGFix(); restore(); w5Restore(); updateCount(); updateScore();
+W5.forEach(function(k){document.getElementById("w5"+k).addEventListener("input",w5Save);});
+document.getElementById("templateBtn").addEventListener("click",addTemplate);
+document.getElementById("checkLabels").addEventListener("click",checkLabels);
+document.getElementById("essay").addEventListener("input",updateCount);
+document.getElementById("checklist").addEventListener("change",function(){updateCount(); if(checkStates().every(Boolean)){var dm=document.getElementById("doneMsg");dm.className="fb good";dm.textContent="✅ All boxes checked! Now download or print it for Dad. Awesome work, Ace!";}});
+document.getElementById("prompts").addEventListener("change",updateCount);
+document.getElementById("downloadBtn").addEventListener("click",download);
+document.getElementById("printBtn").addEventListener("click",printIt);
+document.getElementById("clearBtn").addEventListener("click",function(){ if(confirm("Erase your writing and start over?")){document.getElementById("essay").value="";Array.prototype.forEach.call(document.querySelectorAll("#checklist input"),function(c){c.checked=false;});document.getElementById("doneMsg").textContent="";updateCount();} });
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
