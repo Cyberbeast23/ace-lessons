@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math (Dec. 5): Feeding Our Neighbours! Food Bank Coordinator's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .example{border-left:8px solid #ef6c00}
+  .example h3{margin:0 0 6px;color:#e65100}
+  .step{margin:4px 0 4px 10px}
+  code,.mono{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:1px 6px;border-radius:5px}
+  .q{border-left:8px solid #90a4ae}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .qnum{font-weight:bold;color:#e65100}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  input[type=text]{font-size:1.05em;padding:8px 12px;border:2px solid #ffcc80;border-radius:10px;width:190px}
+  input[type=text]:focus{outline:none;border-color:#ef6c00;box-shadow:0 0 0 3px #ffe0b2}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold}
+  .check{background:#ef6c00;color:#fff} .check:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037} .hint:hover{background:#ffd54f}
+  .sol{background:#ce93d8;color:#311b92}
+  .unit{color:#546e7a}
+  .fb{margin-top:8px;font-weight:bold;min-height:1em}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .hints{margin-top:8px;color:#e65100;background:#fff3e0;border-radius:10px;padding:0 12px}
+  .hints p{margin:6px 0;padding:6px 0}
+  .solution{margin-top:8px;background:#f3e5f5;border-radius:10px;padding:8px 12px;display:none}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{background:#ffca28;color:#3e2723}
+  #final{display:none;font-size:1.15em;text-align:center;border:4px solid #43a047}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>🥫 Math Week 69: Feeding Our Neighbours! Food Bank Coordinator's Math Lab</h1>
+<p>Ace, every week across Canada, volunteers sort mountains of cans, pack hampers, load refrigerated trucks and make sure families in their community have enough to eat. Running a <strong>food bank</strong> is a giant math puzzle: how much food came in, how much went out, which deal saves the most money and whether there will be enough for next week. Today you're the volunteer coordinator. You'll use <strong>percent of a goal, combined work rates, unit prices (NEW!), grams and kilograms, proportions, a two-step equation, packing boxes into a bin, percent increase, a missing value for a target mean, order of operations with money, fractions and percents of a whole, time from speed, area and probability</strong>.</p>
+<div class="box tipbox"><strong>Real-life note:</strong> the big ideas here are real (food banks really do sort donations by weight, buy food in bulk and count every visit), but the numbers are made up or rounded for practice. 🍎</div>
+
+<h2>Part 1: Learn the Moves</h2>
+
+<div class="box tipbox">
+  <strong>The 4-Step Problem Solver (a food bank coordinator's checklist):</strong>
+  <ol>
+    <li><strong>Read</strong>: What is the question actually asking? Underline the numbers and units (g, kg, m, m², m³, h, min, %, $, cents).</li>
+    <li><strong>Plan</strong>: Do the units match? Change grams to kilograms, dollars to cents or hours to minutes <em>before</em> you finish.</li>
+    <li><strong>Solve</strong>: Do one step at a time and write each step down.</li>
+    <li><strong>Check</strong>: Is my answer reasonable? A family hamper doesn't weigh 500 kg, and a can of soup doesn't cost $40!</li>
+  </ol>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 1: What percent of the goal?</h3>
+  <p class="step">A class wants to read 80 books. So far it has read 52. Percent of the goal = part ÷ goal × 100 = 52 ÷ 80 × 100 = <strong>65%</strong>. Divide by the <em>goal</em>, not by what's left.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 2: Combined work rates</h3>
+  <p class="step">One volunteer packs 20 bags an hour. Five volunteers working for 2.5 hours pack 20 × 5 × 2.5 = <strong>250 bags</strong>. Multiply the rate by the number of workers and by the time.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 3: Unit prices: which is the better buy? (NEW!)</h3>
+  <p class="step">A <strong>unit price</strong> is the cost of <em>one</em> unit. A 4-pack of juice boxes costs $3.00, so each box costs 3.00 ÷ 4 = $0.75. A 10-pack costs $7.20, so each box costs 7.20 ÷ 10 = $0.72. The 10-pack is the better buy by 0.75 − 0.72 = $0.03 = <strong>3 cents</strong> per box. Always divide the price by the number of items, then compare.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 4: Grams and kilograms</h3>
+  <p class="step">1 kg = 1 000 g. Three 400 g jars plus a 2 kg bag of flour: 3 × 400 = 1 200 g = 1.2 kg, and 1.2 + 2 = <strong>3.2 kg</strong>. Change everything to the same unit before you add.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 5: Proportions</h3>
+  <p class="step">If 2 kg of oats make 30 bowls of porridge, how much for 150 bowls? 150 ÷ 30 = 5 times as many bowls, so 2 × 5 = <strong>10 kg</strong>. Find the scale factor, then multiply.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 6: A two-step equation</h3>
+  <p class="step">A baker had 100 cookies, put them in bags of 6 and had 4 left over. Let x be the number of bags: 6x + 4 = 100 → 6x = 96 → <strong>x = 16 bags</strong>. Check: 6 × 16 + 4 = 100 ✓.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 7: Packing boxes into a bin</h3>
+  <p class="step">A bin is 60 cm × 40 cm × 30 cm. A box is 20 cm × 20 cm × 10 cm. Along each edge: 60 ÷ 20 = 3, 40 ÷ 20 = 2, 30 ÷ 10 = 3, so 3 × 2 × 3 = <strong>18 boxes</strong>. (Check: bin volume 72 000 cm³ ÷ box volume 4 000 cm³ = 18 ✓.)</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 8: Percent increase</h3>
+  <p class="step">A lemonade stand sold 40 cups on Saturday and 52 on Sunday. Increase = 52 − 40 = 12. Percent increase = 12 ÷ <em>40</em> × 100 = <strong>30%</strong>. Divide by the <em>starting</em> amount.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 9: A missing value for a target mean</h3>
+  <p class="step">Ace wants a mean of 8 over 4 games. Scores so far: 6, 9, 7. A mean of 8 over 4 games means a total of 8 × 4 = 32. So far: 6 + 9 + 7 = 22. Needed: 32 − 22 = <strong>10</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 10: Order of operations with money</h3>
+  <p class="step">12 pizzas at $14.50 each plus 6 bottles of juice at $3.25 each, with a $20 coupon: 12 × 14.50 + 6 × 3.25 − 20 = 174 + 19.50 − 20 = <strong>$173.50</strong>. Multiply first, then add and subtract from left to right.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 11: Fractions and percents of a whole</h3>
+  <p class="step">Of 400 books, 1/4 are mysteries and 30% are comics. Mysteries: 400 ÷ 4 = 100. Comics: 0.30 × 400 = 120. The rest: 400 − 100 − 120 = <strong>180</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 12: Probability with &quot;not&quot;</h3>
+  <p class="step">A bag has 5 red, 3 blue and 2 green tiles (10 in all). P(not red) = (3 + 2) ÷ 10 = 0.5 = <strong>50%</strong>. Count what you want, divide by the total, then multiply by 100.</p>
+</div>
+
+<h2>Part 2: The Challenge (15 problems)</h2>
+<p>Type your answer and press <strong>Check</strong> (or Enter). Negative numbers like <span class="mono">-35</span>, fractions like <span class="mono">3/4</span>, mixed numbers like <span class="mono">1 3/4</span>, or decimals like <span class="mono">1.75</span> are fine. Don't type the units or % signs, and you may use spaces or commas in big numbers (1 000 000). Stuck? Press <strong>Hint</strong>. After 2 tries, you can see a full solution.</p>
+
+<div id="questions"></div>
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText">Score: 0 / 15 correct</span>
+  <button id="finishBtn" type="button">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var NAME = "Ace";
+var TABLE = '';
+var QUESTIONS = [
+ {t:"Ace's school holds a winter food drive with a goal of <strong>2 000</strong> items. After the first week, students have brought in <strong>1 250</strong> items. What <strong>percent</strong> of the goal have they reached?", a:"62.5", u:"%",
+  h:["Percent of the goal = items so far ÷ goal × 100.","1 250 ÷ 2 000 = 0.625. Now multiply by 100."],
+  s:"1 250 ÷ 2 000 = 0.625 = 62.5% of the goal. More than halfway there!"},
+ {t:"At the food bank warehouse, each volunteer can sort about <strong>45 kg</strong> of donations an hour (checking dates, removing dented cans and putting food into the right bins). On Saturday, <strong>12</strong> volunteers sort for <strong>3.5 hours</strong>. How many <strong>kilograms</strong> do they sort?", a:"1890", u:"kg",
+  h:["Combine the rates: 45 kg per hour × 12 volunteers.","540 kg per hour × 3.5 hours."],
+  s:"45 × 12 = 540 kg per hour. 540 × 3.5 = 1 890 kg sorted."},
+ {t:"The food bank buys canned beans to fill gaps on its shelves. Store A sells a pack of <strong>6 cans for $8.70</strong>. Store B sells a pack of <strong>10 cans for $13.90</strong>. Find the unit price (cost of one can) at each store. How many <strong>cents</strong> per can does the better deal save?", a:"6", u:"cents",
+  h:["Unit price = price ÷ number of cans. Store A: 8.70 ÷ 6. Store B: 13.90 ÷ 10.","$1.45 vs. $1.39. Find the difference and change it to cents."],
+  s:"Store A: 8.70 ÷ 6 = $1.45 a can. Store B: 13.90 ÷ 10 = $1.39 a can. Store B is cheaper by $0.06 = 6 cents per can."},
+ {t:"One family hamper holds <strong>4</strong> cans of soup (<strong>540 g</strong> each), <strong>2</strong> bags of pasta (<strong>900 g</strong> each) and one <strong>1.5 kg</strong> bag of rice. What is the total mass of the food, in <strong>kilograms</strong>?", a:"5.46", u:"kg",
+  h:["Change everything to grams first: 1.5 kg = 1 500 g.","4 × 540 + 2 × 900 + 1 500 = ? Then divide by 1 000."],
+  s:"4 × 540 = 2 160 g. 2 × 900 = 1 800 g. 2 160 + 1 800 + 1 500 = 5 460 g = 5.46 kg."},
+ {t:"The community kitchen's vegetable soup recipe uses <strong>3 kg</strong> of carrots to make <strong>40</strong> servings. For the holiday lunch, the kitchen needs <strong>280</strong> servings. How many <strong>kilograms</strong> of carrots does it need?", a:"21", u:"kg",
+  h:["How many times bigger is 280 than 40?","280 ÷ 40 = 7. Now multiply the carrots by 7."],
+  s:"280 ÷ 40 = 7 times the recipe. 3 × 7 = 21 kg of carrots."},
+ {t:"A farmer donates <strong>1 800 kg</strong> of potatoes. Volunteers fill one <strong>5 kg</strong> bag for each family that visits, and at the end of the week <strong>175 kg</strong> are left over. Write and solve an equation: how many <strong>families</strong> received a bag?", a:"325", u:"families",
+  h:["Let x = the number of families: 5x + 175 = 1 800.","Subtract 175 from both sides, then divide by 5."],
+  s:"5x + 175 = 1 800 → 5x = 1 625 → x = 325 families. Check: 5 × 325 + 175 = 1 625 + 175 = 1 800 ✓."},
+ {t:"A warehouse shelf bin measures <strong>1.2 m</strong> long, <strong>0.8 m</strong> wide and <strong>0.5 m</strong> high. Boxes of cereal measure <strong>40 cm × 20 cm × 25 cm</strong>. Packed neatly (40 cm along the length, 20 cm along the width and 25 cm up the height), how many boxes fit in the bin?", a:"24", u:"boxes",
+  h:["Change the bin to centimetres: 120 cm × 80 cm × 50 cm.","Along the length: 120 ÷ 40. Along the width: 80 ÷ 20. Up the height: 50 ÷ 25. Multiply the three answers."],
+  s:"120 ÷ 40 = 3, 80 ÷ 20 = 4, 50 ÷ 25 = 2. 3 × 4 × 2 = 24 boxes. (Check: 0.48 m³ ÷ 0.02 m³ = 24 ✓.)"},
+ {t:"Last December, the food bank had <strong>1 600</strong> visits. This December, it expects <strong>2 080</strong> visits. What is the <strong>percent increase</strong>?", a:"30", u:"%",
+  h:["Increase = 2 080 − 1 600.","480 ÷ 1 600 × 100 (divide by the ORIGINAL amount)."],
+  s:"2 080 − 1 600 = 480. 480 ÷ 1 600 = 0.3 = a 30% increase."},
+ {t:"From Monday to Friday, the food bank received these donations, in kilograms: <strong>120, 95, 140, 110, 185</strong>. The coordinator wants a <strong>mean of 135 kg</strong> a day over all <strong>six</strong> days, Monday to Saturday. How many <strong>kilograms</strong> must come in on Saturday?", a:"160", u:"kg",
+  h:["A mean of 135 kg over 6 days means a total of 135 × 6.","810 kg in all. Subtract the Monday-to-Friday total."],
+  s:"135 × 6 = 810 kg needed. 120 + 95 + 140 + 110 + 185 = 650 kg. 810 − 650 = 160 kg on Saturday."},
+ {t:"With a cash donation, the food bank buys <strong>48</strong> bags of milk at <strong>$5.25</strong> each and <strong>30</strong> dozen eggs at <strong>$4.80</strong> a dozen. The grocery store then takes <strong>$60</strong> off the bill. What is the final cost, in dollars?", a:"336", u:"$",
+  h:["Multiply first: 48 × 5.25 and 30 × 4.80.","252 + 144 − 60 = ?"],
+  s:"48 × 5.25 = 252. 30 × 4.80 = 144. 252 + 144 − 60 = $336."},
+ {t:"In December, <strong>3 600 kg</strong> of food is donated. <strong>3/8</strong> of it is fresh fruit and vegetables, <strong>25%</strong> is canned food, and the rest is dry food (pasta, rice and cereal). How many <strong>kilograms</strong> of dry food were donated?", a:"1350", u:"kg",
+  h:["Fresh: 3/8 of 3 600 = 3 600 ÷ 8 × 3. Canned: 25% of 3 600 = 3 600 ÷ 4.","1 350 + 900 = 2 250. Subtract from 3 600."],
+  s:"Fresh: 3 600 ÷ 8 × 3 = 1 350 kg. Canned: 0.25 × 3 600 = 900 kg. Dry: 3 600 − 1 350 − 900 = 1 350 kg."},
+ {t:"A refrigerated truck picks up unsold fresh food from grocery stores. Its round trip is <strong>132 km</strong>, at an average speed of <strong>55 km/h</strong>. How many <strong>minutes</strong> does the driving take?", a:"144", u:"minutes",
+  h:["Time = distance ÷ speed = 132 ÷ 55 hours.","2.4 hours × 60 minutes per hour."],
+  s:"132 ÷ 55 = 2.4 h. 2.4 × 60 = 144 minutes (2 hours and 24 minutes)."},
+ {t:"A community garden grows vegetables for the food bank. The garden is a rectangle <strong>18 m</strong> long and <strong>12.5 m</strong> wide, and each square metre produces about <strong>2.4 kg</strong> of vegetables in a season. How many <strong>kilograms</strong> of vegetables does the garden produce?", a:"540", u:"kg",
+  h:["Area of a rectangle = length × width: 18 × 12.5.","225 m² × 2.4 kg per m²."],
+  s:"18 × 12.5 = 225 m². 225 × 2.4 = 540 kg of vegetables."},
+ {t:"A donation bin holds <strong>60</strong> cans: <strong>18</strong> soup, <strong>15</strong> beans, <strong>12</strong> tuna, <strong>9</strong> corn and <strong>6</strong> tomatoes. If a volunteer picks one can at random, what is the probability, as a <strong>percent</strong>, that it is <strong>not</strong> soup and <strong>not</strong> beans?", a:"45", u:"%",
+  h:["Cans that are not soup and not beans: 12 + 9 + 6.","27 ÷ 60 = ? Then multiply by 100."],
+  s:"12 + 9 + 6 = 27 cans. 27 ÷ 60 = 0.45 = 45%."},
+ {t:"Charities sometimes estimate the value of volunteer time. If one hour of volunteering is worth <strong>$17.40</strong>, what is the total value of <strong>26</strong> volunteers each working a <strong>2.5-hour</strong> shift?", a:"1131", u:"$",
+  h:["Total hours first: 26 × 2.5.","65 hours × $17.40."],
+  s:"26 × 2.5 = 65 hours. 65 × 17.40 = $1 131 of volunteer time, given for free!"}
+];
+
+var PRAISE = ["Nice work, Ace!","Correct! That's a full hamper! 🥫","Yes! Sorted and shelved! 📦","Excellent, Ace. That was a tough one!","Right on target! 🎯","Brilliant coordinating, Ace!","Generous with the right answers, Ace! 🍎"];
+var ENCOURAGE = ["Not quite. Check your steps and try again!","Close call. Try again, Ace! Maybe use a hint?","Hmm, not yet. Re-read the question carefully.","Keep going, Ace. Mistakes help your brain grow!"];
+
+function parseAnswer(str){
+  if(str===undefined||str===null) return NaN;
+  var s=String(str).trim().toLowerCase();
+  s=s.replace(/[\u2212\u2013]/g,"-");
+  s=s.replace(/(\d),(?=\d{3}(\D|$))/g,"$1");
+  s=s.replace(/[^0-9.\/\- ]/g," ").replace(/\s+/g," ").trim();
+  s=s.replace(/\s*\/\s*/g,"/");
+  var m;
+  if((m=s.match(/^(-?\d+) (\d+)\/(\d+)$/))){ var w=parseFloat(m[1]),n=parseFloat(m[2]),d=parseFloat(m[3]); if(d===0)return NaN; return w<0? w-n/d : w+n/d; }
+  if((m=s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/))){ var d2=parseFloat(m[2]); if(d2===0)return NaN; return parseFloat(m[1])/d2; }
+  s=s.replace(/ /g,"");
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return parseFloat(s);
+  return NaN;
+}
+function isCorrect(input,key){
+  var a=parseAnswer(input), k=parseAnswer(key);
+  if(isNaN(a)) return false;
+  var isInt=Math.abs(k-Math.round(k))<1e-12;
+  var tol=isInt?1e-9:0.005;
+  return Math.abs(a-k)<=tol;
+}
+
+function isRomanCorrect(input,key){ return String(input).replace(/\s+/g,"").toUpperCase()===key; }
+var state=[];
+function render(){
+  var box=document.getElementById("questions");
+  QUESTIONS.forEach(function(q,i){
+    state.push({correct:false,tries:0,hints:0});
+    var d=document.createElement("div");
+    d.className="box q"; d.id="q"+i;
+    d.innerHTML='<div><span class="qnum">'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text"'+(q.r?' placeholder="e.g. MMXXVI"':'')+' id="in'+i+'" aria-label="Answer to question '+(i+1)+'" autocomplete="off"> <span class="unit">'+q.u+'</span>'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i");
+    if(b.className==="check") check(i);
+    else if(b.className==="hint") hint(i);
+    else if(b.className==="sol") document.getElementById("sol"+i).style.display="block";
+  });
+  box.addEventListener("keydown",function(e){
+    if(e.key==="Enter"&&e.target.tagName==="INPUT"){ check(+e.target.id.slice(2)); }
+  });
+}
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function check(i){
+  var val=document.getElementById("in"+i).value;
+  var fb=document.getElementById("fb"+i), card=document.getElementById("q"+i);
+  if(val.trim()===""){fb.className="fb bad";fb.textContent="Type an answer first, Ace!";return;}
+  var isR=!!QUESTIONS[i].r;
+  if(isR&&!/^[ivxlcdm\s]+$/i.test(val)){fb.className="fb bad";fb.textContent="Use only Roman numeral letters: I, V, X, L, C, D, M.";return;}
+  if(!isR&&isNaN(parseAnswer(val))){fb.className="fb bad";fb.textContent="I can't read that as a number. Try something like 42, 3.5, 3/4 or 1 3/4.";return;}
+  state[i].tries++;
+  if(isR?isRomanCorrect(val,QUESTIONS[i].a):isCorrect(val,QUESTIONS[i].a)){
+    state[i].correct=true; card.className="box q right"; fb.className="fb good";
+    fb.textContent="✅ "+pick(PRAISE)+(state[i].tries===1?" (first try!)":"");
+  } else {
+    state[i].correct=false; card.className="box q wrong"; fb.className="fb bad";
+    fb.textContent="❌ "+pick(ENCOURAGE);
+    if(state[i].tries>=2) card.querySelector(".sol").style.display="inline-block";
+  }
+  updateScore();
+}
+function hint(i){
+  var q=QUESTIONS[i], s=state[i], hb=document.getElementById("hints"+i);
+  if(s.hints<q.h.length){
+    var p=document.createElement("p"); p.textContent="💡 Hint "+(s.hints+1)+": "+q.h[s.hints]; hb.appendChild(p); s.hints++;
+  }
+  if(s.hints>=q.h.length) document.querySelector("#q"+i+" .hint").disabled=true;
+  updateScore();
+}
+function counts(){
+  var c=0,first=0,h=0;
+  state.forEach(function(s){ if(s.correct){c++; if(s.tries===1)first++;} h+=s.hints; });
+  return {correct:c,first:first,hints:h};
+}
+function updateScore(){
+  var k=counts();
+  document.getElementById("scoreText").textContent="Score: "+k.correct+" / "+QUESTIONS.length+" correct · hints used: "+k.hints;
+}
+function finish(){
+  var k=counts(), n=QUESTIONS.length, pct=Math.round(100*k.correct/n);
+  var msg;
+  if(pct===100) msg="🏆 PERFECT SCORE! Incredible work, Ace. You'd be head coordinator of the busiest food bank in Canada! 🥫🍎";
+  else if(pct>=85) msg="🌟 Outstanding, Ace! That's a Grade 6–7 level performance!";
+  else if(pct>=65) msg="💪 Great effort, Ace! Review the ones you missed and try them again.";
+  else if(pct>=40) msg="👍 Good start, Ace! These problems are tough. Use the hints and solutions to learn the tricks, then try again.";
+  else msg="🌱 These are challenge problems, well above grade level. Every great coordinator started as a beginner! Go through the worked examples and try again, Ace!";
+  var f=document.getElementById("final");
+  f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+k.correct+" / "+n+" ("+pct+"%)</h2>"+
+    "<p>Correct on the first try: "+k.first+" · Hints used: "+k.hints+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+render();
+updateScore();
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Dec. 5): Grant Proposal (Fund a Project for Your Community) + Grammar Clinic</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#fff8f0;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .senses{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .senses .side{border-radius:14px;padding:10px 16px;background:#fff3e0}
+  .ts{background:#ffcc80;border-radius:5px;padding:1px 3px}
+  .ev{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+  .ex{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .cs{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .legend span{display:inline-block;margin:4px 8px 4px 0;font-size:.85em}
+  .model{font-family:Georgia,"Times New Roman",serif;font-size:1.05em;line-height:1.9}
+  .row{padding:10px 6px;border-bottom:1px dashed #ddd}
+  .row.right{background:#f1f8e9} .row.wrong{background:#fff5f5}
+  select{font-size:.9em;padding:5px 8px;border-radius:8px;border:2px solid #ffb74d;font-family:inherit}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .bad-sent{font-family:Consolas,"Courier New",monospace;background:#ffebee;padding:6px 10px;border-radius:8px;display:inline-block;margin:6px 0}
+  input.fix{width:100%;box-sizing:border-box;font-size:1em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;font-family:inherit}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;font-family:inherit}
+  .go{background:#ef6c00;color:#fff} .go:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037}
+  .blue{background:#1e88e5;color:#fff}
+  .purple{background:#8e24aa;color:#fff}
+  .grey{background:#cfd8dc;color:#263238}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:300px;font-size:1.05em;line-height:1.7;font-family:Georgia,"Times New Roman",serif;padding:14px;border:3px solid #ffb74d;border-radius:12px}
+  textarea:focus{outline:none;border-color:#ef6c00}
+  .counter{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0;font-weight:bold}
+  .meter{flex:1;min-width:200px;height:18px;background:#e0e0e0;border-radius:9px;overflow:hidden}
+  .meter div{height:100%;width:0;background:#ffb300;transition:width .2s}
+  .checklist label{display:block;padding:6px 4px;cursor:pointer}
+  .checklist input{transform:scale(1.4);margin-right:10px}
+  .prompts label{display:block;background:#fff3e0;border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:.85em}
+  .flow span.st{background:#e3f2fd;border:2px solid #1e88e5;border-radius:8px;padding:4px 10px;font-weight:bold;color:#0d47a1}
+  .flow span.ar{color:#1e88e5;font-weight:bold}
+  .prompts input{transform:scale(1.3);margin-right:8px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .w5{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:10px 0}
+  .w5 label{display:block;font-weight:bold;color:#e65100}
+  .w5 input{width:100%;box-sizing:border-box;font-size:.95em;padding:6px 10px;border:2px solid #ffb74d;border-radius:8px;font-family:inherit}
+  #printArea{display:none}
+  @media print{
+    body{background:#fff;font-size:14pt}
+    .wrap,#scoreBox{display:none !important}
+    #printArea{display:block;font-family:Georgia,serif;line-height:1.8}
+    #printArea h1{font-size:18pt;margin:0 0 6pt}
+    #printArea .meta{font-size:11pt;color:#444}
+    #printArea .text{white-space:pre-wrap;border-top:1px solid #999;padding-top:10pt;margin-top:10pt}
+    #printArea .lines{margin-top:24pt;border-top:1px solid #999;padding-top:6pt;font-size:11pt}
+  }
+  .spk{background:#bbdefb;border-radius:5px;padding:1px 3px}
+  .stg{background:#ffe0b2;border-radius:5px;padding:1px 3px;font-style:italic}
+  .inr{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .fin{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>✍️ Writing Week 69: Grant Proposal — Fund a Project for Your Community 🤝📝</h1>
+<p>Yesterday you travelled back in time with a historical diary. Today, Ace, you'll write something that real community groups, scientists and charities write all the time: a <strong>grant proposal</strong>. A <strong>grant</strong> is money that an organization (such as a community foundation, a city or a company) gives away to help good projects happen. You don't pay it back, but you have to <em>earn</em> it by convincing the people in charge that your project is needed, well planned, a smart use of their money and able to prove it worked. Today you'll apply for a pretend <strong>Kids Who Care Community Grant of up to $500</strong> to fund a project that fights hunger in your community.</p>
+
+<h2>Part 1: The Lesson</h2>
+<div class="box">
+  <h3 style="margin-top:0">The six building blocks of a grant proposal 📝</h3>
+  <p>A grant proposal is written in a <strong>formal, confident, polite voice</strong>, usually as <em>we</em> (your group). It uses headings so busy readers can find each part fast, and it backs up every claim with <strong>facts and numbers</strong>.</p>
+  <div class="flow"><span class="st">Title &amp; summary</span><span class="ar">→</span><span class="st">Need statement</span><span class="ar">→</span><span class="st">Goal</span><span class="ar">→</span><span class="st">Plan of action</span><span class="ar">→</span><span class="st">Budget</span><span class="ar">→</span><span class="st">Measuring success</span></div>
+  <div class="senses">
+    <div class="side"><strong>1. Title &amp; summary:</strong> a catchy project name, then one or two sentences that say who you are, what you'll do and exactly how much money you're asking for: <em>"Grow-a-Row asks for $460 to…"</em></div>
+    <div class="side"><strong>2. Need statement:</strong> the problem, proved with evidence: a fact, a statistic or what an expert told you. <em>Why does this matter, and why now?</em></div>
+    <div class="side"><strong>3. Goal:</strong> a <em>specific, measurable</em> target with a deadline. Not "help lots of people" but "collect 1 500 kg of food by December 18."</div>
+    <div class="side"><strong>4. Plan of action:</strong> who will do what, and when, step by step. Show that you've thought it through.</div>
+    <div class="side"><strong>5. Budget:</strong> exactly what the money will buy and what each thing costs. The items must <strong>add up</strong> to the amount you asked for!</div>
+    <div class="side"><strong>6. Measuring success:</strong> how you'll prove the project worked (weighing, counting, surveys, photos, a final report), then a short, polite thank-you.</div>
+  </div>
+  <h3>Five habits of winning grant writers</h3>
+  <ul>
+    <li><strong>Lead with the need, not with yourself:</strong> funders give money to solve problems. Show them the problem first, with real numbers.</li>
+    <li><strong>Be specific:</strong> "3 sturdy shelving units at $60 each" beats "some stuff for the pantry." Specific details make you sound trustworthy.</li>
+    <li><strong>Check your math:</strong> if your budget adds up to $470 but you asked for $460, the reader will wonder what else you got wrong. Today's math lesson is great practice!</li>
+    <li><strong>Think about dignity:</strong> describe the people you help with respect. Write "families in our neighbourhood," not "poor people."</li>
+    <li><strong>Stay formal and positive:</strong> no slang, no contractions and no begging. Confident, polite writing says, "We're ready."</li>
+  </ul>
+  <p><strong>Grant rule:</strong> after reading your proposal, the funder should be able to answer four questions: <em>What's the problem? What exactly will you do? What will our money buy? How will we know it worked?</em></p>
+</div>
+
+<div class="box tipbox">
+  <h3 style="margin-top:0">Mini-lesson: grammar for grant writers 🖋️</h3>
+  <p><strong>Colons to introduce a list:</strong> use a colon after a <em>complete sentence</em> that introduces a list. ✅ <em>Our pantry needs three things<u>:</u> shelves, bins and a fridge.</em> ❌ <em>Our pantry needs<u>:</u> shelves, bins and a fridge.</em> (Before the colon, "Our pantry needs" isn't a complete sentence, so leave the colon out.)</p>
+  <p><strong>Parallel structure:</strong> every item in a list should have the same grammatical form. ❌ <em>Volunteers will sort cans, <u>packing</u> hampers and <u>to greet</u> visitors.</em> ✅ <em>Volunteers will <u>sort</u> cans, <u>pack</u> hampers and <u>greet</u> visitors.</em></p>
+  <p><strong>A formal tone:</strong> write <em>we will</em> instead of <em>we'll</em>, <em>cannot</em> instead of <em>can't</em>, and <em>very grateful</em> instead of <em>super stoked</em>. Leave out exclamation marks except, perhaps, one in your thank-you. ❌ <em>It'd be awesome if you gave us cash!!</em> ✅ <em>We respectfully request $460.</em></p>
+  <p><strong>Its vs. it's:</strong> <em>its</em> (no apostrophe) shows belonging: <em>The food bank opened <u>its</u> new warehouse.</em> <em>It's</em> means "it is," which you shouldn't use in a formal proposal anyway!</p>
+  <p><strong>Canadian spelling:</strong> <em>neighbourhood, centre, organization, labour, favour, colour, cheque, kilometre, programme or program</em> (both are fine in Canada; just be consistent).</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Model proposal: "Grow-a-Row for the Food Bank" (about 300 words)</h3>
+  <p class="legend"><span class="spk">Title, summary &amp; need</span><span class="stg">Goal &amp; plan of action</span><span class="inr">Budget</span><span class="fin">Measuring success &amp; thanks</span></p>
+  <div class="model">
+  <p><span class="spk"><strong>Project: Grow-a-Row for the Food Bank</strong><br><strong>Summary:</strong> The Green Thumbs Club, a group of twelve Grade 6 students, respectfully requests $460 to plant and care for vegetable beds behind our school and donate the harvest to our local food bank.<br><strong>The need:</strong> Our food bank told us that its visits rose by 30% this year and that fresh vegetables are the food it runs out of first. Fresh food is expensive to buy and spoils quickly, so it is hard to keep on the shelves. Our school already has three empty garden beds and a water tap.</span></p>
+  <p><span class="stg"><strong>Our goal:</strong> We will grow and donate at least 150 kg of vegetables between May and October.<br><strong>Our plan:</strong> In April, our teacher will help us test the soil and order seeds. In May, club members will plant carrots, beans, lettuce and squash. Two students will water the beds every lunch hour, and families have signed up to water on weekends. Every Friday from July to October, we will harvest, wash and weigh the vegetables, and a parent volunteer will deliver them to the food bank.</span></p>
+  <p><span class="inr"><strong>Budget:</strong> seeds and seedlings, $120; soil and compost, $190; gloves, trowels and a watering can, $150. <strong>Total: $460.</strong></span></p>
+  <p><span class="fin"><strong>Measuring success:</strong> We will weigh every harvest and record it on a chart in our classroom. In November, we will send the foundation a final report with our total, photos and a letter from the food bank. Thank you for considering our proposal. With your help, our neighbours will have fresh food all summer.</span></p>
+  </div>
+  <p><strong>Notice:</strong> the <strong>summary</strong> says who, what and how much in one sentence. The <strong>need statement</strong> uses a fact from an expert (the food bank) and a statistic (30%). The <strong>goal</strong> is specific and measurable (150 kg, May to October). The <strong>plan</strong> says who does what and when. The <strong>budget</strong> items add up exactly: 120 + 190 + 150 = 460. The writer stays <strong>formal</strong> (no contractions), uses <strong>parallel lists</strong> (<em>harvest, wash and weigh</em>) and describes the people who are helped with respect (<em>our neighbours</em>).</p>
+</div>
+
+<h2>Part 2: Name That Proposal Part</h2>
+<div class="box">
+  <p>Each sentence comes from a grant proposal called <strong>"Pack the Pantry,"</strong> written by a Grade 6 class planning a winter food drive. Choose which <strong>building block</strong> each sentence shows best.</p>
+  <div id="labelRows"></div>
+  <div class="btnrow"><button type="button" class="go" id="checkLabels">Check my answers</button></div>
+  <div class="fb" id="labelFb"></div>
+</div>
+
+<h2>Part 3: Grammar Clinic 🤝</h2>
+<div class="box tipbox">A winning proposal deserves winning grammar! <strong>Section A:</strong> pick the correct choice. <strong>Section B:</strong> type the sentence again with <em>all</em> mistakes fixed. We use <strong>Canadian spelling</strong> (neighbourhood, centre, organization). Today, watch <strong>colons before lists</strong>, <strong>parallel structure</strong>, <strong>formal tone</strong>, <strong>its vs. it's</strong>, <strong>capital letters</strong> and <strong>Canadian spelling</strong>.</div>
+<h3>Section A: Pick the correct choice</h3>
+<div id="gmc"></div>
+<h3>Section B: Fix the sentence</h3>
+<p>Retype the whole sentence correctly, with capital letters and punctuation. Each one has <strong>at least two</strong> mistakes.</p>
+<div id="gfix"></div>
+
+<h2>Part 4: Your Turn to Write</h2>
+<div class="box">
+  <h3 style="margin-top:0">Step 1: Choose your project</h3>
+  <p>Pick <strong>one</strong> prompt. You're applying for the <strong>Kids Who Care Community Grant (up to $500)</strong>. Use at least <strong>one fact or statistic</strong> from today's reading or math in your need statement. Plan in the boxes first, then write. (You may invent realistic prices, but your budget must add up!)</p>
+  <div class="prompts" id="prompts">
+    <label><input type="radio" name="prompt" value="Option A: A school food drive for the local food bank" checked> 🥫 <strong>Option A: Food Drive.</strong> Your class wants to run a winter food drive that collects the foods a food bank needs most (protein foods, baby food, healthy snacks). What will the money buy: collection boxes, posters, a scale, bulk food? Do NOT copy the "Pack the Pantry" sentences. Invent your own plan!</label>
+    <label><input type="radio" name="prompt" value="Option B: A food rescue project that collects surplus food"> 🍞 <strong>Option B: Food Rescue.</strong> Local bakeries and grocery stores have surplus bread, fruit and vegetables at the end of each day. Propose a safe way to rescue it and deliver it to a food bank or community kitchen (coolers, ice packs, a wagon, bags, a sign-up system).</label>
+    <label><input type="radio" name="prompt" value="Option C: A free community pantry box in the neighbourhood"> 🏠 <strong>Option C: Little Free Pantry.</strong> You'd like to build a small, weatherproof "take what you need, give what you can" pantry box near your school or community centre. Explain the need, how you'll build it, how you'll keep it stocked and clean and how you'll protect people's dignity.</label>
+  </div>
+  <p><strong>Plan your proposal:</strong> jot a few words in each box. (These notes save with your writing.)</p>
+  <div class="w5" id="w5">
+    <div><label for="w5who">Our group &amp; project name (and how much we're asking for)</label><input id="w5who" type="text" autocomplete="off"></div>
+    <div><label for="w5place">The need (the problem + one fact or statistic)</label><input id="w5place" type="text" autocomplete="off"></div>
+    <div><label for="w5facts">Our goal (how much? by when?)</label><input id="w5facts" type="text" autocomplete="off"></div>
+    <div><label for="w5senses">Our plan (who does what, and when?)</label><input id="w5senses" type="text" autocomplete="off"></div>
+    <div><label for="w5feel">Our budget (each item + cost = total)</label><input id="w5feel" type="text" autocomplete="off"></div>
+    <div><label for="w5closing">How we'll measure success</label><input id="w5closing" type="text" autocomplete="off"></div>
+  </div>
+
+  <h3>Step 2: Write your proposal</h3>
+  <p><strong>Goal:</strong> <strong>250 to 450 words</strong>, with a short heading for each part (<em>Summary, The need, Our goal, Our plan, Budget, Measuring success</em>). Ask for an exact amount of <strong>$500 or less</strong>, prove the need with <strong>at least one fact or statistic</strong>, set a <strong>specific, measurable goal</strong> with a deadline, and make sure your <strong>budget adds up</strong>. Keep a <strong>formal tone</strong>, use <strong>parallel lists</strong> and finish with a polite thank-you. When you're done, read it to Dad as if he were the grant committee!</p>
+  <p><button type="button" class="hint" id="templateBtn">📋 Add the layout for me</button></p>
+  <label for="essay"><strong>Write here, Ace:</strong></label>
+  <textarea id="essay" placeholder="Project: ...&#10;Summary: Our group, ..., respectfully requests $___ to ...&#10;The need: ...&#10;Our goal: ...&#10;Our plan: ...&#10;Budget: ... Total: $___&#10;Measuring success: ...&#10;Thank you ..."></textarea>
+  <div class="counter">
+    <span id="wc">0 words</span>
+    <span id="sc">0 sentences</span>
+    <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+  </div>
+  <div class="fb" id="wcMsg">Aim for 250 to 450 words.</div>
+  <p style="font-size:.8em;color:#607d8b" id="saveNote">Your writing is saved automatically in this browser as you type.</p>
+
+  <h3>Self-check before you finish ✅</h3>
+  <div class="checklist" id="checklist">
+    <label><input type="checkbox"> My <strong>title and summary</strong> say who we are, what we'll do and <strong>exactly how much</strong> we're asking for ($500 or less).</label>
+    <label><input type="checkbox"> My <strong>need statement</strong> proves the problem with at least <strong>one fact or statistic</strong>.</label>
+    <label><input type="checkbox"> My <strong>goal</strong> is specific and measurable, with a deadline.</label>
+    <label><input type="checkbox"> My <strong>plan of action</strong> says who will do what, and when.</label>
+    <label><input type="checkbox"> My <strong>budget</strong> lists each item with its cost, and the items <strong>add up</strong> to the amount I asked for. (I checked with a calculator!)</label>
+    <label><input type="checkbox"> I explained how we'll <strong>measure success</strong>, used a <strong>formal tone</strong> (no contractions or slang), used colons and <strong>parallel lists</strong> correctly and used <strong>Canadian spelling</strong>.</label>
+    <label><input type="checkbox"> I read the whole proposal out loud, as if I were presenting it to the grant committee.</label>
+  </div>
+  <div class="btnrow">
+    <button type="button" class="blue" id="downloadBtn">⬇️ Download my writing (for Dad)</button>
+    <button type="button" class="purple" id="printBtn">🖨️ Print my writing</button>
+    <button type="button" class="grey" id="clearBtn">Start over</button>
+  </div>
+  <div class="fb" id="doneMsg"></div>
+</div>
+
+<div id="scoreBox"><span id="scoreText"></span><span>Proposal finished, Ace! 📝🤝</span></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+var NAME="Ace";
+var PRAISE=["Nice work, Ace!","Correct! Great editing eye!","Yes! Grant approved! ✅","Excellent, writer Ace!","That answer is in the bag! 🥫"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+var LABELS=["Title & summary", "Need statement", "Goal", "Plan of action", "Budget", "Measuring success"];
+var LABEL_ITEMS=[
+ {s:"Project: Pack the Pantry. Our Grade 6 class respectfully requests $380 to run a winter food drive for the Maple Street Food Bank.", a:"Title & summary"},
+ {s:"The food bank told us that its visits went up by 30% this year and that its shelves of protein foods, such as canned fish and beans, are almost empty.", a:"Need statement"},
+ {s:"We will collect at least 1 500 kg of food, including 300 kg of protein foods, by December 18.", a:"Goal"},
+ {s:"Each class will decorate a collection box, and student volunteers will weigh and sort the donations every Friday afternoon.", a:"Plan of action"},
+ {s:"We will spend $180 on sturdy collection boxes and $200 on bulk cans of chickpeas and tuna, for a total of $380.", a:"Budget"},
+ {s:"We will weigh every donation and send the foundation a final report with our total and photos of the delivery.", a:"Measuring success"}
+];
+var labelScore=0, labelChecked=false;
+function buildLabels(){
+  var box=document.getElementById("labelRows");
+  LABEL_ITEMS.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="row"; d.id="lr"+i;
+    var sel='<select id="ls'+i+'" aria-label="Job of sentence '+(i+1)+'"><option value="">- choose -</option>';
+    LABELS.forEach(function(l){sel+='<option>'+l+'</option>';});
+    sel+='</select>';
+    d.innerHTML='<strong>'+(i+1)+'.</strong> '+it.s+'<br>'+sel+' <span id="lm'+i+'"></span>';
+    box.appendChild(d);
+  });
+}
+function checkLabels(){
+  var sc=0;
+  LABEL_ITEMS.forEach(function(it,i){
+    var ok=document.getElementById("ls"+i).value===it.a; if(ok)sc++;
+    document.getElementById("lr"+i).className="row "+(ok?"right":"wrong");
+    document.getElementById("lm"+i).textContent=ok?"✅":"❌";
+  });
+  labelScore=sc; labelChecked=true;
+  var fb=document.getElementById("labelFb");
+  if(sc===LABEL_ITEMS.length){fb.className="fb good";fb.textContent="🌟 "+sc+" / "+LABEL_ITEMS.length+". "+pick(PRAISE)+" You know exactly how a grant proposal is built!";}
+  else{fb.className="fb bad";fb.textContent=sc+" / "+LABEL_ITEMS.length+". Hint: the project name and the amount asked for = title & summary; the problem proved with facts = need statement; a measurable target with a deadline = goal; who does what and when = plan of action; what the money buys = budget; how you'll prove it worked = measuring success.";}
+  updateScore();
+}
+
+var GMC=[
+ {q:"Which sentence uses a <strong>colon</strong> correctly?",
+  o:["Our pantry needs: shelves, bins and a fridge.", "Our pantry needs three things: shelves, bins and a fridge.", "Our pantry needs three things, shelves: bins and a fridge.", "Our: pantry needs three things, shelves, bins and a fridge."], a:1,
+  e:"A colon comes after a <em>complete sentence</em> that introduces a list: <em>Our pantry needs three things<strong>:</strong> shelves, bins and a fridge.</em>"},
+ {q:"Which sentence has <strong>parallel structure</strong>?",
+  o:["Volunteers will be sorting cans, pack hampers and to greet visitors.", "Volunteers will sort cans, packing hampers and greet visitors.", "Volunteers will sort cans, pack hampers and greet visitors.", "Volunteers will to sort cans, packing hampers, greeting visitors."], a:2,
+  e:"All three items use the same form (<em>sort, pack, greet</em>), so the list is parallel."},
+ {q:"Which sentence has the <strong>best formal tone</strong> for a grant proposal?",
+  o:["We're super stoked and it'd be awesome if you gave us cash!!", "Gimme the money, pls. We kinda need it.", "We need money for some stuff for the pantry thing.", "Our club respectfully requests $450 to buy shelving for the school food pantry."], a:3,
+  e:"Choice D is polite, specific and formal: no contractions, no slang, no begging and an exact amount."}
+];
+var gmcState=GMC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildGMC(){
+  var box=document.getElementById("gmc");
+  GMC.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="g"+i;
+    var h='<div><strong>'+(i+1)+'.</strong> '+it.q+'</div>';
+    it.o.forEach(function(o,j){h+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>';});
+    h+='<div class="fb" id="gfb'+i+'"></div>';
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=gmcState[i], it=GMC[i];
+    if(st.done)return;
+    var ok=j===it.a; if(!st.answered){st.answered=true;st.firstRight=ok;}
+    var fb=document.getElementById("gfb"+i);
+    if(ok){st.done=true;b.classList.add("sel-right");document.getElementById("g"+i).className="box q right";fb.className="fb good";fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+it.e+'</span>';}
+    else{b.classList.add("sel-wrong");document.getElementById("g"+i).className="box q wrong";fb.className="fb bad";fb.textContent="❌ Not quite, Ace. Look closely and try again.";}
+    updateScore();
+  });
+}
+
+var GFIX=[
+ {bad:"our neighbourhood food pantry needs three things shelves bins and a fridge",
+  ok:["Our neighbourhood food pantry needs three things: shelves, bins and a fridge.","Our neighbourhood food pantry needs three things: shelves, bins, and a fridge."],
+  hint:"Capitalize Our. The words before the list make a complete sentence, so add a colon after things. Separate the list items with commas. End with a period."},
+ {bad:"volunteers will collect donations, sorting the cans and they pack hampers",
+  ok:["Volunteers will collect donations, sort the cans and pack hampers.","Volunteers will collect donations, sort the cans, and pack hampers."],
+  hint:"Capitalize Volunteers. Make the list parallel: collect, sort, pack (all the same form). Remove the extra word they. End with a period."},
+ {bad:"the community center will lend us it's gym for the food drive",
+  ok:["The community centre will lend us its gym for the food drive.","The community centre will lend us its gym for the food drive!"],
+  hint:"Capitalize The. Canadian spelling: centre. The gym belongs to the community centre, so use its (no apostrophe). End with a period."}
+];
+
+var gfixState=GFIX.map(function(){return{tries:0,correct:false,firstRight:false};});
+function norm(s){return s.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g," ").trim();}
+function checkFixAnswer(i,val){var v=norm(val);return GFIX[i].ok.some(function(a){return norm(a)===v;});}
+function buildGFix(){
+  var box=document.getElementById("gfix");
+  GFIX.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Fix: <span class="bad-sent">'+it.bad+'</span></div>'+
+     '<input class="fix" type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Corrected sentence '+(i+1)+'">'+
+     '<div class="btnrow"><button type="button" class="go" data-act="check" data-i="'+i+'">Check</button><button type="button" class="hint" data-act="hint" data-i="'+i+'">Hint 💡</button><button type="button" class="grey" data-act="show" data-i="'+i+'" style="display:none">Show answer</button></div>'+
+     '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i"), act=b.getAttribute("data-act"), fb=document.getElementById("ffb"+i);
+    if(act==="hint"){fb.className="fb";fb.style.color="#5d4037";fb.textContent="💡 "+GFIX[i].hint;return;}
+    fb.style.color="";
+    if(act==="show"){fb.className="fb";fb.innerHTML='Answer: <em>'+GFIX[i].ok[0]+'</em>'+(GFIX[i].ok.length>1?' (other correct versions are accepted too)':'');return;}
+    fixCheck(i);
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList.contains("fix"))fixCheck(+e.target.id.slice(2));});
+}
+function fixCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=gfixState[i];
+  fb.style.color="";
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the corrected sentence first, Ace!";return;}
+  st.tries++;
+  if(checkFixAnswer(i,val)){ if(st.tries===1)st.firstRight=true; st.correct=true; document.getElementById("f"+i).className="box q right"; fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE); }
+  else { st.correct=false; document.getElementById("f"+i).className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite. Check every capital letter, apostrophe, comma, and spelling. Try again!"; if(st.tries>=2)document.querySelector('#f'+i+' [data-act=show]').style.display="inline-block"; }
+  updateScore();
+}
+
+function updateScore(){
+  var g=0; gmcState.forEach(function(s){if(s.firstRight)g++;});
+  var f=0; gfixState.forEach(function(s){if(s.correct)f++;});
+  var total=LABEL_ITEMS.length+GMC.length+GFIX.length, got=labelScore+g+f;
+  document.getElementById("scoreText").textContent="Score: "+got+" / "+total+"  (labels "+(labelChecked?labelScore:"-")+"/"+LABEL_ITEMS.length+" · grammar A "+g+"/"+GMC.length+" · grammar B "+f+"/"+GFIX.length+")";
+}
+
+var W5=["who","place","facts","senses","feel","closing"];
+function w5Save(){try{localStorage.setItem(KEY+"-5w",JSON.stringify(W5.map(function(k){return document.getElementById("w5"+k).value;})));}catch(e){}}
+function w5Restore(){try{var d=JSON.parse(localStorage.getItem(KEY+"-5w")||"null");if(d)d.forEach(function(x,i){document.getElementById("w5"+W5[i]).value=x;});}catch(e){}}
+function w5Summary(){return W5.map(function(k){var l=document.querySelector('label[for="w5'+k+'"]');return (l?l.textContent:k)+": "+document.getElementById("w5"+k).value;}).join("\n");}
+function addTemplate(){
+  var t=document.getElementById("essay");
+  var tpl="Project: ____________________\nSummary: Our group, ____________, respectfully requests $____ to ...\n\nThe need: ...\n\nOur goal: We will ... by ________.\n\nOur plan: ...\n\nBudget: ________, $____; ________, $____; ________, $____. Total: $____\n\nMeasuring success: ...\n\nThank you for considering our proposal. ...\n\nNote to Dad: The fact I used to prove the need was ...\n\nby "+NAME;
+  if(t.value.trim()&&!confirm("Add the proposal layout below what you've already written?"))return;
+  t.value=(t.value.trim()?t.value.replace(/\s+$/,"")+"\n\n":"")+tpl; updateCount(); t.focus();
+}
+var KEY="ace-writing-2026-12-05";
+function countWords(t){var m=t.trim().match(/[A-Za-zÀ-ÿ0-9]+(?:['’\-][A-Za-zÀ-ÿ0-9]+)*/g);return m?m.length:0;}
+function countSentences(t){var m=t.match(/[^.!?]*[A-Za-z0-9][^.!?]*[.!?]+/g);return m?m.length:0;}
+function currentPrompt(){var r=document.querySelector('input[name=prompt]:checked');return r?r.value:"";}
+function updateCount(){
+  var t=document.getElementById("essay").value, w=countWords(t), s=countSentences(t);
+  document.getElementById("wc").textContent=w+(w===1?" word":" words");
+  document.getElementById("sc").textContent=s+(s===1?" sentence":" sentences");
+  var bar=document.getElementById("meterBar"); bar.style.width=Math.min(100,w/450*100)+"%";
+  var msg=document.getElementById("wcMsg");
+  if(w<250){bar.style.background="#ffb300";msg.className="fb";msg.textContent=w===0?"Aim for 250 to 450 words.":"Keep going, Ace! "+(250-w)+" more words to reach the goal.";}
+  else if(w<=450){bar.style.background="#43a047";msg.className="fb good";msg.textContent="🎯 You're in the target zone! Nice work, Ace!";}
+  else{bar.style.background="#1e88e5";msg.className="fb";msg.textContent="That's a long proposal! Grant committees read hundreds of them, so short and clear wins. Could you cut any sentence that doesn't explain the need, the plan, the budget or how you'll measure success?";}
+  try{localStorage.setItem(KEY,JSON.stringify({text:t,prompt:currentPrompt(),checks:checkStates()}));}catch(e){document.getElementById("saveNote").textContent="(This browser can't auto-save here, so use the Download button before closing!)";}
+}
+function checkStates(){return Array.prototype.map.call(document.querySelectorAll("#checklist input"),function(c){return c.checked;});}
+function checklistText(){
+  return Array.prototype.map.call(document.querySelectorAll("#checklist label"),function(l){return (l.querySelector("input").checked?"[x] ":"[ ] ")+l.textContent.trim();}).join("\n");
+}
+function buildReport(){
+  var t=document.getElementById("essay").value;
+  return "Writing Week 69: "+NAME+"\nDate: "+new Date().toLocaleString("en-CA")+"\nPrompt: "+currentPrompt()+
+    "\nWords: "+countWords(t)+"   Sentences: "+countSentences(t)+"\nPlanning notes:\n"+w5Summary()+
+    "\n\n----- "+NAME+"'s writing -----\n\n"+t+"\n\n----- Self-check -----\n"+checklistText()+
+    "\n\n----- Parent feedback -----\n\n\n";
+}
+function download(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  var blob=new Blob([buildReport().replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=NAME+"-writing-2026-12-05"+".txt";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
+  var dm=document.getElementById("doneMsg"); dm.className="fb good"; dm.textContent="📄 Saved! Look in your Downloads folder and show Dad. Great job finishing, Ace!";
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function printIt(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  document.getElementById("printArea").innerHTML="<h1>Writing Week 69: "+NAME+"</h1><div class='meta'>"+esc(new Date().toLocaleString("en-CA"))+"<br><strong>Prompt:</strong> "+esc(currentPrompt())+"<br>Words: "+countWords(t)+" · Sentences: "+countSentences(t)+"</div><div class='text'>"+esc(t)+"</div><div class='lines'><strong>Self-check:</strong><br>"+esc(checklistText()).replace(/\n/g,"<br>")+"</div><div class='lines'><strong>Parent feedback:</strong><br><br><br><br></div>";
+  window.print();
+}
+function restore(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d)return;
+    document.getElementById("essay").value=d.text||"";
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=prompt]"),function(r){r.checked=(r.value===d.prompt);});
+    if(!document.querySelector("input[name=prompt]:checked"))document.querySelector("input[name=prompt]").checked=true;
+    var cs=document.querySelectorAll("#checklist input"); (d.checks||[]).forEach(function(v,i){if(cs[i])cs[i].checked=v;});
+  }catch(e){}
+}
+buildLabels(); buildGMC(); buildGFix(); restore(); w5Restore(); updateCount(); updateScore();
+W5.forEach(function(k){document.getElementById("w5"+k).addEventListener("input",w5Save);});
+document.getElementById("templateBtn").addEventListener("click",addTemplate);
+document.getElementById("checkLabels").addEventListener("click",checkLabels);
+document.getElementById("essay").addEventListener("input",updateCount);
+document.getElementById("checklist").addEventListener("change",function(){updateCount(); if(checkStates().every(Boolean)){var dm=document.getElementById("doneMsg");dm.className="fb good";dm.textContent="✅ All boxes checked! Now download or print it for Dad. Awesome work, Ace!";}});
+document.getElementById("prompts").addEventListener("change",updateCount);
+document.getElementById("downloadBtn").addEventListener("click",download);
+document.getElementById("printBtn").addEventListener("click",printIt);
+document.getElementById("clearBtn").addEventListener("click",function(){ if(confirm("Erase your writing and start over?")){document.getElementById("essay").value="";Array.prototype.forEach.call(document.querySelectorAll("#checklist input"),function(c){c.checked=false;});document.getElementById("doneMsg").textContent="";updateCount();} });
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
