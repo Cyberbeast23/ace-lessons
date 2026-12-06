@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Dec. 6): Time Capsule Letter (A Message to Future Archaeologists) + Grammar Clinic</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#fff8f0;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .senses{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .senses .side{border-radius:14px;padding:10px 16px;background:#fff3e0}
+  .ts{background:#ffcc80;border-radius:5px;padding:1px 3px}
+  .ev{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+  .ex{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .cs{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .legend span{display:inline-block;margin:4px 8px 4px 0;font-size:.85em}
+  .model{font-family:Georgia,"Times New Roman",serif;font-size:1.05em;line-height:1.9}
+  .row{padding:10px 6px;border-bottom:1px dashed #ddd}
+  .row.right{background:#f1f8e9} .row.wrong{background:#fff5f5}
+  select{font-size:.9em;padding:5px 8px;border-radius:8px;border:2px solid #ffb74d;font-family:inherit}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .bad-sent{font-family:Consolas,"Courier New",monospace;background:#ffebee;padding:6px 10px;border-radius:8px;display:inline-block;margin:6px 0}
+  input.fix{width:100%;box-sizing:border-box;font-size:1em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;font-family:inherit}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;font-family:inherit}
+  .go{background:#ef6c00;color:#fff} .go:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037}
+  .blue{background:#1e88e5;color:#fff}
+  .purple{background:#8e24aa;color:#fff}
+  .grey{background:#cfd8dc;color:#263238}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:300px;font-size:1.05em;line-height:1.7;font-family:Georgia,"Times New Roman",serif;padding:14px;border:3px solid #ffb74d;border-radius:12px}
+  textarea:focus{outline:none;border-color:#ef6c00}
+  .counter{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0;font-weight:bold}
+  .meter{flex:1;min-width:200px;height:18px;background:#e0e0e0;border-radius:9px;overflow:hidden}
+  .meter div{height:100%;width:0;background:#ffb300;transition:width .2s}
+  .checklist label{display:block;padding:6px 4px;cursor:pointer}
+  .checklist input{transform:scale(1.4);margin-right:10px}
+  .prompts label{display:block;background:#fff3e0;border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:.85em}
+  .flow span.st{background:#e3f2fd;border:2px solid #1e88e5;border-radius:8px;padding:4px 10px;font-weight:bold;color:#0d47a1}
+  .flow span.ar{color:#1e88e5;font-weight:bold}
+  .prompts input{transform:scale(1.3);margin-right:8px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .w5{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:10px 0}
+  .w5 label{display:block;font-weight:bold;color:#e65100}
+  .w5 input{width:100%;box-sizing:border-box;font-size:.95em;padding:6px 10px;border:2px solid #ffb74d;border-radius:8px;font-family:inherit}
+  #printArea{display:none}
+  @media print{
+    body{background:#fff;font-size:14pt}
+    .wrap,#scoreBox{display:none !important}
+    #printArea{display:block;font-family:Georgia,serif;line-height:1.8}
+    #printArea h1{font-size:18pt;margin:0 0 6pt}
+    #printArea .meta{font-size:11pt;color:#444}
+    #printArea .text{white-space:pre-wrap;border-top:1px solid #999;padding-top:10pt;margin-top:10pt}
+    #printArea .lines{margin-top:24pt;border-top:1px solid #999;padding-top:6pt;font-size:11pt}
+  }
+  .spk{background:#bbdefb;border-radius:5px;padding:1px 3px}
+  .stg{background:#ffe0b2;border-radius:5px;padding:1px 3px;font-style:italic}
+  .inr{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .fin{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>✍️ Writing Week 70: Time Capsule Letter — A Message to Future Archaeologists ⏳📜</h1>
+<p>Yesterday you wrote a grant proposal for your community. Today, Ace, you'll write for readers who haven't even been born yet. The ancient Maya carved messages on tall stone monuments called <strong>stelae</strong>, and 1 300 years later, people are still reading them. Today you'll write a <strong>time capsule letter</strong>: a letter sealed in a box and opened decades in the future. A great time capsule letter is a little bit history, a little bit friendly letter and a little bit message in a bottle. It explains your world to someone who knows nothing about it, and it shows them who you really are.</p>
+
+<h2>Part 1: The Lesson</h2>
+<div class="box">
+  <h3 style="margin-top:0">The six building blocks of a time capsule letter ⏳</h3>
+  <p>A time capsule letter speaks <strong>directly to a future reader</strong> (<em>you</em>) in a <strong>friendly but thoughtful voice</strong>. Remember: your reader won't know what a smartphone, a hockey sticker or a school bus looked like, so you have to <strong>explain</strong> things you normally never explain.</p>
+  <div class="flow"><span class="st">Greeting &amp; purpose</span><span class="ar">→</span><span class="st">Who &amp; when</span><span class="ar">→</span><span class="st">Daily life</span><span class="ar">→</span><span class="st">The objects</span><span class="ar">→</span><span class="st">Hopes &amp; questions</span><span class="ar">→</span><span class="st">Closing</span></div>
+  <div class="senses">
+    <div class="side"><strong>1. Greeting &amp; purpose:</strong> say hello to your future reader and explain why you're writing and when the capsule should be opened: <em>"Dear person of 2076…"</em></div>
+    <div class="side"><strong>2. Who &amp; when:</strong> introduce yourself (first name, age, grade, what you love) and give the exact date. Future readers need to know <em>when</em> this was written!</div>
+    <div class="side"><strong>3. Daily life:</strong> a snapshot of an ordinary day, explained for a stranger: school, food, games, prices, technology. Specific numbers and details make it real.</div>
+    <div class="side"><strong>4. The objects:</strong> describe what you put in the capsule and <em>why</em> each one matters. Every object should tell the future something about now.</div>
+    <div class="side"><strong>5. Hopes &amp; questions:</strong> predict what might have changed, ask the reader questions and share a hope for their world.</div>
+    <div class="side"><strong>6. Closing:</strong> a warm goodbye and your signature, maybe with a P.S. surprise.</div>
+  </div>
+  <h3>Five habits of great time capsule writers</h3>
+  <ul>
+    <li><strong>Explain the obvious:</strong> write "a flat glass phone about the size of my hand that I use to call, text and take photos," not just "my phone."</li>
+    <li><strong>Use exact facts:</strong> dates, prices and measurements (<em>"a litre of milk costs about $2.50"</em>) become precious evidence for future historians.</li>
+    <li><strong>Mix the big and the small:</strong> big events in the news and tiny everyday details (what's in your lunch) are both history.</li>
+    <li><strong>Separate fact from guess:</strong> just like in today's reading, tell your reader when you <em>know</em> something and when you're <em>predicting</em>: <em>"I think," "maybe," "I bet."</em></li>
+    <li><strong>Let your personality show:</strong> a little humour and honesty help the future reader feel like they've met you.</li>
+  </ul>
+  <p><strong>Time capsule rule:</strong> after reading your letter, a stranger 50 years from now should be able to answer: <em>Who wrote this, and when? What was life like? Why were these objects chosen? What did this person hope for?</em></p>
+</div>
+
+<div class="box tipbox">
+  <h3 style="margin-top:0">Mini-lesson: grammar for time travellers 🖋️</h3>
+  <p><strong>Keep your verb tenses on track:</strong> use the <em>present</em> for your life now, the <em>past</em> for things that already happened and the <em>future</em> (<em>will</em>) for predictions. ❌ <em>Every morning I <u>walked</u> to school and <u>eat</u> toast on the way.</em> ✅ <em>Every morning I <u>walk</u> to school and <u>eat</u> toast on the way.</em> Don't switch tenses in the middle of a sentence unless the time really changes: ✅ <em>Last week we <u>buried</u> the capsule, and you <u>will</u> dig it up in 2076.</em></p>
+  <p><strong>Commas around appositives:</strong> an <em>appositive</em> is a noun phrase that renames the noun right before it. Put commas on both sides when it's extra information. ✅ <em>Mr. Chen<u>,</u> our principal<u>,</u> sealed the capsule.</em> ❌ <em>Mr. Chen our principal sealed the capsule.</em></p>
+  <p><strong>Numbers and metric units:</strong> spell out numbers from one to nine in sentences and use numerals for 10 and up. Leave a space between the number and the unit symbol, and never add an <em>s</em> to a symbol: ✅ <em>2 km, 15 kg, 10 000 people</em> ❌ <em>2km, 15 kgs, 10,000 people</em> (in Canadian metric style, use a space instead of a comma in big numbers).</p>
+  <p><strong>Canadian spelling:</strong> <em>favourite, colour, neighbour, centre, metre, travelled, practise (verb)</em>. Your future reader will know exactly where you came from!</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Model letter: "To the Person Who Opens This Box" (about 320 words)</h3>
+  <p class="legend"><span class="spk">Greeting, purpose, who &amp; when</span><span class="stg">Daily life</span><span class="inr">The objects</span><span class="fin">Hopes, questions &amp; closing</span></p>
+  <div class="model">
+  <p><span class="spk">Dear Person of 2076,<br>Hello from the past! Our class is burying this time capsule under the flagpole, and we have asked the principal to open it in exactly 50 years. My name is Jordan, I am 11 years old and I am in Grade 6. Today is Sunday, December 6, 2026. Outside, it is raining, which is normal for December here on the West Coast.</span></p>
+  <p><span class="stg">Let me tell you about an ordinary day. I wake up at 7:15, eat cereal with milk (a litre of milk costs about $2.50) and walk 1 km to school. We learn math, French and science, and lots of my lessons happen on a laptop, a flat, folding computer about the size of a pizza box. At recess, we play four square. After school, I practise hockey twice a week, and my favourite snack is a bowl of instant noodles.</span></p>
+  <p><span class="inr">Inside this box, you will find three things. The first is a hockey puck signed by my whole team, because hockey is the thing I love most. The second is a photo of my family, including our dog, Biscuit, so you can see what people wore in 2026. The third is a printed page of today's news, because I want you to know what the grown-ups were worried about.</span></p>
+  <p><span class="fin">I wonder what your world is like. Do cars still have steering wheels? Do kids still have homework? I think you probably talk to computers all day, but I hope you still go outside and play. I also hope the forests and the oceans are healthier than they are now. Please take care of this puck. It means a lot to me.<br>Your friend from the past,<br>Jordan<br>P.S. If hockey has been replaced by flying hockey, I want to know everything.</span></p>
+  </div>
+  <p><strong>Notice:</strong> the <strong>greeting</strong> speaks straight to the future reader and explains the purpose. Jordan gives the <strong>exact date</strong>. The <strong>daily life</strong> section explains things a stranger wouldn't know (<em>a flat, folding computer about the size of a pizza box</em>) and uses exact facts (<em>$2.50, 1 km</em>). Each <strong>object</strong> comes with a reason. The <strong>hopes and questions</strong> separate guesses (<em>I think, probably</em>) from wishes (<em>I hope</em>). Jordan keeps verb tenses consistent, writes <em>1 km</em> with a space, puts commas around the appositive (<em>our dog, Biscuit,</em>) and uses Canadian spelling (<em>favourite, practise</em>).</p>
+</div>
+
+<h2>Part 2: Name That Letter Part</h2>
+<div class="box">
+  <p>Each sentence comes from a time capsule letter written by a Grade 6 student named Priya for her school's 100th anniversary. Choose which <strong>building block</strong> each sentence shows best.</p>
+  <div id="labelRows"></div>
+  <div class="btnrow"><button type="button" class="go" id="checkLabels">Check my answers</button></div>
+  <div class="fb" id="labelFb"></div>
+</div>
+
+<h2>Part 3: Grammar Clinic ⏳</h2>
+<div class="box tipbox">A letter for the future deserves grammar that lasts! <strong>Section A:</strong> pick the correct choice. <strong>Section B:</strong> type the sentence again with <em>all</em> mistakes fixed. We use <strong>Canadian spelling</strong> (favourite, colour, centre). Today, watch <strong>verb tenses</strong>, <strong>commas around appositives</strong>, <strong>numbers and metric units</strong>, <strong>capital letters</strong> and <strong>Canadian spelling</strong>.</div>
+<h3>Section A: Pick the correct choice</h3>
+<div id="gmc"></div>
+<h3>Section B: Fix the sentence</h3>
+<p>Retype the whole sentence correctly, with capital letters and punctuation. Each one has <strong>at least two</strong> mistakes.</p>
+<div id="gfix"></div>
+
+<h2>Part 4: Your Turn to Write</h2>
+<div class="box">
+  <h3 style="margin-top:0">Step 1: Choose your time capsule</h3>
+  <p>Pick <strong>one</strong> prompt. Include at least <strong>three exact facts</strong> (dates, prices, measurements or numbers) and describe at least <strong>three objects</strong> with a reason for each. Plan in the boxes first, then write.</p>
+  <div class="prompts" id="prompts">
+    <label><input type="radio" name="prompt" value="Option A: My own time capsule, to be opened in 2076" checked> ⏳ <strong>Option A: Fifty Years From Now.</strong> Write to whoever opens <em>your</em> time capsule in 2076. Explain your everyday life, the objects you'd choose and what you hope the future is like. Do NOT copy Jordan's letter. Use your own life!</label>
+    <label><input type="radio" name="prompt" value="Option B: A Maya scribe's message on a stela, for readers 1 300 years later"> 📜 <strong>Option B: A Maya Scribe Writes to the Future.</strong> Imagine you are a young scribe at Tikal in the year 750 CE, carving a message for people who will read it in 2050. Describe your city, the calendar, the market and your ruler, and the objects buried with your message (a jade bead, a cacao pod, a painted cup). Use facts from today's reading, and mark your guesses about the future.</label>
+    <label><input type="radio" name="prompt" value="Option C: A class time capsule for the school's 100th anniversary"> 🏫 <strong>Option C: Our School in 2126.</strong> Your school is burying a capsule to be opened at its 200th anniversary, in 2126. Write on behalf of your class: what school is like now, what you're learning, what the class chose to put inside and what you hope students of 2126 will still enjoy.</label>
+  </div>
+  <p><strong>Plan your letter:</strong> jot a few words in each box. (These notes save with your writing.)</p>
+  <div class="w5" id="w5">
+    <div><label for="w5who">Greeting &amp; purpose (who is my reader, and when will they open it?)</label><input id="w5who" type="text" autocomplete="off"></div>
+    <div><label for="w5place">Who &amp; when (my first name, age, grade, today's date)</label><input id="w5place" type="text" autocomplete="off"></div>
+    <div><label for="w5facts">Daily life (three exact facts: prices, dates, measurements)</label><input id="w5facts" type="text" autocomplete="off"></div>
+    <div><label for="w5senses">The objects (three things + why each matters)</label><input id="w5senses" type="text" autocomplete="off"></div>
+    <div><label for="w5feel">Hopes &amp; questions (a prediction, a question, a hope)</label><input id="w5feel" type="text" autocomplete="off"></div>
+    <div><label for="w5closing">Closing (goodbye, signature, P.S.?)</label><input id="w5closing" type="text" autocomplete="off"></div>
+  </div>
+
+  <h3>Step 2: Write your letter</h3>
+  <p><strong>Goal:</strong> <strong>250 to 450 words</strong>, in at least <strong>five paragraphs</strong>. Speak directly to your future reader, give the <strong>exact date</strong>, <strong>explain</strong> everyday things a stranger wouldn't know, include <strong>three exact facts</strong> and <strong>three objects with reasons</strong>, and mark your <strong>predictions</strong> with words like <em>I think</em> or <em>maybe</em>. Keep your <strong>verb tenses</strong> consistent and finish with a warm closing. When you're done, read it to Dad as if he were opening the capsule in 2076!</p>
+  <p><button type="button" class="hint" id="templateBtn">📋 Add the layout for me</button></p>
+  <label for="essay"><strong>Write here, Ace:</strong></label>
+  <textarea id="essay" placeholder="Dear Person of ____,&#10;Hello from the past! I am writing this because ...&#10;My name is Ace ... Today is ...&#10;Let me tell you about an ordinary day ...&#10;Inside this box, you will find ...&#10;I wonder ... I hope ...&#10;Your friend from the past,"></textarea>
+  <div class="counter">
+    <span id="wc">0 words</span>
+    <span id="sc">0 sentences</span>
+    <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+  </div>
+  <div class="fb" id="wcMsg">Aim for 250 to 450 words.</div>
+  <p style="font-size:.8em;color:#607d8b" id="saveNote">Your writing is saved automatically in this browser as you type.</p>
+
+  <h3>Self-check before you finish ✅</h3>
+  <div class="checklist" id="checklist">
+    <label><input type="checkbox"> My <strong>greeting</strong> speaks directly to the future reader and explains <strong>why</strong> I'm writing and <strong>when</strong> the capsule should be opened.</label>
+    <label><input type="checkbox"> I introduced myself and gave the <strong>exact date</strong>.</label>
+    <label><input type="checkbox"> My <strong>daily life</strong> section explains everyday things a stranger wouldn't know and includes at least <strong>three exact facts</strong> (dates, prices, measurements).</label>
+    <label><input type="checkbox"> I described at least <strong>three objects</strong> and explained <strong>why</strong> each one matters.</label>
+    <label><input type="checkbox"> I shared a <strong>hope</strong>, asked a <strong>question</strong> and marked my <strong>predictions</strong> (I think, maybe, probably).</label>
+    <label><input type="checkbox"> I kept my <strong>verb tenses</strong> consistent, put commas around <strong>appositives</strong>, wrote metric units correctly (2 km, not 2km) and used <strong>Canadian spelling</strong>.</label>
+    <label><input type="checkbox"> I read the whole letter out loud, as if I were opening the capsule in the future.</label>
+  </div>
+  <div class="btnrow">
+    <button type="button" class="blue" id="downloadBtn">⬇️ Download my writing (for Dad)</button>
+    <button type="button" class="purple" id="printBtn">🖨️ Print my writing</button>
+    <button type="button" class="grey" id="clearBtn">Start over</button>
+  </div>
+  <div class="fb" id="doneMsg"></div>
+</div>
+
+<div id="scoreBox"><span id="scoreText"></span><span>Time capsule sealed, Ace! ⏳📜</span></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+var NAME="Ace";
+var PRAISE=["Nice work, Ace!","Correct! Great editing eye!","Yes! Carved in stone! 🪨","Excellent, writer Ace!","The future thanks you! ⏳"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+var LABELS=["Greeting & purpose", "Who & when", "Daily life", "The objects", "Hopes & questions", "Closing"];
+var LABEL_ITEMS=[
+ {s:"Dear future student, our school turns 100 today, and this letter is meant to be opened when it turns 200.", a:"Greeting & purpose"},
+ {s:"My name is Priya, I am 11 years old and I am writing this on Friday, June 5, 2026.", a:"Who & when"},
+ {s:"Most of us ride a yellow bus to school, and a lunch at the cafeteria costs $6.25.", a:"Daily life"},
+ {s:"I am including my library card because reading is my favourite thing to do at this school.", a:"The objects"},
+ {s:"I wonder whether students in your time still sing O Canada every morning, and I hope you still have recess.", a:"Hopes & questions"},
+ {s:"Goodbye for now, and take good care of our school. Your friend from the past, Priya", a:"Closing"}
+];
+var labelScore=0, labelChecked=false;
+function buildLabels(){
+  var box=document.getElementById("labelRows");
+  LABEL_ITEMS.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="row"; d.id="lr"+i;
+    var sel='<select id="ls'+i+'" aria-label="Job of sentence '+(i+1)+'"><option value="">- choose -</option>';
+    LABELS.forEach(function(l){sel+='<option>'+l+'</option>';});
+    sel+='</select>';
+    d.innerHTML='<strong>'+(i+1)+'.</strong> '+it.s+'<br>'+sel+' <span id="lm'+i+'"></span>';
+    box.appendChild(d);
+  });
+}
+function checkLabels(){
+  var sc=0;
+  LABEL_ITEMS.forEach(function(it,i){
+    var ok=document.getElementById("ls"+i).value===it.a; if(ok)sc++;
+    document.getElementById("lr"+i).className="row "+(ok?"right":"wrong");
+    document.getElementById("lm"+i).textContent=ok?"✅":"❌";
+  });
+  labelScore=sc; labelChecked=true;
+  var fb=document.getElementById("labelFb");
+  if(sc===LABEL_ITEMS.length){fb.className="fb good";fb.textContent="🌟 "+sc+" / "+LABEL_ITEMS.length+". "+pick(PRAISE)+" You know exactly how a time capsule letter is built!";}
+  else{fb.className="fb bad";fb.textContent=sc+" / "+LABEL_ITEMS.length+". Hint: hello + why I'm writing = greeting & purpose; name, age and date = who & when; an ordinary day with facts = daily life; things in the box + reasons = the objects; wondering and wishing = hopes & questions; goodbye + signature = closing.";}
+  updateScore();
+}
+
+var GMC=[
+ {q:"Which sentence keeps its <strong>verb tenses</strong> consistent?",
+  o:["Every morning I walked to school and eat toast on the way.", "Every morning I walk to school and eat toast on the way.", "Every morning I walk to school and ate toast on the way.", "Every morning I will walk to school and ate toast on the way."], a:1,
+  e:"Both actions happen every day now, so both verbs are in the present: <em>walk</em> and <em>eat</em>."},
+ {q:"Which sentence uses <strong>commas around an appositive</strong> correctly?",
+  o:["Mr. Chen our principal, sealed the capsule.", "Mr. Chen, our principal sealed the capsule.", "Mr. Chen, our principal, sealed the capsule.", "Mr. Chen our principal sealed, the capsule."], a:2,
+  e:"<em>Our principal</em> renames Mr. Chen, so it needs a comma on <strong>both</strong> sides."},
+ {q:"Which sentence writes the <strong>measurement</strong> correctly in metric style?",
+  o:["Our school is 2km from the river.", "Our school is 2 Km from the river.", "Our school is 2 kms from the river.", "Our school is 2 km from the river."], a:3,
+  e:"Leave a space between the number and the symbol, use lowercase <em>km</em> and never add an <em>s</em> to a symbol."},
+ {q:"Which sentence uses <strong>Canadian spelling</strong>?",
+  o:["My favourite colour is the blue of the ocean near our neighbourhood.", "My favorite color is the blue of the ocean near our neighborhood.", "My favourite color is the blue of the ocean near our neighborhood.", "My favorite colour is the blue of the ocean near our neighbourhood."], a:0,
+  e:"Canadian spelling keeps the <em>u</em>: <em>favourite, colour, neighbourhood</em>."}
+];
+var gmcState=GMC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildGMC(){
+  var box=document.getElementById("gmc");
+  GMC.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="g"+i;
+    var h='<div><strong>'+(i+1)+'.</strong> '+it.q+'</div>';
+    it.o.forEach(function(o,j){h+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>';});
+    h+='<div class="fb" id="gfb'+i+'"></div>';
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=gmcState[i], it=GMC[i];
+    if(st.done)return;
+    var ok=j===it.a; if(!st.answered){st.answered=true;st.firstRight=ok;}
+    var fb=document.getElementById("gfb"+i);
+    if(ok){st.done=true;b.classList.add("sel-right");document.getElementById("g"+i).className="box q right";fb.className="fb good";fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+it.e+'</span>';}
+    else{b.classList.add("sel-wrong");document.getElementById("g"+i).className="box q wrong";fb.className="fb bad";fb.textContent="❌ Not quite, Ace. Look closely and try again.";}
+    updateScore();
+  });
+}
+
+var GFIX=[
+ {bad:"my favorite object in this capsule is a hockey puck signed by my team",
+  ok:["My favourite object in this capsule is a hockey puck signed by my team.","My favourite object in this capsule is a hockey puck signed by my team!"],
+  hint:"Capitalize My. Canadian spelling: favourite. End with a period."},
+ {bad:"mr. chen our principal sealed the capsule on june 5",
+  ok:["Mr. Chen, our principal, sealed the capsule on June 5.","Mr. Chen, our principal, sealed the capsule on June 5!"],
+  hint:"Capitalize Mr., Chen and June. Our principal is an appositive, so put a comma on both sides of it. End with a period."},
+ {bad:"last week we bury the box near the flagpole and you will dig it up in 2076",
+  ok:["Last week we buried the box near the flagpole, and you will dig it up in 2076.","Last week we buried the box near the flagpole and you will dig it up in 2076."],
+  hint:"Capitalize Last. The burying already happened (last week), so use the past tense: buried. A comma before and joins the two complete sentences. End with a period."}
+];
+
+var gfixState=GFIX.map(function(){return{tries:0,correct:false,firstRight:false};});
+function norm(s){return s.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g," ").trim();}
+function checkFixAnswer(i,val){var v=norm(val);return GFIX[i].ok.some(function(a){return norm(a)===v;});}
+function buildGFix(){
+  var box=document.getElementById("gfix");
+  GFIX.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Fix: <span class="bad-sent">'+it.bad+'</span></div>'+
+     '<input class="fix" type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Corrected sentence '+(i+1)+'">'+
+     '<div class="btnrow"><button type="button" class="go" data-act="check" data-i="'+i+'">Check</button><button type="button" class="hint" data-act="hint" data-i="'+i+'">Hint 💡</button><button type="button" class="grey" data-act="show" data-i="'+i+'" style="display:none">Show answer</button></div>'+
+     '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i"), act=b.getAttribute("data-act"), fb=document.getElementById("ffb"+i);
+    if(act==="hint"){fb.className="fb";fb.style.color="#5d4037";fb.textContent="💡 "+GFIX[i].hint;return;}
+    fb.style.color="";
+    if(act==="show"){fb.className="fb";fb.innerHTML='Answer: <em>'+GFIX[i].ok[0]+'</em>'+(GFIX[i].ok.length>1?' (other correct versions are accepted too)':'');return;}
+    fixCheck(i);
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList.contains("fix"))fixCheck(+e.target.id.slice(2));});
+}
+function fixCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=gfixState[i];
+  fb.style.color="";
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the corrected sentence first, Ace!";return;}
+  st.tries++;
+  if(checkFixAnswer(i,val)){ if(st.tries===1)st.firstRight=true; st.correct=true; document.getElementById("f"+i).className="box q right"; fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE); }
+  else { st.correct=false; document.getElementById("f"+i).className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite. Check every capital letter, apostrophe, comma, and spelling. Try again!"; if(st.tries>=2)document.querySelector('#f'+i+' [data-act=show]').style.display="inline-block"; }
+  updateScore();
+}
+
+function updateScore(){
+  var g=0; gmcState.forEach(function(s){if(s.firstRight)g++;});
+  var f=0; gfixState.forEach(function(s){if(s.correct)f++;});
+  var total=LABEL_ITEMS.length+GMC.length+GFIX.length, got=labelScore+g+f;
+  document.getElementById("scoreText").textContent="Score: "+got+" / "+total+"  (labels "+(labelChecked?labelScore:"-")+"/"+LABEL_ITEMS.length+" · grammar A "+g+"/"+GMC.length+" · grammar B "+f+"/"+GFIX.length+")";
+}
+
+var W5=["who","place","facts","senses","feel","closing"];
+function w5Save(){try{localStorage.setItem(KEY+"-5w",JSON.stringify(W5.map(function(k){return document.getElementById("w5"+k).value;})));}catch(e){}}
+function w5Restore(){try{var d=JSON.parse(localStorage.getItem(KEY+"-5w")||"null");if(d)d.forEach(function(x,i){document.getElementById("w5"+W5[i]).value=x;});}catch(e){}}
+function w5Summary(){return W5.map(function(k){var l=document.querySelector('label[for="w5'+k+'"]');return (l?l.textContent:k)+": "+document.getElementById("w5"+k).value;}).join("\n");}
+function addTemplate(){
+  var t=document.getElementById("essay");
+  var tpl="Dear Person of ________,\n\nHello from the past! I am writing this letter because ...\n\nMy name is ____. I am ____ years old, and today is ____________.\n\nLet me tell you about an ordinary day. ...\n\nInside this box, you will find ... The first is ... because ...\n\nI wonder ... I think ... I hope ...\n\nYour friend from the past,\n\nNote to Dad: My favourite fact in this letter is ...\n\nby "+NAME;
+  if(t.value.trim()&&!confirm("Add the letter layout below what you've already written?"))return;
+  t.value=(t.value.trim()?t.value.replace(/\s+$/,"")+"\n\n":"")+tpl; updateCount(); t.focus();
+}
+var KEY="ace-writing-2026-12-06";
+function countWords(t){var m=t.trim().match(/[A-Za-zÀ-ÿ0-9]+(?:['’\-][A-Za-zÀ-ÿ0-9]+)*/g);return m?m.length:0;}
+function countSentences(t){var m=t.match(/[^.!?]*[A-Za-z0-9][^.!?]*[.!?]+/g);return m?m.length:0;}
+function currentPrompt(){var r=document.querySelector('input[name=prompt]:checked');return r?r.value:"";}
+function updateCount(){
+  var t=document.getElementById("essay").value, w=countWords(t), s=countSentences(t);
+  document.getElementById("wc").textContent=w+(w===1?" word":" words");
+  document.getElementById("sc").textContent=s+(s===1?" sentence":" sentences");
+  var bar=document.getElementById("meterBar"); bar.style.width=Math.min(100,w/450*100)+"%";
+  var msg=document.getElementById("wcMsg");
+  if(w<250){bar.style.background="#ffb300";msg.className="fb";msg.textContent=w===0?"Aim for 250 to 450 words.":"Keep going, Ace! "+(250-w)+" more words to reach the goal.";}
+  else if(w<=450){bar.style.background="#43a047";msg.className="fb good";msg.textContent="🎯 You're in the target zone! Nice work, Ace!";}
+  else{bar.style.background="#1e88e5";msg.className="fb";msg.textContent="That's a long letter! Future readers will love it, but could you cut any sentence that doesn't explain your world, an object or a hope?";}
+  try{localStorage.setItem(KEY,JSON.stringify({text:t,prompt:currentPrompt(),checks:checkStates()}));}catch(e){document.getElementById("saveNote").textContent="(This browser can't auto-save here, so use the Download button before closing!)";}
+}
+function checkStates(){return Array.prototype.map.call(document.querySelectorAll("#checklist input"),function(c){return c.checked;});}
+function checklistText(){
+  return Array.prototype.map.call(document.querySelectorAll("#checklist label"),function(l){return (l.querySelector("input").checked?"[x] ":"[ ] ")+l.textContent.trim();}).join("\n");
+}
+function buildReport(){
+  var t=document.getElementById("essay").value;
+  return "Writing Week 70: "+NAME+"\nDate: "+new Date().toLocaleString("en-CA")+"\nPrompt: "+currentPrompt()+
+    "\nWords: "+countWords(t)+"   Sentences: "+countSentences(t)+"\nPlanning notes:\n"+w5Summary()+
+    "\n\n----- "+NAME+"'s writing -----\n\n"+t+"\n\n----- Self-check -----\n"+checklistText()+
+    "\n\n----- Parent feedback -----\n\n\n";
+}
+function download(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  var blob=new Blob([buildReport().replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=NAME+"-writing-2026-12-06"+".txt";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
+  var dm=document.getElementById("doneMsg"); dm.className="fb good"; dm.textContent="📄 Saved! Look in your Downloads folder and show Dad. Great job finishing, Ace!";
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function printIt(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  document.getElementById("printArea").innerHTML="<h1>Writing Week 70: "+NAME+"</h1><div class='meta'>"+esc(new Date().toLocaleString("en-CA"))+"<br><strong>Prompt:</strong> "+esc(currentPrompt())+"<br>Words: "+countWords(t)+" · Sentences: "+countSentences(t)+"</div><div class='text'>"+esc(t)+"</div><div class='lines'><strong>Self-check:</strong><br>"+esc(checklistText()).replace(/\n/g,"<br>")+"</div><div class='lines'><strong>Parent feedback:</strong><br><br><br><br></div>";
+  window.print();
+}
+function restore(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d)return;
+    document.getElementById("essay").value=d.text||"";
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=prompt]"),function(r){r.checked=(r.value===d.prompt);});
+    if(!document.querySelector("input[name=prompt]:checked"))document.querySelector("input[name=prompt]").checked=true;
+    var cs=document.querySelectorAll("#checklist input"); (d.checks||[]).forEach(function(v,i){if(cs[i])cs[i].checked=v;});
+  }catch(e){}
+}
+buildLabels(); buildGMC(); buildGFix(); restore(); w5Restore(); updateCount(); updateScore();
+W5.forEach(function(k){document.getElementById("w5"+k).addEventListener("input",w5Save);});
+document.getElementById("templateBtn").addEventListener("click",addTemplate);
+document.getElementById("checkLabels").addEventListener("click",checkLabels);
+document.getElementById("essay").addEventListener("input",updateCount);
+document.getElementById("checklist").addEventListener("change",function(){updateCount(); if(checkStates().every(Boolean)){var dm=document.getElementById("doneMsg");dm.className="fb good";dm.textContent="✅ All boxes checked! Now download or print it for Dad. Awesome work, Ace!";}});
+document.getElementById("prompts").addEventListener("change",updateCount);
+document.getElementById("downloadBtn").addEventListener("click",download);
+document.getElementById("printBtn").addEventListener("click",printIt);
+document.getElementById("clearBtn").addEventListener("click",function(){ if(confirm("Erase your writing and start over?")){document.getElementById("essay").value="";Array.prototype.forEach.call(document.querySelectorAll("#checklist input"),function(c){c.checked=false;});document.getElementById("doneMsg").textContent="";updateCount();} });
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
