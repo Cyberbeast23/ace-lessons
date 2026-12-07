@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading (Dec. 7): Built to Move: The Science and Story of Prosthetic Limbs</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .passage{font-family:Georgia,"Times New Roman",serif;font-size:1.1em;line-height:1.8}
+  .passage h3{text-align:center;font-family:"Segoe UI",Verdana,sans-serif;color:#e65100;font-size:1.4em;margin:4px 0 14px}
+  .passage p{text-indent:1.5em;margin:0 0 14px}
+  mark.v{background:#fff59d;padding:0 3px;border-radius:4px;font-weight:bold}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .q{border-left:8px solid #ffcc80}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .tag{display:inline-block;font-size:.7em;background:#ef6c00;color:#fff;border-radius:8px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{color:#e65100;font-weight:normal}
+  select{font-size:.95em;padding:6px 8px;border-radius:8px;border:2px solid #ffb74d;max-width:100%;font-family:inherit}
+  .vrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 6px;border-bottom:1px dashed #eee}
+  .vrow .w{font-weight:bold;min-width:140px}
+  .vrow.right{background:#f1f8e9} .vrow.wrong{background:#fff5f5}
+  .mark{font-size:1.2em;min-width:30px}
+  button.main{font-size:1em;padding:10px 20px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ef6c00;color:#fff;margin-top:10px}
+  button.main:hover{background:#e65100}
+  button.sec{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffe082;color:#5d4037}
+  textarea{width:100%;box-sizing:border-box;font-size:1em;font-family:inherit;padding:10px;border:2px solid #ffb74d;border-radius:10px;min-height:120px}
+  #model{display:none;background:#fff3e0;border-radius:10px;padding:10px 14px;margin-top:10px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffca28;color:#3e2723}
+  #final{display:none;text-align:center;border:4px solid #43a047;font-size:1.1em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>📖 Reading Week 71: Built to Move: The Science and Story of Prosthetic Limbs</h1>
+
+<div class="box tipbox">
+  <strong>Before you read, Ace:</strong> Yesterday you sorted facts, inferences and speculation. Today you'll practise a skill that engineers, doctors, shoppers and voters use every day: <strong>weighing trade-offs</strong>. Almost every solution to a problem has <em>benefits</em> (what you gain) and <em>drawbacks</em> (what you give up). A sharp reader notices both sides, even when the author only cheers for one.
+  <ul>
+    <li><strong>➕ Benefit:</strong> a way a solution helps. Signal words: <em>lets, allows, so that, the advantage is, which makes</em>.</li>
+    <li><strong>➖ Drawback:</strong> a cost, risk or limit. Signal words: <em>but, however, though, the trade-off is, the downside is, can't, only works if</em>.</li>
+    <li><strong>⚖️ Weighing:</strong> a trade-off is "worth it" or not depending on the <strong>person and the goal</strong>. A light, cheap tool may be best for one person and wrong for another.</li>
+    <li><strong>Trade-off checks:</strong> today's passage has three orange ⚖️ boxes. When you reach one, stop and answer the question it asks, in your head or on scrap paper.</li>
+    <li><strong>Word detective:</strong> Latin <strong>rudis</strong> = "rough, unformed," so something <strong>rudimentary</strong> is basic, in its first rough form · Old French <strong>taillier</strong> = "to cut," so a <strong>tailor</strong> cuts cloth to fit one person, and to <strong>tailor</strong> something is to make it fit · Old English <strong>stede</strong> ("place") + <strong>fæst</strong> ("firm") gives <strong>steadfast</strong>, firmly fixed in place, not giving up · Old French <strong>peonier</strong> = "foot soldier" (from Latin <strong>pes</strong>, "foot") gave us <strong>pioneer</strong>, the soldiers who went first to clear the way · Latin <strong>agilis</strong> (from <strong>agere</strong>, "to move, to do") gives <strong>agile</strong>, able to move quickly · a <strong>drawback</strong> is something that <em>draws</em> you <em>back</em>: a disadvantage</li>
+    <li><strong>Words in <mark class="v">yellow</mark></strong> are vocabulary words. Use the sentence around them (the <em>context</em>) to figure out what they mean.</li>
+  </ul>
+</div>
+
+<div class="box passage" id="passage">
+<h3>Built to Move: The Science and Story of Prosthetic Limbs</h3>
+<p>At the start line of a Paralympic 100 m sprint, some of the runners don't stand on two legs of flesh and bone. One or both of their legs ends in a sleek, curved blade of black carbon fibre, shaped a little like the letter J. When the starting gun fires, each blade squashes down as it hits the track, then springs back and throws the runner forward. The fastest blade runners cover 100 m in under 11 seconds. Here's the surprise, though: the same blade that is so good for sprinting would be a terrible choice for standing in line at the grocery store. It has no heel, so standing still on it is like balancing on a pogo stick. No prosthesis, or artificial body part, is perfect at everything. Every design is a <strong>trade-off</strong>: to gain one thing, you give up something else.</p>
+<p><strong>Toes, pegs and iron hands.</strong> People have been building artificial body parts for thousands of years. One of the oldest known is a big toe made of wood and leather, found on the foot of a woman buried in Egypt about 3 000 years ago. It was <mark class="v">rudimentary</mark> compared with today's limbs, but it was clever. It bends at a joint, it shows signs of wear and it was refitted several times, which suggests that she really walked on it and that someone took care to <mark class="v">tailor</mark> it to her foot. For centuries after that, the most common artificial leg was a simple wooden peg. Pegs were cheap, strong and easy to fix, but they were heavy and stiff, and they couldn't bend at the knee. In the 1500s, a German knight named Götz von Berlichingen lost his right hand in battle and had an iron hand made, with fingers that could be locked into position using springs and catches. It could grip a sword or a quill pen, but it was heavy, and it couldn't feel anything it touched.</p>
+<p><strong>A Canadian story of helping.</strong> After the First World War, thousands of Canadian soldiers came home missing an arm or a leg. In 1918, a group of these veterans founded an organization called The War Amps so that amputees could help one another. (An amputee is a person who has lost all or part of a limb.) Many decades later, The War Amps started a program that helps children who are missing limbs pay for their artificial limbs. This matters because a growing child may need a new limb every year or so, and a single leg can cost thousands of dollars.</p>
+<p style="text-indent:0;border:2px dashed #ef6c00;background:#fff3e0;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">⚖️ <strong>Trade-off check #1:</strong> What did a wooden peg leg <strong>gain</strong>, and what did it <strong>give up</strong>? Find one benefit and one drawback of the iron hand, too.</p>
+<p><strong>The Marathon of Hope.</strong> In 1977, an 18-year-old from Port Coquitlam named Terry Fox learned he had bone cancer, and doctors amputated his right leg above the knee. Lying in his hospital bed, he read about an amputee who had run a marathon, and he began to dream. On April 12, 1980, Terry dipped his artificial leg in the Atlantic Ocean at St. John's, Newfoundland, and started running west, hoping to cross Canada and raise money for cancer research. His prosthesis was basic. Its knee couldn't spring, so Terry developed a hop-step: a double hop on his left leg, then a swing of the artificial one. It was tough and dependable, but it rubbed blisters and sores into his leg, and every kilometre was painful. He was <mark class="v">steadfast</mark> anyway, running close to a marathon, 42 km, almost every day. After 143 days and 5 373 km, near Thunder Bay, Ontario, he had to stop because the cancer had spread to his lungs. Terry died in 1981, but the Terry Fox Runs held every September have since raised more than $850 million for cancer research.</p>
+<p><strong>Springs, sensors and chips.</strong> In the 1980s, an American named Van Phillips, who had lost his lower leg in a water-skiing accident, decided that a foot didn't have to look like a foot. He was a <mark class="v">pioneer</mark> of the carbon fibre blade, inspired partly by diving boards and the springy back legs of cheetahs. Carbon fibre is light and very strong, and it stores energy when it bends, which makes blade runners fast and <mark class="v">agile</mark>. Its <mark class="v">drawback</mark> is that a blade is built for one job. Many athletes take off their running blade after a race and put on an everyday leg. For people who have lost a leg above the knee, engineers also designed microprocessor knees. Sensors measure the knee's angle and speed dozens of times every second, and a tiny computer adjusts how stiff the knee is, so it doesn't buckle on stairs or a slippery slope. But these knees can cost tens of thousands of dollars, and they must be charged like a phone.</p>
+<p><strong>A hand that listens to muscles.</strong> For people who are missing a hand, one high-tech choice is a myoelectric hand. Sensors inside the socket pick up the tiny electrical signals made by muscles in the arm. When the person tightens a certain muscle, a motor closes the hand. Some can hold an egg gently or a water bottle firmly. However, myoelectric hands are expensive, fairly heavy and need recharging, and water and dust can damage them. Many people prefer a body-powered hook instead. A cable runs from a harness across the shoulders to the hook, so a shrug opens it. Hooks are lighter, tougher and cheaper, and users can feel how hard they are gripping through the pull of the cable. Which is better? It depends on whether you are a farmer, a pianist or a hockey player.</p>
+<p style="text-indent:0;border:2px dashed #ef6c00;background:#fff3e0;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">⚖️ <strong>Trade-off check #2:</strong> Make a quick two-column list for the myoelectric hand and the body-powered hook: one benefit and one drawback for each. Which would you choose for a farmer, and why?</p>
+<p><strong>Printing hands for kids.</strong> Since about 2013, volunteers around the world have used 3D printers to make plastic hands for children. A volunteer prints the pieces, strings them together like tendons, and when the child bends their wrist, the fingers close. The plastic for one hand can cost less than a pizza, and the hands can be printed in a child's favourite colours, with superhero designs. Since kids outgrow their hands quickly, a cheap hand that can be reprinted in a bigger size is a big benefit. The trade-off is strength: a plastic hand can't grip heavy objects, and it only works if the child can still move their wrist.</p>
+<p><strong>Attaching to the bone.</strong> In the 1950s, a Swedish scientist named Per-Ingvar Brånemark noticed something strange: bone can grow so tightly onto the metal titanium that the two become hard to separate. Decades later, surgeons used his discovery to attach artificial legs and arms directly to the bone, with no socket at all. People with these implants often say the limb feels more like part of their body, and some can even sense vibrations, such as the difference between walking on grass and on pavement, through their bones. The drawbacks are serious, though: it takes surgery, the spot where the metal passes through the skin must be kept very clean to avoid infection and recovery can take many months.</p>
+<p><strong>The person comes first.</strong> So what is the best prosthesis? That is the wrong question. A better question is <em>"Best for whom, and for what?"</em> A Paralympic sprinter, a grandmother who loves gardening and a 10-year-old who swims every day will weigh the trade-offs very differently. That's why many people own more than one limb, such as an everyday leg, a running blade and a waterproof leg for the pool. Prosthetists carefully shape each socket for one person, but the most important expert is the person who wears it. Next time someone tells you a product is "the best," ask yourself what it gains, what it gives up and who it's really best for.</p>
+<p style="text-indent:0;border:2px dashed #ef6c00;background:#fff3e0;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">⚖️ <strong>Trade-off check #3:</strong> Why do many people own more than one prosthesis? What does that tell you about trade-offs?</p>
+<p style="text-indent:0;font-size:.8em;color:#546e7a;text-align:right">About 1 300 words, including three trade-off checks.</p>
+</div>
+
+<h2>Part 1: Comprehension</h2>
+<p>Click the best answer. You'll find out right away if you're correct. Only your <strong>first click</strong> counts toward your score, but you can keep trying to find the right answer.</p>
+<div id="mc"></div>
+
+<h2>Part 2: Think Deeper (not scored)</h2>
+<div class="box">
+  <p><strong>Be the prosthetics advisor!</strong> Meet Sam, a 12-year-old who lost his left leg below the knee last year. Sam is still growing, plays basketball three times a week and his family is on a tight budget. In <strong>one paragraph of five to seven sentences</strong>, recommend <strong>one</strong> choice from the passage (or a combination). Give <strong>two benefits</strong> and <strong>one drawback</strong> of your choice, using evidence from the passage, and explain <strong>why the trade-off is worth it for Sam</strong> in particular.</p>
+  <textarea id="openAns" placeholder="I recommend ... for Sam.&#10;One benefit is ... because the passage says ...&#10;Another benefit is ...&#10;One drawback is ...&#10;The trade-off is worth it for Sam because ..."></textarea>
+  <p><button type="button" class="sec" id="showModel">Compare with a model answer</button></p>
+  <div id="model"><strong>Model answer:</strong><br>I recommend that Sam have a sturdy everyday leg and, if his family can get help paying, a running blade for basketball and gym. One benefit of a blade is that carbon fibre stores energy when it bends, which makes runners fast and agile, and basketball is all about quick sprints and jumps. Another benefit of having an everyday leg too is that Sam can stand comfortably in class, because the passage explains that a blade has no heel and is hard to stand still on. The biggest drawback is cost: Sam is still growing, so he may need a new leg every year or so, and a single leg can cost thousands of dollars. That's why I would look for a program like the one The War Amps runs to help children pay for limbs as they grow. The trade-off is worth it because Sam's main goals are playing sports and keeping up with his friends, and two limbs, each tailored for one job, do that better than one limb that tries to do everything.</div>
+</div>
+
+<h2>Part 3: Vocabulary</h2>
+<div class="box">
+  <h3 style="margin-top:0">A. Match each word to its meaning</h3>
+  <p>Choose the meaning that fits how the word is used in the passage.</p>
+  <div id="vmatch"></div>
+  <h3>B. Fill in the blank</h3>
+  <p>Choose the vocabulary word that best completes each sentence.</p>
+  <div id="vfill"></div>
+  <button type="button" class="main" id="checkVocab">Check my vocabulary</button>
+  <div class="fb" id="vocabFb"></div>
+</div>
+
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText"></span>
+  <button type="button" id="finishBtn">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var MC = [
+ {q:"What is the <strong>main idea</strong> of the whole passage?", tag:"Main idea",
+  o:["Every prosthesis is a trade-off, so the best one depends on the person and what they need it for.", "Carbon fibre blades are the best kind of prosthesis ever invented.", "Prosthetic limbs were invented in the 1980s.", "Only athletes need prosthetic limbs."],
+  a:0, e:"The opening says \"No prosthesis ... is perfect at everything,\" and the last section says the real question is \"Best for whom, and for what?\""},
+ {q:"Why would a running blade be \"a terrible choice for standing in line at the grocery store\"?", tag:"Drawback",
+  o:["It is too short.", "It has no heel, so standing still on it is like balancing on a pogo stick.", "It is made of wood.", "It needs to be charged."],
+  a:1, e:"\"It has no heel, so standing still on it is like balancing on a pogo stick.\" A design that is great for one job can be poor at another."},
+ {q:"What evidence suggests the ancient Egyptian toe was really used for walking, not just placed in the burial?", tag:"Evidence",
+  o:["It was made of gold.", "It was found in a museum in Canada.", "It shows signs of wear and was refitted several times.", "It had a microprocessor."],
+  a:2, e:"Wear and repeated refitting suggest someone walked on it and that it was tailored to her foot."},
+ {q:"In \"It was <strong>rudimentary</strong> compared with today's limbs,\" <strong>rudimentary</strong> means:", tag:"Context clues",
+  o:["very expensive", "electronic", "dangerous", "basic and simple"],
+  a:3, e:"It's being compared with today's high-tech limbs, so it was basic, in an early, simple form."},
+ {q:"Which choice correctly states a <strong>benefit</strong> and a <strong>drawback</strong> of the wooden peg leg?", tag:"Weighing trade-offs",
+  o:["Benefit: cheap and strong. Drawback: heavy, stiff and couldn't bend at the knee.", "Benefit: it could sense vibrations. Drawback: it needed charging.", "Benefit: light and springy. Drawback: very expensive.", "Benefit: waterproof. Drawback: it was made of plastic."],
+  a:0, e:"\"Pegs were cheap, strong and easy to fix, but they were heavy and stiff, and they couldn't bend at the knee.\" The word <em>but</em> signals the switch from benefits to drawbacks."},
+ {q:"Why does the passage say it \"matters\" that The War Amps helps children pay for limbs?", tag:"Cause and effect",
+  o:["Because children don't like prosthetic limbs", "Because a growing child may need a new limb every year or so, and one leg can cost thousands of dollars", "Because children can only use 3D-printed hands", "Because the First World War is still going on"],
+  a:1, e:"Growing bodies need new limbs often, so the cost adds up quickly."},
+ {q:"Terry Fox's basic prosthesis was \"tough and dependable,\" but what was the trade-off?", tag:"Weighing trade-offs",
+  o:["It made him run faster than a car.", "It was too expensive to buy.", "Its knee couldn't spring, so he needed a hop-step, and it rubbed painful blisters and sores.", "It could only be used in water."],
+  a:2, e:"The knee couldn't spring, and the leg \"rubbed blisters and sores,\" so every kilometre hurt."},
+ {q:"The word <strong>steadfast</strong> describes Terry because he:", tag:"Vocabulary in context",
+  o:["ran very quickly", "used a carbon fibre blade", "stopped running after one day", "kept going day after day even though it was painful"],
+  a:3, e:"\"He was steadfast anyway, running close to a marathon ... almost every day.\" Steadfast means firm and determined."},
+ {q:"How does a microprocessor knee keep from buckling on stairs or a slippery slope?", tag:"Details",
+  o:["Sensors measure the knee's angle and speed many times a second, and a tiny computer adjusts how stiff the knee is.", "It is bolted straight to the bone.", "A cable from the shoulders locks it.", "It is made of solid wood."],
+  a:0, e:"The sensors and computer adjust the knee \"dozens of times every second.\""},
+ {q:"Which person from the passage would most likely prefer a <strong>body-powered hook</strong> over a myoelectric hand?", tag:"Applying trade-offs",
+  o:["Someone who mainly wants to hold an egg gently at a dinner party", "A farmer who works outdoors in dust and water and needs a tough, cheap tool", "Someone who wants a hand in their favourite colour", "A sprinter at the Paralympics"],
+  a:1, e:"Hooks are \"lighter, tougher and cheaper,\" while water and dust can damage myoelectric hands, so a hook fits a farmer's needs."},
+ {q:"What is the main <strong>drawback</strong> of a 3D-printed plastic hand?", tag:"Drawback",
+  o:["It costs more than a car.", "It can only be printed in black.", "It can't grip heavy objects, and it only works if the child can still move their wrist.", "It must be surgically attached to the bone."],
+  a:2, e:"\"The trade-off is strength: a plastic hand can't grip heavy objects, and it only works if the child can still move their wrist.\""},
+ {q:"Why does the author call \"What is the best prosthesis?\" \"the wrong question\"?", tag:"Author's reasoning",
+  o:["Because all prosthetic limbs are exactly the same", "Because no one uses prosthetic limbs anymore", "Because only doctors are allowed to ask questions", "Because the best choice depends on the person and what they need it for"],
+  a:3, e:"A better question is \"Best for whom, and for what?\" A sprinter, a gardener and a swimmer weigh the trade-offs differently."}
+];
+
+var VOCAB = ["rudimentary", "tailor", "steadfast", "pioneer", "agile", "drawback"];
+var DEFS = {
+ rudimentary:"basic and simple; in an early, first form",
+ tailor:"to make or adjust something so it fits one particular person or purpose",
+ steadfast:"firm and determined; not giving up or changing",
+ pioneer:"one of the first people to do something new, opening the way for others",
+ agile:"able to move quickly and easily",
+ drawback:"a disadvantage or problem that comes along with something"
+};
+var FILL = [
+ {s:"The coach will ____ the training plan so it fits each player's strengths.", a:"tailor"},
+ {s:"The goalie was so ____ that she dove left and right faster than anyone expected.", a:"agile"},
+ {s:"The only ____ of the new tent was that it took an hour to set up.", a:"drawback"},
+ {s:"Our first robot was ____: just a box with two wheels and a single motor.", a:"rudimentary"}
+];
+var FILL_OPTIONS = ["agile", "pioneer", "rudimentary", "drawback", "steadfast", "tailor"];
+
+var PRAISE=["Nice work, Ace!","Correct! You weighed that perfectly! ⚖️","Yes! Springing ahead! 🦿","Excellent thinking, Ace!","Right on target! 🎯"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function shuffled(arr,seed){var a=arr.slice(),s=seed;for(var i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;var j=Math.floor(s/233280*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+var mcState=MC.map(function(){return {answered:false,firstRight:false,done:false};});
+var vocabScore=0, vocabChecked=false;
+var VOCAB_TOTAL=VOCAB.length+FILL.length;
+
+function buildMC(){
+  var box=document.getElementById("mc");
+  MC.forEach(function(item,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="mc"+i;
+    var html="<div><strong>"+(i+1)+".</strong> "+item.q+(item.tag?'<span class="tag">'+item.tag+'</span>':"")+"</div>";
+    item.o.forEach(function(opt,j){ html+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+". "+opt+"</button>"; });
+    html+='<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML=html; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    answerMC(+b.getAttribute("data-i"),+b.getAttribute("data-j"),b);
+  });
+}
+function answerMC(i,j,btn){
+  var st=mcState[i], item=MC[i], fb=document.getElementById("mcfb"+i), card=document.getElementById("mc"+i);
+  if(st.done) return;
+  var right=(j===item.a);
+  if(!st.answered){ st.answered=true; st.firstRight=right; }
+  if(right){
+    st.done=true; btn.classList.add("sel-right"); card.className="box q right";
+    fb.className="fb good"; fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+item.e+"</span>";
+  } else {
+    btn.classList.add("sel-wrong"); card.className="box q wrong";
+    fb.className="fb bad"; fb.innerHTML="❌ Not quite, Ace. Look back at the passage and try another answer.";
+  }
+  updateScore();
+}
+function buildVocab(){
+  var m=document.getElementById("vmatch");
+  var defOrder=shuffled(VOCAB,44);
+  VOCAB.forEach(function(w,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vm"+i;
+    var sel='<select id="vsel'+i+'" aria-label="Meaning of '+w+'"><option value="">- choose a meaning -</option>';
+    defOrder.forEach(function(k){ sel+='<option value="'+k+'">'+DEFS[k]+'</option>'; });
+    sel+="</select>";
+    row.innerHTML='<span class="mark" id="vmk'+i+'"></span><span class="w">'+w+'</span>'+sel;
+    m.appendChild(row);
+  });
+  var f=document.getElementById("vfill");
+  FILL.forEach(function(item,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vf"+i;
+    var sel='<select id="fsel'+i+'" aria-label="Blank '+(i+1)+'"><option value="">- choose -</option>';
+    FILL_OPTIONS.forEach(function(w){ sel+='<option value="'+w+'">'+w+'</option>'; });
+    sel+="</select>";
+    var parts=item.s.split("____");
+    row.innerHTML='<span class="mark" id="vfk'+i+'"></span><span>'+(i+1)+'. '+parts[0]+sel+parts[1]+'</span>';
+    f.appendChild(row);
+  });
+}
+function checkVocab(){
+  var score=0, blank=0;
+  VOCAB.forEach(function(w,i){
+    var v=document.getElementById("vsel"+i).value, ok=(v===w);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vm"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vmk"+i).textContent=ok?"✅":"❌";
+  });
+  FILL.forEach(function(item,i){
+    var v=document.getElementById("fsel"+i).value, ok=(v===item.a);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vf"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vfk"+i).textContent=ok?"✅":"❌";
+  });
+  vocabScore=score; vocabChecked=true;
+  var fb=document.getElementById("vocabFb");
+  if(score===VOCAB_TOTAL){ fb.className="fb good"; fb.textContent="🌟 "+score+" / "+VOCAB_TOTAL+". Perfect! Your vocabulary is as springy as a carbon fibre blade, Ace! 🦿⚡"; }
+  else { fb.className="fb bad"; fb.textContent=score+" / "+VOCAB_TOTAL+" correct"+(blank?" ("+blank+" left blank)":"")+". Fix the ❌ ones and check again. Try finding the word in the passage for clues!"; }
+  updateScore();
+}
+function scores(){
+  var mc=0,answered=0; mcState.forEach(function(s){ if(s.firstRight) mc++; if(s.answered) answered++; });
+  return {mc:mc,answered:answered,vocab:vocabScore};
+}
+function updateScore(){
+  var s=scores();
+  document.getElementById("scoreText").textContent="Comprehension: "+s.mc+" / "+MC.length+" · Vocabulary: "+(vocabChecked?s.vocab:"-")+" / "+VOCAB_TOTAL;
+}
+function finish(){
+  if(!vocabChecked) checkVocab();
+  var s=scores(), total=MC.length+VOCAB_TOTAL, got=s.mc+s.vocab, pct=Math.round(100*got/total);
+  var msg = pct===100 ? "🏆 A perfect score! Outstanding reading, Ace!" :
+            pct>=80 ? "🌟 Fantastic work, Ace! You read like a Grade 7 student!" :
+            pct>=60 ? "💪 Solid effort, Ace! Reread the paragraphs for the questions you missed." :
+                      "🌱 This was a challenging passage. Read it once more, slowly, and try again. You've got this, Ace!";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+got+" / "+total+" ("+pct+"%)</h2>"+
+    "<p>Comprehension (first tries): "+s.mc+" / "+MC.length+(s.answered<MC.length?" (you skipped "+(MC.length-s.answered)+")":"")+"<br>Vocabulary: "+s.vocab+" / "+VOCAB_TOTAL+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+buildMC(); buildVocab(); updateScore();
+document.getElementById("checkVocab").addEventListener("click",checkVocab);
+document.getElementById("finishBtn").addEventListener("click",finish);
+document.getElementById("showModel").addEventListener("click",function(){document.getElementById("model").style.display="block";});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

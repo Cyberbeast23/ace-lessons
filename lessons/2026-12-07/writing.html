@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Dec. 7): Realistic Fiction (A Turning-Point Story) + Grammar Clinic</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#fff8f0;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .senses{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .senses .side{border-radius:14px;padding:10px 16px;background:#fff3e0}
+  .ts{background:#ffcc80;border-radius:5px;padding:1px 3px}
+  .ev{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+  .ex{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .cs{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .legend span{display:inline-block;margin:4px 8px 4px 0;font-size:.85em}
+  .model{font-family:Georgia,"Times New Roman",serif;font-size:1.05em;line-height:1.9}
+  .row{padding:10px 6px;border-bottom:1px dashed #ddd}
+  .row.right{background:#f1f8e9} .row.wrong{background:#fff5f5}
+  select{font-size:.9em;padding:5px 8px;border-radius:8px;border:2px solid #ffb74d;font-family:inherit}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .bad-sent{font-family:Consolas,"Courier New",monospace;background:#ffebee;padding:6px 10px;border-radius:8px;display:inline-block;margin:6px 0}
+  input.fix{width:100%;box-sizing:border-box;font-size:1em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;font-family:inherit}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;font-family:inherit}
+  .go{background:#ef6c00;color:#fff} .go:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037}
+  .blue{background:#1e88e5;color:#fff}
+  .purple{background:#8e24aa;color:#fff}
+  .grey{background:#cfd8dc;color:#263238}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:300px;font-size:1.05em;line-height:1.7;font-family:Georgia,"Times New Roman",serif;padding:14px;border:3px solid #ffb74d;border-radius:12px}
+  textarea:focus{outline:none;border-color:#ef6c00}
+  .counter{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0;font-weight:bold}
+  .meter{flex:1;min-width:200px;height:18px;background:#e0e0e0;border-radius:9px;overflow:hidden}
+  .meter div{height:100%;width:0;background:#ffb300;transition:width .2s}
+  .checklist label{display:block;padding:6px 4px;cursor:pointer}
+  .checklist input{transform:scale(1.4);margin-right:10px}
+  .prompts label{display:block;background:#fff3e0;border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:.85em}
+  .flow span.st{background:#e3f2fd;border:2px solid #1e88e5;border-radius:8px;padding:4px 10px;font-weight:bold;color:#0d47a1}
+  .flow span.ar{color:#1e88e5;font-weight:bold}
+  .prompts input{transform:scale(1.3);margin-right:8px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .w5{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:10px 0}
+  .w5 label{display:block;font-weight:bold;color:#e65100}
+  .w5 input{width:100%;box-sizing:border-box;font-size:.95em;padding:6px 10px;border:2px solid #ffb74d;border-radius:8px;font-family:inherit}
+  #printArea{display:none}
+  @media print{
+    body{background:#fff;font-size:14pt}
+    .wrap,#scoreBox{display:none !important}
+    #printArea{display:block;font-family:Georgia,serif;line-height:1.8}
+    #printArea h1{font-size:18pt;margin:0 0 6pt}
+    #printArea .meta{font-size:11pt;color:#444}
+    #printArea .text{white-space:pre-wrap;border-top:1px solid #999;padding-top:10pt;margin-top:10pt}
+    #printArea .lines{margin-top:24pt;border-top:1px solid #999;padding-top:6pt;font-size:11pt}
+  }
+  .spk{background:#bbdefb;border-radius:5px;padding:1px 3px}
+  .stg{background:#ffe0b2;border-radius:5px;padding:1px 3px;font-style:italic}
+  .inr{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .fin{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>✍️ Writing Week 71: Realistic Fiction — A Turning-Point Story 🏃‍♀️📖</h1>
+<p>Yesterday you wrote a letter to the future. Today, Ace, you'll write <strong>realistic fiction</strong>: a made-up story that <em>could</em> really happen, with characters who feel like real people. Some of the best stories in the world follow one simple shape: a character wants something, something gets in the way, they try and stumble, and then comes a <strong>turning point</strong>, the moment when everything changes. By the end, the character has changed too. Today's reading was about prosthetic limbs, and your story can be about a character who uses one, or about any real-life challenge you choose.</p>
+
+<h2>Part 1: The Lesson</h2>
+<div class="box">
+  <h3 style="margin-top:0">The six building blocks of a turning-point story 🏃‍♀️</h3>
+  <p>A realistic story is told in <strong>scenes</strong>, with action, dialogue and details, not as a list of what happened. Your reader should <strong>see</strong> the story like a movie and <strong>feel</strong> what your character feels.</p>
+  <div class="flow"><span class="st">Hook</span><span class="ar">→</span><span class="st">Character &amp; want</span><span class="ar">→</span><span class="st">Problem</span><span class="ar">→</span><span class="st">Tries &amp; setbacks</span><span class="ar">→</span><span class="st">Turning point</span><span class="ar">→</span><span class="st">Resolution &amp; change</span></div>
+  <div class="senses">
+    <div class="side"><strong>1. Hook:</strong> an opening line that drops the reader right into a moment: an action, a sound, a surprising detail or a line of dialogue.</div>
+    <div class="side"><strong>2. Character &amp; want:</strong> who is this person (name, age, what they love, what they're like), and what do they <em>want</em> more than anything?</div>
+    <div class="side"><strong>3. Problem:</strong> what stands in the way? It could be something outside (a hard race, a rival) or inside (fear, doubt).</div>
+    <div class="side"><strong>4. Tries &amp; setbacks:</strong> two or three attempts that don't work yet. Each one should make things a little harder or more tense.</div>
+    <div class="side"><strong>5. Turning point:</strong> the moment everything changes, usually because the character makes a <em>choice</em> or learns something.</div>
+    <div class="side"><strong>6. Resolution &amp; change:</strong> how it ends, and how the character is different from the person on page one.</div>
+  </div>
+  <h3>Five habits of great realistic fiction writers</h3>
+  <ul>
+    <li><strong>Show, don't tell:</strong> instead of <em>"Nia was nervous,"</em> write <em>"Nia's fingers shook as she tightened the strap for the third time."</em></li>
+    <li><strong>Make dialogue sound real:</strong> people interrupt, joke and use short sentences. Each line should show something about the speaker.</li>
+    <li><strong>Let the character solve it:</strong> the turning point should come from your character's own choice or effort, not from luck or a grown-up fixing everything.</li>
+    <li><strong>Write whole people:</strong> a character who uses a prosthetic leg is also a gamer, a joker, a big sister or a hockey fan. The prosthesis is part of the story, not the whole character.</li>
+    <li><strong>Get the details right:</strong> real places, real equipment and true-to-life feelings make fiction believable. Use what you learned in today's reading!</li>
+  </ul>
+  <p><strong>Story rule:</strong> after reading your story, a reader should be able to answer: <em>Who wanted what? What stood in the way? What moment changed everything? How was the character different at the end?</em></p>
+</div>
+
+<div class="box tipbox">
+  <h3 style="margin-top:0">Mini-lesson: grammar for storytellers 🖋️</h3>
+  <p><strong>Punctuating dialogue:</strong> put the speaker's exact words inside quotation marks, and keep the comma, period, question mark or exclamation mark <em>inside</em> the closing quotation mark. ✅ <em>"I can't do this," Nia whispered.</em> ✅ <em>Coach asked, "Are you ready?"</em> ✅ <em>"Are you ready?" asked Coach.</em> ❌ <em>"Are you ready"? asked Coach.</em> Start a <strong>new paragraph</strong> every time a new person speaks.</p>
+  <p><strong>Commas after introductory words and clauses:</strong> when a sentence starts with a word or clause that sets up the main action, put a comma after it. ✅ <em>Finally<u>,</u> she crossed the line.</em> ✅ <em>When the whistle blew<u>,</u> Nia sprang forward.</em></p>
+  <p><strong>Strong verbs show feelings:</strong> <em>wobbled, muttered, gripped, sprang, stared</em> show the reader more than <em>went, said, was</em>.</p>
+  <p><strong>Canadian spelling:</strong> <em>practise</em> (the verb: <em>I practise</em>) but <em>practice</em> (the noun: <em>hockey practice</em>), <em>favourite, colour, centre, metre, travelled</em>.</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Model story: "The Last Hundred Metres" (about 290 words)</h3>
+  <p class="legend"><span class="spk">Hook, character &amp; want</span><span class="stg">Problem, tries &amp; setbacks</span><span class="inr">Turning point</span><span class="fin">Resolution &amp; change</span></p>
+  <div class="model">
+  <p><span class="spk">The new running blade was shiny and black, and it curved like a question mark. Nia ran her finger along it and grinned. She was eleven, she had been born without the lower part of her left leg and she had walked on a regular prosthetic leg for as long as she could remember. She could play soccer, climb the rope in gym and beat her big brother at tag. But she had never really sprinted. On Saturday, at the school track meet, she wanted to run the 400 m, the whole way, without stopping.</span></p>
+  <p><span class="stg">"It takes practice," said Ms. Okafor, her prosthetist, as she checked the fit of the socket. "Your blade is a spring. You have to learn to bounce."<br>At first, Nia didn't bounce. She wobbled. On Tuesday, she leaned too far back and landed on the grass with a thud. On Wednesday, her leg ached after only two laps. On Thursday, she heard two kids whispering at the fence, and her cheeks burned.<br>"Maybe I'll just do the long jump," she muttered.</span></p>
+  <p><span class="inr">On Friday, her brother Theo sat on the bleachers with a stopwatch. "Forget about them," he said. "Run like you're chasing me."<br>Nia stared down the track. Then she took a deep breath, leaned forward the way Ms. Okafor had shown her and pushed. The blade pressed down, sprang back and threw her forward. She wasn't wobbling anymore. She was flying.</span></p>
+  <p><span class="fin">On Saturday, Nia finished fifth out of eight runners. Her lungs burned and her legs shook, but she had run the whole 400 m. When she crossed the line, Theo jumped off the bleachers, yelling. Nia laughed, still out of breath, and tapped her blade.<br>"Next year," she said, "I'm coming for first."</span></p>
+  </div>
+  <p><strong>Notice:</strong> the <strong>hook</strong> starts with a vivid detail (<em>curved like a question mark</em>). We learn Nia's <strong>want</strong> in the first paragraph. Her <strong>tries and setbacks</strong> get harder, from a wobble to a fall to the whispering kids. The <strong>turning point</strong> comes when Nia <em>chooses</em> to lean forward and push, and the <strong>resolution</strong> shows how she has changed: she didn't win, but now she's aiming higher. The writer <em>shows</em> feelings (<em>her cheeks burned</em>), punctuates dialogue correctly, starts a new paragraph for each speaker, puts commas after introductory words (<em>On Friday,</em>) and writes <em>400 m</em> with a space.</p>
+</div>
+
+<h2>Part 2: Name That Story Part</h2>
+<div class="box">
+  <p>Each sentence comes from a realistic story written by a Grade 6 student named Arjun, about a boy learning to swim. Choose which <strong>building block</strong> each sentence shows best.</p>
+  <div id="labelRows"></div>
+  <div class="btnrow"><button type="button" class="go" id="checkLabels">Check my answers</button></div>
+  <div class="fb" id="labelFb"></div>
+</div>
+
+<h2>Part 3: Grammar Clinic 🏃‍♀️</h2>
+<div class="box tipbox">A great story deserves grammar that keeps up! <strong>Section A:</strong> pick the correct choice. <strong>Section B:</strong> type the sentence again with <em>all</em> mistakes fixed. We use <strong>Canadian spelling</strong> (favourite, colour, centre). Today, watch <strong>dialogue punctuation</strong>, <strong>commas after introductory words</strong>, <strong>showing instead of telling</strong>, <strong>capital letters</strong> and <strong>Canadian spelling</strong>.</div>
+<h3>Section A: Pick the correct choice</h3>
+<div id="gmc"></div>
+<h3>Section B: Fix the sentence</h3>
+<p>Retype the whole sentence correctly, with capital letters and punctuation. Each one has <strong>at least two</strong> mistakes.</p>
+<div id="gfix"></div>
+
+<h2>Part 4: Your Turn to Write</h2>
+<div class="box">
+  <h3 style="margin-top:0">Step 1: Choose your story</h3>
+  <p>Pick <strong>one</strong> prompt. Your story needs a clear <strong>want</strong>, at least <strong>two tries or setbacks</strong>, a <strong>turning point</strong> that comes from your character's own choice and at least <strong>three lines of dialogue</strong>. Plan in the boxes first, then write.</p>
+  <div class="prompts" id="prompts">
+    <label><input type="radio" name="prompt" value="Option A: A character learns to use a new prosthesis for something they love" checked> 🦿 <strong>Option A: The New Limb.</strong> Your character gets a new prosthesis (a running blade, a microprocessor knee, a 3D-printed hand or a swimming leg) and has to learn to use it for something they really care about. Make them a whole person with interests, friends and a sense of humour. Do NOT copy Nia's story. Use your own ideas!</label>
+    <label><input type="radio" name="prompt" value="Option B: A young inventor tries to build a device for a friend"> 🛠️ <strong>Option B: The Inventor's Problem.</strong> A character tries to build something to help a friend or family member, such as a grip for a paintbrush, a ramp for a skateboard park or a one-handed game controller. The first prototypes fail. What's the turning point, and what trade-offs does the inventor have to accept?</label>
+    <label><input type="radio" name="prompt" value="Option C: A realistic story inspired by a challenge you know"> 🌟 <strong>Option C: Your Own Turning Point.</strong> Write a realistic story inspired by a challenge you or someone you know has faced: learning a hard skill, a new school, a big game or a scary first time. Give the main character a new name and tell it as fiction.</label>
+  </div>
+  <p><strong>Plan your story:</strong> jot a few words in each box. (These notes save with your writing.)</p>
+  <div class="w5" id="w5">
+    <div><label for="w5who">Hook (an opening line that grabs the reader)</label><input id="w5who" type="text" autocomplete="off"></div>
+    <div><label for="w5place">Character &amp; want (name, age, what they love, what they want)</label><input id="w5place" type="text" autocomplete="off"></div>
+    <div><label for="w5facts">Problem (what stands in the way?)</label><input id="w5facts" type="text" autocomplete="off"></div>
+    <div><label for="w5senses">Tries &amp; setbacks (two or three attempts that don't work yet)</label><input id="w5senses" type="text" autocomplete="off"></div>
+    <div><label for="w5feel">Turning point (the choice or moment that changes everything)</label><input id="w5feel" type="text" autocomplete="off"></div>
+    <div><label for="w5closing">Resolution &amp; change (how it ends + how the character has grown)</label><input id="w5closing" type="text" autocomplete="off"></div>
+  </div>
+
+  <h3>Step 2: Write your story</h3>
+  <p><strong>Goal:</strong> <strong>250 to 450 words</strong>, in at least <strong>five paragraphs</strong> (remember: a new paragraph every time a new person speaks). Start with a <strong>hook</strong>, make your character's <strong>want</strong> clear, include at least <strong>two setbacks</strong>, a <strong>turning point</strong> and a <strong>resolution</strong> that shows how the character has changed. <strong>Show</strong> feelings with actions and details, punctuate your <strong>dialogue</strong> correctly and give your story a title. When you're done, read it to Dad with your best storytelling voice!</p>
+  <p><button type="button" class="hint" id="templateBtn">📋 Add the layout for me</button></p>
+  <label for="essay"><strong>Write here, Ace:</strong></label>
+  <textarea id="essay" placeholder="Title: ____&#10;(Hook) ...&#10;(Character &amp; want) ____ was ____ years old and wanted ...&#10;(Problem) But ...&#10;(Tries &amp; setbacks) First ... Then ...&#10;(Turning point) Then ...&#10;(Resolution &amp; change) In the end ..."></textarea>
+  <div class="counter">
+    <span id="wc">0 words</span>
+    <span id="sc">0 sentences</span>
+    <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+  </div>
+  <div class="fb" id="wcMsg">Aim for 250 to 450 words.</div>
+  <p style="font-size:.8em;color:#607d8b" id="saveNote">Your writing is saved automatically in this browser as you type.</p>
+
+  <h3>Self-check before you finish ✅</h3>
+  <div class="checklist" id="checklist">
+    <label><input type="checkbox"> My story starts with a <strong>hook</strong> that drops the reader into a moment.</label>
+    <label><input type="checkbox"> My main character has a name, a personality and a clear <strong>want</strong>.</label>
+    <label><input type="checkbox"> There is a <strong>problem</strong> and at least <strong>two tries or setbacks</strong> that make things harder.</label>
+    <label><input type="checkbox"> The <strong>turning point</strong> comes from my character's own choice or effort, not just luck.</label>
+    <label><input type="checkbox"> The <strong>resolution</strong> shows how my character has <strong>changed</strong>.</label>
+    <label><input type="checkbox"> I <strong>showed</strong> feelings with actions, punctuated <strong>dialogue</strong> correctly (new speaker, new paragraph), used commas after <strong>introductory words</strong> and used <strong>Canadian spelling</strong>.</label>
+    <label><input type="checkbox"> I read the whole story out loud and fixed anything that sounded clunky.</label>
+  </div>
+  <div class="btnrow">
+    <button type="button" class="blue" id="downloadBtn">⬇️ Download my writing (for Dad)</button>
+    <button type="button" class="purple" id="printBtn">🖨️ Print my writing</button>
+    <button type="button" class="grey" id="clearBtn">Start over</button>
+  </div>
+  <div class="fb" id="doneMsg"></div>
+</div>
+
+<div id="scoreBox"><span id="scoreText"></span><span>Story complete, Ace! 🏃‍♀️📖</span></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+var NAME="Ace";
+var PRAISE=["Nice work, Ace!","Correct! Great editing eye!","Yes! Right on track! 🏃","Excellent, writer Ace!","What a turning point! 🌟"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+var LABELS=["Hook", "Character & want", "Problem", "Tries & setbacks", "Turning point", "Resolution & change"];
+var LABEL_ITEMS=[
+ {s:"The pool smelled like chlorine, and Leo was standing at the very edge of the deep end with his toes curled over the tiles.", a:"Hook"},
+ {s:"Leo was eleven, he loved drawing comics and more than anything he wanted to pass his swimming test with his friends.", a:"Character & want"},
+ {s:"But every time his face touched the water, his chest tightened and he scrambled for the wall.", a:"Problem"},
+ {s:"He practised blowing bubbles in the bathtub, then tried floating in the shallow end, but on Monday he swallowed a mouthful of water and quit early.", a:"Tries & setbacks"},
+ {s:"On the last day, Leo looked at his friends waiting at the far end, counted to three and let go of the wall.", a:"Turning point"},
+ {s:"He didn't swim the fastest, but he swam the whole length, and that night he drew a comic called Captain Deep End.", a:"Resolution & change"}
+];
+var labelScore=0, labelChecked=false;
+function buildLabels(){
+  var box=document.getElementById("labelRows");
+  LABEL_ITEMS.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="row"; d.id="lr"+i;
+    var sel='<select id="ls'+i+'" aria-label="Job of sentence '+(i+1)+'"><option value="">- choose -</option>';
+    LABELS.forEach(function(l){sel+='<option>'+l+'</option>';});
+    sel+='</select>';
+    d.innerHTML='<strong>'+(i+1)+'.</strong> '+it.s+'<br>'+sel+' <span id="lm'+i+'"></span>';
+    box.appendChild(d);
+  });
+}
+function checkLabels(){
+  var sc=0;
+  LABEL_ITEMS.forEach(function(it,i){
+    var ok=document.getElementById("ls"+i).value===it.a; if(ok)sc++;
+    document.getElementById("lr"+i).className="row "+(ok?"right":"wrong");
+    document.getElementById("lm"+i).textContent=ok?"✅":"❌";
+  });
+  labelScore=sc; labelChecked=true;
+  var fb=document.getElementById("labelFb");
+  if(sc===LABEL_ITEMS.length){fb.className="fb good";fb.textContent="🌟 "+sc+" / "+LABEL_ITEMS.length+". "+pick(PRAISE)+" You know exactly how a turning-point story is built!";}
+  else{fb.className="fb bad";fb.textContent=sc+" / "+LABEL_ITEMS.length+". Hint: the opening grabber = hook; who they are and what they want = character & want; what stands in the way = problem; attempts that don't work yet = tries & setbacks; the moment everything changes = turning point; how it ends and how they've grown = resolution & change.";}
+  updateScore();
+}
+
+var GMC=[
+ {q:"Which sentence punctuates the <strong>dialogue</strong> correctly?",
+  o:["\"Are you ready\" asked Coach?", "\"Are you ready?\" asked Coach.", "\"Are you ready?,\" asked Coach.", "\"Are you ready\"? asked Coach."], a:1,
+  e:"The question mark belongs to Coach's words, so it goes <strong>inside</strong> the closing quotation mark, and the sentence ends with a period."},
+ {q:"Which sentence uses a <strong>comma after an introductory clause</strong> correctly?",
+  o:["When the whistle blew Nia sprang forward.", "When, the whistle blew Nia sprang forward.", "When the whistle blew, Nia sprang forward.", "When the whistle, blew Nia sprang forward."], a:2,
+  e:"<em>When the whistle blew</em> sets up the main action, so the comma goes right after it."},
+ {q:"Which sentence <strong>shows</strong> that Nia is nervous instead of just telling?",
+  o:["Nia was very nervous.", "Nia felt nervous and scared.", "Nia was nervous about the race.", "Nia's fingers shook as she tightened the strap for the third time."], a:3,
+  e:"Shaking fingers and re-tightening the strap let the reader <em>see</em> the nerves without the word <em>nervous</em>."},
+ {q:"Which sentence uses <strong>Canadian spelling</strong> correctly?",
+  o:["Nia will practise her start every morning at the community centre.", "Nia will practice her start every morning at the community center.", "Nia will practise her start every morning at the community center.", "Nia will practice her start every morning at the community centre."], a:0,
+  e:"In Canada, the verb is <em>practise</em> (the noun is <em>practice</em>), and we write <em>centre</em>."}
+];
+var gmcState=GMC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildGMC(){
+  var box=document.getElementById("gmc");
+  GMC.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="g"+i;
+    var h='<div><strong>'+(i+1)+'.</strong> '+it.q+'</div>';
+    it.o.forEach(function(o,j){h+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>';});
+    h+='<div class="fb" id="gfb'+i+'"></div>';
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=gmcState[i], it=GMC[i];
+    if(st.done)return;
+    var ok=j===it.a; if(!st.answered){st.answered=true;st.firstRight=ok;}
+    var fb=document.getElementById("gfb"+i);
+    if(ok){st.done=true;b.classList.add("sel-right");document.getElementById("g"+i).className="box q right";fb.className="fb good";fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+it.e+'</span>';}
+    else{b.classList.add("sel-wrong");document.getElementById("g"+i).className="box q wrong";fb.className="fb bad";fb.textContent="❌ Not quite, Ace. Look closely and try again.";}
+    updateScore();
+  });
+}
+
+var GFIX=[
+ {bad:"when the race started nia ran as fast as she could",
+  ok:["When the race started, Nia ran as fast as she could.","When the race started, Nia ran as fast as she could!"],
+  hint:"Capitalize When and Nia. Put a comma after the introductory clause (When the race started). End with a period."},
+ {bad:"my favorite part of the meet was the 400 m race at the community center",
+  ok:["My favourite part of the meet was the 400 m race at the community centre.","My favourite part of the meet was the 400 m race at the community centre!"],
+  hint:"Capitalize My. Canadian spelling: favourite and centre. End with a period."},
+ {bad:"finally theo shouted you did it",
+  ok:["Finally, Theo shouted, \"You did it!\"","Finally, Theo shouted, \"You did it.\"","Finally Theo shouted, \"You did it!\""],
+  hint:"Capitalize Finally and Theo. Put a comma after Finally and before the quotation. Put Theo's exact words in quotation marks, start them with a capital letter and keep the ! inside the closing quotation mark."}
+];
+
+var gfixState=GFIX.map(function(){return{tries:0,correct:false,firstRight:false};});
+function norm(s){return s.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g," ").trim();}
+function checkFixAnswer(i,val){var v=norm(val);return GFIX[i].ok.some(function(a){return norm(a)===v;});}
+function buildGFix(){
+  var box=document.getElementById("gfix");
+  GFIX.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Fix: <span class="bad-sent">'+it.bad+'</span></div>'+
+     '<input class="fix" type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Corrected sentence '+(i+1)+'">'+
+     '<div class="btnrow"><button type="button" class="go" data-act="check" data-i="'+i+'">Check</button><button type="button" class="hint" data-act="hint" data-i="'+i+'">Hint 💡</button><button type="button" class="grey" data-act="show" data-i="'+i+'" style="display:none">Show answer</button></div>'+
+     '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i"), act=b.getAttribute("data-act"), fb=document.getElementById("ffb"+i);
+    if(act==="hint"){fb.className="fb";fb.style.color="#5d4037";fb.textContent="💡 "+GFIX[i].hint;return;}
+    fb.style.color="";
+    if(act==="show"){fb.className="fb";fb.innerHTML='Answer: <em>'+GFIX[i].ok[0]+'</em>'+(GFIX[i].ok.length>1?' (other correct versions are accepted too)':'');return;}
+    fixCheck(i);
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList.contains("fix"))fixCheck(+e.target.id.slice(2));});
+}
+function fixCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=gfixState[i];
+  fb.style.color="";
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the corrected sentence first, Ace!";return;}
+  st.tries++;
+  if(checkFixAnswer(i,val)){ if(st.tries===1)st.firstRight=true; st.correct=true; document.getElementById("f"+i).className="box q right"; fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE); }
+  else { st.correct=false; document.getElementById("f"+i).className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite. Check every capital letter, apostrophe, comma, and spelling. Try again!"; if(st.tries>=2)document.querySelector('#f'+i+' [data-act=show]').style.display="inline-block"; }
+  updateScore();
+}
+
+function updateScore(){
+  var g=0; gmcState.forEach(function(s){if(s.firstRight)g++;});
+  var f=0; gfixState.forEach(function(s){if(s.correct)f++;});
+  var total=LABEL_ITEMS.length+GMC.length+GFIX.length, got=labelScore+g+f;
+  document.getElementById("scoreText").textContent="Score: "+got+" / "+total+"  (labels "+(labelChecked?labelScore:"-")+"/"+LABEL_ITEMS.length+" · grammar A "+g+"/"+GMC.length+" · grammar B "+f+"/"+GFIX.length+")";
+}
+
+var W5=["who","place","facts","senses","feel","closing"];
+function w5Save(){try{localStorage.setItem(KEY+"-5w",JSON.stringify(W5.map(function(k){return document.getElementById("w5"+k).value;})));}catch(e){}}
+function w5Restore(){try{var d=JSON.parse(localStorage.getItem(KEY+"-5w")||"null");if(d)d.forEach(function(x,i){document.getElementById("w5"+W5[i]).value=x;});}catch(e){}}
+function w5Summary(){return W5.map(function(k){var l=document.querySelector('label[for="w5'+k+'"]');return (l?l.textContent:k)+": "+document.getElementById("w5"+k).value;}).join("\n");}
+function addTemplate(){
+  var t=document.getElementById("essay");
+  var tpl="Title: ________\n\n(Hook) ...\n\n(Character & want) ____ was ____ years old, loved ____ and wanted more than anything to ...\n\n(Problem) But ...\n\n(Tries & setbacks) First, ... Then ...\n\n(Turning point) Then, ...\n\n(Resolution & change) In the end, ...\n\nNote to Dad: My favourite line in this story is ...\n\nby "+NAME;
+  if(t.value.trim()&&!confirm("Add the story layout below what you've already written?"))return;
+  t.value=(t.value.trim()?t.value.replace(/\s+$/,"")+"\n\n":"")+tpl; updateCount(); t.focus();
+}
+var KEY="ace-writing-2026-12-07";
+function countWords(t){var m=t.trim().match(/[A-Za-zÀ-ÿ0-9]+(?:['’\-][A-Za-zÀ-ÿ0-9]+)*/g);return m?m.length:0;}
+function countSentences(t){var m=t.match(/[^.!?]*[A-Za-z0-9][^.!?]*[.!?]+/g);return m?m.length:0;}
+function currentPrompt(){var r=document.querySelector('input[name=prompt]:checked');return r?r.value:"";}
+function updateCount(){
+  var t=document.getElementById("essay").value, w=countWords(t), s=countSentences(t);
+  document.getElementById("wc").textContent=w+(w===1?" word":" words");
+  document.getElementById("sc").textContent=s+(s===1?" sentence":" sentences");
+  var bar=document.getElementById("meterBar"); bar.style.width=Math.min(100,w/450*100)+"%";
+  var msg=document.getElementById("wcMsg");
+  if(w<250){bar.style.background="#ffb300";msg.className="fb";msg.textContent=w===0?"Aim for 250 to 450 words.":"Keep going, Ace! "+(250-w)+" more words to reach the goal.";}
+  else if(w<=450){bar.style.background="#43a047";msg.className="fb good";msg.textContent="🎯 You're in the target zone! Nice work, Ace!";}
+  else{bar.style.background="#1e88e5";msg.className="fb";msg.textContent="That's a long story! Could you cut any scene that doesn't move your character toward the turning point?";}
+  try{localStorage.setItem(KEY,JSON.stringify({text:t,prompt:currentPrompt(),checks:checkStates()}));}catch(e){document.getElementById("saveNote").textContent="(This browser can't auto-save here, so use the Download button before closing!)";}
+}
+function checkStates(){return Array.prototype.map.call(document.querySelectorAll("#checklist input"),function(c){return c.checked;});}
+function checklistText(){
+  return Array.prototype.map.call(document.querySelectorAll("#checklist label"),function(l){return (l.querySelector("input").checked?"[x] ":"[ ] ")+l.textContent.trim();}).join("\n");
+}
+function buildReport(){
+  var t=document.getElementById("essay").value;
+  return "Writing Week 71: "+NAME+"\nDate: "+new Date().toLocaleString("en-CA")+"\nPrompt: "+currentPrompt()+
+    "\nWords: "+countWords(t)+"   Sentences: "+countSentences(t)+"\nPlanning notes:\n"+w5Summary()+
+    "\n\n----- "+NAME+"'s writing -----\n\n"+t+"\n\n----- Self-check -----\n"+checklistText()+
+    "\n\n----- Parent feedback -----\n\n\n";
+}
+function download(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  var blob=new Blob([buildReport().replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=NAME+"-writing-2026-12-07"+".txt";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
+  var dm=document.getElementById("doneMsg"); dm.className="fb good"; dm.textContent="📄 Saved! Look in your Downloads folder and show Dad. Great job finishing, Ace!";
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function printIt(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  document.getElementById("printArea").innerHTML="<h1>Writing Week 71: "+NAME+"</h1><div class='meta'>"+esc(new Date().toLocaleString("en-CA"))+"<br><strong>Prompt:</strong> "+esc(currentPrompt())+"<br>Words: "+countWords(t)+" · Sentences: "+countSentences(t)+"</div><div class='text'>"+esc(t)+"</div><div class='lines'><strong>Self-check:</strong><br>"+esc(checklistText()).replace(/\n/g,"<br>")+"</div><div class='lines'><strong>Parent feedback:</strong><br><br><br><br></div>";
+  window.print();
+}
+function restore(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d)return;
+    document.getElementById("essay").value=d.text||"";
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=prompt]"),function(r){r.checked=(r.value===d.prompt);});
+    if(!document.querySelector("input[name=prompt]:checked"))document.querySelector("input[name=prompt]").checked=true;
+    var cs=document.querySelectorAll("#checklist input"); (d.checks||[]).forEach(function(v,i){if(cs[i])cs[i].checked=v;});
+  }catch(e){}
+}
+buildLabels(); buildGMC(); buildGFix(); restore(); w5Restore(); updateCount(); updateScore();
+W5.forEach(function(k){document.getElementById("w5"+k).addEventListener("input",w5Save);});
+document.getElementById("templateBtn").addEventListener("click",addTemplate);
+document.getElementById("checkLabels").addEventListener("click",checkLabels);
+document.getElementById("essay").addEventListener("input",updateCount);
+document.getElementById("checklist").addEventListener("change",function(){updateCount(); if(checkStates().every(Boolean)){var dm=document.getElementById("doneMsg");dm.className="fb good";dm.textContent="✅ All boxes checked! Now download or print it for Dad. Awesome work, Ace!";}});
+document.getElementById("prompts").addEventListener("change",updateCount);
+document.getElementById("downloadBtn").addEventListener("click",download);
+document.getElementById("printBtn").addEventListener("click",printIt);
+document.getElementById("clearBtn").addEventListener("click",function(){ if(confirm("Erase your writing and start over?")){document.getElementById("essay").value="";Array.prototype.forEach.call(document.querySelectorAll("#checklist input"),function(c){c.checked=false;});document.getElementById("doneMsg").textContent="";updateCount();} });
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

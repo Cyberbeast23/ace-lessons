@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math (Dec. 7): Built to Move! Prosthetics Engineer's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .example{border-left:8px solid #ef6c00}
+  .example h3{margin:0 0 6px;color:#e65100}
+  .step{margin:4px 0 4px 10px}
+  code,.mono{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:1px 6px;border-radius:5px}
+  .q{border-left:8px solid #90a4ae}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .qnum{font-weight:bold;color:#e65100}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  input[type=text]{font-size:1.05em;padding:8px 12px;border:2px solid #ffcc80;border-radius:10px;width:190px}
+  input[type=text]:focus{outline:none;border-color:#ef6c00;box-shadow:0 0 0 3px #ffe0b2}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold}
+  .check{background:#ef6c00;color:#fff} .check:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037} .hint:hover{background:#ffd54f}
+  .sol{background:#ce93d8;color:#311b92}
+  .unit{color:#546e7a}
+  .fb{margin-top:8px;font-weight:bold;min-height:1em}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .hints{margin-top:8px;color:#e65100;background:#fff3e0;border-radius:10px;padding:0 12px}
+  .hints p{margin:6px 0;padding:6px 0}
+  .solution{margin-top:8px;background:#f3e5f5;border-radius:10px;padding:8px 12px;display:none}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{background:#ffca28;color:#3e2723}
+  #final{display:none;font-size:1.15em;text-align:center;border:4px solid #43a047}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>🦿 Math Week 71: Built to Move! Prosthetics Engineer's Math Lab</h1>
+<p>Ace, a <strong>prosthesis</strong> is an artificial body part, like a leg, a foot or a hand, and building one is a job full of math. A prosthetist (the expert who designs and fits prosthetic limbs) measures angles at the knee, matches lengths to the other leg, checks masses and costs, and sometimes works with runners whose carbon fibre blades launch them down the track. Today you're an apprentice in a prosthetics lab. You'll use <strong>supplementary angles, percents of a whole, proportions, converting metres per second to kilometres per hour (NEW!), the circumference of a wheel, the median (NEW!), unit rates, a two-step equation, fractions of a whole and the volume of a cylinder (NEW!)</strong>.</p>
+<div class="box tipbox"><strong>Real-life note:</strong> Terry Fox really did run 5 373 km in 143 days in 1980, and running blades, microprocessor knees and 3D-printed hands are all real, but most of the other measurements, prices and patients here are made up or rounded for practice. 🦿</div>
+
+<h2>Part 1: Learn the Moves</h2>
+
+<div class="box tipbox">
+  <strong>The 4-Step Problem Solver (a prosthetics engineer's checklist):</strong>
+  <ol>
+    <li><strong>Read</strong>: What is the question actually asking? Underline the numbers and units (cm, m, km, kg, g, cm³, m/s, km/h, °, %, $).</li>
+    <li><strong>Plan</strong>: Which tool fits? An angle fact, a percent, a proportion, a rate or a formula?</li>
+    <li><strong>Solve</strong>: Do one step at a time and write each step down.</li>
+    <li><strong>Check</strong>: Is my answer reasonable? A prosthetic foot doesn't weigh 50 kg, and nobody sprints at 300 km/h!</li>
+  </ol>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 1: Supplementary angles</h3>
+  <p class="step">A straight leg makes a straight angle: <strong>180°</strong>. If the angle between the thigh and the shin is 140°, the knee is bent 180° − 140° = <strong>40°</strong> from straight. Two angles that make a straight line add up to 180°.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 2: Percent of an amount, and what percent one amount is of another</h3>
+  <p class="step">To find 15% of 60 kg: 0.15 × 60 = <strong>9 kg</strong>. To find what percent 3 kg is of 12 kg: 3 ÷ 12 = 0.25 = <strong>25%</strong>. Part ÷ whole × 100.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 3: Proportions</h3>
+  <p class="step">A gear turns 30° every time a lever moves 12°. How far does the gear turn when the lever moves 20°? Ratio: 30 ÷ 12 = 2.5, so 20 × 2.5 = <strong>50°</strong>. Or set up 30/12 = x/20 and cross-multiply: 12x = 600, x = 50.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 4: Metres per second to kilometres per hour (NEW!)</h3>
+  <p class="step">A runner covers 60 m in 10 s: speed = 60 ÷ 10 = <strong>6 m/s</strong>. In one hour (3 600 s) that's 6 × 3 600 = 21 600 m = 21.6 km. Shortcut: <strong>m/s × 3.6 = km/h</strong>, so 6 × 3.6 = <strong>21.6 km/h</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 5: Circumference of a wheel</h3>
+  <p class="step">Circumference = π × diameter. Using π ≈ 22/7, a wheel with a diameter of 35 cm has a circumference of 22/7 × 35 = 22 × 5 = <strong>110 cm</strong>. Each full turn moves the wheel forward one circumference.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 6: The median (NEW!)</h3>
+  <p class="step">The <strong>median</strong> is the middle value when the data are in order. For 7, 3, 9, 5, 4: order them → 3, 4, <strong>5</strong>, 7, 9. Median = <strong>5</strong>. (The mean is the total ÷ how many. The median is the middle.)</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 7: Fractions of a whole</h3>
+  <p class="step">A 2 kg leg is 1/2 socket and 1/5 pylon. The rest is the foot: 1 − 1/2 − 1/5 = 10/10 − 5/10 − 2/10 = 3/10. Foot = 3/10 × 2 kg = <strong>0.6 kg</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 8: Volume of a cylinder (NEW!)</h3>
+  <p class="step">A cylinder is a circle stretched into a tube. Volume = area of the circle × height = <strong>π × r × r × h</strong>. With r = 2 cm, h = 5 cm and π ≈ 3.14: 3.14 × 2 × 2 × 5 = <strong>62.8 cm³</strong>. Then mass = volume × density (how many grams each cm³ weighs).</p>
+</div>
+
+<h2>Part 2: The Challenge (15 problems)</h2>
+<p>Type your answer and press <strong>Check</strong> (or Enter). Negative numbers like <span class="mono">-35</span>, fractions like <span class="mono">3/4</span>, mixed numbers like <span class="mono">1 3/4</span>, or decimals like <span class="mono">1.75</span> are fine. Don't type the units or % signs, and you may use spaces or commas in big numbers (1 000 000). Stuck? Press <strong>Hint</strong>. After 2 tries, you can see a full solution.</p>
+
+<div id="questions"></div>
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText">Score: 0 / 15 correct</span>
+  <button id="finishBtn" type="button">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var NAME = "Ace";
+var TABLE = '';
+var QUESTIONS = [
+ {t:"A prosthetist measures a patient's knee. The angle between the thigh and the shin is <strong>115°</strong>. A straight leg is 180°. How many degrees is the knee bent from straight?", a:"65", u:"°",
+  h:["A straight leg is a straight angle: 180°.","180 − 115 = ?"],
+  s:"180° − 115° = 65°. The two angles are supplementary: together they make a straight line."},
+ {t:"To make a new leg the right length, a prosthetist starts with a rule of thumb: leg length (hip to floor) is about <strong>48%</strong> of a person's height. About how long is the leg of a patient who is <strong>160 cm</strong> tall, in cm?", a:"76.8", u:"cm",
+  h:["48% = 0.48.","0.48 × 160 = ?"],
+  s:"0.48 × 160 = 76.8 cm. Then the prosthetist fine-tunes it by checking that the hips are level."},
+ {t:"In a 3D-printed hand, bending the wrist pulls strings that close the fingers. Every <strong>20°</strong> of wrist bend closes the fingers <strong>45°</strong>. How many degrees do the fingers close when the wrist bends <strong>36°</strong>?", a:"81", u:"°",
+  h:["Find the rate: 45 ÷ 20 = 2.25 degrees of finger movement for each degree of wrist bend.","36 × 2.25 = ? (Or solve 45/20 = x/36.)"],
+  s:"45 ÷ 20 = 2.25. 36 × 2.25 = 81°. Check with cross-multiplying: 20x = 45 × 36 = 1 620, so x = 81 ✓."},
+ {t:"A 1 kg spool of plastic filament for a 3D printer costs <strong>$32</strong>. One child-size printed hand uses <strong>250 g</strong> of filament. What does the filament for one hand cost, in dollars?", a:"8", u:"$",
+  h:["250 g is what fraction of 1 kg (1 000 g)?","250 ÷ 1 000 = 1/4, and 1/4 of $32 = ?"],
+  s:"250 g = 1/4 of a kilogram. 32 ÷ 4 = $8 of filament for one hand."},
+ {t:"A carbon fibre running blade bends <strong>1 cm</strong> for every <strong>150 N</strong> (newtons) of force pushing down on it. When a sprinter lands, she pushes down with <strong>2 400 N</strong>. How many centimetres does the blade bend?", a:"16", u:"cm",
+  h:["How many groups of 150 N are in 2 400 N?","2 400 ÷ 150 = ?"],
+  s:"2 400 ÷ 150 = 16, so the blade bends 16 cm, then springs back and pushes the runner forward."},
+ {t:"A rule of thumb says one whole leg is about <strong>16%</strong> of a person's body mass. For a 45 kg person, a natural leg would be about 0.16 × 45 kg. A prosthetic leg for this person has a mass of <strong>2.7 kg</strong>. What <strong>percent</strong> of the natural leg's mass is that?", a:"37.5", u:"%",
+  h:["First find the natural leg's mass: 0.16 × 45 = 7.2 kg.","2.7 ÷ 7.2 × 100 = ?"],
+  s:"0.16 × 45 = 7.2 kg. 2.7 ÷ 7.2 = 0.375 = 37.5%. The prosthesis is much lighter than a real leg!"},
+ {t:"A new battery lets a microprocessor knee run for <strong>20 hours</strong> between charges. The old battery lasted <strong>16 hours</strong>. What is the <strong>percent increase</strong>?", a:"25", u:"%",
+  h:["Increase = 20 − 16 = 4 hours.","4 ÷ 16 × 100 (divide by the STARTING amount)."],
+  s:"20 − 16 = 4. 4 ÷ 16 = 0.25 = a 25% increase."},
+ {t:"A sprinter on running blades finishes the <strong>100 m</strong> in <strong>12.5 seconds</strong>. What was the average speed in <strong>km/h</strong>? (NEW: first find metres per second.)", a:"28.8", u:"km/h",
+  h:["Speed in m/s = 100 ÷ 12.5.","8 m/s × 3.6 = ? km/h"],
+  s:"100 ÷ 12.5 = 8 m/s. 8 × 3.6 = 28.8 km/h. (Check: 8 m/s × 3 600 s = 28 800 m = 28.8 km in one hour.)"},
+ {t:"A racing wheelchair's big wheel has a diameter of <strong>70 cm</strong>. Using π ≈ 22/7, how many full turns does the wheel make in a <strong>1.1 km</strong> race?", a:"500", u:"turns",
+  h:["Circumference = 22/7 × 70 = 220 cm.","1.1 km = 1 100 m = 110 000 cm. 110 000 ÷ 220 = ?"],
+  s:"22/7 × 70 = 22 × 10 = 220 cm per turn. 1.1 km = 110 000 cm. 110 000 ÷ 220 = 500 turns."},
+ {t:"A gait lab times seven steps taken by a patient testing a new knee, in seconds: <strong>1.2, 0.9, 1.0, 1.4, 1.1, 1.3, 1.0</strong>. What is the <strong>median</strong> step time? (NEW!)", a:"1.1", u:"s",
+  h:["Put the times in order from least to greatest.","0.9, 1.0, 1.0, 1.1, 1.2, 1.3, 1.4: which value is in the middle (the 4th of 7)?"],
+  s:"In order: 0.9, 1.0, 1.0, <strong>1.1</strong>, 1.2, 1.3, 1.4. The 4th value of 7 is the middle one: 1.1 s."},
+ {t:"A prosthetics clinic charges a <strong>$350</strong> fitting fee plus <strong>$120</strong> for each adjustment visit. A family's bill is <strong>$950</strong>. Write and solve an equation: how many adjustment visits were there?", a:"5", u:"visits",
+  h:["Let x = number of visits: 350 + 120x = 950.","Subtract 350 from both sides, then divide by 120."],
+  s:"350 + 120x = 950 → 120x = 600 → x = 5 visits. Check: 350 + 120 × 5 = 950 ✓."},
+ {t:"Weighing a trade-off: Blade A costs <strong>$15 000</strong> and lasts <strong>5 years</strong>. Blade B costs <strong>$9 000</strong> and lasts <strong>2 years</strong>. Per year, how many dollars <strong>more</strong> does Blade B cost than Blade A?", a:"1500", u:"$",
+  h:["Find each unit rate: dollars per year.","A: 15 000 ÷ 5 = 3 000. B: 9 000 ÷ 2 = 4 500. Subtract."],
+  s:"A: $3 000 a year. B: $4 500 a year. 4 500 − 3 000 = $1 500 more per year, so the cheaper blade actually costs more over time!"},
+ {t:"In 1980, Terry Fox ran <strong>5 373 km</strong> across Canada on his Marathon of Hope in <strong>143 days</strong>. What was his mean distance per day, to the <strong>nearest whole kilometre</strong>?", a:"38", u:"km",
+  h:["Mean = total ÷ number of days: 5 373 ÷ 143.","5 373 ÷ 143 ≈ 37.6. Round to the nearest whole number."],
+  s:"5 373 ÷ 143 ≈ 37.57, which rounds to 38 km a day, on one leg and one basic prosthetic. That's almost a full 42 km marathon, day after day!"},
+ {t:"A prosthetic leg has a mass of <strong>2.4 kg</strong>. The socket is <strong>2/5</strong> of the mass and the pylon (the tube) is <strong>1/4</strong> of the mass. The rest is the foot. What is the mass of the foot, in kg?", a:"0.84", u:"kg",
+  h:["Fraction for the foot: 1 − 2/5 − 1/4. Use twentieths: 20/20 − 8/20 − 5/20.","7/20 × 2.4 = ?"],
+  s:"1 − 8/20 − 5/20 = 7/20. 7/20 × 2.4 = 2.4 ÷ 20 × 7 = 0.12 × 7 = 0.84 kg."},
+ {t:"A titanium connector inside a leg is a solid <strong>cylinder</strong> with a radius of <strong>1 cm</strong> and a height of <strong>10 cm</strong>. Titanium has a density of <strong>4.5 g</strong> per cm³. Using π ≈ 3.14, what is the connector's mass, in grams? (NEW!)", a:"141.3", u:"g",
+  h:["Volume = π × r × r × h = 3.14 × 1 × 1 × 10.","31.4 cm³ × 4.5 g = ?"],
+  s:"V = 3.14 × 1 × 1 × 10 = 31.4 cm³. Mass = 31.4 × 4.5 = 141.3 g. Titanium is strong but light for its strength, which is why engineers love it."}
+];
+
+var PRAISE = ["Nice work, Ace!","Correct! Perfect fit! 🦿","Yes! You sprang right to it! ⚡","Excellent, Ace. That was a tough one!","Right on target! 🎯","Brilliant calculating, Ace!","You think like a prosthetics engineer! 🛠️"];
+var ENCOURAGE = ["Not quite. Check your steps and try again!","Close call. Try again, Ace! Maybe use a hint?","Hmm, not yet. Re-read the question carefully.","Keep going, Ace. Mistakes help your brain grow!"];
+
+function parseAnswer(str){
+  if(str===undefined||str===null) return NaN;
+  var s=String(str).trim().toLowerCase();
+  s=s.replace(/[\u2212\u2013]/g,"-");
+  s=s.replace(/(\d),(?=\d{3}(\D|$))/g,"$1");
+  s=s.replace(/[^0-9.\/\- ]/g," ").replace(/\s+/g," ").trim();
+  s=s.replace(/\s*\/\s*/g,"/");
+  var m;
+  if((m=s.match(/^(-?\d+) (\d+)\/(\d+)$/))){ var w=parseFloat(m[1]),n=parseFloat(m[2]),d=parseFloat(m[3]); if(d===0)return NaN; return w<0? w-n/d : w+n/d; }
+  if((m=s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/))){ var d2=parseFloat(m[2]); if(d2===0)return NaN; return parseFloat(m[1])/d2; }
+  s=s.replace(/ /g,"");
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return parseFloat(s);
+  return NaN;
+}
+function isCorrect(input,key){
+  var a=parseAnswer(input), k=parseAnswer(key);
+  if(isNaN(a)) return false;
+  var isInt=Math.abs(k-Math.round(k))<1e-12;
+  var tol=isInt?1e-9:0.005;
+  return Math.abs(a-k)<=tol;
+}
+
+function isRomanCorrect(input,key){ return String(input).replace(/\s+/g,"").toUpperCase()===key; }
+var state=[];
+function render(){
+  var box=document.getElementById("questions");
+  QUESTIONS.forEach(function(q,i){
+    state.push({correct:false,tries:0,hints:0});
+    var d=document.createElement("div");
+    d.className="box q"; d.id="q"+i;
+    d.innerHTML='<div><span class="qnum">'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text"'+(q.r?' placeholder="e.g. MMXXVI"':'')+' id="in'+i+'" aria-label="Answer to question '+(i+1)+'" autocomplete="off"> <span class="unit">'+q.u+'</span>'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i");
+    if(b.className==="check") check(i);
+    else if(b.className==="hint") hint(i);
+    else if(b.className==="sol") document.getElementById("sol"+i).style.display="block";
+  });
+  box.addEventListener("keydown",function(e){
+    if(e.key==="Enter"&&e.target.tagName==="INPUT"){ check(+e.target.id.slice(2)); }
+  });
+}
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function check(i){
+  var val=document.getElementById("in"+i).value;
+  var fb=document.getElementById("fb"+i), card=document.getElementById("q"+i);
+  if(val.trim()===""){fb.className="fb bad";fb.textContent="Type an answer first, Ace!";return;}
+  var isR=!!QUESTIONS[i].r;
+  if(isR&&!/^[ivxlcdm\s]+$/i.test(val)){fb.className="fb bad";fb.textContent="Use only Roman numeral letters: I, V, X, L, C, D, M.";return;}
+  if(!isR&&isNaN(parseAnswer(val))){fb.className="fb bad";fb.textContent="I can't read that as a number. Try something like 42, 3.5, 3/4 or 1 3/4.";return;}
+  state[i].tries++;
+  if(isR?isRomanCorrect(val,QUESTIONS[i].a):isCorrect(val,QUESTIONS[i].a)){
+    state[i].correct=true; card.className="box q right"; fb.className="fb good";
+    fb.textContent="✅ "+pick(PRAISE)+(state[i].tries===1?" (first try!)":"");
+  } else {
+    state[i].correct=false; card.className="box q wrong"; fb.className="fb bad";
+    fb.textContent="❌ "+pick(ENCOURAGE);
+    if(state[i].tries>=2) card.querySelector(".sol").style.display="inline-block";
+  }
+  updateScore();
+}
+function hint(i){
+  var q=QUESTIONS[i], s=state[i], hb=document.getElementById("hints"+i);
+  if(s.hints<q.h.length){
+    var p=document.createElement("p"); p.textContent="💡 Hint "+(s.hints+1)+": "+q.h[s.hints]; hb.appendChild(p); s.hints++;
+  }
+  if(s.hints>=q.h.length) document.querySelector("#q"+i+" .hint").disabled=true;
+  updateScore();
+}
+function counts(){
+  var c=0,first=0,h=0;
+  state.forEach(function(s){ if(s.correct){c++; if(s.tries===1)first++;} h+=s.hints; });
+  return {correct:c,first:first,hints:h};
+}
+function updateScore(){
+  var k=counts();
+  document.getElementById("scoreText").textContent="Score: "+k.correct+" / "+QUESTIONS.length+" correct · hints used: "+k.hints;
+}
+function finish(){
+  var k=counts(), n=QUESTIONS.length, pct=Math.round(100*k.correct/n);
+  var msg;
+  if(pct===100) msg="🏆 PERFECT SCORE! Incredible work, Ace. You'd be head engineer at a prosthetics lab! 🦿⚡";
+  else if(pct>=85) msg="🌟 Outstanding, Ace! That's a Grade 6–7 level performance!";
+  else if(pct>=65) msg="💪 Great effort, Ace! Review the ones you missed and try them again.";
+  else if(pct>=40) msg="👍 Good start, Ace! These problems are tough. Use the hints and solutions to learn the tricks, then try again.";
+  else msg="🌱 These are challenge problems, well above grade level. Every great engineer started as a beginner! Go through the worked examples and try again, Ace!";
+  var f=document.getElementById("final");
+  f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+k.correct+" / "+n+" ("+pct+"%)</h2>"+
+    "<p>Correct on the first try: "+k.first+" · Hints used: "+k.hints+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+render();
+updateScore();
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
