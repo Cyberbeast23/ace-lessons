@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math (Dec. 8): Six-Sided Wonders! Snowflake Scientist's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .example{border-left:8px solid #ef6c00}
+  .example h3{margin:0 0 6px;color:#e65100}
+  .step{margin:4px 0 4px 10px}
+  code,.mono{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:1px 6px;border-radius:5px}
+  .q{border-left:8px solid #90a4ae}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .qnum{font-weight:bold;color:#e65100}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  input[type=text]{font-size:1.05em;padding:8px 12px;border:2px solid #ffcc80;border-radius:10px;width:190px}
+  input[type=text]:focus{outline:none;border-color:#ef6c00;box-shadow:0 0 0 3px #ffe0b2}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold}
+  .check{background:#ef6c00;color:#fff} .check:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037} .hint:hover{background:#ffd54f}
+  .sol{background:#ce93d8;color:#311b92}
+  .unit{color:#546e7a}
+  .fb{margin-top:8px;font-weight:bold;min-height:1em}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .hints{margin-top:8px;color:#e65100;background:#fff3e0;border-radius:10px;padding:0 12px}
+  .hints p{margin:6px 0;padding:6px 0}
+  .solution{margin-top:8px;background:#f3e5f5;border-radius:10px;padding:8px 12px;display:none}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{background:#ffca28;color:#3e2723}
+  #final{display:none;font-size:1.15em;text-align:center;border:4px solid #43a047}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>❄️ Math Week 72: Six-Sided Wonders! Snowflake Scientist's Math Lab</h1>
+<p>Ace, every snowflake is a tiny ice crystal with <strong>six-fold symmetry</strong>, and studying snow is full of math. Snow scientists measure angles between a crystal's arms, magnify flakes under microscopes, track temperatures far below zero, work out how much water is hiding in a snowfall and even build "mathematical snowflakes" that grow forever. Today you're an assistant in a snow-crystal lab. You'll use <strong>angles around a point, interior angles of polygons, ratios, integers below zero, scale and magnification, repeated multiplication by a fraction (the Koch snowflake, NEW!), volume and density, rates and time, the mean, a two-step equation and fractions of a set</strong>.</p>
+<div class="box tipbox"><strong>Real-life note:</strong> Wilson Bentley really did photograph his first snow crystal in 1885 and more than 5 000 over his lifetime, Ukichiro Nakaya really did grow snow crystals in a lab, and a snow-to-water ratio of about 10 to 1 is a real rule of thumb for fresh snow, but most of the other measurements here are made up or rounded for practice. ❄️</div>
+
+<h2>Part 1: Learn the Moves</h2>
+
+<div class="box tipbox">
+  <strong>The 4-Step Problem Solver (a snow scientist's checklist):</strong>
+  <ol>
+    <li><strong>Read</strong>: What is the question actually asking? Underline the numbers and units (mm, cm, m, km, °, °C, kg, m³, m/s, %).</li>
+    <li><strong>Plan</strong>: Which tool fits? An angle fact, a ratio, an integer number line, a scale, a formula or an equation?</li>
+    <li><strong>Solve</strong>: Do one step at a time and write each step down.</li>
+    <li><strong>Check</strong>: Is my answer reasonable? A snowflake isn't 2 m wide, and 10 cm of snow doesn't melt into 50 cm of water!</li>
+  </ol>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 1: Angles around a point</h3>
+  <p class="step">A full turn around a point is <strong>360°</strong>. If 8 equal slices meet at the centre of a pizza, each slice's angle is 360° ÷ 8 = <strong>45°</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 2: Interior angles of a polygon</h3>
+  <p class="step">From one corner, you can split any polygon with n sides into <strong>n − 2 triangles</strong>, and each triangle's angles add up to 180°. So the interior angles add up to <strong>(n − 2) × 180°</strong>. A pentagon: (5 − 2) × 180° = <strong>540°</strong>. In a <em>regular</em> pentagon all angles are equal: 540° ÷ 5 = <strong>108°</strong> each.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 3: Ratios: snow to water</h3>
+  <p class="step">A snow-to-water ratio of <strong>10 : 1</strong> means 10 cm of snow melts into 1 cm of water. So 25 cm of snow → 25 ÷ 10 = 2.5 cm = <strong>25 mm</strong> of water. Fluffier snow has a bigger ratio, like 20 : 1.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 4: Integers: temperature changes</h3>
+  <p class="step">On a thermometer number line, going from <strong>−12 °C</strong> to <strong>3 °C</strong>: count 12 degrees up to 0, then 3 more. The change is 12 + 3 = <strong>15 °C</strong>. (Or subtract: 3 − (−12) = 3 + 12 = 15.)</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 5: Scale and magnification</h3>
+  <p class="step"><strong>Magnification = image size ÷ real size</strong>, with both in the same units. A 2 mm crystal that appears 8 cm wide in a photo: 8 cm = 80 mm, and 80 ÷ 2 = <strong>40 times</strong> bigger (40×).</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 6: Repeated multiplication by a fraction (NEW!)</h3>
+  <p class="step">If something is multiplied by 3/2 at every step, then after two steps 8 becomes 8 × 3/2 × 3/2 = 12 × 3/2 = <strong>18</strong>. A shortcut: 8 × (3/2)² = 8 × 9/4 = <strong>18</strong>. The small 2 (an <em>exponent</em>) means <em>multiply by this fraction 2 times</em>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 7: Volume and mass</h3>
+  <p class="step">Volume of a box = length × width × height. Convert to the same unit first! A snow pile 2 m × 1 m × 50 cm: 50 cm = 0.5 m, so V = 2 × 1 × 0.5 = <strong>1 m³</strong>. If that snow has a density of 200 kg per m³, its mass is 1 × 200 = <strong>200 kg</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 8: Rates and time</h3>
+  <p class="step"><strong>Time = distance ÷ speed</strong>. Something falling 600 m at 1.2 m/s takes 600 ÷ 1.2 = <strong>500 s</strong>, which is 500 ÷ 60 = 8 min 20 s.</p>
+</div>
+
+<h2>Part 2: The Challenge (15 problems)</h2>
+<p>Type your answer and press <strong>Check</strong> (or Enter). Negative numbers like <span class="mono">-35</span>, fractions like <span class="mono">3/4</span>, mixed numbers like <span class="mono">1 3/4</span>, or decimals like <span class="mono">1.75</span> are fine. Don't type the units or % signs, and you may use spaces or commas in big numbers (1 000 000). Stuck? Press <strong>Hint</strong>. After 2 tries, you can see a full solution.</p>
+
+<div id="questions"></div>
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText">Score: 0 / 15 correct</span>
+  <button id="finishBtn" type="button">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var NAME = "Ace";
+var TABLE = '';
+var QUESTIONS = [
+ {t:"A stellar snowflake has <strong>6</strong> arms spaced evenly around its centre. What is the angle between two neighbouring arms?", a:"60", u:"°",
+  h:["All the way around the centre is 360°.","360 ÷ 6 = ?"],
+  s:"360° ÷ 6 = 60°. That's why snowflakes have six-fold symmetry: turn one 60° and it looks the same!"},
+ {t:"Every snow crystal is built on a <strong>hexagon</strong> (6 sides). What is the <strong>sum</strong> of the interior angles of a hexagon?", a:"720", u:"°",
+  h:["Use (n − 2) × 180° with n = 6.","4 × 180 = ?"],
+  s:"(6 − 2) × 180° = 4 × 180° = 720°. A hexagon can be split into 4 triangles from one corner."},
+ {t:"A simple snow crystal is a <strong>regular</strong> hexagon, so all six interior angles are equal. How many degrees is each one?", a:"120", u:"°",
+  h:["You found the total in the last question: 720°.","720 ÷ 6 = ?"],
+  s:"720° ÷ 6 = 120°. Notice 120° + 60° = 180°: the inside angle and the angle between the arms are supplementary!"},
+ {t:"Light, fluffy powder at a ski hill has a snow-to-water ratio of <strong>15 : 1</strong>. Overnight, <strong>45 cm</strong> of this powder falls. How deep would the water be if it all melted, in <strong>millimetres</strong>?", a:"30", u:"mm",
+  h:["45 ÷ 15 = how many centimetres of water?","1 cm = 10 mm."],
+  s:"45 ÷ 15 = 3 cm of water = 30 mm. Most of that powder was air!"},
+ {t:"Inside a cloud where snowflakes are growing, the temperature is <strong>−15 °C</strong>. Down at the ground it's <strong>2 °C</strong>, so the flakes start to melt on the way down. How many degrees warmer is it at the ground?", a:"17", u:"°C",
+  h:["Count up from −15 to 0, then from 0 to 2.","15 + 2 = ?"],
+  s:"From −15 °C to 0 °C is 15 degrees, and 0 °C to 2 °C is 2 more: 15 + 2 = 17 °C warmer. (2 − (−15) = 17.)"},
+ {t:"A weather balloon measures <strong>−4 °C</strong> at a height of <strong>1 000 m</strong>. Today the air gets <strong>5.5 °C colder</strong> for every <strong>1 000 m</strong> it rises. At what height, in metres, will the balloon reach <strong>−15 °C</strong>, where star-shaped snowflakes grow best?", a:"3000", u:"m",
+  h:["How many degrees colder does it need to get? From −4 to −15 is 11 degrees.","11 ÷ 5.5 = 2, so it must rise 2 000 m more. Add that to 1 000 m."],
+  s:"−4 − (−15) = 11 degrees colder. 11 ÷ 5.5 = 2 groups of 1 000 m = 2 000 m higher. 1 000 + 2 000 = 3 000 m."},
+ {t:"A snow crystal <strong>3 mm</strong> across appears <strong>15 cm</strong> wide in a photograph taken through a microscope. What is the magnification? (Answer with a number of times.)", a:"50", u:"times",
+  h:["Change 15 cm into millimetres first: 15 cm = 150 mm.","150 ÷ 3 = ?"],
+  s:"15 cm = 150 mm. 150 ÷ 3 = 50, so the photo is magnified 50 times (50×)."},
+ {t:"Wilson Bentley photographed more than <strong>5 000</strong> snow crystals over <strong>46</strong> winters. Using 5 000, what was his mean number of photos per winter, to the <strong>nearest whole number</strong>?", a:"109", u:"photos",
+  h:["Mean = total ÷ number of winters: 5 000 ÷ 46.","5 000 ÷ 46 ≈ 108.7. Round to the nearest whole number."],
+  s:"5 000 ÷ 46 ≈ 108.7, which rounds to 109 photos per winter, each one caught before it melted!"},
+ {t:"The <strong>Koch snowflake</strong> is a mathematical snowflake. Start with a triangle whose perimeter is <strong>81 cm</strong>. At every step, a small bump is added to each side, which multiplies the perimeter by <strong>4/3</strong>. What is the perimeter after <strong>3</strong> steps, in cm? (NEW!)", a:"192", u:"cm",
+  h:["Step 1: 81 × 4/3 = 108. Keep going two more times.","81 × (4/3)³ = 81 × 64/27 = 3 × 64."],
+  s:"81 → 108 → 144 → 192 cm. Or 81 × 64/27 = 3 × 64 = 192 cm. If you kept going forever, the perimeter would grow forever, but the area never gets very big!"},
+ {t:"Ace shovels a driveway <strong>6 m</strong> long and <strong>3 m</strong> wide, covered with <strong>20 cm</strong> of fresh snow. The snow has a density of <strong>150 kg per m³</strong>. What is the total mass of the snow, in kg?", a:"540", u:"kg",
+  h:["Change 20 cm into metres: 0.2 m. Volume = 6 × 3 × 0.2.","3.6 m³ × 150 kg = ?"],
+  s:"V = 6 × 3 × 0.2 = 3.6 m³. Mass = 3.6 × 150 = 540 kg. That's like lifting more than seven adults, one shovelful at a time!"},
+ {t:"A <strong>2 L</strong> (2 000 mL) jar packed with fresh snow melts into <strong>180 mL</strong> of water. What <strong>percent</strong> of the jar's volume does the meltwater fill?", a:"9", u:"%",
+  h:["Part ÷ whole: 180 ÷ 2 000.","0.09 × 100 = ?"],
+  s:"180 ÷ 2 000 = 0.09 = 9%. So about 91% of that fresh snow was air."},
+ {t:"A snowflake falls at about <strong>0.9 m/s</strong> from the bottom of a cloud <strong>2.7 km</strong> above the ground. How many <strong>minutes</strong> does its trip take?", a:"50", u:"min",
+  h:["2.7 km = 2 700 m. Time = 2 700 ÷ 0.9 seconds.","3 000 s ÷ 60 = ? minutes"],
+  s:"2 700 ÷ 0.9 = 3 000 s. 3 000 ÷ 60 = 50 minutes of drifting down!"},
+ {t:"A ski hill's snow base is <strong>85 cm</strong> deep. Each snowy day adds <strong>12 cm</strong> to the base. Write and solve an equation: after how many days will the base be <strong>157 cm</strong>?", a:"6", u:"days",
+  h:["Let x = number of days: 85 + 12x = 157.","Subtract 85 from both sides, then divide by 12."],
+  s:"85 + 12x = 157 → 12x = 72 → x = 6 days. Check: 85 + 12 × 6 = 157 ✓."},
+ {t:"A mountain weather station recorded this snowfall, in cm: Nov. <strong>64</strong>, Dec. <strong>148</strong>, Jan. <strong>172</strong>, Feb. <strong>119</strong>, Mar. <strong>97</strong>. What was the <strong>mean</strong> monthly snowfall, in cm?", a:"120", u:"cm",
+  h:["Add the five months together.","600 ÷ 5 = ?"],
+  s:"64 + 148 + 172 + 119 + 97 = 600 cm. 600 ÷ 5 = 120 cm per month."},
+ {t:"Ace's class photographs <strong>40</strong> snow crystals. <strong>3/8</strong> of them are star-shaped dendrites, <strong>1/4</strong> are flat plates and <strong>1/5</strong> are columns. The rest are needles. How many needles are there?", a:"7", u:"needles",
+  h:["Find each group: 3/8 of 40, 1/4 of 40 and 1/5 of 40.","15 + 10 + 8 = 33. 40 − 33 = ?"],
+  s:"3/8 × 40 = 15 dendrites, 1/4 × 40 = 10 plates, 1/5 × 40 = 8 columns. 15 + 10 + 8 = 33, so 40 − 33 = 7 needles."}
+];
+
+var PRAISE = ["Nice work, Ace!","Correct! Crystal clear! ❄️","Yes! Six-sided success! ⭐","Excellent, Ace. That was a tough one!","Right on target! 🎯","Brilliant calculating, Ace!","You think like a snow scientist! 🔬"];
+var ENCOURAGE = ["Not quite. Check your steps and try again!","Close call. Try again, Ace! Maybe use a hint?","Hmm, not yet. Re-read the question carefully.","Keep going, Ace. Mistakes help your brain grow!"];
+
+function parseAnswer(str){
+  if(str===undefined||str===null) return NaN;
+  var s=String(str).trim().toLowerCase();
+  s=s.replace(/[\u2212\u2013]/g,"-");
+  s=s.replace(/(\d),(?=\d{3}(\D|$))/g,"$1");
+  s=s.replace(/[^0-9.\/\- ]/g," ").replace(/\s+/g," ").trim();
+  s=s.replace(/\s*\/\s*/g,"/");
+  var m;
+  if((m=s.match(/^(-?\d+) (\d+)\/(\d+)$/))){ var w=parseFloat(m[1]),n=parseFloat(m[2]),d=parseFloat(m[3]); if(d===0)return NaN; return w<0? w-n/d : w+n/d; }
+  if((m=s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/))){ var d2=parseFloat(m[2]); if(d2===0)return NaN; return parseFloat(m[1])/d2; }
+  s=s.replace(/ /g,"");
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return parseFloat(s);
+  return NaN;
+}
+function isCorrect(input,key){
+  var a=parseAnswer(input), k=parseAnswer(key);
+  if(isNaN(a)) return false;
+  var isInt=Math.abs(k-Math.round(k))<1e-12;
+  var tol=isInt?1e-9:0.005;
+  return Math.abs(a-k)<=tol;
+}
+
+function isRomanCorrect(input,key){ return String(input).replace(/\s+/g,"").toUpperCase()===key; }
+var state=[];
+function render(){
+  var box=document.getElementById("questions");
+  QUESTIONS.forEach(function(q,i){
+    state.push({correct:false,tries:0,hints:0});
+    var d=document.createElement("div");
+    d.className="box q"; d.id="q"+i;
+    d.innerHTML='<div><span class="qnum">'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text"'+(q.r?' placeholder="e.g. MMXXVI"':'')+' id="in'+i+'" aria-label="Answer to question '+(i+1)+'" autocomplete="off"> <span class="unit">'+q.u+'</span>'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i");
+    if(b.className==="check") check(i);
+    else if(b.className==="hint") hint(i);
+    else if(b.className==="sol") document.getElementById("sol"+i).style.display="block";
+  });
+  box.addEventListener("keydown",function(e){
+    if(e.key==="Enter"&&e.target.tagName==="INPUT"){ check(+e.target.id.slice(2)); }
+  });
+}
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function check(i){
+  var val=document.getElementById("in"+i).value;
+  var fb=document.getElementById("fb"+i), card=document.getElementById("q"+i);
+  if(val.trim()===""){fb.className="fb bad";fb.textContent="Type an answer first, Ace!";return;}
+  var isR=!!QUESTIONS[i].r;
+  if(isR&&!/^[ivxlcdm\s]+$/i.test(val)){fb.className="fb bad";fb.textContent="Use only Roman numeral letters: I, V, X, L, C, D, M.";return;}
+  if(!isR&&isNaN(parseAnswer(val))){fb.className="fb bad";fb.textContent="I can't read that as a number. Try something like 42, 3.5, 3/4 or 1 3/4.";return;}
+  state[i].tries++;
+  if(isR?isRomanCorrect(val,QUESTIONS[i].a):isCorrect(val,QUESTIONS[i].a)){
+    state[i].correct=true; card.className="box q right"; fb.className="fb good";
+    fb.textContent="✅ "+pick(PRAISE)+(state[i].tries===1?" (first try!)":"");
+  } else {
+    state[i].correct=false; card.className="box q wrong"; fb.className="fb bad";
+    fb.textContent="❌ "+pick(ENCOURAGE);
+    if(state[i].tries>=2) card.querySelector(".sol").style.display="inline-block";
+  }
+  updateScore();
+}
+function hint(i){
+  var q=QUESTIONS[i], s=state[i], hb=document.getElementById("hints"+i);
+  if(s.hints<q.h.length){
+    var p=document.createElement("p"); p.textContent="💡 Hint "+(s.hints+1)+": "+q.h[s.hints]; hb.appendChild(p); s.hints++;
+  }
+  if(s.hints>=q.h.length) document.querySelector("#q"+i+" .hint").disabled=true;
+  updateScore();
+}
+function counts(){
+  var c=0,first=0,h=0;
+  state.forEach(function(s){ if(s.correct){c++; if(s.tries===1)first++;} h+=s.hints; });
+  return {correct:c,first:first,hints:h};
+}
+function updateScore(){
+  var k=counts();
+  document.getElementById("scoreText").textContent="Score: "+k.correct+" / "+QUESTIONS.length+" correct · hints used: "+k.hints;
+}
+function finish(){
+  var k=counts(), n=QUESTIONS.length, pct=Math.round(100*k.correct/n);
+  var msg;
+  if(pct===100) msg="🏆 PERFECT SCORE! Incredible work, Ace. You'd be head scientist at a snow-crystal lab! ❄️🔬";
+  else if(pct>=85) msg="🌟 Outstanding, Ace! That's a Grade 6–7 level performance!";
+  else if(pct>=65) msg="💪 Great effort, Ace! Review the ones you missed and try them again.";
+  else if(pct>=40) msg="👍 Good start, Ace! These problems are tough. Use the hints and solutions to learn the tricks, then try again.";
+  else msg="🌱 These are challenge problems, well above grade level. Every great scientist started as a beginner! Go through the worked examples and try again, Ace!";
+  var f=document.getElementById("final");
+  f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+k.correct+" / "+n+" ("+pct+"%)</h2>"+
+    "<p>Correct on the first try: "+k.first+" · Hints used: "+k.hints+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+render();
+updateScore();
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

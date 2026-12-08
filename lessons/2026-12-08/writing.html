@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Dec. 8): Syllable Poetry (A Haiku Sequence and a Cinquain) + Grammar Clinic</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#fff8f0;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .senses{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .senses .side{border-radius:14px;padding:10px 16px;background:#fff3e0}
+  .ts{background:#ffcc80;border-radius:5px;padding:1px 3px}
+  .ev{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+  .ex{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .cs{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .legend span{display:inline-block;margin:4px 8px 4px 0;font-size:.85em}
+  .model{font-family:Georgia,"Times New Roman",serif;font-size:1.05em;line-height:1.9}
+  .row{padding:10px 6px;border-bottom:1px dashed #ddd}
+  .row.right{background:#f1f8e9} .row.wrong{background:#fff5f5}
+  select{font-size:.9em;padding:5px 8px;border-radius:8px;border:2px solid #ffb74d;font-family:inherit}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .bad-sent{font-family:Consolas,"Courier New",monospace;background:#ffebee;padding:6px 10px;border-radius:8px;display:inline-block;margin:6px 0}
+  input.fix{width:100%;box-sizing:border-box;font-size:1em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;font-family:inherit}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;font-family:inherit}
+  .go{background:#ef6c00;color:#fff} .go:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037}
+  .blue{background:#1e88e5;color:#fff}
+  .purple{background:#8e24aa;color:#fff}
+  .grey{background:#cfd8dc;color:#263238}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:300px;font-size:1.05em;line-height:1.7;font-family:Georgia,"Times New Roman",serif;padding:14px;border:3px solid #ffb74d;border-radius:12px}
+  textarea:focus{outline:none;border-color:#ef6c00}
+  .counter{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0;font-weight:bold}
+  .meter{flex:1;min-width:200px;height:18px;background:#e0e0e0;border-radius:9px;overflow:hidden}
+  .meter div{height:100%;width:0;background:#ffb300;transition:width .2s}
+  .checklist label{display:block;padding:6px 4px;cursor:pointer}
+  .checklist input{transform:scale(1.4);margin-right:10px}
+  .prompts label{display:block;background:#fff3e0;border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:.85em}
+  .flow span.st{background:#e3f2fd;border:2px solid #1e88e5;border-radius:8px;padding:4px 10px;font-weight:bold;color:#0d47a1}
+  .flow span.ar{color:#1e88e5;font-weight:bold}
+  .prompts input{transform:scale(1.3);margin-right:8px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .w5{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:10px 0}
+  .w5 label{display:block;font-weight:bold;color:#e65100}
+  .w5 input{width:100%;box-sizing:border-box;font-size:.95em;padding:6px 10px;border:2px solid #ffb74d;border-radius:8px;font-family:inherit}
+  #printArea{display:none}
+  @media print{
+    body{background:#fff;font-size:14pt}
+    .wrap,#scoreBox{display:none !important}
+    #printArea{display:block;font-family:Georgia,serif;line-height:1.8}
+    #printArea h1{font-size:18pt;margin:0 0 6pt}
+    #printArea .meta{font-size:11pt;color:#444}
+    #printArea .text{white-space:pre-wrap;border-top:1px solid #999;padding-top:10pt;margin-top:10pt}
+    #printArea .lines{margin-top:24pt;border-top:1px solid #999;padding-top:6pt;font-size:11pt}
+  }
+  .spk{background:#bbdefb;border-radius:5px;padding:1px 3px}
+  .stg{background:#ffe0b2;border-radius:5px;padding:1px 3px;font-style:italic}
+  .inr{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .fin{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>✍️ Writing Week 72: Syllable Poetry — A Snowflake Haiku Sequence and a Cinquain ❄️📝</h1>
+<p>Yesterday you wrote a story with a big turning point. Today, Ace, you'll write <strong>syllable poetry</strong>: tiny poems with strict syllable counts, where every single word has to earn its place. A <strong>haiku</strong> is a three-line poem from Japan that captures one small moment in nature, and a <strong>cinquain</strong> (say "sin-CANE") is a five-line poem invented by the American poet Adelaide Crapsey. Snowflakes are perfect subjects: small, exact, symmetrical and gone in a moment. Today's reading showed how comparisons make science come alive, so your poems will use them too!</p>
+
+<h2>Part 1: The Lesson</h2>
+<div class="box">
+  <h3 style="margin-top:0">The six steps of a syllable poet ❄️</h3>
+  <p>A <strong>syllable</strong> is one beat of sound in a word. <em>Snow</em> has 1, <em>snow-flake</em> has 2, <em>crys-tal-line</em> has 3. To count, clap each beat, or put your hand under your chin: your chin drops once for every syllable.</p>
+  <div class="flow"><span class="st">Observe</span><span class="ar">→</span><span class="st">Choose one moment</span><span class="ar">→</span><span class="st">Haiku 5-7-5</span><span class="ar">→</span><span class="st">Add a turn</span><span class="ar">→</span><span class="st">Cinquain 2-4-6-8-2</span><span class="ar">→</span><span class="st">Title &amp; polish</span></div>
+  <div class="senses">
+    <div class="side"><strong>1. Observe:</strong> look, listen, touch. Jot sense details: the squeak of boots, the sting on your cheeks, the glitter of a streetlight on falling snow.</div>
+    <div class="side"><strong>2. Choose one moment:</strong> a haiku is a snapshot, not a movie. One flake landing beats "all of winter."</div>
+    <div class="side"><strong>3. Haiku (5-7-5):</strong> line 1 has 5 syllables, line 2 has 7 and line 3 has 5. Include a <strong>season word</strong> (like <em>frost, snow, mitten</em>) and write in the present tense.</div>
+    <div class="side"><strong>4. Add a turn:</strong> many haiku have a small surprise or shift, often in the last line, marked by a dash or a pause. It makes the reader say "Oh!"</div>
+    <div class="side"><strong>5. Cinquain (2-4-6-8-2):</strong> line 1 names the topic (2 syllables), line 2 describes it (4), line 3 shows action, often with <em>-ing</em> words (6), line 4 gives a feeling or thought (8) and line 5 renames the topic (2).</div>
+    <div class="side"><strong>6. Title &amp; polish:</strong> recount every line, swap weak words for exact ones and read it aloud. Give the set a title.</div>
+  </div>
+  <h3>Five poet's tools (from today's reading!)</h3>
+  <ul>
+    <li><strong>Simile:</strong> <em>snow falls like torn paper</em> · <strong>Metaphor:</strong> <em>the pond is a silver mirror</em> · <strong>Personification:</strong> <em>the wind whispers</em></li>
+    <li><strong>Alliteration:</strong> repeating the first sound: <em>soft, silent snow</em> · <strong>Onomatopoeia:</strong> sound words: <em>crunch, squeak, hiss</em></li>
+    <li><strong>Imagery:</strong> exact sense details that let the reader see, hear, feel, smell or taste the moment.</li>
+    <li><strong>Exact nouns and strong verbs</strong> beat extra adjectives: <em>flakes swirl</em> says more than <em>the very pretty snow moves</em>.</li>
+    <li><strong>Line breaks</strong> are like tiny pauses. End a line on a strong word.</li>
+  </ul>
+  <p><strong>Poet's rule:</strong> after reading your poems, a reader should be able to <em>see</em> one clear moment, <em>feel</em> something and notice at least one fresh comparison.</p>
+</div>
+
+<div class="box tipbox">
+  <h3 style="margin-top:0">Mini-lesson: grammar for poets 🖋️</h3>
+  <p><strong>Its vs. it's:</strong> <em>its</em> shows ownership (<em>the flake lost <u>its</u> arms</em>). <em>It's</em> means <em>it is</em> or <em>it has</em> (<em><u>It's</u> snowing!</em>). Test: if you can say "it is," use <em>it's</em>.</p>
+  <p><strong>Hyphenated compound adjectives:</strong> when two words work together to describe a noun that comes after them, join them with a hyphen. ✅ <em>a six-armed star</em> ✅ <em>the snow-covered field</em> ✅ <em>a 2-mm crystal</em> ... but ✅ <em>the field was snow covered</em> (no noun after it, no hyphen needed).</p>
+  <p><strong>Commas between equal adjectives:</strong> if you could put <em>and</em> between two describing words, use a comma: <em>a cold, quiet night</em> (cold <em>and</em> quiet).</p>
+  <p><strong>Canadian spelling:</strong> <em>grey, colour, favourite, centre, metre, neighbour</em>.</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Model poems: "Letters from the Sky" (a haiku sequence and a cinquain)</h3>
+  <p class="legend"><span class="spk">Haiku 1: noticing</span><span class="stg">Haiku 2: zooming in</span><span class="inr">Haiku 3: the turn</span><span class="fin">Cinquain</span></p>
+  <div class="model">
+  <p><span class="spk">Grey clouds hold their breath, (5)<br>one white feather drifts, then ten, (7)<br>then the whole sky falls. (5)</span></p>
+  <p><span class="stg">On my dark mitten (5)<br>a six-armed star of ice lands, (7)<br>lace no hands could sew. (5)</span></p>
+  <p><span class="inr">I breathe out to look — (5)<br>its arms soften, shrink and blur, (7)<br>a drop of water. (5)</span></p>
+  <p><span class="fin">Snowflake (2)<br>tiny, frozen (4)<br>spinning, sparkling, falling (6)<br>a secret message from the clouds (8)<br>Ice-star (2)</span></p>
+  </div>
+  <p><strong>Notice:</strong> each haiku is <strong>one moment</strong> in the present tense, with season words (<em>clouds, mitten, ice</em>). The first haiku uses <strong>personification</strong> (<em>clouds hold their breath</em>) and a <strong>metaphor</strong> (<em>one white feather</em>). The second zooms in and ends with a metaphor (<em>lace no hands could sew</em>). The third has a <strong>turn</strong>: the dash marks the pause, and the surprise is that Ace's own warm breath melts the flake, like Wilson Bentley's problem in today's reading. The cinquain follows <strong>2-4-6-8-2</strong>, uses <em>-ing</em> action words in line 3, borrows Nakaya's idea (snowflakes as messages) in line 4 and renames the snowflake with a <strong>hyphenated compound</strong>, <em>Ice-star</em>. The poet also uses <em>its</em> correctly and Canadian spelling (<em>grey</em>).</p>
+</div>
+
+<h2>Part 2: Name That Poet's Tool</h2>
+<div class="box">
+  <p>Each line comes from a winter poem by a Grade 6 student named Priya. Choose which <strong>poet's tool</strong> each line shows best.</p>
+  <div id="labelRows"></div>
+  <div class="btnrow"><button type="button" class="go" id="checkLabels">Check my answers</button></div>
+  <div class="fb" id="labelFb"></div>
+</div>
+
+<h2>Part 3: Grammar Clinic ❄️</h2>
+<div class="box tipbox">Great poems deserve great grammar! <strong>Section A:</strong> pick the correct choice. <strong>Section B:</strong> type the sentence again with <em>all</em> mistakes fixed. We use <strong>Canadian spelling</strong> (grey, colour, favourite). Today, watch <strong>its and it's</strong>, <strong>hyphenated compound adjectives</strong>, <strong>syllable counts</strong>, <strong>capital letters</strong> and <strong>Canadian spelling</strong>.</div>
+<h3>Section A: Pick the correct choice</h3>
+<div id="gmc"></div>
+<h3>Section B: Fix the sentence</h3>
+<p>Retype the whole sentence correctly, with capital letters and punctuation. Each one has <strong>at least two</strong> mistakes.</p>
+<div id="gfix"></div>
+
+<h2>Part 4: Your Turn to Write</h2>
+<div class="box">
+  <h3 style="margin-top:0">Step 1: Choose your topic</h3>
+  <p>Pick <strong>one</strong> prompt. You'll write <strong>three haiku</strong> (5-7-5) that work together as a sequence, with a <strong>turn</strong> in at least one of them, plus <strong>one cinquain</strong> (2-4-6-8-2). Use at least <strong>two different poet's tools</strong> (simile, metaphor, personification, alliteration, onomatopoeia or imagery). Plan in the boxes first, then write.</p>
+  <div class="prompts" id="prompts">
+    <label><input type="radio" name="prompt" value="Option A: The life of a snowflake, from speck of dust to landing" checked> ❄️ <strong>Option A: A Snowflake's Journey.</strong> Follow one snowflake from today's reading: born on a speck of dust in a cloud, growing arms at −15 °C, drifting down for 50 minutes and landing somewhere surprising. One haiku for each stage. Do NOT copy the model poems. Use your own images!</label>
+    <label><input type="radio" name="prompt" value="Option B: A real winter moment from your own life"> ⛄ <strong>Option B: My Winter Moment.</strong> Write about a real snowy moment you remember: the first snowfall of the year, a sledding run, a snowball fight, a walk home at dusk or a snow day. Zoom in on small, exact details.</label>
+    <label><input type="radio" name="prompt" value="Option C: Another kind of ice or winter weather"> 🧊 <strong>Option C: Ice, Frost and Storms.</strong> Choose another frozen wonder: frost ferns on a window, an icicle, hail, a frozen lake, a blizzard or a hidden vole tunnel under the snow. Mix a science fact into at least one poem.</label>
+  </div>
+  <p><strong>Plan your poems:</strong> jot a few words in each box. (These notes save with your writing.)</p>
+  <div class="w5" id="w5">
+    <div><label for="w5who">My topic and the one moment for each haiku</label><input id="w5who" type="text" autocomplete="off"></div>
+    <div><label for="w5place">Season words and setting (where and when?)</label><input id="w5place" type="text" autocomplete="off"></div>
+    <div><label for="w5facts">Sight and touch details</label><input id="w5facts" type="text" autocomplete="off"></div>
+    <div><label for="w5senses">Sound, smell and taste details (onomatopoeia?)</label><input id="w5senses" type="text" autocomplete="off"></div>
+    <div><label for="w5feel">My comparisons (a simile, metaphor or personification)</label><input id="w5feel" type="text" autocomplete="off"></div>
+    <div><label for="w5closing">My turn or surprise (and my cinquain's rename in line 5)</label><input id="w5closing" type="text" autocomplete="off"></div>
+  </div>
+
+  <h3>Step 2: Write your poems</h3>
+  <p><strong>Goal:</strong> a title, <strong>three haiku</strong> and <strong>one cinquain</strong> (about <strong>60 to 200 words</strong> in total, including a short <strong>Poet's note</strong> of two or three sentences explaining your favourite image). <strong>Count every line</strong> and write the number of syllables in brackets at the end, like the model. When you're done, read your poems to Dad slowly, pausing at every line break.</p>
+  <p><button type="button" class="hint" id="templateBtn">📋 Add the layout for me</button></p>
+  <label for="essay"><strong>Write here, Ace:</strong></label>
+  <textarea id="essay" placeholder="Title: ____&#10;&#10;Haiku 1 (5-7-5)&#10;...&#10;&#10;Haiku 2 (5-7-5)&#10;...&#10;&#10;Haiku 3, with a turn (5-7-5)&#10;...&#10;&#10;Cinquain (2-4-6-8-2)&#10;...&#10;&#10;Poet's note: ..."></textarea>
+  <div class="counter">
+    <span id="wc">0 words</span>
+    <span id="sc">0 sentences</span>
+    <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+  </div>
+  <div class="fb" id="wcMsg">Aim for 60 to 200 words.</div>
+  <p style="font-size:.8em;color:#607d8b" id="saveNote">Your writing is saved automatically in this browser as you type.</p>
+
+  <h3>Self-check before you finish ✅</h3>
+  <div class="checklist" id="checklist">
+    <label><input type="checkbox"> I wrote <strong>three haiku</strong>, and I counted every line: <strong>5-7-5</strong>.</label>
+    <label><input type="checkbox"> Each haiku shows <strong>one moment</strong>, in the present tense, with a <strong>season word</strong>.</label>
+    <label><input type="checkbox"> At least one haiku has a <strong>turn</strong> or surprise.</label>
+    <label><input type="checkbox"> My <strong>cinquain</strong> follows <strong>2-4-6-8-2</strong> and line 5 renames the topic.</label>
+    <label><input type="checkbox"> I used at least <strong>two different poet's tools</strong> (simile, metaphor, personification, alliteration, onomatopoeia, imagery).</label>
+    <label><input type="checkbox"> I checked <strong>its/it's</strong>, hyphenated <strong>compound adjectives</strong> and <strong>Canadian spelling</strong>, and I gave my poems a title.</label>
+    <label><input type="checkbox"> I read every poem out loud and swapped any weak word for a sharper one.</label>
+  </div>
+  <div class="btnrow">
+    <button type="button" class="blue" id="downloadBtn">⬇️ Download my writing (for Dad)</button>
+    <button type="button" class="purple" id="printBtn">🖨️ Print my writing</button>
+    <button type="button" class="grey" id="clearBtn">Start over</button>
+  </div>
+  <div class="fb" id="doneMsg"></div>
+</div>
+
+<div id="scoreBox"><span id="scoreText"></span><span>Poems complete, Ace! ❄️📝</span></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+var NAME="Ace";
+var PRAISE=["Nice work, Ace!","Correct! Great editing eye!","Yes! Crystal clear! ❄️","Excellent, poet Ace!","Every syllable counts! 🌟"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+var LABELS=["Simile", "Metaphor", "Personification", "Alliteration", "Onomatopoeia", "Imagery (sense details)"];
+var LABEL_ITEMS=[
+ {s:"The snowflakes tumbled down like torn paper from the sky.", a:"Simile"},
+ {s:"The frozen pond was a silver mirror at the bottom of the hill.", a:"Metaphor"},
+ {s:"The wind whispered secrets to the sleeping pine trees.", a:"Personification"},
+ {s:"Soft, silent snow settled on the sidewalk.", a:"Alliteration"},
+ {s:"Crunch, crunch, squeak went my boots on the path.", a:"Onomatopoeia"},
+ {s:"Icy flakes stung my cheeks, and the air smelled of woodsmoke and pine.", a:"Imagery (sense details)"}
+];
+var labelScore=0, labelChecked=false;
+function buildLabels(){
+  var box=document.getElementById("labelRows");
+  LABEL_ITEMS.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="row"; d.id="lr"+i;
+    var sel='<select id="ls'+i+'" aria-label="Job of sentence '+(i+1)+'"><option value="">- choose -</option>';
+    LABELS.forEach(function(l){sel+='<option>'+l+'</option>';});
+    sel+='</select>';
+    d.innerHTML='<strong>'+(i+1)+'.</strong> '+it.s+'<br>'+sel+' <span id="lm'+i+'"></span>';
+    box.appendChild(d);
+  });
+}
+function checkLabels(){
+  var sc=0;
+  LABEL_ITEMS.forEach(function(it,i){
+    var ok=document.getElementById("ls"+i).value===it.a; if(ok)sc++;
+    document.getElementById("lr"+i).className="row "+(ok?"right":"wrong");
+    document.getElementById("lm"+i).textContent=ok?"✅":"❌";
+  });
+  labelScore=sc; labelChecked=true;
+  var fb=document.getElementById("labelFb");
+  if(sc===LABEL_ITEMS.length){fb.className="fb good";fb.textContent="🌟 "+sc+" / "+LABEL_ITEMS.length+". "+pick(PRAISE)+" You can spot every poet's tool!";}
+  else{fb.className="fb bad";fb.textContent=sc+" / "+LABEL_ITEMS.length+". Hint: like or as = simile; says one thing IS another = metaphor; a non-human thing acts human = personification; the same first sound repeated = alliteration; a sound word = onomatopoeia; exact details for the senses = imagery.";}
+  updateScore();
+}
+
+var GMC=[
+ {q:"Which word correctly completes the sentence? <em>The snowflake landed on my mitten, and ___ arms began to melt.</em>",
+  o:["it's", "its", "its'", "it is"], a:1,
+  e:"The arms belong to the snowflake, so we need the possessive <em>its</em> (no apostrophe). <em>It's</em> means <em>it is</em>."},
+ {q:"Which phrase uses a <strong>hyphenated compound adjective</strong> correctly?",
+  o:["a six armed crystal", "a six-armed-crystal", "a six-armed crystal", "a-six armed crystal"], a:2,
+  e:"<em>Six</em> and <em>armed</em> work together to describe <em>crystal</em>, so they are joined with one hyphen: <em>six-armed</em>."},
+ {q:"Which line has <strong>exactly 5 syllables</strong>, so it could be the first line of a haiku?",
+  o:["Snowflakes dance on the wind", "Soft snow falls", "Snowflakes are falling all night long", "White snow drifts down now"], a:3,
+  e:"White (1) snow (1) drifts (1) down (1) now (1) = 5. The others have 6, 3 and 8 syllables."},
+ {q:"Which sentence uses <strong>Canadian spelling</strong> correctly?",
+  o:["The grey sky turned the colour of pearls.", "The gray sky turned the color of pearls.", "The grey sky turned the color of pearls.", "The gray sky turned the colour of pearls."], a:0,
+  e:"In Canada, we usually write <em>grey</em> and <em>colour</em>."}
+];
+var gmcState=GMC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildGMC(){
+  var box=document.getElementById("gmc");
+  GMC.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="g"+i;
+    var h='<div><strong>'+(i+1)+'.</strong> '+it.q+'</div>';
+    it.o.forEach(function(o,j){h+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>';});
+    h+='<div class="fb" id="gfb'+i+'"></div>';
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=gmcState[i], it=GMC[i];
+    if(st.done)return;
+    var ok=j===it.a; if(!st.answered){st.answered=true;st.firstRight=ok;}
+    var fb=document.getElementById("gfb"+i);
+    if(ok){st.done=true;b.classList.add("sel-right");document.getElementById("g"+i).className="box q right";fb.className="fb good";fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+it.e+'</span>';}
+    else{b.classList.add("sel-wrong");document.getElementById("g"+i).className="box q wrong";fb.className="fb bad";fb.textContent="❌ Not quite, Ace. Look closely and try again.";}
+    updateScore();
+  });
+}
+
+var GFIX=[
+ {bad:"its a cold grey morning and the snow is falling",
+  ok:["It's a cold grey morning, and the snow is falling.","It's a cold, grey morning, and the snow is falling.","It's a cold grey morning and the snow is falling.","It's a cold, grey morning and the snow is falling.","It's a cold grey morning, and the snow is falling!","It's a cold, grey morning, and the snow is falling!"],
+  hint:"It is a cold morning, so use It's with an apostrophe and a capital I. End with a period."},
+ {bad:"my favorite snowflake had six perfect arms",
+  ok:["My favourite snowflake had six perfect arms.","My favourite snowflake had six perfect arms!"],
+  hint:"Capitalize My. Canadian spelling: favourite. End with a period."},
+ {bad:"the snow covered field sparkled like sugar in the sunlight",
+  ok:["The snow-covered field sparkled like sugar in the sunlight.","The snow-covered field sparkled like sugar in the sunlight!"],
+  hint:"Capitalize The. Snow and covered work together to describe field, so join them with a hyphen: snow-covered. End with a period."}
+];
+
+var gfixState=GFIX.map(function(){return{tries:0,correct:false,firstRight:false};});
+function norm(s){return s.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g," ").trim();}
+function checkFixAnswer(i,val){var v=norm(val);return GFIX[i].ok.some(function(a){return norm(a)===v;});}
+function buildGFix(){
+  var box=document.getElementById("gfix");
+  GFIX.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Fix: <span class="bad-sent">'+it.bad+'</span></div>'+
+     '<input class="fix" type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Corrected sentence '+(i+1)+'">'+
+     '<div class="btnrow"><button type="button" class="go" data-act="check" data-i="'+i+'">Check</button><button type="button" class="hint" data-act="hint" data-i="'+i+'">Hint 💡</button><button type="button" class="grey" data-act="show" data-i="'+i+'" style="display:none">Show answer</button></div>'+
+     '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i"), act=b.getAttribute("data-act"), fb=document.getElementById("ffb"+i);
+    if(act==="hint"){fb.className="fb";fb.style.color="#5d4037";fb.textContent="💡 "+GFIX[i].hint;return;}
+    fb.style.color="";
+    if(act==="show"){fb.className="fb";fb.innerHTML='Answer: <em>'+GFIX[i].ok[0]+'</em>'+(GFIX[i].ok.length>1?' (other correct versions are accepted too)':'');return;}
+    fixCheck(i);
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList.contains("fix"))fixCheck(+e.target.id.slice(2));});
+}
+function fixCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=gfixState[i];
+  fb.style.color="";
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the corrected sentence first, Ace!";return;}
+  st.tries++;
+  if(checkFixAnswer(i,val)){ if(st.tries===1)st.firstRight=true; st.correct=true; document.getElementById("f"+i).className="box q right"; fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE); }
+  else { st.correct=false; document.getElementById("f"+i).className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite. Check every capital letter, apostrophe, comma, and spelling. Try again!"; if(st.tries>=2)document.querySelector('#f'+i+' [data-act=show]').style.display="inline-block"; }
+  updateScore();
+}
+
+function updateScore(){
+  var g=0; gmcState.forEach(function(s){if(s.firstRight)g++;});
+  var f=0; gfixState.forEach(function(s){if(s.correct)f++;});
+  var total=LABEL_ITEMS.length+GMC.length+GFIX.length, got=labelScore+g+f;
+  document.getElementById("scoreText").textContent="Score: "+got+" / "+total+"  (labels "+(labelChecked?labelScore:"-")+"/"+LABEL_ITEMS.length+" · grammar A "+g+"/"+GMC.length+" · grammar B "+f+"/"+GFIX.length+")";
+}
+
+var W5=["who","place","facts","senses","feel","closing"];
+function w5Save(){try{localStorage.setItem(KEY+"-5w",JSON.stringify(W5.map(function(k){return document.getElementById("w5"+k).value;})));}catch(e){}}
+function w5Restore(){try{var d=JSON.parse(localStorage.getItem(KEY+"-5w")||"null");if(d)d.forEach(function(x,i){document.getElementById("w5"+W5[i]).value=x;});}catch(e){}}
+function w5Summary(){return W5.map(function(k){var l=document.querySelector('label[for="w5'+k+'"]');return (l?l.textContent:k)+": "+document.getElementById("w5"+k).value;}).join("\n");}
+function addTemplate(){
+  var t=document.getElementById("essay");
+  var tpl="Title: ________\n\nHaiku 1 (5-7-5)\n_____ (5)\n_____ (7)\n_____ (5)\n\nHaiku 2 (5-7-5)\n_____ (5)\n_____ (7)\n_____ (5)\n\nHaiku 3, with a turn (5-7-5)\n_____ (5)\n_____ (7)\n_____ (5)\n\nCinquain (2-4-6-8-2)\n_____ (2)\n_____ (4)\n_____ (6)\n_____ (8)\n_____ (2)\n\nPoet's note: My favourite image is ... because ...\n\nby "+NAME;
+  if(t.value.trim()&&!confirm("Add the poem layout below what you've already written?"))return;
+  t.value=(t.value.trim()?t.value.replace(/\s+$/,"")+"\n\n":"")+tpl; updateCount(); t.focus();
+}
+var KEY="ace-writing-2026-12-08";
+function countWords(t){var m=t.trim().match(/[A-Za-zÀ-ÿ0-9]+(?:['’\-][A-Za-zÀ-ÿ0-9]+)*/g);return m?m.length:0;}
+function countSentences(t){var m=t.match(/[^.!?]*[A-Za-z0-9][^.!?]*[.!?]+/g);return m?m.length:0;}
+function currentPrompt(){var r=document.querySelector('input[name=prompt]:checked');return r?r.value:"";}
+function updateCount(){
+  var t=document.getElementById("essay").value, w=countWords(t), s=countSentences(t);
+  document.getElementById("wc").textContent=w+(w===1?" word":" words");
+  document.getElementById("sc").textContent=s+(s===1?" sentence":" sentences");
+  var bar=document.getElementById("meterBar"); bar.style.width=Math.min(100,w/200*100)+"%";
+  var msg=document.getElementById("wcMsg");
+  if(w<60){bar.style.background="#ffb300";msg.className="fb";msg.textContent=w===0?"Aim for 60 to 200 words.":"Keep going, Ace! "+(60-w)+" more words to reach the goal.";}
+  else if(w<=200){bar.style.background="#43a047";msg.className="fb good";msg.textContent="🎯 You're in the target zone! Nice work, Ace!";}
+  else{bar.style.background="#1e88e5";msg.className="fb";msg.textContent="That's a big poem set! Poets cut every word that isn't working hard. Could you trim a line or two?";}
+  try{localStorage.setItem(KEY,JSON.stringify({text:t,prompt:currentPrompt(),checks:checkStates()}));}catch(e){document.getElementById("saveNote").textContent="(This browser can't auto-save here, so use the Download button before closing!)";}
+}
+function checkStates(){return Array.prototype.map.call(document.querySelectorAll("#checklist input"),function(c){return c.checked;});}
+function checklistText(){
+  return Array.prototype.map.call(document.querySelectorAll("#checklist label"),function(l){return (l.querySelector("input").checked?"[x] ":"[ ] ")+l.textContent.trim();}).join("\n");
+}
+function buildReport(){
+  var t=document.getElementById("essay").value;
+  return "Writing Week 72: "+NAME+"\nDate: "+new Date().toLocaleString("en-CA")+"\nPrompt: "+currentPrompt()+
+    "\nWords: "+countWords(t)+"   Sentences: "+countSentences(t)+"\nPlanning notes:\n"+w5Summary()+
+    "\n\n----- "+NAME+"'s writing -----\n\n"+t+"\n\n----- Self-check -----\n"+checklistText()+
+    "\n\n----- Parent feedback -----\n\n\n";
+}
+function download(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  var blob=new Blob([buildReport().replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=NAME+"-writing-2026-12-08"+".txt";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
+  var dm=document.getElementById("doneMsg"); dm.className="fb good"; dm.textContent="📄 Saved! Look in your Downloads folder and show Dad. Great job finishing, Ace!";
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function printIt(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  document.getElementById("printArea").innerHTML="<h1>Writing Week 72: "+NAME+"</h1><div class='meta'>"+esc(new Date().toLocaleString("en-CA"))+"<br><strong>Prompt:</strong> "+esc(currentPrompt())+"<br>Words: "+countWords(t)+" · Sentences: "+countSentences(t)+"</div><div class='text'>"+esc(t)+"</div><div class='lines'><strong>Self-check:</strong><br>"+esc(checklistText()).replace(/\n/g,"<br>")+"</div><div class='lines'><strong>Parent feedback:</strong><br><br><br><br></div>";
+  window.print();
+}
+function restore(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d)return;
+    document.getElementById("essay").value=d.text||"";
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=prompt]"),function(r){r.checked=(r.value===d.prompt);});
+    if(!document.querySelector("input[name=prompt]:checked"))document.querySelector("input[name=prompt]").checked=true;
+    var cs=document.querySelectorAll("#checklist input"); (d.checks||[]).forEach(function(v,i){if(cs[i])cs[i].checked=v;});
+  }catch(e){}
+}
+buildLabels(); buildGMC(); buildGFix(); restore(); w5Restore(); updateCount(); updateScore();
+W5.forEach(function(k){document.getElementById("w5"+k).addEventListener("input",w5Save);});
+document.getElementById("templateBtn").addEventListener("click",addTemplate);
+document.getElementById("checkLabels").addEventListener("click",checkLabels);
+document.getElementById("essay").addEventListener("input",updateCount);
+document.getElementById("checklist").addEventListener("change",function(){updateCount(); if(checkStates().every(Boolean)){var dm=document.getElementById("doneMsg");dm.className="fb good";dm.textContent="✅ All boxes checked! Now download or print it for Dad. Awesome work, Ace!";}});
+document.getElementById("prompts").addEventListener("change",updateCount);
+document.getElementById("downloadBtn").addEventListener("click",download);
+document.getElementById("printBtn").addEventListener("click",printIt);
+document.getElementById("clearBtn").addEventListener("click",function(){ if(confirm("Erase your writing and start over?")){document.getElementById("essay").value="";Array.prototype.forEach.call(document.querySelectorAll("#checklist input"),function(c){c.checked=false;});document.getElementById("doneMsg").textContent="";updateCount();} });
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

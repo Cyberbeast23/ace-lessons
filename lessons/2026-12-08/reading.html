@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading (Dec. 8): Six-Sided Wonders: The Science of Snowflakes</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .passage{font-family:Georgia,"Times New Roman",serif;font-size:1.1em;line-height:1.8}
+  .passage h3{text-align:center;font-family:"Segoe UI",Verdana,sans-serif;color:#e65100;font-size:1.4em;margin:4px 0 14px}
+  .passage p{text-indent:1.5em;margin:0 0 14px}
+  mark.v{background:#fff59d;padding:0 3px;border-radius:4px;font-weight:bold}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .q{border-left:8px solid #ffcc80}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .tag{display:inline-block;font-size:.7em;background:#ef6c00;color:#fff;border-radius:8px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{color:#e65100;font-weight:normal}
+  select{font-size:.95em;padding:6px 8px;border-radius:8px;border:2px solid #ffb74d;max-width:100%;font-family:inherit}
+  .vrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 6px;border-bottom:1px dashed #eee}
+  .vrow .w{font-weight:bold;min-width:140px}
+  .vrow.right{background:#f1f8e9} .vrow.wrong{background:#fff5f5}
+  .mark{font-size:1.2em;min-width:30px}
+  button.main{font-size:1em;padding:10px 20px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ef6c00;color:#fff;margin-top:10px}
+  button.main:hover{background:#e65100}
+  button.sec{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffe082;color:#5d4037}
+  textarea{width:100%;box-sizing:border-box;font-size:1em;font-family:inherit;padding:10px;border:2px solid #ffb74d;border-radius:10px;min-height:120px}
+  #model{display:none;background:#fff3e0;border-radius:10px;padding:10px 14px;margin-top:10px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffca28;color:#3e2723}
+  #final{display:none;text-align:center;border:4px solid #43a047;font-size:1.1em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>📖 Reading Week 72: Six-Sided Wonders: The Science of Snowflakes</h1>
+
+<div class="box tipbox">
+  <strong>Before you read, Ace:</strong> Yesterday you weighed trade-offs. Today you'll practise reading like a writer: <strong>analyzing figurative language in nonfiction</strong>. Science writers often explain facts with comparisons that aren't literally true, because a good comparison can make a hard idea click. A sharp reader enjoys the picture <em>and</em> figures out the true idea underneath.
+  <ul>
+    <li><strong>🌸 Simile:</strong> compares two different things using <em>like</em> or <em>as</em>. <em>"as intricate as a piece of lace"</em></li>
+    <li><strong>🏗️ Metaphor:</strong> says one thing <em>is</em> another, with no <em>like</em> or <em>as</em>. <em>"The crystal is the architect."</em></li>
+    <li><strong>🤝 Personification:</strong> gives human actions or feelings to something that isn't human. <em>"its molecules hold hands with their neighbours"</em></li>
+    <li><strong>🔍 Three questions for every comparison:</strong> (1) What two things are being compared? (2) What true idea does it help me understand? (3) Where does the comparison stop being literally true?</li>
+    <li><strong>Figure-it-out stops:</strong> today's passage has three blue 🔍 boxes. When you reach one, stop and answer the question it asks, in your head or on scrap paper.</li>
+    <li><strong>Word detective:</strong> Latin <strong>intricare</strong> = "to tangle," so something <strong>intricate</strong> has many tangled, detailed parts · Latin <strong>metus</strong> = "fear" gave <strong>meticulosus</strong>, "fearful," so a <strong>meticulous</strong> person was first someone so afraid of mistakes that they checked every detail · Greek <strong>epi</strong> ("on") + <strong>hēmera</strong> ("day") gives <strong>ephemeral</strong>, lasting only about a day · Latin <strong>replicare</strong> = "to fold back, repeat" gives <strong>replicate</strong>, to copy or repeat · Latin <strong>insula</strong> = "island," so to <strong>insulate</strong> something is to cut it off like an island, so heat or sound can't get through · Latin <strong>pristinus</strong> = "earlier, original" gives <strong>pristine</strong>, still in its fresh, original state</li>
+    <li><strong>Words in <mark class="v">yellow</mark></strong> are vocabulary words. Use the sentence around them (the <em>context</em>) to figure out what they mean.</li>
+  </ul>
+</div>
+
+<div class="box passage" id="passage">
+<h3>Six-Sided Wonders: The Science of Snowflakes</h3>
+<p>Hold out a dark mitten on a cold, still day and wait. Within a minute, a speck of white may land on the wool. Look closely, ideally with a magnifying glass, and you'll see something astonishing: a tiny six-pointed star, its arms decorated with feathery branches, as <mark class="v">intricate</mark> as a piece of lace. Writers have called snowflakes "frozen flowers," "the alphabet of the sky" and "nature's fingerprints." None of those phrases is literally true. A snowflake is not a flower, it doesn't spell anything and it has no fingers. Yet each phrase helps you notice something real. That's the power of <strong>figurative language</strong>: comparisons and descriptions that aren't meant word for word, but carry an idea straight into your imagination. Science writers use it all the time. Your job as a reader is to ask: <em>What is being compared, and what true idea is the comparison helping me understand?</em></p>
+<p><strong>Born on a speck of dust.</strong> Every snowflake begins high inside a cloud, where the air can be −10 °C, −20 °C or even colder. Surprisingly, tiny water droplets up there often stay liquid far below 0 °C. Scientists call them <em>supercooled</em>, and they need something to freeze onto. That something is usually a speck of dust, pollen or sea salt, or even a bacterium, drifting in the air like a seed waiting to sprout. Once a droplet freezes onto the speck, a young ice crystal begins to grow. Water vapour (water in the form of an invisible gas) floating in the cloud skips the liquid stage entirely and sticks directly onto the crystal as ice, molecule by molecule. The crystal is the architect, and the vapour is its endless supply of bricks.</p>
+<p><strong>Why six?</strong> Every water molecule is made of one oxygen atom and two hydrogen atoms, and it's shaped a little like a boomerang. When water freezes, its molecules hold hands with their neighbours (scientists say they link up through <em>hydrogen bonds</em>) in a pattern of six-sided rings, like a honeycomb. Because the rings are hexagons, the crystal grows as a hexagon too: a flat six-sided plate or a six-sided column. The six corners of a hexagon poke a little farther out into the moist air, so they catch vapour faster than the flat sides do. The corners sprout arms, the arms sprout branches and a plain hexagon blossoms into a star.</p>
+<p style="text-indent:0;border:2px dashed #0277bd;background:#e1f5fe;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">🔍 <strong>Figure-it-out stop #1:</strong> "The crystal is the architect, and the vapour is its endless supply of bricks." Is that a simile or a metaphor? What true process is it helping you picture, and where does the comparison stop being literally true?</p>
+<p><strong>The Snowflake Man.</strong> The first person to photograph a single snow crystal was a farm boy from Jericho, Vermont, named Wilson Bentley. As a teenager, he tried sketching snow crystals under an old microscope, but they melted before he could finish. Snowflakes are <mark class="v">ephemeral</mark>: one warm breath and they are gone. So Bentley attached his microscope to a bellows camera, and on January 15, 1885, at the age of 19, he finally captured a snow crystal on film. For the next 46 winters, he worked in an unheated shed, catching flakes on a black board and nudging each one into place with a tool as thin as a broom straw. He was so <mark class="v">meticulous</mark> that he photographed more than 5 000 snow crystals, and he never found two that looked exactly alike. Some neighbours thought he was wasting his time. In 1931, his book of more than 2 400 snow-crystal photographs was published. A few weeks later, he walked about 10 km home through a blizzard, caught pneumonia and died, but his photographs are still studied today.</p>
+<p><strong>A recipe written in the sky.</strong> In the 1930s, a Japanese physicist named Ukichiro Nakaya wanted to know why snowflakes come in so many shapes. Instead of waiting for storms, he decided to <mark class="v">replicate</mark> them in his laboratory. In a cold room in Sapporo, he grew the first artificial snow crystals on the tip of a single rabbit hair. By carefully changing the temperature and the amount of water vapour, he discovered that every shape follows a recipe. At around −2 °C, crystals grow into thin, flat plates. Near −5 °C, they grow into long needles and hollow columns. Around −15 °C, if the air is very moist, they burst into the big, branching stars that scientists call <em>dendrites</em>, from the Greek word for "tree." Drier air makes simpler shapes. Nakaya wrote that snow crystals are "letters sent from heaven." If you can read a crystal's shape, you can tell what the weather was like in the cloud where it formed.</p>
+<p style="text-indent:0;border:2px dashed #0277bd;background:#e1f5fe;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">🔍 <strong>Figure-it-out stop #2:</strong> Nakaya called snow crystals "letters sent from heaven." What two things are being compared? What can a scientist "read" in a snowflake's shape?</p>
+<p><strong>Are no two alike?</strong> You've probably heard that no two snowflakes are alike. Is that a scientific fact or just a pretty saying? Physicist Kenneth Libbrecht, who has grown and photographed thousands of snow crystals, explains that a typical snowflake contains about a billion billion water molecules, and every flake takes a slightly different path through the cloud. So the chance of two large, branching flakes matching exactly is almost zero. But a very small, simple crystal, such as a tiny six-sided prism, can look identical to another one under a microscope. In 1988, cloud scientist Nancy Knight found two crystals, collected by a research airplane, that looked like twins. So the saying is mostly true for big, fancy flakes, but it stretches the truth for tiny, simple ones. Then why are the six arms of a single flake so similar to each other? All six grow at the same time, in the same tiny pocket of air, following the same temperature and moisture recipe. Each arm experiences exactly what its brothers and sisters experience.</p>
+<p><strong>A white, quiet blanket.</strong> Ice is clear, so why is snow white? Each flake has many tiny surfaces, and a snowbank holds billions of flakes. Light bounces off all those surfaces in every direction, and when all the colours of light bounce back to our eyes together, we see white. Fresh snow is also mostly air, often 90 to 95 percent, which is why a snowy forest seems hushed. The air pockets swallow sound the way a pillow muffles a shout. Those same air pockets <mark class="v">insulate</mark> the ground, trapping warmth like a puffy winter jacket. Under the snow, mice, voles and shrews tunnel through a hidden world that stays close to 0 °C, even when the air above drops to −30 °C. In winter, the snowpack is a thick quilt tucked over the sleeping land.</p>
+<p style="text-indent:0;border:2px dashed #0277bd;background:#e1f5fe;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">🔍 <strong>Figure-it-out stop #3:</strong> In "A white, quiet blanket," find two similes and one metaphor. For each one, what true scientific idea does it help explain?</p>
+<p><strong>Read the sky yourself.</strong> The next time fresh, <mark class="v">pristine</mark> snow covers your yard, try a little science. Chill a piece of black paper outside, catch a few flakes and look at them with a magnifying glass. Do you see stars, plates or needles? Use Nakaya's recipe to guess the temperature high above you. And when you read that snowflakes are "frozen flowers" or "the sky's fingerprints," enjoy the picture, then ask what true idea it is carrying. Good figurative language doesn't replace the facts. It helps them land, softly, like a snowflake on a mitten.</p>
+<p style="text-indent:0;font-size:.8em;color:#546e7a;text-align:right">About 1 200 words, including three figure-it-out stops.</p>
+</div>
+
+<h2>Part 1: Comprehension</h2>
+<p>Click the best answer. You'll find out right away if you're correct. Only your <strong>first click</strong> counts toward your score, but you can keep trying to find the right answer.</p>
+<div id="mc"></div>
+
+<h2>Part 2: Think Deeper (not scored)</h2>
+<div class="box">
+  <p><strong>Be the science writer!</strong> In <strong>one paragraph of five to seven sentences</strong>: choose <strong>one</strong> simile, metaphor or personification from the passage. Explain (1) what two things it compares, (2) what true scientific idea it helps you understand and (3) where the comparison stops being literally true. Then write <strong>your own original</strong> simile or metaphor that explains a different snow fact from the passage (for example, why snow is white or why the six arms match), and explain what it shows.</p>
+  <textarea id="openAns" placeholder="I chose the ... &quot;...&quot;&#10;It compares ... to ...&#10;This helps me understand that ...&#10;The comparison stops being true because ...&#10;My own comparison: ...&#10;It shows that ..."></textarea>
+  <p><button type="button" class="sec" id="showModel">Compare with a model answer</button></p>
+  <div id="model"><strong>Model answer:</strong><br>I chose the metaphor "The crystal is the architect, and the vapour is its endless supply of bricks." It compares a growing ice crystal to an architect putting up a building, and water vapour to the bricks. This helps me understand that a snowflake grows by adding tiny pieces one at a time in an organized pattern, the way a building rises brick by brick. The comparison stops being literally true because a crystal can't think or choose a design; the six-sided pattern happens because of the way water molecules link together. Also, real bricks are big and heavy, but each "brick" of vapour is a single invisible molecule. My own simile is: "A snowbank is like a crowd of tiny mirrors, all tossing sunlight back in every direction." It shows that snow looks white because its billions of little surfaces bounce all the colours of light back to our eyes together.</div>
+</div>
+
+<h2>Part 3: Vocabulary</h2>
+<div class="box">
+  <h3 style="margin-top:0">A. Match each word to its meaning</h3>
+  <p>Choose the meaning that fits how the word is used in the passage.</p>
+  <div id="vmatch"></div>
+  <h3>B. Fill in the blank</h3>
+  <p>Choose the vocabulary word that best completes each sentence.</p>
+  <div id="vfill"></div>
+  <button type="button" class="main" id="checkVocab">Check my vocabulary</button>
+  <div class="fb" id="vocabFb"></div>
+</div>
+
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText"></span>
+  <button type="button" id="finishBtn">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var MC = [
+ {q:"What is the <strong>main idea</strong> of the whole passage?", tag:"Main idea",
+  o:["Snowflakes form by predictable scientific rules, and figurative language can help readers picture and understand that science.", "Snowflakes are really tiny flowers that grow inside clouds.", "Wilson Bentley invented snow in 1885.", "All snowflakes are exactly the same."],
+  a:0, e:"The passage explains how snowflakes form, why they have six sides and what their shapes tell us, while showing how comparisons help those facts \"land.\""},
+ {q:"The author says \"frozen flowers,\" \"the alphabet of the sky\" and \"nature's fingerprints\" are not literally true. Why include them anyway?", tag:"Literal vs. figurative",
+  o:["To trick readers into believing false facts", "Because each one helps you notice something real about snowflakes", "Because scientists use them as official names", "To prove that snowflakes can write"],
+  a:1, e:"\"None of those phrases is literally true ... Yet each phrase helps you notice something real.\""},
+ {q:"What does a supercooled cloud droplet usually need before it can freeze into a young ice crystal?", tag:"Details",
+  o:["A temperature above 0 °C", "Bright sunlight", "A speck of dust, pollen, sea salt or even a bacterium to freeze onto", "A lightning strike"],
+  a:2, e:"The droplets \"need something to freeze onto. That something is usually a speck of dust, pollen or sea salt, or even a bacterium.\""},
+ {q:"According to the passage, why do snow crystals have six sides?", tag:"Cause and effect",
+  o:["Because clouds are shaped like hexagons", "Because the wind cuts them into six pieces", "Because Nakaya designed them that way in his lab", "Because frozen water molecules link up in six-sided rings, so the crystal grows as a hexagon"],
+  a:3, e:"Water molecules link \"in a pattern of six-sided rings ... Because the rings are hexagons, the crystal grows as a hexagon too.\""},
+ {q:"\"The crystal is the architect, and the vapour is its endless supply of bricks.\" This sentence is an example of:", tag:"Figurative language",
+  o:["a metaphor, because it says the crystal IS an architect without using like or as", "a simile, because it uses the word like", "personification, because bricks can talk", "a literal statement, because crystals really hire architects"],
+  a:0, e:"It says one thing <em>is</em> another with no <em>like</em> or <em>as</em>, so it's a metaphor. It shows the crystal growing piece by piece."},
+ {q:"Which phrase from the passage is an example of <strong>personification</strong>?", tag:"Figurative language",
+  o:["a tiny six-pointed star", "its molecules hold hands with their neighbours", "about a billion billion water molecules", "at around −2 °C"],
+  a:1, e:"Molecules don't have hands! Giving them a human action helps you picture them linking together."},
+ {q:"\"Snowflakes are <strong>ephemeral</strong>: one warm breath and they are gone.\" <strong>Ephemeral</strong> means:", tag:"Context clues",
+  o:["very cold", "shaped like a star", "lasting only a very short time", "extremely heavy"],
+  a:2, e:"The clue after the colon, \"one warm breath and they are gone,\" shows they don't last long."},
+ {q:"Why did Bentley most likely work in an <strong>unheated</strong> shed?", tag:"Inference",
+  o:["He couldn't afford a house.", "His neighbours wouldn't let him inside.", "He enjoyed being cold.", "So the snow crystals wouldn't melt before he could photograph them"],
+  a:3, e:"Earlier, his crystals \"melted before he could finish.\" A cold shed kept them frozen long enough to photograph."},
+ {q:"Nakaya called snow crystals \"letters sent from heaven.\" What true idea does this metaphor carry?", tag:"Interpreting a metaphor",
+  o:["A crystal's shape holds information about the temperature and moisture in the cloud where it formed.", "Snowflakes contain tiny written messages.", "Snow only falls on holidays.", "Nakaya received mail from the clouds."],
+  a:0, e:"\"If you can read a crystal's shape, you can tell what the weather was like in the cloud where it formed.\""},
+ {q:"Ace catches long, thin <strong>needle</strong>-shaped crystals. Using Nakaya's recipe, about what temperature was it where they formed?", tag:"Applying information",
+  o:["Around −2 °C", "Around −5 °C", "Around −15 °C", "Around +5 °C"],
+  a:1, e:"\"Near −5 °C, they grow into long needles and hollow columns.\""},
+ {q:"According to the passage, how accurate is the saying \"no two snowflakes are alike\"?", tag:"Evaluating a claim",
+  o:["Completely false: most snowflakes are identical.", "Completely true for every snowflake ever.", "Mostly true for big, branching flakes, but tiny, simple crystals can look identical.", "Nobody has ever studied it."],
+  a:2, e:"\"The saying is mostly true for big, fancy flakes, but it stretches the truth for tiny, simple ones.\""},
+ {q:"The air pockets in snow \"swallow sound the way a pillow muffles a shout.\" What does this <strong>simile</strong> help explain?", tag:"Purpose of a simile",
+  o:["Why snow is white", "Why snowflakes have six arms", "Why snow melts in spring", "Why a snowy forest seems so quiet"],
+  a:3, e:"Like a pillow, the air-filled snow absorbs sound, which is why \"a snowy forest seems hushed.\""}
+];
+
+var VOCAB = ["intricate", "meticulous", "ephemeral", "replicate", "insulate", "pristine"];
+var DEFS = {
+ intricate:"having many small parts or details arranged in a complicated way",
+ meticulous:"extremely careful and exact about every detail",
+ ephemeral:"lasting for only a very short time",
+ replicate:"to copy or make again exactly; to repeat",
+ insulate:"to cover or protect something to stop heat, cold or sound from passing through",
+ pristine:"fresh, clean and untouched; in its original, perfect condition"
+};
+var FILL = [
+ {s:"The scientists tried to ____ the experiment to see if they would get the same result.", a:"replicate"},
+ {s:"A soap bubble is ____: it shimmers for a few seconds and then pops.", a:"ephemeral"},
+ {s:"Before the hikers arrived, the mountain lake was ____, with no footprints or litter anywhere.", a:"pristine"},
+ {s:"The model builder was so ____ that she glued every tiny piece in exactly the right spot.", a:"meticulous"}
+];
+var FILL_OPTIONS = ["insulate", "meticulous", "pristine", "intricate", "replicate", "ephemeral"];
+
+var PRAISE=["Nice work, Ace!","Correct! Crystal clear! ❄️","Yes! You figured it out! 🔍","Excellent thinking, Ace!","Right on target! 🎯"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function shuffled(arr,seed){var a=arr.slice(),s=seed;for(var i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;var j=Math.floor(s/233280*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+var mcState=MC.map(function(){return {answered:false,firstRight:false,done:false};});
+var vocabScore=0, vocabChecked=false;
+var VOCAB_TOTAL=VOCAB.length+FILL.length;
+
+function buildMC(){
+  var box=document.getElementById("mc");
+  MC.forEach(function(item,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="mc"+i;
+    var html="<div><strong>"+(i+1)+".</strong> "+item.q+(item.tag?'<span class="tag">'+item.tag+'</span>':"")+"</div>";
+    item.o.forEach(function(opt,j){ html+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+". "+opt+"</button>"; });
+    html+='<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML=html; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    answerMC(+b.getAttribute("data-i"),+b.getAttribute("data-j"),b);
+  });
+}
+function answerMC(i,j,btn){
+  var st=mcState[i], item=MC[i], fb=document.getElementById("mcfb"+i), card=document.getElementById("mc"+i);
+  if(st.done) return;
+  var right=(j===item.a);
+  if(!st.answered){ st.answered=true; st.firstRight=right; }
+  if(right){
+    st.done=true; btn.classList.add("sel-right"); card.className="box q right";
+    fb.className="fb good"; fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+item.e+"</span>";
+  } else {
+    btn.classList.add("sel-wrong"); card.className="box q wrong";
+    fb.className="fb bad"; fb.innerHTML="❌ Not quite, Ace. Look back at the passage and try another answer.";
+  }
+  updateScore();
+}
+function buildVocab(){
+  var m=document.getElementById("vmatch");
+  var defOrder=shuffled(VOCAB,44);
+  VOCAB.forEach(function(w,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vm"+i;
+    var sel='<select id="vsel'+i+'" aria-label="Meaning of '+w+'"><option value="">- choose a meaning -</option>';
+    defOrder.forEach(function(k){ sel+='<option value="'+k+'">'+DEFS[k]+'</option>'; });
+    sel+="</select>";
+    row.innerHTML='<span class="mark" id="vmk'+i+'"></span><span class="w">'+w+'</span>'+sel;
+    m.appendChild(row);
+  });
+  var f=document.getElementById("vfill");
+  FILL.forEach(function(item,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vf"+i;
+    var sel='<select id="fsel'+i+'" aria-label="Blank '+(i+1)+'"><option value="">- choose -</option>';
+    FILL_OPTIONS.forEach(function(w){ sel+='<option value="'+w+'">'+w+'</option>'; });
+    sel+="</select>";
+    var parts=item.s.split("____");
+    row.innerHTML='<span class="mark" id="vfk'+i+'"></span><span>'+(i+1)+'. '+parts[0]+sel+parts[1]+'</span>';
+    f.appendChild(row);
+  });
+}
+function checkVocab(){
+  var score=0, blank=0;
+  VOCAB.forEach(function(w,i){
+    var v=document.getElementById("vsel"+i).value, ok=(v===w);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vm"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vmk"+i).textContent=ok?"✅":"❌";
+  });
+  FILL.forEach(function(item,i){
+    var v=document.getElementById("fsel"+i).value, ok=(v===item.a);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vf"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vfk"+i).textContent=ok?"✅":"❌";
+  });
+  vocabScore=score; vocabChecked=true;
+  var fb=document.getElementById("vocabFb");
+  if(score===VOCAB_TOTAL){ fb.className="fb good"; fb.textContent="🌟 "+score+" / "+VOCAB_TOTAL+". Perfect! Your vocabulary is as intricate as a snowflake, Ace! ❄️🔬"; }
+  else { fb.className="fb bad"; fb.textContent=score+" / "+VOCAB_TOTAL+" correct"+(blank?" ("+blank+" left blank)":"")+". Fix the ❌ ones and check again. Try finding the word in the passage for clues!"; }
+  updateScore();
+}
+function scores(){
+  var mc=0,answered=0; mcState.forEach(function(s){ if(s.firstRight) mc++; if(s.answered) answered++; });
+  return {mc:mc,answered:answered,vocab:vocabScore};
+}
+function updateScore(){
+  var s=scores();
+  document.getElementById("scoreText").textContent="Comprehension: "+s.mc+" / "+MC.length+" · Vocabulary: "+(vocabChecked?s.vocab:"-")+" / "+VOCAB_TOTAL;
+}
+function finish(){
+  if(!vocabChecked) checkVocab();
+  var s=scores(), total=MC.length+VOCAB_TOTAL, got=s.mc+s.vocab, pct=Math.round(100*got/total);
+  var msg = pct===100 ? "🏆 A perfect score! Outstanding reading, Ace!" :
+            pct>=80 ? "🌟 Fantastic work, Ace! You read like a Grade 7 student!" :
+            pct>=60 ? "💪 Solid effort, Ace! Reread the paragraphs for the questions you missed." :
+                      "🌱 This was a challenging passage. Read it once more, slowly, and try again. You've got this, Ace!";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+got+" / "+total+" ("+pct+"%)</h2>"+
+    "<p>Comprehension (first tries): "+s.mc+" / "+MC.length+(s.answered<MC.length?" (you skipped "+(MC.length-s.answered)+")":"")+"<br>Vocabulary: "+s.vocab+" / "+VOCAB_TOTAL+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+buildMC(); buildVocab(); updateScore();
+document.getElementById("checkVocab").addEventListener("click",checkVocab);
+document.getElementById("finishBtn").addEventListener("click",finish);
+document.getElementById("showModel").addEventListener("click",function(){document.getElementById("model").style.display="block";});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
