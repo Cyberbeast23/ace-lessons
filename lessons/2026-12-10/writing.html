@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Dec. 10): Blog Post Ride Review (Rate the Ride!) + Grammar Clinic</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#fff8f0;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .senses{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .senses .side{border-radius:14px;padding:10px 16px;background:#fff3e0}
+  .ts{background:#ffcc80;border-radius:5px;padding:1px 3px}
+  .ev{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+  .ex{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .cs{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .legend span{display:inline-block;margin:4px 8px 4px 0;font-size:.85em}
+  .model{font-family:Georgia,"Times New Roman",serif;font-size:1.05em;line-height:1.9}
+  .row{padding:10px 6px;border-bottom:1px dashed #ddd}
+  .row.right{background:#f1f8e9} .row.wrong{background:#fff5f5}
+  select{font-size:.9em;padding:5px 8px;border-radius:8px;border:2px solid #ffb74d;font-family:inherit}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .bad-sent{font-family:Consolas,"Courier New",monospace;background:#ffebee;padding:6px 10px;border-radius:8px;display:inline-block;margin:6px 0}
+  input.fix{width:100%;box-sizing:border-box;font-size:1em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;font-family:inherit}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;font-family:inherit}
+  .go{background:#ef6c00;color:#fff} .go:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037}
+  .blue{background:#1e88e5;color:#fff}
+  .purple{background:#8e24aa;color:#fff}
+  .grey{background:#cfd8dc;color:#263238}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:300px;font-size:1.05em;line-height:1.7;font-family:Georgia,"Times New Roman",serif;padding:14px;border:3px solid #ffb74d;border-radius:12px}
+  textarea:focus{outline:none;border-color:#ef6c00}
+  .counter{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0;font-weight:bold}
+  .meter{flex:1;min-width:200px;height:18px;background:#e0e0e0;border-radius:9px;overflow:hidden}
+  .meter div{height:100%;width:0;background:#ffb300;transition:width .2s}
+  .checklist label{display:block;padding:6px 4px;cursor:pointer}
+  .checklist input{transform:scale(1.4);margin-right:10px}
+  .prompts label{display:block;background:#fff3e0;border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:.85em}
+  .flow span.st{background:#e3f2fd;border:2px solid #1e88e5;border-radius:8px;padding:4px 10px;font-weight:bold;color:#0d47a1}
+  .flow span.ar{color:#1e88e5;font-weight:bold}
+  .prompts input{transform:scale(1.3);margin-right:8px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .w5{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:10px 0}
+  .w5 label{display:block;font-weight:bold;color:#e65100}
+  .w5 input{width:100%;box-sizing:border-box;font-size:.95em;padding:6px 10px;border:2px solid #ffb74d;border-radius:8px;font-family:inherit}
+  #printArea{display:none}
+  @media print{
+    body{background:#fff;font-size:14pt}
+    .wrap,#scoreBox{display:none !important}
+    #printArea{display:block;font-family:Georgia,serif;line-height:1.8}
+    #printArea h1{font-size:18pt;margin:0 0 6pt}
+    #printArea .meta{font-size:11pt;color:#444}
+    #printArea .text{white-space:pre-wrap;border-top:1px solid #999;padding-top:10pt;margin-top:10pt}
+    #printArea .lines{margin-top:24pt;border-top:1px solid #999;padding-top:6pt;font-size:11pt}
+  }
+  .spk{background:#bbdefb;border-radius:5px;padding:1px 3px}
+  .stg{background:#ffe0b2;border-radius:5px;padding:1px 3px;font-style:italic}
+  .inr{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .fin{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>✍️ Writing Week 74: Blog Post Ride Review — Rate the Ride! 🎢⭐</h1>
+<p>Before families spend a day (and a lot of money) at an amusement park, many of them read <strong>reviews</strong> online. A good ride review isn't just "It was awesome!!!" It paints a picture of the ride, gives real facts, weighs the good and the bad and helps the reader decide: <em>Should I ride this or not?</em> Today, Ace, you'll write a <strong>blog post review</strong>. You'll use what you learned in today's reading: make <strong>valid generalizations</strong> ("most riders my age will love it") instead of overgeneralizations ("everyone will love it!").</p>
+
+<h2>Part 1: The Lesson</h2>
+<div class="box">
+  <h3 style="margin-top:0">The six parts of a ride review blog post ⭐</h3>
+  <div class="flow"><span class="st">Headline &amp; rating</span><span class="ar">→</span><span class="st">Hook</span><span class="ar">→</span><span class="st">Sensory description</span><span class="ar">→</span><span class="st">Pros &amp; cons</span><span class="ar">→</span><span class="st">Who it's for</span><span class="ar">→</span><span class="st">Verdict</span></div>
+  <div class="senses">
+    <div class="side"><strong>1. Headline and rating:</strong> a catchy title that hints at your opinion, plus a star rating out of 5 and a few <strong>quick facts</strong> (height, speed, length, wait time).</div>
+    <div class="side"><strong>2. Hook:</strong> pull readers in with a moment from the ride, a question or a surprising fact. <em>Clack, clack, clack... and then the ground disappeared.</em></div>
+    <div class="side"><strong>3. Sensory description:</strong> take the reader on the ride: what you <em>saw, heard</em> and <em>felt</em>. Strong verbs (<em>plunged, whipped, rattled</em>) beat weak ones (<em>went</em>).</div>
+    <div class="side"><strong>4. Pros and cons:</strong> be fair! Give at least two good points and two drawbacks, with details. A review with no cons sounds like an advertisement.</div>
+    <div class="side"><strong>5. Who it's for:</strong> a careful generalization about which riders will enjoy it (and who might want to skip it). Include rules like height limits.</div>
+    <div class="side"><strong>6. Verdict:</strong> your final judgment in one or two sentences, a recommendation, and a sign-off that invites comments.</div>
+  </div>
+  <h3>Five tools for a trustworthy review</h3>
+  <ul>
+    <li><strong>Specific facts and numbers:</strong> <em>a 45-metre drop, a 2-minute ride, a 40-minute wait</em> beat <em>really tall, kind of long</em>.</li>
+    <li><strong>Balanced opinions:</strong> praise <em>and</em> criticism, each with a reason.</li>
+    <li><strong>Careful generalizations:</strong> <em>most, many, usually, some</em> instead of <em>everyone, always, never</em>.</li>
+    <li><strong>A friendly, lively voice:</strong> blogs can be less formal than letters, but still use full sentences and correct spelling. One exclamation mark is plenty!</li>
+    <li><strong>Comparisons:</strong> compare to rides your readers might know: <em>faster than the Wild Mouse, but smoother</em>.</li>
+  </ul>
+  <p><strong>Writer's rule:</strong> after reading your review, a reader should be able to picture the ride, know at least <em>three</em> facts about it and decide whether it's right for them.</p>
+</div>
+
+<div class="box tipbox">
+  <h3 style="margin-top:0">Mini-lesson: grammar for reviews 🖋️</h3>
+  <p><strong>Hyphens in number + unit adjectives:</strong> when a number and a unit work together <em>before</em> a noun, join them with a hyphen and keep the unit singular: <em>a 45-metre drop, a two-minute ride, a 40-minute wait</em>. After the noun, no hyphen: <em>The drop is 45 metres.</em></p>
+  <p><strong>Commas after introductory words and phrases:</strong> <em>At the top of the lift hill, the train paused. Honestly, I screamed the whole time.</em></p>
+  <p><strong>Comparatives and superlatives:</strong> comparing two → <em>faster, smoother, more thrilling, better</em>; comparing three or more → <em>fastest, smoothest, most thrilling, best</em>. Never double up: ❌ <em>more faster</em>, ❌ <em>most fastest</em>.</p>
+  <p><strong>Its or it's?</strong> <em>it's</em> = "it is" or "it has" (<em>It's the tallest ride.</em>) · <em>its</em> = belonging to it (<em>The coaster lost its speed.</em>).</p>
+  <p><strong>Canadian spelling:</strong> <em>metre, centre, favourite, colour, theatre, neighbour</em>.</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Model blog post: "Thunder Gorge: Two Minutes of Pure Engineered Fear"</h3>
+  <p class="legend"><span class="spk">Headline, rating &amp; hook</span><span class="stg">Sensory description</span><span class="inr">Pros, cons &amp; who it's for</span><span class="fin">Verdict</span></p>
+  <div class="model">
+  <p><span class="spk"><strong>Thunder Gorge: Two Minutes of Pure Engineered Fear</strong><br>My rating: ⭐⭐⭐⭐ (4 out of 5)<br>Quick facts: 45-metre first drop · top speed about 108 km/h · one clothoid loop · 2-minute ride · height limit 137 cm</span></p>
+  <p><span class="spk">Clack, clack, clack. Have you ever wanted to turn around halfway up a lift hill? On Thunder Gorge, I wanted to turn around about five times.</span></p>
+  <p><span class="stg">At the top, the train paused just long enough for me to see the whole park, tiny and far away. Then the front car tipped over the edge, and we plunged 45 metres toward the river. The wind roared in my ears, my stomach floated up into my throat and the whole train screamed at once. Seconds later, we whipped through the loop, and I was pressed deep into my seat as the sky and the ground traded places.</span></p>
+  <p><span class="inr">The best parts were the airtime hills, which made me feel weightless, and the smooth loop, which never jerked my head around. On the other hand, the wait was 40 minutes, and the ride is shorter than its long line suggests. The shoulder harness also squeezed a bit on the bumpy final turn. Most riders who already enjoy medium-sized coasters will love Thunder Gorge. However, if you get dizzy easily or you're not a fan of loops, you might want to start with a gentler ride.</span></p>
+  <p><span class="fin">My verdict: Thunder Gorge is faster and more thrilling than any other ride in the park, and it's worth the wait if you go early. Have you ridden it? Tell me your rating in the comments!<br><br>Posted by Ace</span></p>
+  </div>
+  <p><strong>Notice:</strong> the headline hints at the opinion, and the quick facts use <strong>hyphens</strong> (<em>45-metre, 2-minute</em>). The description uses strong verbs (<em>plunged, whipped, roared</em>) and three senses. The pros and cons are balanced, and the writer uses a <strong>careful generalization</strong> (<em>Most riders who already enjoy medium-sized coasters...</em>) instead of "Everyone will love it!" Introductory phrases have commas (<em>At the top, On the other hand, However,</em>), comparisons are correct (<em>faster, more thrilling</em>) and <em>its</em>/<em>it's</em> are used correctly.</p>
+</div>
+
+<h2>Part 2: Name That Part</h2>
+<div class="box">
+  <p>Each sentence comes from a blog post by a Grade 6 student named Priya, who is reviewing a bumper-boat ride called <em>Splash Zone</em>. Choose which <strong>part of the review</strong> each sentence belongs to.</p>
+  <div id="labelRows"></div>
+  <div class="btnrow"><button type="button" class="go" id="checkLabels">Check my answers</button></div>
+  <div class="fb" id="labelFb"></div>
+</div>
+
+<h2>Part 3: Grammar Clinic 🎢</h2>
+<div class="box tipbox">Great reviews deserve great grammar! <strong>Section A:</strong> pick the correct choice. <strong>Section B:</strong> type the sentence again with <em>all</em> mistakes fixed. We use <strong>Canadian spelling</strong> (metre, centre, favourite). Today, watch <strong>hyphens in number + unit adjectives, commas after introductory phrases, comparatives and superlatives</strong> and <strong>its / it's</strong>.</div>
+<h3>Section A: Pick the correct choice</h3>
+<div id="gmc"></div>
+<h3>Section B: Fix the sentence</h3>
+<p>Retype the whole sentence correctly, with capital letters and punctuation. Each one has <strong>at least two</strong> mistakes.</p>
+<div id="gfix"></div>
+
+<h2>Part 4: Your Turn to Write</h2>
+<div class="box">
+  <h3 style="margin-top:0">Step 1: Choose what to review</h3>
+  <p>Pick <strong>one</strong> prompt. Write a blog post review with all <strong>six parts</strong>, at least <strong>three facts or numbers</strong>, at least <strong>two pros and two cons</strong> and at least <strong>one careful generalization</strong>.</p>
+  <div class="prompts" id="prompts">
+    <label><input type="radio" name="prompt" value="Option A: Review the Thunder Gorge roller coaster" checked> 🎢 <strong>Option A: Ride Thunder Gorge.</strong> Imagine you just rode <em>Thunder Gorge</em>, the coaster from today's math lab (36 m lift hill, 45 m drop, about 108 km/h, a loop, a 137 cm height limit). Write your own review, in your own words, with your own rating.</label>
+    <label><input type="radio" name="prompt" value="Option B: Review a real ride, game, park or attraction I have tried"> 🎡 <strong>Option B: The Real Thing.</strong> Review a real ride, video game, park, museum, playground or attraction you have actually tried. Include real details and be fair!</label>
+    <label><input type="radio" name="prompt" value="Option C: Design my own coaster and review it as the first rider"> 🛠️ <strong>Option C: Engineer and Reviewer.</strong> Invent your own roller coaster (give it a name, a height, a top speed and one special feature), then write the review as its very first rider.</label>
+  </div>
+  <p><strong>Plan your review:</strong> jot a few words in each box. (These notes save with your writing.)</p>
+  <div class="w5" id="w5">
+    <div><label for="w5who">My headline and star rating</label><input id="w5who" type="text" autocomplete="off"></div>
+    <div><label for="w5place">My hook (first sentence or question)</label><input id="w5place" type="text" autocomplete="off"></div>
+    <div><label for="w5facts">Quick facts (height, speed, length, wait time)</label><input id="w5facts" type="text" autocomplete="off"></div>
+    <div><label for="w5senses">Sensory details: what I saw, heard and felt</label><input id="w5senses" type="text" autocomplete="off"></div>
+    <div><label for="w5feel">Pros and cons (at least two of each)</label><input id="w5feel" type="text" autocomplete="off"></div>
+    <div><label for="w5closing">Who it's for, and my verdict</label><input id="w5closing" type="text" autocomplete="off"></div>
+  </div>
+
+  <h3>Step 2: Write your review</h3>
+  <p><strong>Goal:</strong> a blog post of <strong>200 to 400 words</strong> with a headline and rating, quick facts, a hook, a sensory description, pros and cons, who it's for and a verdict. Use careful words like <em>most</em> and <em>many</em>, not <em>everyone</em> and <em>always</em>!</p>
+  <p><button type="button" class="hint" id="templateBtn">📋 Add the layout for me</button></p>
+  <label for="essay"><strong>Write here, Ace:</strong></label>
+  <textarea id="essay" placeholder="Headline: ...&#10;My rating: ⭐⭐⭐⭐ (4 out of 5)&#10;Quick facts: ...&#10;&#10;Hook: ...&#10;&#10;At the top of ..., ...&#10;&#10;The best parts were ... On the other hand, ...&#10;&#10;Most riders who ... will ... However, ...&#10;&#10;My verdict: ...&#10;&#10;Posted by Ace"></textarea>
+  <div class="counter">
+    <span id="wc">0 words</span>
+    <span id="sc">0 sentences</span>
+    <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+  </div>
+  <div class="fb" id="wcMsg">Aim for 200 to 400 words.</div>
+  <p style="font-size:.8em;color:#607d8b" id="saveNote">Your writing is saved automatically in this browser as you type.</p>
+
+  <h3>Self-check before you finish ✅</h3>
+  <div class="checklist" id="checklist">
+    <label><input type="checkbox"> My <strong>headline</strong> hints at my opinion, and I gave a <strong>star rating</strong> and <strong>quick facts</strong>.</label>
+    <label><input type="checkbox"> My <strong>hook</strong> pulls the reader right onto the ride.</label>
+    <label><input type="checkbox"> My description uses at least <strong>three senses</strong> and <strong>strong verbs</strong>.</label>
+    <label><input type="checkbox"> I gave at least <strong>two pros and two cons</strong>, each with a reason.</label>
+    <label><input type="checkbox"> I used at least one <strong>careful generalization</strong> (most, many, usually) and no overgeneralizations.</label>
+    <label><input type="checkbox"> I checked <strong>hyphens</strong> (45-metre drop), <strong>commas after introductory phrases</strong>, <strong>comparatives</strong>, <strong>its/it's</strong> and <strong>Canadian spelling</strong>.</label>
+    <label><input type="checkbox"> I read my review out loud as if I were a family deciding whether to go. Would it help me decide?</label>
+  </div>
+  <div class="btnrow">
+    <button type="button" class="blue" id="downloadBtn">⬇️ Download my writing (for Dad)</button>
+    <button type="button" class="purple" id="printBtn">🖨️ Print my writing</button>
+    <button type="button" class="grey" id="clearBtn">Start over</button>
+  </div>
+  <div class="fb" id="doneMsg"></div>
+</div>
+
+<div id="scoreBox"><span id="scoreText"></span><span>Review posted, Ace! 🎢⭐</span></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+var NAME="Ace";
+var PRAISE=["Nice work, Ace!","Correct! Great editing eye!","Yes! Five stars! ⭐","Excellent, writer Ace!","What a ride! 🎢"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+var LABELS=["Headline and rating", "Hook", "Sensory description", "Pros and cons", "Who it's for", "Verdict"];
+var LABEL_ITEMS=[
+ {s:"Splash Zone: Soaked, Spun and Smiling! My rating: ⭐⭐⭐ (3 out of 5)", a:"Headline and rating"},
+ {s:"Have you ever been hit by a wall of water while laughing so hard you couldn't breathe?", a:"Hook"},
+ {s:"Cold spray stung my cheeks, the rubber bumpers thudded against each other and the whole pool smelled like sunscreen.", a:"Sensory description"},
+ {s:"The water cannons are hilarious, but the ride lasts only four minutes and the line moves slowly.", a:"Pros and cons"},
+ {s:"Most kids under 12 will love it, although anyone who hates getting wet should probably watch from the side.", a:"Who it's for"},
+ {s:"My verdict: Splash Zone is a fun, soggy break on a hot day, so bring a towel and tell me what you think in the comments!", a:"Verdict"}
+];
+var labelScore=0, labelChecked=false;
+function buildLabels(){
+  var box=document.getElementById("labelRows");
+  LABEL_ITEMS.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="row"; d.id="lr"+i;
+    var sel='<select id="ls'+i+'" aria-label="Job of sentence '+(i+1)+'"><option value="">- choose -</option>';
+    LABELS.forEach(function(l){sel+='<option>'+l+'</option>';});
+    sel+='</select>';
+    d.innerHTML='<strong>'+(i+1)+'.</strong> '+it.s+'<br>'+sel+' <span id="lm'+i+'"></span>';
+    box.appendChild(d);
+  });
+}
+function checkLabels(){
+  var sc=0;
+  LABEL_ITEMS.forEach(function(it,i){
+    var ok=document.getElementById("ls"+i).value===it.a; if(ok)sc++;
+    document.getElementById("lr"+i).className="row "+(ok?"right":"wrong");
+    document.getElementById("lm"+i).textContent=ok?"✅":"❌";
+  });
+  labelScore=sc; labelChecked=true;
+  var fb=document.getElementById("labelFb");
+  if(sc===LABEL_ITEMS.length){fb.className="fb good";fb.textContent="🌟 "+sc+" / "+LABEL_ITEMS.length+". "+pick(PRAISE)+" You know exactly how a ride review is built!";}
+  else{fb.className="fb bad";fb.textContent=sc+" / "+LABEL_ITEMS.length+". Hint: the title and stars = headline and rating; a question or moment that pulls you in = hook; sights, sounds and feelings = sensory description; good points and drawbacks = pros and cons; which riders will enjoy it = who it's for; the final judgment and sign-off = verdict.";}
+  updateScore();
+}
+
+var GMC=[
+ {q:"Which sentence uses a <strong>hyphen</strong> correctly?",
+  o:["Thunder Gorge has a 45 metre drop.", "Thunder Gorge has a 45-metre drop.", "Thunder Gorge has a 45-metres drop.", "The drop on Thunder Gorge is 45-metres."], a:1,
+  e:"When a number and a unit work together <em>before</em> a noun, join them with a hyphen and keep the unit singular: <em>a 45-metre drop</em>."},
+ {q:"Which sentence uses a comma correctly after an <strong>introductory phrase</strong>?",
+  o:["At the top of the lift hill the train, paused.", "At the top, of the lift hill the train paused.", "At the top of the lift hill the train paused,", "At the top of the lift hill, the train paused."], a:3,
+  e:"Put the comma right after the introductory phrase, <em>At the top of the lift hill</em>, before the main part of the sentence."},
+ {q:"Which word correctly completes the sentence? <em>Thunder Gorge is ___ than the Wild Mouse.</em>",
+  o:["more faster", "fastest", "faster", "most fast"], a:2,
+  e:"Comparing <strong>two</strong> rides uses the comparative <em>faster</em>. Never double up with <em>more faster</em>."},
+ {q:"Which pair correctly completes the sentence? <em>___ first drop is 45 m, and ___ the tallest ride in the park.</em>",
+  o:["Its / it's", "It's / its", "Its / its", "It's / it's"], a:0,
+  e:"<em>Its</em> first drop (belonging to it) and <em>it's</em> the tallest ride (it is)."}
+];
+var gmcState=GMC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildGMC(){
+  var box=document.getElementById("gmc");
+  GMC.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="g"+i;
+    var h='<div><strong>'+(i+1)+'.</strong> '+it.q+'</div>';
+    it.o.forEach(function(o,j){h+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>';});
+    h+='<div class="fb" id="gfb'+i+'"></div>';
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=gmcState[i], it=GMC[i];
+    if(st.done)return;
+    var ok=j===it.a; if(!st.answered){st.answered=true;st.firstRight=ok;}
+    var fb=document.getElementById("gfb"+i);
+    if(ok){st.done=true;b.classList.add("sel-right");document.getElementById("g"+i).className="box q right";fb.className="fb good";fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+it.e+'</span>';}
+    else{b.classList.add("sel-wrong");document.getElementById("g"+i).className="box q wrong";fb.className="fb bad";fb.textContent="❌ Not quite, Ace. Look closely and try again.";}
+    updateScore();
+  });
+}
+
+var GFIX=[
+ {bad:"at the top of the lift hill i could see the whole park",
+  ok:["At the top of the lift hill, I could see the whole park.","At the top of the lift hill, I could see the whole park!"],
+  hint:"Capitalize At and I. Put a comma after the introductory phrase (after hill). End with a period."},
+ {bad:"thunder gorge has a 45 metre drop and its the most fastest ride in the park",
+  ok:["Thunder Gorge has a 45-metre drop, and it's the fastest ride in the park.","Thunder Gorge has a 45-metre drop and it's the fastest ride in the park.","Thunder Gorge has a 45-metre drop, and it's the fastest ride in the park!","Thunder Gorge has a 45-metre drop and it's the fastest ride in the park!"],
+  hint:"Capitalize Thunder Gorge. Add a hyphen: 45-metre. Its should be it's (it is). Most fastest should be just fastest. Add a comma before and, and end with a period."},
+ {bad:"my favorite seat is in the center of the front car",
+  ok:["My favourite seat is in the centre of the front car.","My favourite seat is in the centre of the front car!"],
+  hint:"Capitalize My. Canadian spelling: favourite and centre. End with a period."}
+];
+
+var gfixState=GFIX.map(function(){return{tries:0,correct:false,firstRight:false};});
+function norm(s){return s.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g," ").trim();}
+function checkFixAnswer(i,val){var v=norm(val);return GFIX[i].ok.some(function(a){return norm(a)===v;});}
+function buildGFix(){
+  var box=document.getElementById("gfix");
+  GFIX.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Fix: <span class="bad-sent">'+it.bad+'</span></div>'+
+     '<input class="fix" type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Corrected sentence '+(i+1)+'">'+
+     '<div class="btnrow"><button type="button" class="go" data-act="check" data-i="'+i+'">Check</button><button type="button" class="hint" data-act="hint" data-i="'+i+'">Hint 💡</button><button type="button" class="grey" data-act="show" data-i="'+i+'" style="display:none">Show answer</button></div>'+
+     '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i"), act=b.getAttribute("data-act"), fb=document.getElementById("ffb"+i);
+    if(act==="hint"){fb.className="fb";fb.style.color="#5d4037";fb.textContent="💡 "+GFIX[i].hint;return;}
+    fb.style.color="";
+    if(act==="show"){fb.className="fb";fb.innerHTML='Answer: <em>'+GFIX[i].ok[0]+'</em>'+(GFIX[i].ok.length>1?' (other correct versions are accepted too)':'');return;}
+    fixCheck(i);
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList.contains("fix"))fixCheck(+e.target.id.slice(2));});
+}
+function fixCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=gfixState[i];
+  fb.style.color="";
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the corrected sentence first, Ace!";return;}
+  st.tries++;
+  if(checkFixAnswer(i,val)){ if(st.tries===1)st.firstRight=true; st.correct=true; document.getElementById("f"+i).className="box q right"; fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE); }
+  else { st.correct=false; document.getElementById("f"+i).className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite. Check every capital letter, apostrophe, comma, and spelling. Try again!"; if(st.tries>=2)document.querySelector('#f'+i+' [data-act=show]').style.display="inline-block"; }
+  updateScore();
+}
+
+function updateScore(){
+  var g=0; gmcState.forEach(function(s){if(s.firstRight)g++;});
+  var f=0; gfixState.forEach(function(s){if(s.correct)f++;});
+  var total=LABEL_ITEMS.length+GMC.length+GFIX.length, got=labelScore+g+f;
+  document.getElementById("scoreText").textContent="Score: "+got+" / "+total+"  (labels "+(labelChecked?labelScore:"-")+"/"+LABEL_ITEMS.length+" · grammar A "+g+"/"+GMC.length+" · grammar B "+f+"/"+GFIX.length+")";
+}
+
+var W5=["who","place","facts","senses","feel","closing"];
+function w5Save(){try{localStorage.setItem(KEY+"-5w",JSON.stringify(W5.map(function(k){return document.getElementById("w5"+k).value;})));}catch(e){}}
+function w5Restore(){try{var d=JSON.parse(localStorage.getItem(KEY+"-5w")||"null");if(d)d.forEach(function(x,i){document.getElementById("w5"+W5[i]).value=x;});}catch(e){}}
+function w5Summary(){return W5.map(function(k){var l=document.querySelector('label[for="w5'+k+'"]');return (l?l.textContent:k)+": "+document.getElementById("w5"+k).value;}).join("\n");}
+function addTemplate(){
+  var t=document.getElementById("essay");
+  var tpl="Headline: ________\nMy rating: ⭐⭐⭐⭐ (__ out of 5)\nQuick facts: ________\n\nHook: ...\n\nSensory description: At the top of ..., ... I saw ... I heard ... I felt ...\n\nPros and cons: The best parts were ... On the other hand, ...\n\nWho it's for: Most riders who ... will ... However, if you ...\n\nMy verdict: ... Tell me your rating in the comments!\n\nPosted by "+NAME;
+  if(t.value.trim()&&!confirm("Add the review layout below what you've already written?"))return;
+  t.value=(t.value.trim()?t.value.replace(/\s+$/,"")+"\n\n":"")+tpl; updateCount(); t.focus();
+}
+var KEY="ace-writing-2026-12-10";
+function countWords(t){var m=t.trim().match(/[A-Za-zÀ-ÿ0-9]+(?:['’\-][A-Za-zÀ-ÿ0-9]+)*/g);return m?m.length:0;}
+function countSentences(t){var m=t.match(/[^.!?]*[A-Za-z0-9][^.!?]*[.!?]+/g);return m?m.length:0;}
+function currentPrompt(){var r=document.querySelector('input[name=prompt]:checked');return r?r.value:"";}
+function updateCount(){
+  var t=document.getElementById("essay").value, w=countWords(t), s=countSentences(t);
+  document.getElementById("wc").textContent=w+(w===1?" word":" words");
+  document.getElementById("sc").textContent=s+(s===1?" sentence":" sentences");
+  var bar=document.getElementById("meterBar"); bar.style.width=Math.min(100,w/400*100)+"%";
+  var msg=document.getElementById("wcMsg");
+  if(w<200){bar.style.background="#ffb300";msg.className="fb";msg.textContent=w===0?"Aim for 200 to 400 words.":"Keep going, Ace! "+(200-w)+" more words to reach the goal.";}
+  else if(w<=400){bar.style.background="#43a047";msg.className="fb good";msg.textContent="🎯 You're in the target zone! Nice work, Ace!";}
+  else{bar.style.background="#1e88e5";msg.className="fb";msg.textContent="That's a long review! Blog readers are busy. Could you cut your weakest sentence or two?";}
+  try{localStorage.setItem(KEY,JSON.stringify({text:t,prompt:currentPrompt(),checks:checkStates()}));}catch(e){document.getElementById("saveNote").textContent="(This browser can't auto-save here, so use the Download button before closing!)";}
+}
+function checkStates(){return Array.prototype.map.call(document.querySelectorAll("#checklist input"),function(c){return c.checked;});}
+function checklistText(){
+  return Array.prototype.map.call(document.querySelectorAll("#checklist label"),function(l){return (l.querySelector("input").checked?"[x] ":"[ ] ")+l.textContent.trim();}).join("\n");
+}
+function buildReport(){
+  var t=document.getElementById("essay").value;
+  return "Writing Week 74: "+NAME+"\nDate: "+new Date().toLocaleString("en-CA")+"\nPrompt: "+currentPrompt()+
+    "\nWords: "+countWords(t)+"   Sentences: "+countSentences(t)+"\nPlanning notes:\n"+w5Summary()+
+    "\n\n----- "+NAME+"'s writing -----\n\n"+t+"\n\n----- Self-check -----\n"+checklistText()+
+    "\n\n----- Parent feedback -----\n\n\n";
+}
+function download(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  var blob=new Blob([buildReport().replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=NAME+"-writing-2026-12-10"+".txt";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
+  var dm=document.getElementById("doneMsg"); dm.className="fb good"; dm.textContent="📄 Saved! Look in your Downloads folder and show Dad. Great job finishing, Ace!";
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function printIt(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  document.getElementById("printArea").innerHTML="<h1>Writing Week 74: "+NAME+"</h1><div class='meta'>"+esc(new Date().toLocaleString("en-CA"))+"<br><strong>Prompt:</strong> "+esc(currentPrompt())+"<br>Words: "+countWords(t)+" · Sentences: "+countSentences(t)+"</div><div class='text'>"+esc(t)+"</div><div class='lines'><strong>Self-check:</strong><br>"+esc(checklistText()).replace(/\n/g,"<br>")+"</div><div class='lines'><strong>Parent feedback:</strong><br><br><br><br></div>";
+  window.print();
+}
+function restore(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d)return;
+    document.getElementById("essay").value=d.text||"";
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=prompt]"),function(r){r.checked=(r.value===d.prompt);});
+    if(!document.querySelector("input[name=prompt]:checked"))document.querySelector("input[name=prompt]").checked=true;
+    var cs=document.querySelectorAll("#checklist input"); (d.checks||[]).forEach(function(v,i){if(cs[i])cs[i].checked=v;});
+  }catch(e){}
+}
+buildLabels(); buildGMC(); buildGFix(); restore(); w5Restore(); updateCount(); updateScore();
+W5.forEach(function(k){document.getElementById("w5"+k).addEventListener("input",w5Save);});
+document.getElementById("templateBtn").addEventListener("click",addTemplate);
+document.getElementById("checkLabels").addEventListener("click",checkLabels);
+document.getElementById("essay").addEventListener("input",updateCount);
+document.getElementById("checklist").addEventListener("change",function(){updateCount(); if(checkStates().every(Boolean)){var dm=document.getElementById("doneMsg");dm.className="fb good";dm.textContent="✅ All boxes checked! Now download or print it for Dad. Awesome work, Ace!";}});
+document.getElementById("prompts").addEventListener("change",updateCount);
+document.getElementById("downloadBtn").addEventListener("click",download);
+document.getElementById("printBtn").addEventListener("click",printIt);
+document.getElementById("clearBtn").addEventListener("click",function(){ if(confirm("Erase your writing and start over?")){document.getElementById("essay").value="";Array.prototype.forEach.call(document.querySelectorAll("#checklist input"),function(c){c.checked=false;});document.getElementById("doneMsg").textContent="";updateCount();} });
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

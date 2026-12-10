@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading (Dec. 10): Engineering Fear: How Roller Coasters Thrill You Safely</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .passage{font-family:Georgia,"Times New Roman",serif;font-size:1.1em;line-height:1.8}
+  .passage h3{text-align:center;font-family:"Segoe UI",Verdana,sans-serif;color:#e65100;font-size:1.4em;margin:4px 0 14px}
+  .passage p{text-indent:1.5em;margin:0 0 14px}
+  mark.v{background:#fff59d;padding:0 3px;border-radius:4px;font-weight:bold}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .q{border-left:8px solid #ffcc80}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .tag{display:inline-block;font-size:.7em;background:#ef6c00;color:#fff;border-radius:8px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{color:#e65100;font-weight:normal}
+  select{font-size:.95em;padding:6px 8px;border-radius:8px;border:2px solid #ffb74d;max-width:100%;font-family:inherit}
+  .vrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 6px;border-bottom:1px dashed #eee}
+  .vrow .w{font-weight:bold;min-width:140px}
+  .vrow.right{background:#f1f8e9} .vrow.wrong{background:#fff5f5}
+  .mark{font-size:1.2em;min-width:30px}
+  button.main{font-size:1em;padding:10px 20px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ef6c00;color:#fff;margin-top:10px}
+  button.main:hover{background:#e65100}
+  button.sec{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffe082;color:#5d4037}
+  textarea{width:100%;box-sizing:border-box;font-size:1em;font-family:inherit;padding:10px;border:2px solid #ffb74d;border-radius:10px;min-height:120px}
+  #model{display:none;background:#fff3e0;border-radius:10px;padding:10px 14px;margin-top:10px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffca28;color:#3e2723}
+  #final{display:none;text-align:center;border:4px solid #43a047;font-size:1.1em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>📖 Reading Week 74: Engineering Fear: How Roller Coasters Thrill You Safely</h1>
+
+<div class="box tipbox">
+  <strong>Before you read, Ace:</strong> Yesterday you evaluated sources and claims. Today you'll build your own big ideas from what you read, by <strong>drawing conclusions</strong> and <strong>making generalizations</strong>, and you'll learn to spot a generalization that goes too far.
+  <ul>
+    <li><strong>🧩 Conclusion:</strong> a judgment you reach by putting several clues from the text together, even though the author doesn't say it in one sentence.</li>
+    <li><strong>🌍 Generalization:</strong> a statement about a whole group or about what usually happens. Signal words: <em>all, most, many, some, few, usually, often, always, never</em>.</li>
+    <li><strong>✅ Valid generalization:</strong> backed up by several facts in the text, and uses careful words that fit the evidence (<em>most, many, usually</em>).</li>
+    <li><strong>❌ Overgeneralization:</strong> goes further than the evidence, often with <em>all, everyone, always</em> or <em>never</em>. "All roller coasters are dangerous" and "Everyone loves roller coasters" are both overgeneralizations.</li>
+    <li><strong>Generalization checks:</strong> today's passage has three blue 🧩 boxes. When you reach one, stop and answer the question it asks, in your head or on scrap paper.</li>
+    <li><strong>Word detective:</strong> Latin <strong>iners</strong> = "idle, not moving by itself" gave us <strong>inertia</strong> · Latin <strong>redundare</strong> = "to overflow" gave us <strong>redundant</strong>, meaning extra or backup · Latin <strong>gradus</strong> = "step" gave us <strong>gradual</strong>, step by step · Latin <strong>compensare</strong> = "to weigh one thing against another" gave us <strong>compensate</strong>.</li>
+    <li><strong>Words in <mark class="v">yellow</mark></strong> are vocabulary words. Use the sentence around them (the <em>context</em>) to figure out what they mean.</li>
+  </ul>
+</div>
+
+<div class="box passage" id="passage">
+<h3>Engineering Fear: How Roller Coasters Thrill You Safely</h3>
+<p>Clack, clack, clack. The train creeps up the lift hill while the ground falls away beneath you. At the top it pauses for one long second, and then it drops. Your stomach floats, the wind roars, you scream, and about two minutes later you climb out of the car laughing and wanting to ride again. A roller coaster is a strange machine: it is designed to make you <em>feel</em> as if you are in danger while keeping you very safe. Some designers call this "engineered fear." To understand how it works, you'll need to collect clues from history, physics and safety engineering, then put them together.</p>
+<p><strong>From ice slides to Coney Island.</strong> The roller coaster's great-great-grandparents were made of ice. In the 1600s and 1700s, people in Russia built tall wooden ramps, covered them in ice and raced down on sleds during the long winters. Later, builders in France put small carts with wheels on tracks so the fun could last all year. In 1884, an inventor named LaMarcus Thompson opened the Switchback Railway at Coney Island in New York. Riders climbed stairs to a platform and rolled down a gentle slope at about 10 km/h, then workers pushed the car up a second platform for the trip back. It cost five cents, and people lined up for it. Within a few decades, wooden coasters were rattling in amusement parks all across North America.</p>
+<p><strong>Gravity does the driving.</strong> Here's something that surprises many people: most roller coaster trains have no engine. A chain or cable pulls the train to the top of the first hill, called the lift hill. The higher the train goes, the more stored energy, or <em>potential energy</em>, it has. As it falls, that stored energy turns into <em>kinetic energy</em>, the energy of motion, and the train speeds up. Once the train is moving, its <mark class="v">inertia</mark>, its tendency to keep moving the same way, carries it over the next hill and around the next curve. But some energy is lost on every part of the ride, because of friction between the wheels and the track and because the air pushes against the train. Engineers <mark class="v">compensate</mark> for that loss by making the first hill the tallest. That's why each hill after the first is usually lower than the one before it. Some newer coasters add energy along the way, using powerful magnets or hydraulic launch systems that fling the train from a standstill to more than 100 km/h in a few seconds.</p>
+<p style="text-indent:0;border:2px dashed #0277bd;background:#e1f5fe;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">🧩 <strong>Generalization check #1:</strong> Which generalization is better supported by this section: "Every hill after the first is always lower" or "Hills after the first are usually lower, unless the ride adds extra energy"? Which clue helped you decide?</p>
+<p><strong>The loop problem.</strong> Engineers tried upside-down loops very early. In 1895, the Flip Flap Railway at Coney Island sent riders around a perfectly round loop. The train made it around, but riders felt a crushing push at the bottom, and many complained of sore necks. The trouble was the shape. A train that enters a tight circle at high speed is suddenly forced to change direction, and riders feel a huge force all at once. Modern loops are shaped more like an upside-down teardrop, called a <em>clothoid</em> loop: wide and gentle at the bottom, tight at the top. Because the curve tightens in a <mark class="v">gradual</mark> way, the force on riders builds up smoothly instead of hitting them like a wall. Engineers measure these forces in <em>g</em>'s. Sitting in your chair right now, you feel 1 g. At the bottom of a big dip, riders may briefly feel 3 or 4 g, pressed into their seats as if they weighed three or four times as much. Designers think about both the <mark class="v">intensity</mark> of a force and how long it lasts: a short push of 4 g can feel thrilling, but the same force for many seconds could make a rider feel faint.</p>
+<p><strong>Floating and screaming.</strong> At the top of a hill, the track curves downward so quickly that the train falls away beneath you. For a moment you feel lighter than normal, or even weightless. Coaster fans call this floating <mark class="v">sensation</mark> "airtime," and it's one of the main reasons people scream and laugh. Your body joins in: your heart beats faster and your adrenal glands release adrenaline, the "fight or flight" chemical. Scientists who study fear have found that many people enjoy a scare when they know, deep down, that they're safe. Not everyone, though. Some riders feel dizzy or sick, and some people simply don't like being frightened, even for fun.</p>
+<p style="text-indent:0;border:2px dashed #0277bd;background:#e1f5fe;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">🧩 <strong>Generalization check #2:</strong> The author writes that "<em>many</em> people enjoy a scare." Why do you think the author chose <em>many</em> instead of <em>everyone</em>? Would "Everyone loves roller coasters" be a valid generalization?</p>
+<p><strong>Safety by design.</strong> If coasters only felt dangerous, nobody would build safety into every part of them, but engineers do. A coaster train usually has three sets of wheels on each side: running wheels on top of the rail, side wheels that keep it from sliding sideways, and upstop wheels <em>under</em> the rail so the train can't lift off the track, even during airtime. That clack-clack-clack on the lift hill is a safety device too: a metal latch drops into a toothed strip beside the track, so if the chain ever broke, the train couldn't roll backward. The track is divided into sections called <em>blocks</em>, and a computer allows only one train in a block at a time. If something goes wrong, brakes hold the next train back. Many modern brakes use strong magnets that slow metal fins on the train without even touching them, and they keep working if the power goes out. Lap bars and shoulder harnesses often have <mark class="v">redundant</mark> locks, so if one lock failed, a backup would still hold. Every morning, crews inspect the track and send empty trains around before any guests ride. Industry safety studies estimate that serious injuries on coasters are extremely rare, far fewer than one for every million rides.</p>
+<p><strong>Coasters in Canada.</strong> Canadians love a good scare too. At Playland in Vancouver, a wooden coaster built in 1958 still clatters riders up and down its hills. Near Toronto, Canada's Wonderland is home to Leviathan, whose first drop is about 92 m, and whose trains reach about 148 km/h. Different as they are, both rides follow the same rules: climb, let gravity take over, keep riders safely in their seats and bring them back to the station grinning.</p>
+<p style="text-indent:0;border:2px dashed #0277bd;background:#e1f5fe;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">🧩 <strong>Generalization check #3:</strong> What <strong>conclusion</strong> can you draw about why roller coasters are so safe? Use clues from at least <strong>two</strong> different paragraphs.</p>
+<p><strong>Thinking like an engineer-reader.</strong> Notice that the author never wrote "Roller coasters are safe because of one thing." Instead, the clues are spread across the passage: the wheels, the anti-rollback latch, the blocks, the magnetic brakes, the redundant locks and the daily inspections. When you put those clues together, you can conclude that safety comes from <em>layers</em> of protection, so that if one thing fails, another catches it. That's what good readers do: collect clues, build a conclusion, then check that every generalization fits the evidence. Be careful with words like <em>all</em>, <em>always</em> and <em>never</em>. They're often a sign that a generalization has gone further than the facts.</p>
+<p style="text-indent:0;font-size:.8em;color:#546e7a;text-align:right">About 1 200 words, including three generalization checks.</p>
+</div>
+
+<h2>Part 1: Comprehension</h2>
+<p>Click the best answer. You'll find out right away if you're correct. Only your <strong>first click</strong> counts toward your score, but you can keep trying to find the right answer.</p>
+<div id="mc"></div>
+
+<h2>Part 2: Think Deeper (not scored)</h2>
+<div class="box">
+  <p><strong>Be the engineer-reader!</strong> In <strong>one paragraph of five to seven sentences</strong>: write <strong>one valid generalization</strong> about roller coasters and support it with <strong>two clues</strong> from the passage. Then write <strong>one overgeneralization</strong> someone might make about roller coasters and explain why the evidence doesn't support it.</p>
+  <textarea id="openAns" placeholder="A valid generalization is ...&#10;One clue that supports it is ...&#10;Another clue is ...&#10;An overgeneralization someone might make is ...&#10;It goes too far because ..."></textarea>
+  <p><button type="button" class="sec" id="showModel">Compare with a model answer</button></p>
+  <div id="model"><strong>Model answer:</strong><br>A valid generalization is that most roller coasters depend on gravity, not engines, to move the train after the first hill. One clue that supports it is that a chain or cable pulls the train up the lift hill, and then its stored energy turns into energy of motion as it falls. Another clue is that each hill after the first is usually lower, because the train loses energy to friction and air and has no engine to replace it. An overgeneralization someone might make is "Roller coasters never use motors." It goes too far because the passage says some newer coasters use magnets or hydraulic launches to add energy, and even regular coasters use a motor-driven chain on the lift hill. So the careful word <em>most</em> fits the evidence better than <em>never</em>.</div>
+</div>
+
+<h2>Part 3: Vocabulary</h2>
+<div class="box">
+  <h3 style="margin-top:0">A. Match each word to its meaning</h3>
+  <p>Choose the meaning that fits how the word is used in the passage.</p>
+  <div id="vmatch"></div>
+  <h3>B. Fill in the blank</h3>
+  <p>Choose the vocabulary word that best completes each sentence.</p>
+  <div id="vfill"></div>
+  <button type="button" class="main" id="checkVocab">Check my vocabulary</button>
+  <div class="fb" id="vocabFb"></div>
+</div>
+
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText"></span>
+  <button type="button" id="finishBtn">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var MC = [
+ {q:"What is the <strong>main idea</strong> of the passage?", tag:"Main idea",
+  o:["Roller coasters are designed to feel dangerous while layers of physics and safety engineering keep riders safe.", "Roller coasters were invented in Canada.", "Every person enjoys being frightened.", "Wooden coasters are faster than steel coasters."],
+  a:0, e:"The passage explains \"engineered fear\": how coasters create thrills with physics and stay safe with many layers of protection."},
+ {q:"Which is a <strong>valid generalization</strong> based on the section \"Gravity does the driving\"?", tag:"Valid generalization",
+  o:["All roller coasters have engines in every car.", "Most roller coaster trains are moved by gravity after they are pulled up the lift hill.", "No roller coaster can ever go faster than 100 km/h.", "Every coaster uses a hydraulic launch."],
+  a:1, e:"\"Most roller coaster trains have no engine. A chain or cable pulls the train to the top of the first hill...\" The careful word <em>most</em> fits the evidence."},
+ {q:"Which statement is an <strong>overgeneralization</strong>?", tag:"Overgeneralization",
+  o:["Many people enjoy a scare when they feel safe.", "Some riders feel dizzy on coasters.", "Everyone who rides a roller coaster loves it.", "Hills after the first are usually lower."],
+  a:2, e:"The passage says \"Not everyone, though. Some riders feel dizzy or sick...\" so <em>everyone</em> goes beyond the evidence."},
+ {q:"Why is each hill after the first <strong>usually</strong> lower than the one before it?", tag:"Cause and effect",
+  o:["Lower hills are cheaper to paint.", "Riders asked for smaller hills.", "Gravity gets weaker as the ride goes on.", "Friction and air resistance take away some energy, so the train can't climb as high again."],
+  a:3, e:"\"Some energy is lost on every part of the ride, because of friction ... and because the air pushes against the train.\""},
+ {q:"What <strong>conclusion</strong> can you draw about why the Flip Flap Railway's loop gave riders sore necks?", tag:"Drawing conclusions",
+  o:["Its perfectly round shape forced riders to change direction suddenly, creating a huge force all at once.", "The loop was too slow for anyone to notice.", "The riders were not wearing helmets.", "The ride had no lift hill."],
+  a:0, e:"Put the clues together: a \"perfectly round loop,\" \"a crushing push at the bottom\" and a train \"suddenly forced to change direction.\""},
+ {q:"\"Because the curve tightens in a <strong>gradual</strong> way, the force on riders builds up smoothly...\" What does <em>gradual</em> mean?", tag:"Context clues",
+  o:["Sudden and sharp", "Happening slowly, step by step", "Very loud", "Upside down"],
+  a:1, e:"\"Builds up smoothly instead of hitting them like a wall\" tells you gradual means little by little."},
+ {q:"How is a <strong>clothoid</strong> loop different from the Flip Flap Railway's loop?", tag:"Compare and contrast",
+  o:["It is perfectly round.", "It is made of ice.", "It is wide at the bottom and tight at the top, like an upside-down teardrop.", "It has no track at the top."],
+  a:2, e:"\"Modern loops are shaped more like an upside-down teardrop ... wide and gentle at the bottom, tight at the top.\""},
+ {q:"What is the job of the <strong>upstop wheels</strong>?", tag:"Details",
+  o:["They make the clacking sound.", "They slow the train with magnets.", "They pull the train up the lift hill.", "They run under the rail so the train can't lift off the track."],
+  a:3, e:"\"Upstop wheels <em>under</em> the rail so the train can't lift off the track, even during airtime.\""},
+ {q:"The lap bars have <strong>redundant</strong> locks. Using the context, what does <em>redundant</em> mean here?", tag:"Context clues",
+  o:["Extra, as a backup in case one fails", "Rusty and old", "Painted red", "Easy to open during the ride"],
+  a:0, e:"\"So if one lock failed, a backup would still hold.\""},
+ {q:"Which <strong>conclusion</strong> is best supported by the section \"Safety by design\"?", tag:"Drawing conclusions",
+  o:["Coasters are safe because of one special part.", "Coaster safety comes from many layers of protection working together.", "Coasters are only safe when the power is on.", "Inspections are not needed on modern coasters."],
+  a:1, e:"Wheels, the anti-rollback latch, blocks, magnetic brakes, redundant locks and daily inspections all work together, so if one fails, another catches it."},
+ {q:"Why does the author mention that riders' adrenal glands release adrenaline?", tag:"Author's purpose",
+  o:["To warn Ace never to ride a coaster", "To explain how coasters are built", "To show that a coaster's thrill affects the body as well as the mind", "To prove that coasters are unsafe"],
+  a:2, e:"The paragraph \"Floating and screaming\" explains how the body reacts to the thrill: a faster heartbeat and adrenaline."},
+ {q:"Ace's friend says, \"Roller coasters never use motors.\" Using the passage, what is the <strong>best</strong> response?", tag:"Applying the skill",
+  o:["\"You're right, they're 100% gravity.\"", "\"Only wooden coasters use motors.\"", "\"Motors were banned in 1958.\"", "\"That's an overgeneralization: a chain pulls the train up the lift hill, and some coasters use magnets or hydraulic launches.\""],
+  a:3, e:"The word <em>never</em> goes beyond the evidence. The passage describes lift chains, magnets and hydraulic launch systems."}
+];
+
+var VOCAB = ["inertia", "compensate", "gradual", "intensity", "sensation", "redundant"];
+var DEFS = {
+ inertia:"the tendency of a moving object to keep moving the same way (or a still object to stay still)",
+ compensate:"to make up for a loss or a problem",
+ gradual:"happening slowly, a little at a time",
+ intensity:"how strong or powerful something is",
+ sensation:"a feeling in your body, such as heat, floating or tingling",
+ redundant:"extra; there as a backup in case the first one fails"
+};
+var FILL = [
+ {s:"Airplanes have ____ systems, so if one part stops working, another takes over.", a:"redundant"},
+ {s:"Ace felt a tingling ____ in his fingers after holding the snowball.", a:"sensation"},
+ {s:"The hiking trail had a ____ slope, so the climb never felt too steep.", a:"gradual"},
+ {s:"Because the bus stopped suddenly, ____ made everyone lean forward.", a:"inertia"}
+];
+var FILL_OPTIONS = ["inertia", "redundant", "intensity", "gradual", "sensation", "compensate"];
+
+var PRAISE=["Nice work, Ace!","Correct! What a ride! 🎢","Yes! Solid conclusion! 🧩","Excellent thinking, Ace!","Right on track! 🎢"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function shuffled(arr,seed){var a=arr.slice(),s=seed;for(var i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;var j=Math.floor(s/233280*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+var mcState=MC.map(function(){return {answered:false,firstRight:false,done:false};});
+var vocabScore=0, vocabChecked=false;
+var VOCAB_TOTAL=VOCAB.length+FILL.length;
+
+function buildMC(){
+  var box=document.getElementById("mc");
+  MC.forEach(function(item,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="mc"+i;
+    var html="<div><strong>"+(i+1)+".</strong> "+item.q+(item.tag?'<span class="tag">'+item.tag+'</span>':"")+"</div>";
+    item.o.forEach(function(opt,j){ html+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+". "+opt+"</button>"; });
+    html+='<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML=html; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    answerMC(+b.getAttribute("data-i"),+b.getAttribute("data-j"),b);
+  });
+}
+function answerMC(i,j,btn){
+  var st=mcState[i], item=MC[i], fb=document.getElementById("mcfb"+i), card=document.getElementById("mc"+i);
+  if(st.done) return;
+  var right=(j===item.a);
+  if(!st.answered){ st.answered=true; st.firstRight=right; }
+  if(right){
+    st.done=true; btn.classList.add("sel-right"); card.className="box q right";
+    fb.className="fb good"; fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+item.e+"</span>";
+  } else {
+    btn.classList.add("sel-wrong"); card.className="box q wrong";
+    fb.className="fb bad"; fb.innerHTML="❌ Not quite, Ace. Look back at the passage and try another answer.";
+  }
+  updateScore();
+}
+function buildVocab(){
+  var m=document.getElementById("vmatch");
+  var defOrder=shuffled(VOCAB,44);
+  VOCAB.forEach(function(w,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vm"+i;
+    var sel='<select id="vsel'+i+'" aria-label="Meaning of '+w+'"><option value="">- choose a meaning -</option>';
+    defOrder.forEach(function(k){ sel+='<option value="'+k+'">'+DEFS[k]+'</option>'; });
+    sel+="</select>";
+    row.innerHTML='<span class="mark" id="vmk'+i+'"></span><span class="w">'+w+'</span>'+sel;
+    m.appendChild(row);
+  });
+  var f=document.getElementById("vfill");
+  FILL.forEach(function(item,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vf"+i;
+    var sel='<select id="fsel'+i+'" aria-label="Blank '+(i+1)+'"><option value="">- choose -</option>';
+    FILL_OPTIONS.forEach(function(w){ sel+='<option value="'+w+'">'+w+'</option>'; });
+    sel+="</select>";
+    var parts=item.s.split("____");
+    row.innerHTML='<span class="mark" id="vfk'+i+'"></span><span>'+(i+1)+'. '+parts[0]+sel+parts[1]+'</span>';
+    f.appendChild(row);
+  });
+}
+function checkVocab(){
+  var score=0, blank=0;
+  VOCAB.forEach(function(w,i){
+    var v=document.getElementById("vsel"+i).value, ok=(v===w);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vm"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vmk"+i).textContent=ok?"✅":"❌";
+  });
+  FILL.forEach(function(item,i){
+    var v=document.getElementById("fsel"+i).value, ok=(v===item.a);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vf"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vfk"+i).textContent=ok?"✅":"❌";
+  });
+  vocabScore=score; vocabChecked=true;
+  var fb=document.getElementById("vocabFb");
+  if(score===VOCAB_TOTAL){ fb.className="fb good"; fb.textContent="🌟 "+score+" / "+VOCAB_TOTAL+". Perfect! Your vocabulary has serious airtime, Ace! 🎢🌟"; }
+  else { fb.className="fb bad"; fb.textContent=score+" / "+VOCAB_TOTAL+" correct"+(blank?" ("+blank+" left blank)":"")+". Fix the ❌ ones and check again. Try finding the word in the passage for clues!"; }
+  updateScore();
+}
+function scores(){
+  var mc=0,answered=0; mcState.forEach(function(s){ if(s.firstRight) mc++; if(s.answered) answered++; });
+  return {mc:mc,answered:answered,vocab:vocabScore};
+}
+function updateScore(){
+  var s=scores();
+  document.getElementById("scoreText").textContent="Comprehension: "+s.mc+" / "+MC.length+" · Vocabulary: "+(vocabChecked?s.vocab:"-")+" / "+VOCAB_TOTAL;
+}
+function finish(){
+  if(!vocabChecked) checkVocab();
+  var s=scores(), total=MC.length+VOCAB_TOTAL, got=s.mc+s.vocab, pct=Math.round(100*got/total);
+  var msg = pct===100 ? "🏆 A perfect score! Outstanding reading, Ace!" :
+            pct>=80 ? "🌟 Fantastic work, Ace! You read like a Grade 7 student!" :
+            pct>=60 ? "💪 Solid effort, Ace! Reread the paragraphs for the questions you missed." :
+                      "🌱 This was a challenging passage. Read it once more, slowly, and try again. You've got this, Ace!";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+got+" / "+total+" ("+pct+"%)</h2>"+
+    "<p>Comprehension (first tries): "+s.mc+" / "+MC.length+(s.answered<MC.length?" (you skipped "+(MC.length-s.answered)+")":"")+"<br>Vocabulary: "+s.vocab+" / "+VOCAB_TOTAL+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+buildMC(); buildVocab(); updateScore();
+document.getElementById("checkVocab").addEventListener("click",checkVocab);
+document.getElementById("finishBtn").addEventListener("click",finish);
+document.getElementById("showModel").addEventListener("click",function(){document.getElementById("model").style.display="block";});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
