@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math (Dec. 11): Built for Battle! Armoured Dinosaur Palaeontologist's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .example{border-left:8px solid #ef6c00}
+  .example h3{margin:0 0 6px;color:#e65100}
+  .step{margin:4px 0 4px 10px}
+  code,.mono{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:1px 6px;border-radius:5px}
+  .q{border-left:8px solid #90a4ae}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .qnum{font-weight:bold;color:#e65100}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  input[type=text]{font-size:1.05em;padding:8px 12px;border:2px solid #ffcc80;border-radius:10px;width:190px}
+  input[type=text]:focus{outline:none;border-color:#ef6c00;box-shadow:0 0 0 3px #ffe0b2}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold}
+  .check{background:#ef6c00;color:#fff} .check:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037} .hint:hover{background:#ffd54f}
+  .sol{background:#ce93d8;color:#311b92}
+  .unit{color:#546e7a}
+  .fb{margin-top:8px;font-weight:bold;min-height:1em}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .hints{margin-top:8px;color:#e65100;background:#fff3e0;border-radius:10px;padding:0 12px}
+  .hints p{margin:6px 0;padding:6px 0}
+  .solution{margin-top:8px;background:#f3e5f5;border-radius:10px;padding:8px 12px;display:none}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{background:#ffca28;color:#3e2723}
+  #final{display:none;font-size:1.15em;text-align:center;border:4px solid #43a047}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>🛡️ Math Week 75: Built for Battle! Armoured Dinosaur Palaeontologist's Math Lab</h1>
+<p>Ace, some dinosaurs didn't need to be fast or fierce to survive: they wore <em>armour</em>. <strong>Stegosaurus</strong> carried tall bony plates along its back and sharp spikes on its tail, while <strong>Ankylosaurus</strong> was covered in bony studs and swung a heavy club at the end of its tail. Palaeontologists who study these animals measure bones, work out how big a dinosaur was from a few fossils, map dig sites and prepare museum displays, and all of that takes math. Today you're the palaeontologist. You'll use <strong>cube roots (NEW!), volume when lengths are scaled up, the scale factor of an area, ratios and equivalent ratios, scale models, percent of a whole, the mean, the median, the Pythagorean theorem, surface area, probability, density, inequalities and rates</strong>.</p>
+<div class="box tipbox"><strong>Real-life note:</strong> Stegosaurus really did live about 150 million years ago, in the Late Jurassic, and Ankylosaurus really did live near the very end of the Cretaceous, about 68 to 66 million years ago. Scientists really do call bony plates that grow inside the skin <em>osteoderms</em>. The measurements, prices and dig sites in the problems are made up or rounded for practice. 🦕</div>
+
+<h2>Part 1: Learn the Moves</h2>
+
+<div class="box tipbox">
+  <strong>The 4-Step Problem Solver (a palaeontologist's checklist):</strong>
+  <ol>
+    <li><strong>Read</strong>: What is the question actually asking? Underline the numbers and units (cm, m, cm², cm³, m³, kg, km/h, min, $, %).</li>
+    <li><strong>Plan</strong>: Which tool fits? A scale factor (for lengths, areas or volumes), a ratio, a percent, an average, a formula or an inequality?</li>
+    <li><strong>Solve</strong>: Do one step at a time and write each step down.</li>
+    <li><strong>Check</strong>: Is my answer reasonable? A scaled-up <em>volume</em> should grow much faster than the length, and a dinosaur model can't be longer than the real dinosaur!</li>
+  </ol>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 1: Cube roots (NEW!)</h3>
+  <p class="step">A <strong>cube root</strong> asks: <em>which number, multiplied by itself three times, gives this number?</em> We write it ∛. For example, <strong>∛64 = 4</strong>, because 4 × 4 × 4 = 64. Cube roots undo cubes, just as square roots undo squares. If a cube-shaped box has a volume of 125 cm³, each side is ∛125 = <strong>5 cm</strong>, because 5 × 5 × 5 = 125. Tip: learn the cubes of 1 to 10 (1, 8, 27, 64, 125, 216, 343, 512, 729, 1 000), and use the last digit to guess: a cube ending in 7 must come from a number ending in 3.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 2: Volume when every length is scaled up (review)</h3>
+  <p class="step">If you make every length of a shape <strong>k times</strong> bigger, its <strong>volume becomes k × k × k = k³ times</strong> bigger, because volume has three dimensions: length, width and height. A model stegosaur has a volume of 2 cm³. A copy with every length <strong>3 times</strong> bigger has volume 2 × 3³ = 2 × 27 = <strong>54 cm³</strong>. (Its lengths only tripled, but its volume grew 27 times!)</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 3: The scale factor of an area</h3>
+  <p class="step">Area has <strong>two</strong> dimensions, so if every length is multiplied by k, the <strong>area is multiplied by k²</strong>. A bony plate has an area of 50 cm². A plate with every length 4 times bigger has area 50 × 4² = 50 × 16 = <strong>800 cm²</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 4: Ratios</h3>
+  <p class="step">A ratio compares amounts. If plates and spikes are in the ratio <strong>4 : 1</strong> and there are 20 plates, there are 20 ÷ 4 = 5, so <strong>5 spikes</strong>. Find the value of <em>one part</em> first.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 5: Scale models</h3>
+  <p class="step">On a <strong>1 : 25</strong> model, every length is 25 times smaller than real life. Real length 5 m = 500 cm. Model length = 500 ÷ 25 = <strong>20 cm</strong>. Change to the same units first!</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 6: Surface area of a rectangular prism</h3>
+  <p class="step">Add the areas of all <strong>six faces</strong>: <strong>SA = 2(lw + lh + wh)</strong>. For a 10 cm × 5 cm × 4 cm box: 10 × 5 = 50, 10 × 4 = 40, 5 × 4 = 20. 50 + 40 + 20 = 110, and 2 × 110 = <strong>220 cm²</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 7: The Pythagorean theorem (review)</h3>
+  <p class="step">In a right triangle, <strong>a² + b² = c²</strong>, where c is the longest side. Sides 6 cm and 8 cm: 36 + 64 = 100, and 10 × 10 = 100, so c = <strong>10 cm</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 8: Density</h3>
+  <p class="step"><strong>Density = mass ÷ volume</strong>. A fossil bone has a mass of 600 g and a volume of 250 cm³. 600 ÷ 250 = <strong>2.4 g/cm³</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 9: Inequalities (review)</h3>
+  <p class="step">An inequality uses <strong>&lt;, &gt;, ≤ or ≥</strong>. "At most $40, with a $10 entry and $6 models": 10 + 6m ≤ 40 → 6m ≤ 30 → m ≤ 5. The greatest whole number is <strong>5</strong>. If you get m ≤ 5.5, round <em>down</em>, because you can't buy half a model!</p>
+</div>
+
+<h2>Part 2: The Challenge (15 problems)</h2>
+<p>Type your answer and press <strong>Check</strong> (or Enter). Negative numbers like <span class="mono">-35</span>, fractions like <span class="mono">3/4</span>, mixed numbers like <span class="mono">1 3/4</span>, or decimals like <span class="mono">1.75</span> are fine. Don't type the units or % signs, and you may use spaces or commas in big numbers (1 000 000). Stuck? Press <strong>Hint</strong>. After 2 tries, you can see a full solution.</p>
+
+<div id="questions"></div>
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText">Score: 0 / 15 correct</span>
+  <button id="finishBtn" type="button">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var NAME = "Ace";
+var TABLE = '';
+var QUESTIONS = [
+ {t:"A palaeontologist packs a small fossil in a <strong>cube-shaped</strong> box. The box holds <strong>1 728 cm³</strong>. What is the length of one side of the box, in cm? (NEW!)", a:"12", u:"cm",
+  h:["Find the cube root: ∛1 728. Which number multiplied by itself three times gives 1 728?","10³ = 1 000 and 13³ = 2 197. The volume ends in 8, and 2³ = 8, so try a number ending in 2."],
+  s:"12 × 12 = 144, and 144 × 12 = 1 728, so ∛1 728 = 12. Each side of the box is 12 cm."},
+ {t:"A baby ankylosaur model has a volume of <strong>5 cm³</strong>. An adult model of the same shape has <strong>every length 4 times</strong> as big. What is the volume of the adult model, in cm³?", a:"320", u:"cm³",
+  h:["Find 4³ first.","4³ = 64. Now 5 × 64 = ?"],
+  s:"4³ = 64. 5 × 64 = 320 cm³."},
+ {t:"A stegosaur's bony back plate has an area of <strong>120 cm²</strong>. A bigger plate of the same shape has <strong>every length 2.5 times</strong> as long. What is the area of the bigger plate, in cm²?", a:"750", u:"cm²",
+  h:["Area grows by the scale factor squared: 2.5².","2.5 × 2.5 = 6.25. Now 120 × 6.25 = ?"],
+  s:"2.5² = 6.25. 120 × 6.25 = 750 cm². (Area is two-dimensional, so square the scale factor.)"},
+ {t:"A <em>Stegosaurus</em> had <strong>17 plates</strong> along its back and tail, and <strong>4 tail spikes</strong>. A toy maker copies a <em>Stegosaurus</em> using the <strong>same ratio</strong> of plates to spikes, but gives the toy <strong>8 spikes</strong>. How many <strong>plates</strong> should the toy have?", a:"34", u:"plates",
+  h:["The toy has 8 ÷ 4 = 2 times as many spikes as the real dinosaur.","Multiply the plates by the same number: 17 × 2 = ?"],
+  s:"8 ÷ 4 = 2, so the toy is doubled. 17 × 2 = 34 plates. (The ratio 34 : 8 = 17 : 4.)"},
+ {t:"At a dig site, the palaeontologists found armoured-dinosaur bones and other dinosaur bones in the ratio <strong>3 : 5</strong>. They found <strong>96 bones</strong> altogether. How many were <strong>armoured-dinosaur</strong> bones?", a:"36", u:"bones",
+  h:["Total parts: 3 + 5 = 8. One part = 96 ÷ 8.","One part = 12. Armoured bones = 3 parts."],
+  s:"3 + 5 = 8 parts. 96 ÷ 8 = 12 bones per part. 3 × 12 = 36 armoured-dinosaur bones. (Check: 5 × 12 = 60, and 36 + 60 = 96.)"},
+ {t:"A real <em>Ankylosaurus</em> was about <strong>7.5 m</strong> long. A museum builds a <strong>1 : 25</strong> scale model. How long is the model, in <strong>cm</strong>?", a:"30", u:"cm",
+  h:["Change 7.5 m into centimetres: 7.5 × 100.","750 ÷ 25 = ?"],
+  s:"7.5 m = 750 cm. 750 ÷ 25 = 30 cm, about the length of a ruler."},
+ {t:"A palaeontologist found <strong>68%</strong> of the bones in an ankylosaur skeleton. That was <strong>119 bones</strong>. How many bones did the <strong>complete</strong> skeleton have?", a:"175", u:"bones",
+  h:["68% of the total = 119, so 1% = 119 ÷ 68.","119 ÷ 68 = 1.75. Now multiply by 100."],
+  s:"119 ÷ 68 = 1.75 bones for each 1%. 1.75 × 100 = 175 bones. (Check: 68% of 175 = 0.68 × 175 = 119.)"},
+ {t:"Five tail spikes measure <strong>62, 58, 71, 65</strong> and <strong>54</strong> cm long. What is the <strong>mean</strong> length, in cm?", a:"62", u:"cm",
+  h:["Add all five lengths.","62 + 58 + 71 + 65 + 54 = 310. Divide by 5."],
+  s:"62 + 58 + 71 + 65 + 54 = 310. 310 ÷ 5 = 62 cm."},
+ {t:"Seven back plates have heights of <strong>45, 72, 60, 38, 66, 51</strong> and <strong>75</strong> cm. What is the <strong>median</strong> height, in cm?", a:"60", u:"cm",
+  h:["Put them in order from smallest to largest.","38, 45, 51, 60, 66, 72, 75. With seven numbers, the median is the 4th."],
+  s:"In order: 38, 45, 51, 60, 66, 72, 75. The middle (4th) number is 60 cm."},
+ {t:"A stegosaur's tail spike sticks out from the tail. From its base to its tip it is <strong>65 cm</strong> long (the slanted side). Its tip is <strong>60 cm</strong> away from the tail, measured straight along the tail's direction. How far does the tip stick <strong>out</strong> from the tail, at right angles, in cm?", a:"25", u:"cm",
+  h:["The spike, the tail and the straight-out distance make a right triangle. The spike is the longest side: 65² = 60² + b².","b² = 4 225 − 3 600 = 625. Which number times itself is 625?"],
+  s:"65² − 60² = 4 225 − 3 600 = 625, and 25 × 25 = 625, so the tip sticks out 25 cm. (It's a 5-12-13 triangle scaled up by 5!)"},
+ {t:"A rectangular packing crate for a fossil is <strong>80 cm</strong> long, <strong>50 cm</strong> wide and <strong>40 cm</strong> tall. What is its <strong>surface area</strong>, in cm²?", a:"18400", u:"cm²",
+  h:["SA = 2(lw + lh + wh). Find 80 × 50, 80 × 40 and 50 × 40.","4 000 + 3 200 + 2 000 = 9 200. Multiply by 2."],
+  s:"80 × 50 = 4 000, 80 × 40 = 3 200, 50 × 40 = 2 000. Sum = 9 200. 2 × 9 200 = 18 400 cm²."},
+ {t:"A display case holds <strong>12</strong> dinosaur models: <strong>5</strong> are ankylosaurs and the rest are other dinosaurs. If Rui picks one model without looking, what is the probability that it is an <strong>ankylosaur</strong>? Give your answer as a fraction in lowest terms (or a decimal).", a:"5/12", u:"",
+  h:["Probability = ankylosaurs ÷ total models.","5/12: do 5 and 12 share a factor bigger than 1?"],
+  s:"5 out of 12 models are ankylosaurs. 5 is prime and 12 = 2 × 2 × 3, so 5/12 is already in lowest terms (about 0.42, or 42%)."},
+ {t:"A fossil bone has a mass of <strong>2.4 kg</strong> and a volume of <strong>1 500 cm³</strong>. What is its <strong>density</strong>, in <strong>g/cm³</strong>?", a:"1.6", u:"g/cm³",
+  h:["Change 2.4 kg into grams: 2.4 × 1 000.","Density = mass ÷ volume = 2 400 ÷ 1 500."],
+  s:"2.4 kg = 2 400 g. 2 400 ÷ 1 500 = 1.6 g/cm³. Fossil bone is denser than fresh bone because minerals filled the tiny spaces."},
+ {t:"Museum entry costs <strong>$14</strong>, and each dinosaur model in the gift shop costs <strong>$6</strong>. Misha has <strong>at most $50</strong>. Solve 14 + 6m ≤ 50. What is the <strong>greatest whole number</strong> of models Misha can buy?", a:"6", u:"models",
+  h:["Subtract 14 from both sides: 6m ≤ 36.","36 ÷ 6 = 6."],
+  s:"14 + 6m ≤ 50 → 6m ≤ 36 → m ≤ 6. Misha can buy 6 models (14 + 36 = $50, exactly)."},
+ {t:"A <em>Stegosaurus</em> walked at about <strong>6 km/h</strong>. At that speed, how many <strong>minutes</strong> would it take to walk <strong>2.5 km</strong>?", a:"25", u:"min",
+  h:["Time = distance ÷ speed = 2.5 ÷ 6 hours.","2.5 ÷ 6 = 0.4166... hours. Change to minutes: × 60."],
+  s:"2.5 ÷ 6 = 5/12 hour. 5/12 × 60 = 25 minutes. Stegosaurs were slow walkers!"}
+];
+
+var PRAISE = ["Nice work, Ace!","Correct! Armour-plated thinking! 🛡️","Yes! Palaeontologist-level thinking! 🦴","Excellent, Ace. That was a tough one!","Brilliant digging, Ace!","You think like a fossil scientist! 🦕"];
+var ENCOURAGE = ["Not quite. Check your steps and try again!","Close call. Try again, Ace! Maybe use a hint?","Hmm, not yet. Re-read the question carefully.","Keep going, Ace. Mistakes help your brain grow!"];
+
+function parseAnswer(str){
+  if(str===undefined||str===null) return NaN;
+  var s=String(str).trim().toLowerCase();
+  s=s.replace(/[\u2212\u2013]/g,"-");
+  s=s.replace(/(\d),(?=\d{3}(\D|$))/g,"$1");
+  s=s.replace(/[^0-9.\/\- ]/g," ").replace(/\s+/g," ").trim();
+  s=s.replace(/\s*\/\s*/g,"/");
+  var m;
+  if((m=s.match(/^(-?\d+) (\d+)\/(\d+)$/))){ var w=parseFloat(m[1]),n=parseFloat(m[2]),d=parseFloat(m[3]); if(d===0)return NaN; return w<0? w-n/d : w+n/d; }
+  if((m=s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/))){ var d2=parseFloat(m[2]); if(d2===0)return NaN; return parseFloat(m[1])/d2; }
+  s=s.replace(/ /g,"");
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return parseFloat(s);
+  return NaN;
+}
+function isCorrect(input,key){
+  var a=parseAnswer(input), k=parseAnswer(key);
+  if(isNaN(a)) return false;
+  var isInt=Math.abs(k-Math.round(k))<1e-12;
+  var tol=isInt?1e-9:0.005;
+  return Math.abs(a-k)<=tol;
+}
+
+function isRomanCorrect(input,key){ return String(input).replace(/\s+/g,"").toUpperCase()===key; }
+var state=[];
+function render(){
+  var box=document.getElementById("questions");
+  QUESTIONS.forEach(function(q,i){
+    state.push({correct:false,tries:0,hints:0});
+    var d=document.createElement("div");
+    d.className="box q"; d.id="q"+i;
+    d.innerHTML='<div><span class="qnum">'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text"'+(q.r?' placeholder="e.g. MMXXVI"':'')+' id="in'+i+'" aria-label="Answer to question '+(i+1)+'" autocomplete="off"> <span class="unit">'+q.u+'</span>'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i");
+    if(b.className==="check") check(i);
+    else if(b.className==="hint") hint(i);
+    else if(b.className==="sol") document.getElementById("sol"+i).style.display="block";
+  });
+  box.addEventListener("keydown",function(e){
+    if(e.key==="Enter"&&e.target.tagName==="INPUT"){ check(+e.target.id.slice(2)); }
+  });
+}
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function check(i){
+  var val=document.getElementById("in"+i).value;
+  var fb=document.getElementById("fb"+i), card=document.getElementById("q"+i);
+  if(val.trim()===""){fb.className="fb bad";fb.textContent="Type an answer first, Ace!";return;}
+  var isR=!!QUESTIONS[i].r;
+  if(isR&&!/^[ivxlcdm\s]+$/i.test(val)){fb.className="fb bad";fb.textContent="Use only Roman numeral letters: I, V, X, L, C, D, M.";return;}
+  if(!isR&&isNaN(parseAnswer(val))){fb.className="fb bad";fb.textContent="I can't read that as a number. Try something like 42, 3.5, 3/4 or 1 3/4.";return;}
+  state[i].tries++;
+  if(isR?isRomanCorrect(val,QUESTIONS[i].a):isCorrect(val,QUESTIONS[i].a)){
+    state[i].correct=true; card.className="box q right"; fb.className="fb good";
+    fb.textContent="✅ "+pick(PRAISE)+(state[i].tries===1?" (first try!)":"");
+  } else {
+    state[i].correct=false; card.className="box q wrong"; fb.className="fb bad";
+    fb.textContent="❌ "+pick(ENCOURAGE);
+    if(state[i].tries>=2) card.querySelector(".sol").style.display="inline-block";
+  }
+  updateScore();
+}
+function hint(i){
+  var q=QUESTIONS[i], s=state[i], hb=document.getElementById("hints"+i);
+  if(s.hints<q.h.length){
+    var p=document.createElement("p"); p.textContent="💡 Hint "+(s.hints+1)+": "+q.h[s.hints]; hb.appendChild(p); s.hints++;
+  }
+  if(s.hints>=q.h.length) document.querySelector("#q"+i+" .hint").disabled=true;
+  updateScore();
+}
+function counts(){
+  var c=0,first=0,h=0;
+  state.forEach(function(s){ if(s.correct){c++; if(s.tries===1)first++;} h+=s.hints; });
+  return {correct:c,first:first,hints:h};
+}
+function updateScore(){
+  var k=counts();
+  document.getElementById("scoreText").textContent="Score: "+k.correct+" / "+QUESTIONS.length+" correct · hints used: "+k.hints;
+}
+function finish(){
+  var k=counts(), n=QUESTIONS.length, pct=Math.round(100*k.correct/n);
+  var msg;
+  if(pct===100) msg="🏆 PERFECT SCORE! Incredible work, Ace. You'd be the lead palaeontologist on any dinosaur dig! 🛡️🦕";
+  else if(pct>=85) msg="🌟 Outstanding, Ace! That's a Grade 6–7 level performance!";
+  else if(pct>=65) msg="💪 Great effort, Ace! Review the ones you missed and try them again.";
+  else if(pct>=40) msg="👍 Good start, Ace! These problems are tough. Use the hints and solutions to learn the tricks, then try again.";
+  else msg="🌱 These are challenge problems, well above grade level. Every great palaeontologist started with a first fossil! Go through the worked examples and try again, Ace!";
+  var f=document.getElementById("final");
+  f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+k.correct+" / "+n+" ("+pct+"%)</h2>"+
+    "<p>Correct on the first try: "+k.first+" · Hints used: "+k.hints+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+render();
+updateScore();
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

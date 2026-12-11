@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Dec. 11): Encyclopedia Entry (Become the Expert!) + Grammar Clinic</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#fff8f0;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .senses{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .senses .side{border-radius:14px;padding:10px 16px;background:#fff3e0}
+  .ts{background:#ffcc80;border-radius:5px;padding:1px 3px}
+  .ev{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+  .ex{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .cs{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .legend span{display:inline-block;margin:4px 8px 4px 0;font-size:.85em}
+  .model{font-family:Georgia,"Times New Roman",serif;font-size:1.05em;line-height:1.9}
+  .row{padding:10px 6px;border-bottom:1px dashed #ddd}
+  .row.right{background:#f1f8e9} .row.wrong{background:#fff5f5}
+  select{font-size:.9em;padding:5px 8px;border-radius:8px;border:2px solid #ffb74d;font-family:inherit}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .bad-sent{font-family:Consolas,"Courier New",monospace;background:#ffebee;padding:6px 10px;border-radius:8px;display:inline-block;margin:6px 0}
+  input.fix{width:100%;box-sizing:border-box;font-size:1em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;font-family:inherit}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;font-family:inherit}
+  .go{background:#ef6c00;color:#fff} .go:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037}
+  .blue{background:#1e88e5;color:#fff}
+  .purple{background:#8e24aa;color:#fff}
+  .grey{background:#cfd8dc;color:#263238}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:300px;font-size:1.05em;line-height:1.7;font-family:Georgia,"Times New Roman",serif;padding:14px;border:3px solid #ffb74d;border-radius:12px}
+  textarea:focus{outline:none;border-color:#ef6c00}
+  .counter{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0;font-weight:bold}
+  .meter{flex:1;min-width:200px;height:18px;background:#e0e0e0;border-radius:9px;overflow:hidden}
+  .meter div{height:100%;width:0;background:#ffb300;transition:width .2s}
+  .checklist label{display:block;padding:6px 4px;cursor:pointer}
+  .checklist input{transform:scale(1.4);margin-right:10px}
+  .prompts label{display:block;background:#fff3e0;border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:.85em}
+  .flow span.st{background:#e3f2fd;border:2px solid #1e88e5;border-radius:8px;padding:4px 10px;font-weight:bold;color:#0d47a1}
+  .flow span.ar{color:#1e88e5;font-weight:bold}
+  .prompts input{transform:scale(1.3);margin-right:8px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .w5{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:10px 0}
+  .w5 label{display:block;font-weight:bold;color:#e65100}
+  .w5 input{width:100%;box-sizing:border-box;font-size:.95em;padding:6px 10px;border:2px solid #ffb74d;border-radius:8px;font-family:inherit}
+  #printArea{display:none}
+  @media print{
+    body{background:#fff;font-size:14pt}
+    .wrap,#scoreBox{display:none !important}
+    #printArea{display:block;font-family:Georgia,serif;line-height:1.8}
+    #printArea h1{font-size:18pt;margin:0 0 6pt}
+    #printArea .meta{font-size:11pt;color:#444}
+    #printArea .text{white-space:pre-wrap;border-top:1px solid #999;padding-top:10pt;margin-top:10pt}
+    #printArea .lines{margin-top:24pt;border-top:1px solid #999;padding-top:6pt;font-size:11pt}
+  }
+  .spk{background:#bbdefb;border-radius:5px;padding:1px 3px}
+  .stg{background:#ffe0b2;border-radius:5px;padding:1px 3px;font-style:italic}
+  .inr{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .fin{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>✍️ Writing Week 75: Encyclopedia Entry — Become the Expert! 📚🛡️</h1>
+<p>Open an encyclopedia, or a trusted online one, and you'll find short, clear articles written by experts. An <strong>encyclopedia entry</strong> doesn't try to tell a story or share an opinion. Its job is to <strong>inform</strong>: to give a reader accurate facts, organized so they are easy to find and easy to understand. Today, Ace, you'll write an encyclopedia entry about an armoured dinosaur or another prehistoric animal. You'll use what you learned in today's reading: <strong>compare-and-contrast signal words</strong> such as <em>both, similarly, whereas</em> and <em>unlike</em>, and you'll keep a <strong>neutral, expert voice</strong>.</p>
+
+<h2>Part 1: The Lesson</h2>
+<div class="box">
+  <h3 style="margin-top:0">The six parts of an encyclopedia entry 📚</h3>
+  <div class="flow"><span class="st">Title &amp; pronunciation</span><span class="ar">→</span><span class="st">Definition sentence</span><span class="ar">→</span><span class="st">Fact-file box</span><span class="ar">→</span><span class="st">Body sections with headings</span><span class="ar">→</span><span class="st">Comparison or importance</span><span class="ar">→</span><span class="st">See also &amp; sources</span></div>
+  <div class="senses">
+    <div class="side"><strong>1. Title and pronunciation:</strong> the name of the subject, often with a pronunciation guide and the meaning of the name. <em>Ankylosaurus (ang-KY-loh-SOR-us)</em></div>
+    <div class="side"><strong>2. Definition sentence:</strong> the first sentence tells what the subject <em>is</em> and puts it in a group. <em>Ankylosaurus was an armoured, plant-eating dinosaur that lived...</em></div>
+    <div class="side"><strong>3. Fact-file box:</strong> quick facts a reader can scan, such as meaning of name, time period, where found, length, mass and diet.</div>
+    <div class="side"><strong>4. Body sections with headings:</strong> two to four short sections, each with a heading, such as <em>Body and armour</em>, <em>Tail club</em> and <em>Discovery</em>.</div>
+    <div class="side"><strong>5. Comparison or importance:</strong> compare the subject with something the reader knows, or explain why it matters to science.</div>
+    <div class="side"><strong>6. See also and sources:</strong> a list of related entries (<em>See also: Stegosaurus, Osteoderms</em>) and where the facts came from.</div>
+  </div>
+  <h3>Five rules of an expert entry</h3>
+  <ul>
+    <li><strong>Facts, not opinions:</strong> write <em>Ankylosaurus was about 6 to 8 metres long</em>, not <em>Ankylosaurus was the coolest dinosaur ever!</em></li>
+    <li><strong>Neutral, formal voice:</strong> no <em>I</em>, <em>you</em> or <em>we</em>, no slang, no exclamation marks. Use the third person (<em>it, they, scientists</em>).</li>
+    <li><strong>Precise numbers and units:</strong> use metric units and careful words such as <em>about, perhaps, estimated</em> when scientists aren't sure.</li>
+    <li><strong>Clear organization:</strong> headings help readers find information quickly, and each paragraph sticks to one topic.</li>
+    <li><strong>Define hard words:</strong> explain scientific words the first time you use them. <em>Osteoderms, pieces of bone that grew inside the skin, ...</em></li>
+  </ul>
+  <p><strong>Writer's rule:</strong> after reading your entry, a reader who knew nothing about your subject should be able to say what it was, when and where it lived, what made it special and how scientists know.</p>
+</div>
+
+<div class="box tipbox">
+  <h3 style="margin-top:0">Mini-lesson: grammar for encyclopedia entries 🖋️</h3>
+  <p><strong>Capitalizing scientific names:</strong> the genus name is capitalized and the whole name is italicized: <em>Ankylosaurus magniventris</em>, <em>Tyrannosaurus rex</em>. When a name is used as an everyday word, no italics or capitals are needed: <em>ankylosaurs, tyrannosaurs</em>.</p>
+  <p><strong>Appositives:</strong> an appositive is a noun phrase that renames the noun beside it. Set it off with commas: <em>Ankylosaurus, a walking tank of the Cretaceous, weighed several tonnes.</em></p>
+  <p><strong>Commas with compare-and-contrast signal words:</strong> use a comma before <em>but</em> and <em>whereas</em> when they join two complete sentences, and after <em>However</em> or <em>In contrast</em> at the start of a sentence. <em>Stegosaurus had spikes, whereas Ankylosaurus had a club. However, both used their tails for defence.</em></p>
+  <p><strong>Past tense for extinct animals:</strong> <em>Ankylosaurus lived, walked, ate</em>. Use present tense for facts that are still true: <em>Its fossils are kept in museums.</em></p>
+  <p><strong>Canadian spelling:</strong> <em>armour, defence, centre, metre, colour, fossilized</em>.</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Model encyclopedia entry: "Ankylosaurus"</h3>
+  <p class="legend"><span class="spk">Title, pronunciation &amp; definition</span><span class="stg">Fact file</span><span class="inr">Body sections with headings</span><span class="fin">See also &amp; sources</span></p>
+  <div class="model">
+  <p><span class="spk"><strong>Ankylosaurus</strong> (ang-KY-loh-SOR-us)<br>Ankylosaurus was an armoured, plant-eating dinosaur that lived in western North America near the end of the Cretaceous Period, about 68 to 66 million years ago. Its name comes from Greek words meaning "fused lizard," because many of its bones were joined together.</span></p>
+  <p><span class="stg"><strong>Fact file</strong><br>Meaning of name: fused lizard · Time: Late Cretaceous, about 68 to 66 million years ago · Found in: western North America, including Alberta · Length: about 6 to 8 metres · Mass: perhaps 5 to 8 tonnes · Diet: plants</span></p>
+  <p><span class="inr"><strong>Body and armour</strong><br>Ankylosaurus, a member of the armoured dinosaur group called thyreophorans, had a low, wide body and short, strong legs. Its back and sides were covered with osteoderms, pieces of bone that grew inside the skin. These osteoderms formed rows of bony lumps and short spikes, and even its eyelids may have had bony coverings.</span></p>
+  <p><span class="inr"><strong>Tail club</strong><br>The tail ended in a heavy bony club. The last bones of the tail were locked together into a stiff handle, and large osteoderms were fused to the tip. Scientists think Ankylosaurus swung this club to defend itself. Stegosaurus, another armoured dinosaur, also used its tail as a weapon, but it had sharp spikes, whereas Ankylosaurus had a blunt club.</span></p>
+  <p><span class="inr"><strong>Discovery</strong><br>The first Ankylosaurus fossils were found in Montana in 1906 by a team led by the fossil hunter Barnum Brown. Since then, more fossils have been found in Alberta and other parts of western North America. However, complete skeletons are rare.</span></p>
+  <p><span class="fin"><strong>See also:</strong> Stegosaurus, Nodosaurs, Osteoderms, Cretaceous Period<br><strong>Sources:</strong> museum fact sheets and books about armoured dinosaurs.</span></p>
+  </div>
+  <p><strong>Notice:</strong> the definition sentence tells what Ankylosaurus <em>was</em> and when it lived. The fact file lets readers scan the basics. Each body section has a <strong>heading</strong> and sticks to one topic. There are no opinions and no <em>I</em> or <em>you</em>. The tail club section uses an <strong>appositive</strong> (<em>Ankylosaurus, a member of the armoured dinosaur group...</em>) and a <strong>comparison</strong> with signal words (<em>but, whereas</em>). The scientific name meaning is explained, and hard words like <em>osteoderms</em> are defined.</p>
+</div>
+
+<h2>Part 2: Name That Part</h2>
+<div class="box">
+  <p>Each sentence comes from an encyclopedia entry about <em>Stegosaurus</em>, written by a Grade 6 student named Rui. Choose which <strong>part of the entry</strong> each sentence belongs to.</p>
+  <div id="labelRows"></div>
+  <div class="btnrow"><button type="button" class="go" id="checkLabels">Check my answers</button></div>
+  <div class="fb" id="labelFb"></div>
+</div>
+
+<h2>Part 3: Grammar Clinic 🛡️</h2>
+<div class="box tipbox">Great encyclopedia entries deserve great grammar! <strong>Section A:</strong> pick the correct choice. <strong>Section B:</strong> type the sentence again with <em>all</em> mistakes fixed. We use <strong>Canadian spelling</strong> (armour, defence, centre). Today, watch <strong>capital letters in scientific names, commas around appositives, commas with signal words</strong> and <strong>Canadian spelling</strong>.</div>
+<h3>Section A: Pick the correct choice</h3>
+<div id="gmc"></div>
+<h3>Section B: Fix the sentence</h3>
+<p>Retype the whole sentence correctly, with capital letters and punctuation. Each one has <strong>at least two</strong> mistakes.</p>
+<div id="gfix"></div>
+
+<h2>Part 4: Your Turn to Write</h2>
+<div class="box">
+  <h3 style="margin-top:0">Step 1: Choose your subject</h3>
+  <p>Pick <strong>one</strong> prompt. Write an encyclopedia entry with all <strong>six parts</strong>, at least <strong>two headings</strong>, at least <strong>four facts with numbers or names</strong> and at least <strong>one comparison</strong> using a signal word.</p>
+  <div class="prompts" id="prompts">
+    <label><input type="radio" name="prompt" value="Option A: Encyclopedia entry about Stegosaurus" checked> 🦕 <strong>Option A: Stegosaurus.</strong> Write an entry about <em>Stegosaurus</em>, using facts from today's reading (about 9 m long, Late Jurassic, tall plates, tail spikes called a thagomizer).</label>
+    <label><input type="radio" name="prompt" value="Option B: Encyclopedia entry about another armoured or horned dinosaur"> 🛡️ <strong>Option B: Another Armoured or Horned Dinosaur.</strong> Choose <em>Triceratops</em>, a nodosaur, <em>Kentrosaurus</em>, <em>Euoplocephalus</em> or another dinosaur with armour, horns or spikes. Research or remember real facts.</label>
+    <label><input type="radio" name="prompt" value="Option C: Encyclopedia entry about another prehistoric animal"> 🦣 <strong>Option C: Prehistoric Life.</strong> Write an entry about another prehistoric animal, such as a mammoth, a sabre-toothed cat, a giant ground sloth or an ammonite.</label>
+  </div>
+  <p><strong>Plan your entry:</strong> jot a few words in each box. (These notes save with your writing.)</p>
+  <div class="w5" id="w5">
+    <div><label for="w5who">My subject, pronunciation and meaning of its name</label><input id="w5who" type="text" autocomplete="off"></div>
+    <div><label for="w5place">My definition sentence (what it was, when and where it lived)</label><input id="w5place" type="text" autocomplete="off"></div>
+    <div><label for="w5facts">Fact file: time, place, length, mass, diet</label><input id="w5facts" type="text" autocomplete="off"></div>
+    <div><label for="w5senses">My headings (two to four)</label><input id="w5senses" type="text" autocomplete="off"></div>
+    <div><label for="w5feel">A comparison with another animal, and the signal word I'll use</label><input id="w5feel" type="text" autocomplete="off"></div>
+    <div><label for="w5closing">See also and sources</label><input id="w5closing" type="text" autocomplete="off"></div>
+  </div>
+
+  <h3>Step 2: Write your entry</h3>
+  <p><strong>Goal:</strong> an encyclopedia entry of <strong>200 to 400 words</strong> with a title and pronunciation, a definition sentence, a fact file, body sections with headings, a comparison or importance, and see also and sources. Keep a neutral, expert voice!</p>
+  <p><button type="button" class="hint" id="templateBtn">📋 Add the layout for me</button></p>
+  <label for="essay"><strong>Write here, Ace:</strong></label>
+  <textarea id="essay" placeholder="Title (pronunciation)&#10;____ was a ... that lived ...&#10;&#10;Fact file&#10;Meaning of name: ... · Time: ... · Found in: ... · Length: ... · Mass: ... · Diet: ...&#10;&#10;Heading 1&#10;...&#10;&#10;Heading 2&#10;...&#10;&#10;See also: ...&#10;Sources: ..."></textarea>
+  <div class="counter">
+    <span id="wc">0 words</span>
+    <span id="sc">0 sentences</span>
+    <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+  </div>
+  <div class="fb" id="wcMsg">Aim for 200 to 400 words.</div>
+  <p style="font-size:.8em;color:#607d8b" id="saveNote">Your writing is saved automatically in this browser as you type.</p>
+
+  <h3>Self-check before you finish ✅</h3>
+  <div class="checklist" id="checklist">
+    <label><input type="checkbox"> My <strong>title</strong> has a pronunciation guide, and my <strong>definition sentence</strong> tells what my subject was.</label>
+    <label><input type="checkbox"> I included a <strong>fact file</strong> with quick facts such as time, place, size and diet.</label>
+    <label><input type="checkbox"> My body has at least <strong>two headings</strong>, and each section sticks to one topic.</label>
+    <label><input type="checkbox"> I used at least <strong>four facts</strong> with numbers or names, and I defined any hard scientific words.</label>
+    <label><input type="checkbox"> I made at least one <strong>comparison</strong> with a signal word (both, similarly, whereas, unlike).</label>
+    <label><input type="checkbox"> My voice is <strong>neutral and formal</strong>: no opinions, no <em>I</em> or <em>you</em>, no exclamation marks.</label>
+    <label><input type="checkbox"> I checked <strong>scientific name capitals</strong>, <strong>appositive commas</strong>, <strong>signal-word commas</strong> and <strong>Canadian spelling</strong>.</label>
+    <label><input type="checkbox"> I read my entry as if I were a reader who had never heard of my subject. Did I learn what it was and what made it special?</label>
+  </div>
+  <div class="btnrow">
+    <button type="button" class="blue" id="downloadBtn">⬇️ Download my writing (for Dad)</button>
+    <button type="button" class="purple" id="printBtn">🖨️ Print my writing</button>
+    <button type="button" class="grey" id="clearBtn">Start over</button>
+  </div>
+  <div class="fb" id="doneMsg"></div>
+</div>
+
+<div id="scoreBox"><span id="scoreText"></span><span>Entry published, Ace! 📚🛡️</span></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+var NAME="Ace";
+var PRAISE=["Nice work, Ace!","Correct! Great editing eye!","Yes! Five stars! ⭐","Excellent, writer Ace!","What an expert entry! 📚"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+var LABELS=["Title and definition", "Fact file", "Body section", "Comparison", "See also and sources", "Discovery"];
+var LABEL_ITEMS=[
+ {s:"Stegosaurus (STEG-oh-SOR-us) was a plant-eating dinosaur with tall plates along its back that lived about 150 million years ago.", a:"Title and definition"},
+ {s:"Length: about 9 metres · Time: Late Jurassic · Diet: plants", a:"Fact file"},
+ {s:"Body and armour: Two rows of large, flat plates stood upright along the back and tail of Stegosaurus.", a:"Body section"},
+ {s:"The first Stegosaurus fossils were found in Colorado in 1877.", a:"Discovery"},
+ {s:"Stegosaurus had sharp tail spikes, whereas Ankylosaurus had a heavy tail club.", a:"Comparison"},
+ {s:"See also: Ankylosaurus, Osteoderms, Jurassic Period", a:"See also and sources"}
+];
+var labelScore=0, labelChecked=false;
+function buildLabels(){
+  var box=document.getElementById("labelRows");
+  LABEL_ITEMS.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="row"; d.id="lr"+i;
+    var sel='<select id="ls'+i+'" aria-label="Job of sentence '+(i+1)+'"><option value="">- choose -</option>';
+    LABELS.forEach(function(l){sel+='<option>'+l+'</option>';});
+    sel+='</select>';
+    d.innerHTML='<strong>'+(i+1)+'.</strong> '+it.s+'<br>'+sel+' <span id="lm'+i+'"></span>';
+    box.appendChild(d);
+  });
+}
+function checkLabels(){
+  var sc=0;
+  LABEL_ITEMS.forEach(function(it,i){
+    var ok=document.getElementById("ls"+i).value===it.a; if(ok)sc++;
+    document.getElementById("lr"+i).className="row "+(ok?"right":"wrong");
+    document.getElementById("lm"+i).textContent=ok?"✅":"❌";
+  });
+  labelScore=sc; labelChecked=true;
+  var fb=document.getElementById("labelFb");
+  if(sc===LABEL_ITEMS.length){fb.className="fb good";fb.textContent="🌟 "+sc+" / "+LABEL_ITEMS.length+". "+pick(PRAISE)+" You know exactly how an encyclopedia entry is built!";}
+  else{fb.className="fb bad";fb.textContent=sc+" / "+LABEL_ITEMS.length+". Hint: the name with pronunciation and the \"was a ...\" sentence = title and definition; quick facts with dots between them = fact file; a section with a heading = body section; where fossils were found = discovery; whereas or unlike = comparison; see also = see also and sources.";}
+  updateScore();
+}
+
+var GMC=[
+ {q:"Which sentence capitalizes the <strong>scientific name</strong> correctly?",
+  o:["Ankylosaurus magniventris was an armoured dinosaur.", "ankylosaurus Magniventris was an armoured dinosaur.", "Ankylosaurus Magniventris was an armoured dinosaur.", "ankylosaurus magniventris was an armoured dinosaur."], a:0,
+  e:"In a scientific name, only the genus is capitalized: <em>Ankylosaurus magniventris</em>."},
+ {q:"Which sentence uses commas correctly around an <strong>appositive</strong>?",
+  o:["Ankylosaurus a walking tank of the Cretaceous, weighed several tonnes.", "Ankylosaurus, a walking tank of the Cretaceous weighed several tonnes.", "Ankylosaurus, a walking tank of the Cretaceous, weighed several tonnes.", "Ankylosaurus, a walking tank, of the Cretaceous, weighed several tonnes."], a:2,
+  e:"An appositive is set off by a comma on <strong>both</strong> sides: <em>Ankylosaurus, a walking tank of the Cretaceous, weighed several tonnes.</em>"},
+ {q:"Which sentence uses a comma correctly with a <strong>signal word</strong>?",
+  o:["Stegosaurus had tail spikes whereas, Ankylosaurus had a tail club.", "Stegosaurus had tail spikes, whereas Ankylosaurus had a tail club.", "Stegosaurus, had tail spikes whereas Ankylosaurus had a tail club.", "Stegosaurus had tail spikes whereas Ankylosaurus, had a tail club."], a:1,
+  e:"Put the comma <strong>before</strong> <em>whereas</em> when it joins two complete sentences."},
+ {q:"Which sentence uses <strong>Canadian spelling</strong>?",
+  o:["Ankylosaurus had thick armor for defense.", "Ankylosaurus had thick armour for defense.", "Ankylosaurus had thick armor for defence.", "Ankylosaurus had thick armour for defence."], a:3,
+  e:"Canadian spelling uses <em>armour</em> and <em>defence</em>."}
+];
+var gmcState=GMC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildGMC(){
+  var box=document.getElementById("gmc");
+  GMC.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="g"+i;
+    var h='<div><strong>'+(i+1)+'.</strong> '+it.q+'</div>';
+    it.o.forEach(function(o,j){h+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>';});
+    h+='<div class="fb" id="gfb'+i+'"></div>';
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=gmcState[i], it=GMC[i];
+    if(st.done)return;
+    var ok=j===it.a; if(!st.answered){st.answered=true;st.firstRight=ok;}
+    var fb=document.getElementById("gfb"+i);
+    if(ok){st.done=true;b.classList.add("sel-right");document.getElementById("g"+i).className="box q right";fb.className="fb good";fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+it.e+'</span>';}
+    else{b.classList.add("sel-wrong");document.getElementById("g"+i).className="box q wrong";fb.className="fb bad";fb.textContent="❌ Not quite, Ace. Look closely and try again.";}
+    updateScore();
+  });
+}
+
+var GFIX=[
+ {bad:"ankylosaurus, a walking tank of the cretaceous weighed several tonnes",
+  ok:["Ankylosaurus, a walking tank of the Cretaceous, weighed several tonnes."],
+  hint:"Capitalize Ankylosaurus and Cretaceous. Put a comma after the appositive (after Cretaceous). End with a period."},
+ {bad:"stegosaurus had tail spikes whereas ankylosaurus had a tail club",
+  ok:["Stegosaurus had tail spikes, whereas Ankylosaurus had a tail club."],
+  hint:"Capitalize Stegosaurus and Ankylosaurus. Put a comma before whereas. End with a period."},
+ {bad:"the dinosaurs armor was its best defense",
+  ok:["The dinosaur's armour was its best defence."],
+  hint:"Capitalize The. dinosaurs should be dinosaur's (belonging to the dinosaur). Canadian spelling: armour and defence. End with a period."}
+];
+
+var gfixState=GFIX.map(function(){return{tries:0,correct:false,firstRight:false};});
+function norm(s){return s.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g," ").trim();}
+function checkFixAnswer(i,val){var v=norm(val);return GFIX[i].ok.some(function(a){return norm(a)===v;});}
+function buildGFix(){
+  var box=document.getElementById("gfix");
+  GFIX.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Fix: <span class="bad-sent">'+it.bad+'</span></div>'+
+     '<input class="fix" type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Corrected sentence '+(i+1)+'">'+
+     '<div class="btnrow"><button type="button" class="go" data-act="check" data-i="'+i+'">Check</button><button type="button" class="hint" data-act="hint" data-i="'+i+'">Hint 💡</button><button type="button" class="grey" data-act="show" data-i="'+i+'" style="display:none">Show answer</button></div>'+
+     '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i"), act=b.getAttribute("data-act"), fb=document.getElementById("ffb"+i);
+    if(act==="hint"){fb.className="fb";fb.style.color="#5d4037";fb.textContent="💡 "+GFIX[i].hint;return;}
+    fb.style.color="";
+    if(act==="show"){fb.className="fb";fb.innerHTML='Answer: <em>'+GFIX[i].ok[0]+'</em>'+(GFIX[i].ok.length>1?' (other correct versions are accepted too)':'');return;}
+    fixCheck(i);
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList.contains("fix"))fixCheck(+e.target.id.slice(2));});
+}
+function fixCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=gfixState[i];
+  fb.style.color="";
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the corrected sentence first, Ace!";return;}
+  st.tries++;
+  if(checkFixAnswer(i,val)){ if(st.tries===1)st.firstRight=true; st.correct=true; document.getElementById("f"+i).className="box q right"; fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE); }
+  else { st.correct=false; document.getElementById("f"+i).className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite. Check every capital letter, apostrophe, comma, and spelling. Try again!"; if(st.tries>=2)document.querySelector('#f'+i+' [data-act=show]').style.display="inline-block"; }
+  updateScore();
+}
+
+function updateScore(){
+  var g=0; gmcState.forEach(function(s){if(s.firstRight)g++;});
+  var f=0; gfixState.forEach(function(s){if(s.correct)f++;});
+  var total=LABEL_ITEMS.length+GMC.length+GFIX.length, got=labelScore+g+f;
+  document.getElementById("scoreText").textContent="Score: "+got+" / "+total+"  (labels "+(labelChecked?labelScore:"-")+"/"+LABEL_ITEMS.length+" · grammar A "+g+"/"+GMC.length+" · grammar B "+f+"/"+GFIX.length+")";
+}
+
+var W5=["who","place","facts","senses","feel","closing"];
+function w5Save(){try{localStorage.setItem(KEY+"-5w",JSON.stringify(W5.map(function(k){return document.getElementById("w5"+k).value;})));}catch(e){}}
+function w5Restore(){try{var d=JSON.parse(localStorage.getItem(KEY+"-5w")||"null");if(d)d.forEach(function(x,i){document.getElementById("w5"+W5[i]).value=x;});}catch(e){}}
+function w5Summary(){return W5.map(function(k){var l=document.querySelector('label[for="w5'+k+'"]');return (l?l.textContent:k)+": "+document.getElementById("w5"+k).value;}).join("\n");}
+function addTemplate(){
+  var t=document.getElementById("essay");
+  var tpl="Title (pronunciation)\n________ was a ... that lived ...\n\nFact file\nMeaning of name: ... · Time: ... · Found in: ... · Length: ... · Mass: ... · Diet: ...\n\nHeading 1: Body and armour\n...\n\nHeading 2: Weapons and defence\n... Unlike ..., ... whereas ...\n\nHeading 3: Discovery\n...\n\nSee also: ...\nSources: ...";
+  if(t.value.trim()&&!confirm("Add the entry layout below what you've already written?"))return;
+  t.value=(t.value.trim()?t.value.replace(/\s+$/,"")+"\n\n":"")+tpl; updateCount(); t.focus();
+}
+var KEY="ace-writing-2026-12-11";
+function countWords(t){var m=t.trim().match(/[A-Za-zÀ-ÿ0-9]+(?:['’\-][A-Za-zÀ-ÿ0-9]+)*/g);return m?m.length:0;}
+function countSentences(t){var m=t.match(/[^.!?]*[A-Za-z0-9][^.!?]*[.!?]+/g);return m?m.length:0;}
+function currentPrompt(){var r=document.querySelector('input[name=prompt]:checked');return r?r.value:"";}
+function updateCount(){
+  var t=document.getElementById("essay").value, w=countWords(t), s=countSentences(t);
+  document.getElementById("wc").textContent=w+(w===1?" word":" words");
+  document.getElementById("sc").textContent=s+(s===1?" sentence":" sentences");
+  var bar=document.getElementById("meterBar"); bar.style.width=Math.min(100,w/400*100)+"%";
+  var msg=document.getElementById("wcMsg");
+  if(w<200){bar.style.background="#ffb300";msg.className="fb";msg.textContent=w===0?"Aim for 200 to 400 words.":"Keep going, Ace! "+(200-w)+" more words to reach the goal.";}
+  else if(w<=400){bar.style.background="#43a047";msg.className="fb good";msg.textContent="🎯 You're in the target zone! Nice work, Ace!";}
+  else{bar.style.background="#1e88e5";msg.className="fb";msg.textContent="That's a long entry! Encyclopedia readers like short, clear articles. Could you cut your weakest sentence or two?";}
+  try{localStorage.setItem(KEY,JSON.stringify({text:t,prompt:currentPrompt(),checks:checkStates()}));}catch(e){document.getElementById("saveNote").textContent="(This browser can't auto-save here, so use the Download button before closing!)";}
+}
+function checkStates(){return Array.prototype.map.call(document.querySelectorAll("#checklist input"),function(c){return c.checked;});}
+function checklistText(){
+  return Array.prototype.map.call(document.querySelectorAll("#checklist label"),function(l){return (l.querySelector("input").checked?"[x] ":"[ ] ")+l.textContent.trim();}).join("\n");
+}
+function buildReport(){
+  var t=document.getElementById("essay").value;
+  return "Writing Week 75: "+NAME+"\nDate: "+new Date().toLocaleString("en-CA")+"\nPrompt: "+currentPrompt()+
+    "\nWords: "+countWords(t)+"   Sentences: "+countSentences(t)+"\nPlanning notes:\n"+w5Summary()+
+    "\n\n----- "+NAME+"'s writing -----\n\n"+t+"\n\n----- Self-check -----\n"+checklistText()+
+    "\n\n----- Parent feedback -----\n\n\n";
+}
+function download(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  var blob=new Blob([buildReport().replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=NAME+"-writing-2026-12-11"+".txt";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
+  var dm=document.getElementById("doneMsg"); dm.className="fb good"; dm.textContent="📄 Saved! Look in your Downloads folder and show Dad. Great job finishing, Ace!";
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function printIt(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  document.getElementById("printArea").innerHTML="<h1>Writing Week 75: "+NAME+"</h1><div class='meta'>"+esc(new Date().toLocaleString("en-CA"))+"<br><strong>Prompt:</strong> "+esc(currentPrompt())+"<br>Words: "+countWords(t)+" · Sentences: "+countSentences(t)+"</div><div class='text'>"+esc(t)+"</div><div class='lines'><strong>Self-check:</strong><br>"+esc(checklistText()).replace(/\n/g,"<br>")+"</div><div class='lines'><strong>Parent feedback:</strong><br><br><br><br></div>";
+  window.print();
+}
+function restore(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d)return;
+    document.getElementById("essay").value=d.text||"";
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=prompt]"),function(r){r.checked=(r.value===d.prompt);});
+    if(!document.querySelector("input[name=prompt]:checked"))document.querySelector("input[name=prompt]").checked=true;
+    var cs=document.querySelectorAll("#checklist input"); (d.checks||[]).forEach(function(v,i){if(cs[i])cs[i].checked=v;});
+  }catch(e){}
+}
+buildLabels(); buildGMC(); buildGFix(); restore(); w5Restore(); updateCount(); updateScore();
+W5.forEach(function(k){document.getElementById("w5"+k).addEventListener("input",w5Save);});
+document.getElementById("templateBtn").addEventListener("click",addTemplate);
+document.getElementById("checkLabels").addEventListener("click",checkLabels);
+document.getElementById("essay").addEventListener("input",updateCount);
+document.getElementById("checklist").addEventListener("change",function(){updateCount(); if(checkStates().every(Boolean)){var dm=document.getElementById("doneMsg");dm.className="fb good";dm.textContent="✅ All boxes checked! Now download or print it for Dad. Awesome work, Ace!";}});
+document.getElementById("prompts").addEventListener("change",updateCount);
+document.getElementById("downloadBtn").addEventListener("click",download);
+document.getElementById("printBtn").addEventListener("click",printIt);
+document.getElementById("clearBtn").addEventListener("click",function(){ if(confirm("Erase your writing and start over?")){document.getElementById("essay").value="";Array.prototype.forEach.call(document.querySelectorAll("#checklist input"),function(c){c.checked=false;});document.getElementById("doneMsg").textContent="";updateCount();} });
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
