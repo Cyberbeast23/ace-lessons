@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading (Dec. 12): The Body's Filter Plant: How Your Kidneys Keep You Alive</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .passage{font-family:Georgia,"Times New Roman",serif;font-size:1.1em;line-height:1.8}
+  .passage h3{text-align:center;font-family:"Segoe UI",Verdana,sans-serif;color:#e65100;font-size:1.4em;margin:4px 0 14px}
+  .passage p{text-indent:1.5em;margin:0 0 14px}
+  mark.v{background:#fff59d;padding:0 3px;border-radius:4px;font-weight:bold}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .q{border-left:8px solid #ffcc80}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .tag{display:inline-block;font-size:.7em;background:#ef6c00;color:#fff;border-radius:8px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{color:#e65100;font-weight:normal}
+  select{font-size:.95em;padding:6px 8px;border-radius:8px;border:2px solid #ffb74d;max-width:100%;font-family:inherit}
+  .vrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 6px;border-bottom:1px dashed #eee}
+  .vrow .w{font-weight:bold;min-width:140px}
+  .vrow.right{background:#f1f8e9} .vrow.wrong{background:#fff5f5}
+  .mark{font-size:1.2em;min-width:30px}
+  button.main{font-size:1em;padding:10px 20px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ef6c00;color:#fff;margin-top:10px}
+  button.main:hover{background:#e65100}
+  button.sec{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffe082;color:#5d4037}
+  textarea{width:100%;box-sizing:border-box;font-size:1em;font-family:inherit;padding:10px;border:2px solid #ffb74d;border-radius:10px;min-height:120px}
+  #model{display:none;background:#fff3e0;border-radius:10px;padding:10px 14px;margin-top:10px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffca28;color:#3e2723}
+  #final{display:none;text-align:center;border:4px solid #43a047;font-size:1.1em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>📖 Reading Week 76: The Body's Filter Plant: How Your Kidneys Keep You Alive</h1>
+
+<div class="box tipbox">
+  <strong>Before you read, Ace:</strong> Yesterday you studied how authors compare and contrast. Today you'll learn another way authors organize nonfiction: the <strong>problem-and-solution text structure</strong>. The author describes a <strong>problem</strong>, explains <strong>why it matters</strong> (its causes and effects), and then shows one or more <strong>solutions</strong>, often weighing how well each one works.
+  <ul>
+    <li><strong>Problem signal words:</strong> <em>problem, trouble, challenge, danger, threat, difficulty, if ... then, because of this</em>.</li>
+    <li><strong>Solution signal words:</strong> <em>solution, solve, answer, one way to, to fix this, prevent, treatment, as a result, so that</em>.</li>
+    <li><strong>Many texts have more than one solution.</strong> Good readers ask: <em>Which solution is best? What are its benefits and limits? Does it fix the problem completely, or only partly?</em></li>
+    <li><strong>A solution can create a new problem!</strong> Watch for this "problem → solution → new problem → new solution" chain.</li>
+    <li><strong>A problem-solution chart</strong> is a handy tool: one box for the problem, one for its causes and effects, and one box for each solution with its pros and cons.</li>
+    <li><strong>Solution checks:</strong> today's passage has three blue 💧 boxes. When you reach one, stop and answer the question it asks, in your head or on scrap paper.</li>
+    <li><strong>Word detective:</strong> Greek <strong>nephros</strong> = "kidney" gave us <strong>nephron</strong> and <strong>nephrologist</strong> (kidney doctor) · Latin <strong>ren</strong> = "kidney" gave us <strong>renal</strong>, having to do with the kidneys · Greek <strong>dialysis</strong> = "separating apart" · Latin <strong>trans</strong> = "across" + <strong>plantare</strong> = "to plant" gave us <strong>transplant</strong>, to move something from one place to another.</li>
+    <li><strong>Words in <mark class="v">yellow</mark></strong> are vocabulary words. Use the sentence around them (the <em>context</em>) to figure out what they mean.</li>
+  </ul>
+</div>
+
+<div class="box passage" id="passage">
+<h3>The Body's Filter Plant: How Your Kidneys Keep You Alive</h3>
+<p>Every second of every day, your cells are hard at work, and like any busy factory, they make garbage. When your body breaks down the protein in food, it produces a waste called <em>urea</em>. Your muscles produce another waste called creatinine. You also take in more salt and water than you need. If all of this stayed in your blood, it would slowly poison you. That is a serious <strong>problem</strong>, and your body's main <strong>solution</strong> is a pair of bean-shaped organs called the kidneys. As you read, watch for the signal words that show when the author is describing a problem and when the author is describing a solution.</p>
+
+<p><strong>The problem inside every body.</strong> Your blood is like a delivery truck that carries oxygen and nutrients to your cells and picks up their wastes on the way back. If wastes such as urea build up in the blood, a person begins to feel tired, sick to the stomach and confused. Too much water can make the body swell, and too much or too little of minerals such as sodium and potassium can make the heart beat in a dangerous rhythm. Because of this, the blood needs to be cleaned constantly, not just once in a while. The body needs a filter that never takes a break.</p>
+
+<p><strong>Nature's solution: two kidneys.</strong> Your kidneys sit against the muscles of your back, just below your ribs, one on each side of your spine. Each is about the size of your fist, roughly 11 to 12 centimetres long. Although together they make up less than 1% of your body's mass, they receive about 20% of all the blood your heart pumps. Inside each kidney are about a million tiny filtering units called <mark class="v">nephrons</mark>. At the start of each nephron is a little knot of blood vessels called a <em>glomerulus</em> (glo-MAIR-yoo-lus). Blood pressure pushes water, salts, sugar and wastes out through the glomerulus's thin walls, while blood cells and large proteins are too big to squeeze through.</p>
+<p>Here is the clever part. The kidneys <mark class="v">filter</mark> about 180 litres of fluid every day, but they don't throw it all away. As the fluid flows along the twisting tube of each nephron, the body <mark class="v">reabsorbs</mark> about 99% of it, taking back the water, sugar and salts it still needs. Only about 1 to 2 litres a day, carrying the wastes, become urine. The urine travels down two thin tubes called ureters to the bladder, which stores it until you go to the washroom.</p>
+
+<p style="text-indent:0;border:2px dashed #0277bd;background:#e1f5fe;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">💧 <strong>Solution check #1:</strong> What is the <strong>problem</strong> described in the first section, and what is the body's <strong>solution</strong>? Which signal words (such as <em>problem</em>, <em>because of this</em> or <em>solution</em>) helped you find them?</p>
+
+<p><strong>More than a filter.</strong> The kidneys also work like a thermostat for your body's chemistry. When you are short of water, they make your urine darker and more <mark class="v">concentrated</mark>, so that less water leaves your body. When you drink a lot, they let more go. They also release chemical messengers called hormones. One hormone tells your bones to make more red blood cells. Others help control blood pressure. The kidneys even turn vitamin D into a form your body can use to build strong bones.</p>
+
+<p><strong>A new problem: when kidneys fail.</strong> Healthy kidneys can keep working for a lifetime, but some diseases damage the nephrons. The two most common causes of kidney disease in Canada are diabetes, in which there is too much sugar in the blood, and high blood pressure. Both can harm the delicate blood vessels of the glomeruli over many years. The danger is that kidney disease is often silent. A person may lose more than half of their kidney function before they feel sick, so doctors use blood and urine tests to catch it early. When the kidneys lose almost all of their ability to work, the condition is called kidney failure, and without treatment, it is deadly.</p>
+
+<p><strong>Solution 1: an artificial kidney.</strong> For most of history, there was no answer to kidney failure. Then, during the Second World War, a Dutch doctor named Willem Kolff tried to solve the problem with an invention. He built a machine from sausage casings, orange juice cans and parts of a washing machine. Blood flowed out of the patient, through the sausage casing, which acted as a thin <mark class="v">membrane</mark>, and back into the body. Wastes passed out through the membrane into a bath of special fluid, while blood cells stayed inside. In 1945, his machine saved a patient's life for the first time. Around the same time, Dr. Gordon Murray in Toronto built his own artificial kidney, and in 1946 he successfully treated a patient, one of the first such successes in North America. This treatment is called <strong>dialysis</strong>.</p>
+<p>Dialysis is a life-saving solution, but it is not a perfect one. Most patients must visit a hospital or clinic about three times a week for sessions of about four hours each, and they must follow strict rules about what they eat and drink. A machine can clean the blood, but it cannot make hormones or do all of the jobs a real kidney does. As a result, doctors kept searching for a better answer.</p>
+
+<p style="text-indent:0;border:2px dashed #0277bd;background:#e1f5fe;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">💧 <strong>Solution check #2:</strong> How did dialysis solve the problem of kidney failure? What are its <strong>limits</strong>? Does it solve the problem completely, or only partly?</p>
+
+<p><strong>Solution 2: a new kidney.</strong> If a machine cannot do everything, why not replace the kidney itself? In 1954, in Boston, Dr. Joseph Murray took a healthy kidney from Ronald Herrick and placed it in his identical twin brother, Richard, whose kidneys were failing. It was the world's first successful kidney <mark class="v">transplant</mark>. The surgeons chose twins for a reason. The body's immune system attacks anything it sees as "foreign," and a new organ is foreign, so the body tries to <mark class="v">reject</mark> it. Because identical twins share the same genes, Richard's body accepted his brother's kidney. A few years later, doctors in Montreal performed Canada's first successful kidney transplant, also between identical twins.</p>
+<p>Of course, most people don't have an identical twin, so rejection was a new problem to solve. The answer came in the form of medicines that calm the immune system enough to let a new organ survive. Today, a kidney can come from a person who has died and chose to be an organ donor, or from a living donor, such as a family member or friend. Amazingly, a person can live a healthy life with just one kidney. A transplant usually works much better than dialysis, but there are not enough donated kidneys for everyone who needs one, and thousands of Canadians are on waiting lists.</p>
+
+<p style="text-indent:0;border:2px dashed #0277bd;background:#e1f5fe;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">💧 <strong>Solution check #3:</strong> The transplant solution created a <strong>new problem</strong>. What was it, and how was it solved? What problem with transplants still has not been fully solved?</p>
+
+<p><strong>The best solution of all: prevention.</strong> Doctors agree that the best way to deal with kidney disease is to stop it before it starts. You can help protect your kidneys by drinking water when you are thirsty instead of sugary drinks, eating less salty processed food, staying active and keeping a healthy weight. People with diabetes or high blood pressure can protect their kidneys by keeping those conditions under control and getting regular tests. Scientists are also working on future solutions, such as wearable artificial kidneys and kidneys grown from a patient's own cells. Until then, the two fist-sized filters in your back will keep doing their quiet, nonstop job, as long as you take care of them.</p>
+<p style="text-indent:0;font-size:.8em;color:#546e7a;text-align:right">About 1 250 words, including three solution checks.</p>
+</div>
+
+<h2>Part 1: Comprehension</h2>
+<p>Click the best answer. You'll find out right away if you're correct. Only your <strong>first click</strong> counts toward your score, but you can keep trying to find the right answer.</p>
+<div id="mc"></div>
+
+<h2>Part 2: Think Deeper (not scored)</h2>
+<div class="box">
+  <p><strong>Be the solution detective!</strong> In <strong>one paragraph of five to seven sentences</strong>: name the <strong>text structure</strong> of today's passage and give <strong>one signal word</strong> that shows it. Then explain the problem of <strong>kidney failure</strong>, describe <strong>two solutions</strong> with one benefit and one limit of each, and tell which solution you think is <strong>best</strong> and why.</p>
+  <textarea id="openAns" placeholder="The text structure of this passage is ...&#10;One signal word that shows this is ...&#10;The problem is that when kidneys fail, ...&#10;One solution is ... A benefit is ... but a limit is ...&#10;Another solution is ...&#10;I think the best solution is ... because ..."></textarea>
+  <p><button type="button" class="sec" id="showModel">Compare with a model answer</button></p>
+  <div id="model"><strong>Model answer:</strong><br>The text structure of this passage is problem and solution, because it describes the problem of wastes building up in the blood and the ways the body and doctors solve it. One signal word that shows this is <em>solution</em>, as in "Solution 1: an artificial kidney." The problem is that when kidneys fail, wastes, water and salts build up in the blood, and without treatment, kidney failure is deadly. One solution is dialysis, which cleans the blood with a machine; a benefit is that it saves lives, but a limit is that patients need four-hour sessions about three times a week, and the machine can't make hormones. Another solution is a kidney transplant, which works much better than dialysis, but there are not enough donated kidneys for everyone. I think prevention is the best solution, because if people protect their kidneys by drinking water, eating less salt and staying active, they may never need dialysis or a transplant at all.</div>
+</div>
+
+<h2>Part 3: Vocabulary</h2>
+<div class="box">
+  <h3 style="margin-top:0">A. Match each word to its meaning</h3>
+  <p>Choose the meaning that fits how the word is used in the passage.</p>
+  <div id="vmatch"></div>
+  <h3>B. Fill in the blank</h3>
+  <p>Choose the vocabulary word that best completes each sentence.</p>
+  <div id="vfill"></div>
+  <button type="button" class="main" id="checkVocab">Check my vocabulary</button>
+  <div class="fb" id="vocabFb"></div>
+</div>
+
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText"></span>
+  <button type="button" id="finishBtn">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var MC = [
+ {q:"What is the <strong>main idea</strong> of the passage?", tag:"Main idea",
+  o:["Kidneys solve the problem of wastes building up in the blood, and when kidneys fail, people have found solutions such as dialysis, transplants and prevention.", "Willem Kolff liked to build machines out of kitchen parts.", "Everyone should drink 180 litres of water a day.", "Kidney disease cannot be treated."],
+  a:0, e:"The whole passage follows one big problem (wastes in the blood) and its solutions: the kidneys themselves, then dialysis, transplants and prevention when kidneys fail."},
+ {q:"What is the <strong>text structure</strong> of this passage?", tag:"Text structure",
+  o:["Compare and contrast: it shows how two animals are alike and different.", "Problem and solution: it describes problems and the solutions people (and the body) found for them.", "Description only: it lists facts with no organization.", "A story told by a character."],
+  a:1, e:"Signal words such as <em>problem</em>, <em>solution</em>, <em>danger</em>, <em>to solve the problem</em> and <em>prevention</em> show a problem-and-solution structure."},
+ {q:"According to the first section, why would it be a <strong>problem</strong> if wastes stayed in the blood?", tag:"Problem",
+  o:["The blood would turn blue.", "It would slowly poison you, making a person feel tired, sick and confused.", "The bones would stop growing taller.", "It would make you breathe faster."],
+  a:1, e:"\"If all of this stayed in your blood, it would slowly poison you\" and \"a person begins to feel tired, sick to the stomach and confused.\""},
+ {q:"What does a <strong>nephron</strong> do?", tag:"Key detail",
+  o:["It pumps blood around the body.", "It stores urine until you go to the washroom.", "It is a tiny filtering unit that cleans the blood and forms urine.", "It digests protein in the stomach."],
+  a:2, e:"\"Inside each kidney are about a million tiny filtering units called nephrons.\""},
+ {q:"The kidneys filter about 180 L of fluid a day, but only 1 to 2 L become urine. What happens to the rest?", tag:"Cause and effect",
+  o:["It is reabsorbed: the body takes back the water, sugar and salts it still needs.", "It turns into sweat.", "It is stored in the bladder for weeks.", "It is breathed out through the lungs."],
+  a:0, e:"\"The body reabsorbs about 99% of it, taking back the water, sugar and salts it still needs.\""},
+ {q:"When you are short of water, your urine becomes more <strong>concentrated</strong>. Using the context, what does <em>concentrated</em> mean here?", tag:"Context clues",
+  o:["Paying close attention", "Having less water mixed in, so it is stronger and darker", "Frozen solid", "Coloured with food dye"],
+  a:1, e:"The kidneys make urine \"darker and more concentrated, so that less water leaves your body.\" Less water means the wastes are packed more tightly."},
+ {q:"Why does the author say kidney disease is <strong>\"often silent\"</strong>?", tag:"Author's meaning",
+  o:["Because it makes the kidneys stop making noise", "Because doctors are not allowed to talk about it", "Because a person may lose more than half of their kidney function before they feel sick", "Because it only happens at night"],
+  a:2, e:"\"A person may lose more than half of their kidney function before they feel sick, so doctors use blood and urine tests to catch it early.\""},
+ {q:"How did Willem Kolff's artificial kidney solve the problem of kidney failure?", tag:"Solution",
+  o:["It gave the patient a new kidney from a twin.", "It removed the patient's bladder.", "Blood flowed through a thin membrane; wastes passed out into a special fluid, and the cleaned blood went back into the body.", "It made the patient drink more orange juice."],
+  a:2, e:"\"Wastes passed out through the membrane into a bath of special fluid, while blood cells stayed inside.\""},
+ {q:"Which sentence best describes a <strong>limit</strong> of dialysis?", tag:"Evaluating solutions",
+  o:["It does not clean the blood at all.", "Patients need long sessions about three times a week, and a machine cannot make hormones or do every job of a real kidney.", "It only works for identical twins.", "It was never used after 1945."],
+  a:1, e:"\"Most patients must visit a hospital or clinic about three times a week for sessions of about four hours each ... it cannot make hormones or do all of the jobs a real kidney does.\""},
+ {q:"Why did the surgeons in 1954 choose <strong>identical twins</strong> for the first kidney transplant?", tag:"Cause and effect",
+  o:["Twins share the same genes, so Richard's immune system would not reject his brother's kidney.", "Twins have three kidneys.", "Twins live in Boston.", "Twins never get sick."],
+  a:0, e:"\"Because identical twins share the same genes, Richard's body accepted his brother's kidney.\""},
+ {q:"The transplant solution created a <strong>new problem</strong>. What was it, and how was it solved?", tag:"Problem → solution chain",
+  o:["Hospitals ran out of sausage casings; they used plastic.", "Most people's immune systems would reject a new kidney; medicines that calm the immune system solved it.", "Donors lost both kidneys; doctors stopped transplants.", "Kidneys were too big; surgeons made them smaller."],
+  a:1, e:"\"Most people don't have an identical twin, so rejection was a new problem to solve. The answer came in the form of medicines that calm the immune system.\""},
+ {q:"Which problem does the passage say is <strong>still not fully solved</strong>?", tag:"Evaluating solutions",
+  o:["There are not enough donated kidneys for everyone who needs one.", "Nobody knows where the kidneys are.", "Dialysis machines have never worked.", "People cannot live with one kidney."],
+  a:0, e:"\"There are not enough donated kidneys for everyone who needs one, and thousands of Canadians are on waiting lists.\""},
+ {q:"Why does the author call prevention <strong>\"the best solution of all\"</strong>?", tag:"Author's reasoning",
+  o:["Because it is the most expensive", "Because it stops kidney disease before it starts, so people may never need dialysis or a transplant", "Because it was invented first", "Because it only takes one day"],
+  a:1, e:"\"The best way to deal with kidney disease is to stop it before it starts.\" Avoiding the problem is better than treating it."},
+ {q:"Misha says, \"This passage is organized as compare and contrast, because it talks about dialysis and transplants.\" What is the <strong>best</strong> response?", tag:"Applying the skill",
+  o:["\"You're right, it only compares things.\"", "\"It's a sequence of events with no problems.\"", "\"It has no structure at all.\"", "\"Not quite: it does weigh two treatments, but they are presented as solutions to the problem of kidney failure, so the main structure is problem and solution.\""],
+  a:3, e:"Dialysis and transplants are compared, but they are compared as <em>solutions</em> to a problem. Signal words like problem, solve and prevention show the main structure is problem and solution."}
+];
+
+var VOCAB = ["nephrons", "filter", "reabsorbs", "concentrated", "membrane", "transplant", "reject"];
+var DEFS = {
+ nephrons:"tiny filtering units inside the kidneys",
+ filter:"to pass something through a barrier that holds back some parts and lets others through",
+ reabsorbs:"takes back in something that had been let out",
+ concentrated:"having less water mixed in, so it is stronger",
+ membrane:"a thin, soft layer that lets some things pass through but not others",
+ transplant:"an operation that moves an organ from one person into another",
+ reject:"to refuse to accept, or to attack something as foreign"
+};
+var FILL = [
+ {s:"Rui used a coffee ____ to keep the grounds out of the drink.", a:"filter"},
+ {s:"The surgeon performed a heart ____ to give the patient a healthy new heart.", a:"transplant"},
+ {s:"Frozen orange juice is sold ____, so you must add water before you drink it.", a:"concentrated"},
+ {s:"A cell is wrapped in a thin ____ that controls what goes in and out.", a:"membrane"}
+];
+var FILL_OPTIONS = ["membrane", "transplant", "nephrons", "filter", "reject", "concentrated", "reabsorbs"];
+
+var PRAISE=["Nice work, Ace!","Correct! Crystal-clear reading! 💧","Yes! Great solution detective work! 🩺","Excellent thinking, Ace!","Right on target! 🫘"];
+
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function shuffled(arr,seed){var a=arr.slice(),s=seed;for(var i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;var j=Math.floor(s/233280*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+var mcState=MC.map(function(){return {answered:false,firstRight:false,done:false};});
+var vocabScore=0, vocabChecked=false;
+var VOCAB_TOTAL=VOCAB.length+FILL.length;
+
+function buildMC(){
+  var box=document.getElementById("mc");
+  MC.forEach(function(item,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="mc"+i;
+    var html="<div><strong>"+(i+1)+".</strong> "+item.q+(item.tag?'<span class="tag">'+item.tag+'</span>':"")+"</div>";
+    item.o.forEach(function(opt,j){ html+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+". "+opt+"</button>"; });
+    html+='<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML=html; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    answerMC(+b.getAttribute("data-i"),+b.getAttribute("data-j"),b);
+  });
+}
+function answerMC(i,j,btn){
+  var st=mcState[i], item=MC[i], fb=document.getElementById("mcfb"+i), card=document.getElementById("mc"+i);
+  if(st.done) return;
+  var right=(j===item.a);
+  if(!st.answered){ st.answered=true; st.firstRight=right; }
+  if(right){
+    st.done=true; btn.classList.add("sel-right"); card.className="box q right";
+    fb.className="fb good"; fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+item.e+"</span>";
+  } else {
+    btn.classList.add("sel-wrong"); card.className="box q wrong";
+    fb.className="fb bad"; fb.innerHTML="❌ Not quite, Ace. Look back at the passage and try another answer.";
+  }
+  updateScore();
+}
+function buildVocab(){
+  var m=document.getElementById("vmatch");
+  var defOrder=shuffled(VOCAB,44);
+  VOCAB.forEach(function(w,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vm"+i;
+    var sel='<select id="vsel'+i+'" aria-label="Meaning of '+w+'"><option value="">- choose a meaning -</option>';
+    defOrder.forEach(function(k){ sel+='<option value="'+k+'">'+DEFS[k]+'</option>'; });
+    sel+="</select>";
+    row.innerHTML='<span class="mark" id="vmk'+i+'"></span><span class="w">'+w+'</span>'+sel;
+    m.appendChild(row);
+  });
+  var f=document.getElementById("vfill");
+  FILL.forEach(function(item,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vf"+i;
+    var sel='<select id="fsel'+i+'" aria-label="Blank '+(i+1)+'"><option value="">- choose -</option>';
+    FILL_OPTIONS.forEach(function(w){ sel+='<option value="'+w+'">'+w+'</option>'; });
+    sel+="</select>";
+    var parts=item.s.split("____");
+    row.innerHTML='<span class="mark" id="vfk'+i+'"></span><span>'+(i+1)+'. '+parts[0]+sel+parts[1]+'</span>';
+    f.appendChild(row);
+  });
+}
+function checkVocab(){
+  var score=0, blank=0;
+  VOCAB.forEach(function(w,i){
+    var v=document.getElementById("vsel"+i).value, ok=(v===w);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vm"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vmk"+i).textContent=ok?"✅":"❌";
+  });
+  FILL.forEach(function(item,i){
+    var v=document.getElementById("fsel"+i).value, ok=(v===item.a);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vf"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vfk"+i).textContent=ok?"✅":"❌";
+  });
+  vocabScore=score; vocabChecked=true;
+  var fb=document.getElementById("vocabFb");
+  if(score===VOCAB_TOTAL){ fb.className="fb good"; fb.textContent="🌟 "+score+" / "+VOCAB_TOTAL+". Perfect! Your vocabulary is crystal clear, Ace! 💧🌟"; }
+  else { fb.className="fb bad"; fb.textContent=score+" / "+VOCAB_TOTAL+" correct"+(blank?" ("+blank+" left blank)":"")+". Fix the ❌ ones and check again. Try finding the word in the passage for clues!"; }
+  updateScore();
+}
+function scores(){
+  var mc=0,answered=0; mcState.forEach(function(s){ if(s.firstRight) mc++; if(s.answered) answered++; });
+  return {mc:mc,answered:answered,vocab:vocabScore};
+}
+function updateScore(){
+  var s=scores();
+  document.getElementById("scoreText").textContent="Comprehension: "+s.mc+" / "+MC.length+" · Vocabulary: "+(vocabChecked?s.vocab:"-")+" / "+VOCAB_TOTAL;
+}
+function finish(){
+  if(!vocabChecked) checkVocab();
+  var s=scores(), total=MC.length+VOCAB_TOTAL, got=s.mc+s.vocab, pct=Math.round(100*got/total);
+  var msg = pct===100 ? "🏆 A perfect score! Outstanding reading, Ace!" :
+            pct>=80 ? "🌟 Fantastic work, Ace! You read like a Grade 7 student!" :
+            pct>=60 ? "💪 Solid effort, Ace! Reread the paragraphs for the questions you missed." :
+                      "🌱 This was a challenging passage. Read it once more, slowly, and try again. You've got this, Ace!";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+got+" / "+total+" ("+pct+"%)</h2>"+
+    "<p>Comprehension (first tries): "+s.mc+" / "+MC.length+(s.answered<MC.length?" (you skipped "+(MC.length-s.answered)+")":"")+"<br>Vocabulary: "+s.vocab+" / "+VOCAB_TOTAL+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+buildMC(); buildVocab(); updateScore();
+document.getElementById("checkVocab").addEventListener("click",checkVocab);
+document.getElementById("finishBtn").addEventListener("click",finish);
+document.getElementById("showModel").addEventListener("click",function(){document.getElementById("model").style.display="block";});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
