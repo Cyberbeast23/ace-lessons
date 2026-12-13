@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math (Dec. 13): Plants That Bite Back! Carnivorous Plant Botanist's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .example{border-left:8px solid #ef6c00}
+  .example h3{margin:0 0 6px;color:#e65100}
+  .step{margin:4px 0 4px 10px}
+  code,.mono{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:1px 6px;border-radius:5px}
+  .q{border-left:8px solid #90a4ae}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .qnum{font-weight:bold;color:#e65100}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  input[type=text]{font-size:1.05em;padding:8px 12px;border:2px solid #ffcc80;border-radius:10px;width:190px}
+  input[type=text]:focus{outline:none;border-color:#ef6c00;box-shadow:0 0 0 3px #ffe0b2}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold}
+  .check{background:#ef6c00;color:#fff} .check:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037} .hint:hover{background:#ffd54f}
+  .sol{background:#ce93d8;color:#311b92}
+  .unit{color:#546e7a}
+  .fb{margin-top:8px;font-weight:bold;min-height:1em}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .hints{margin-top:8px;color:#e65100;background:#fff3e0;border-radius:10px;padding:0 12px}
+  .hints p{margin:6px 0;padding:6px 0}
+  .solution{margin-top:8px;background:#f3e5f5;border-radius:10px;padding:8px 12px;display:none}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{background:#ffca28;color:#3e2723}
+  #final{display:none;font-size:1.15em;text-align:center;border:4px solid #43a047}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>🪴 Math Week 77: Plants That Bite Back! Carnivorous Plant Botanist's Math Lab</h1>
+<p>Ace, most plants get eaten by animals, but about 800 kinds of plants have turned the tables: they catch and digest animals! These <strong>carnivorous plants</strong> grow in soggy bogs where the soil has almost no nitrogen, so they trap insects to get the nutrients they're missing. The Venus flytrap snaps its leaf shut in about a tenth of a second, pitcher plants drown insects in pools of digestive juice, and sundews glue them down with sticky droplets. Botanists who study these plants count, measure, time and predict, and that takes math. Today you're the botanist. You'll use <strong>tree diagrams and the probability of independent events (NEW!), dividing by fractions, circle area, cylinder volume, percent change, the mean, rates, equations and inequalities</strong>.</p>
+<div class="box tipbox"><strong>Real-life note:</strong> A Venus flytrap really does close only when its trigger hairs are touched twice within about 20 seconds, and the largest pitcher plant, <em>Nepenthes rajah</em> from Borneo, really can hold about 3.5 litres of fluid. The probabilities, greenhouses and plant counts in the problems are made up or rounded for practice. 🪰</div>
+
+<h2>Part 1: Learn the Moves</h2>
+
+<div class="box tipbox">
+  <strong>The 4-Step Problem Solver (a botanist's checklist):</strong>
+  <ol>
+    <li><strong>Read</strong>: What is the question actually asking? Underline the numbers and units (mm, cm, m, m², cm³, mL, L, s, ms, days, %, $).</li>
+    <li><strong>Plan</strong>: Which tool fits? A tree diagram, multiplying probabilities, dividing by a fraction, a formula, a percent change, an average, an equation or an inequality?</li>
+    <li><strong>Solve</strong>: Do one step at a time and write each step down.</li>
+    <li><strong>Check</strong>: Is my answer reasonable? A probability can never be bigger than 1, and the chance of <em>two</em> things both happening can't be bigger than the chance of just one of them!</li>
+  </ol>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 1: Tree diagrams and counting outcomes (NEW!)</h3>
+  <p class="step">A <strong>tree diagram</strong> shows every possible outcome of two or more steps. Draw one branch for each choice in step 1; from the end of each branch, draw one branch for each choice in step 2. Example: Misha picks a plant (flytrap or sundew) and then a pot (red, blue or green). Flytrap → red, blue, green; sundew → red, blue, green. That makes 2 × 3 = <strong>6</strong> outcomes. Shortcut, the <strong>counting principle</strong>: multiply the number of choices at each step.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 2: Probability of independent events (NEW!)</h3>
+  <p class="step">Two events are <strong>independent</strong> when one does not change the chance of the other, like two separate coin flips. To find the chance that <strong>both</strong> happen, <strong>multiply</strong> their probabilities: P(A and B) = P(A) × P(B). Example: the chance a coin lands heads is 1/2 and the chance a die shows a 6 is 1/6. P(heads and 6) = 1/2 × 1/6 = <strong>1/12</strong>. On a tree diagram, multiply along the branches.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 3: "At least one" and the complement (NEW!)</h3>
+  <p class="step">The <strong>complement</strong> of an event is everything else: P(not A) = 1 − P(A). To find the chance of <strong>at least one</strong> success, find the chance of <em>no</em> successes and subtract from 1. Example: each of two seeds sprouts with probability 3/4, so each fails with probability 1/4. P(both fail) = 1/4 × 1/4 = 1/16. P(at least one sprouts) = 1 − 1/16 = <strong>15/16</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 4: Dividing by a fraction</h3>
+  <p class="step">If 30 seeds fill 2/5 of a tray, how many fill the whole tray? Whole = part ÷ fraction: 30 ÷ 2/5 = 30 × 5/2 = <strong>75</strong>. Check: 2/5 of 75 is 30. ✓</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 5: Circle area and cylinder volume</h3>
+  <p class="step">Circle area: <strong>A = π × r × r</strong>. Cylinder volume: <strong>V = π × r × r × h</strong>. Remember: the radius is <em>half</em> the diameter. A cylinder with diameter 6 cm (r = 3 cm) and height 10 cm, using π ≈ 3.14: 3.14 × 3 × 3 × 10 = <strong>282.6 cm³</strong>, which holds about 283 mL, because 1 cm³ = 1 mL.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 6: Percent change</h3>
+  <p class="step">Percent change = (change ÷ <em>original</em> amount) × 100. A count drops from 400 to 300: the change is 100, and 100 ÷ 400 = 0.25 = a <strong>25% decrease</strong>. Always divide by the <em>starting</em> amount.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 7: Equations and inequalities (review)</h3>
+  <p class="step">"$6 for a pot plus $2.50 per plant, $21 in all": 6 + 2.5p = 21 → 2.5p = 15 → p = <strong>6</strong>. "At most 20 L, already used 5 L, 2 L each time": 5 + 2w ≤ 20 → 2w ≤ 15 → w ≤ 7.5, so the greatest whole number is <strong>7</strong>. With "at most," round <em>down</em>!</p>
+</div>
+
+<h2>Part 2: The Challenge (15 problems)</h2>
+<p>Type your answer and press <strong>Check</strong> (or Enter). Negative numbers like <span class="mono">-35</span>, fractions like <span class="mono">3/4</span>, mixed numbers like <span class="mono">1 3/4</span>, or decimals like <span class="mono">1.75</span> are fine. Don't type the units or % signs, and you may use spaces or commas in big numbers (1 000 000). Stuck? Press <strong>Hint</strong>. After 2 tries, you can see a full solution.</p>
+
+<div id="questions"></div>
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText">Score: 0 / 15 correct</span>
+  <button id="finishBtn" type="button">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var NAME = "Ace";
+var TABLE = '';
+var QUESTIONS = [
+ {t:"Rui is setting up a bog garden. Rui will choose <strong>one plant</strong> (Venus flytrap, sundew or pitcher plant) and then <strong>one pot</strong> (clay, glass, black plastic or white plastic). Draw a tree diagram in your head or on paper. How many different plant-and-pot <strong>combinations</strong> are possible? (NEW!)", a:"12", u:"combinations",
+  h:["Step 1 has 3 branches (one for each plant). From each plant, draw 4 branches (one for each pot).","Counting principle: 3 × 4 = ?"],
+  s:"Each of the 3 plants can go with each of the 4 pots: 3 × 4 = 12 combinations."},
+ {t:"Suppose that each time an insect lands on the rim of a pitcher plant, the probability that it slips into the pitcher is <strong>1/5</strong>. Two insects land, one after the other, and what happens to one doesn't affect the other. What is the probability that <strong>both</strong> insects slip in? Give a fraction in lowest terms (or a decimal). (NEW!)", a:"1/25", u:"",
+  h:["The two events are independent, so multiply the probabilities.","1/5 × 1/5 = ?"],
+  s:"P(both slip in) = 1/5 × 1/5 = 1/25 (0.04, or 4%)."},
+ {t:"Using the same pitcher plant (each insect slips in with probability 1/5, independently), what is the probability that <strong>neither</strong> of the two insects slips in? Give a fraction in lowest terms (or a decimal). (NEW!)", a:"16/25", u:"",
+  h:["First find the probability that one insect does NOT slip in: 1 − 1/5.","4/5 × 4/5 = ?"],
+  s:"P(one escapes) = 1 − 1/5 = 4/5. P(both escape) = 4/5 × 4/5 = 16/25 (0.64, or 64%)."},
+ {t:"Still with the same two insects: what is the probability that <strong>at least one</strong> of them slips into the pitcher? Give a fraction in lowest terms (or a decimal). (NEW!)", a:"9/25", u:"",
+  h:["\"At least one\" is the complement of \"neither.\" You found P(neither) in the last question.","1 − 16/25 = ?"],
+  s:"P(at least one) = 1 − P(neither) = 1 − 16/25 = 9/25 (0.36, or 36%). Check with the tree: both (1/25) + only the first (4/25) + only the second (4/25) = 9/25. ✓"},
+ {t:"A Venus flytrap closes in about <strong>100 milliseconds</strong>. An underwater bladderwort trap sucks in its prey in about <strong>0.5 milliseconds</strong>. How many times <strong>faster</strong> is the bladderwort?", a:"200", u:"times",
+  h:["Divide the longer time by the shorter time.","100 ÷ 0.5 is the same as 1 000 ÷ 5."],
+  s:"100 ÷ 0.5 = 200. The bladderwort is about 200 times faster, one of the fastest movements in the whole plant kingdom!"},
+ {t:"After a Venus flytrap catches an insect, the trap takes about <strong>10 days</strong> to digest it and then about <strong>2 more days</strong> to open wide again. If a trap kept working without wearing out, what is the greatest number of meals it could finish in <strong>60 days</strong>?", a:"5", u:"meals",
+  h:["One full cycle = 10 + 2 = 12 days.","60 ÷ 12 = ?"],
+  s:"Each meal takes 10 + 2 = 12 days. 60 ÷ 12 = 5 meals. (Real traps usually wear out and die after only a few meals.)"},
+ {t:"A botanical garden's greenhouse holds <strong>160</strong> carnivorous plants. <strong>35%</strong> of them are sundews. How many sundews are there?", a:"56", u:"sundews",
+  h:["35% = 0.35.","0.35 × 160 = ?"],
+  s:"0.35 × 160 = 56 sundews. (Check: 10% is 16, so 30% is 48, and 5% is 8. 48 + 8 = 56.)"},
+ {t:"Rui counts <strong>45</strong> sticky tentacles on <strong>3/8</strong> of a sundew leaf. If the tentacles are spread evenly, how many tentacles are on the <strong>whole</strong> leaf?", a:"120", u:"tentacles",
+  h:["Whole = part ÷ fraction: 45 ÷ 3/8.","45 ÷ 3/8 = 45 × 8/3. Divide 45 by 3 first."],
+  s:"45 ÷ 3/8 = 45 × 8/3 = 15 × 8 = 120 tentacles. Check: 3/8 of 120 = 45. ✓"},
+ {t:"The pitcher of <em>Nepenthes rajah</em> can hold about <strong>3.5 L</strong>. Misha builds a model pitcher shaped like a cylinder with a <strong>radius of 5 cm</strong> and a <strong>height of 20 cm</strong>. Using π ≈ 3.14, how many <strong>mL more</strong> does the real pitcher hold than Misha's model? (1 cm³ = 1 mL)", a:"1930", u:"mL",
+  h:["Model: V = 3.14 × 5 × 5 × 20.","3.14 × 500 = 1 570 cm³ = 1 570 mL. Change 3.5 L to mL and subtract."],
+  s:"V = 3.14 × 5 × 5 × 20 = 3.14 × 500 = 1 570 mL. 3.5 L = 3 500 mL. 3 500 − 1 570 = 1 930 mL more."},
+ {t:"Misha measured the lengths of five Venus flytrap traps, in mm: <strong>18, 25, 22, 30</strong> and <strong>20</strong>. What is the <strong>mean</strong> length, in mm?", a:"23", u:"mm",
+  h:["Add the five lengths.","18 + 25 + 22 + 30 + 20 = 115. Divide by 5."],
+  s:"18 + 25 + 22 + 30 + 20 = 115. 115 ÷ 5 = 23 mm."},
+ {t:"Rui's round bog garden has a <strong>diameter of 3 m</strong>. Using π ≈ 3.14, what is its <strong>area</strong> in m²? (Give the full answer; don't round.)", a:"7.065", u:"m²",
+  h:["The radius is half the diameter: 3 ÷ 2 = 1.5 m.","A = 3.14 × 1.5 × 1.5 = 3.14 × 2.25 = ?"],
+  s:"r = 1.5 m. 1.5 × 1.5 = 2.25. 3.14 × 2.25 = 7.065 m²."},
+ {t:"Wild Venus flytraps grow naturally in only one small region of North America, and poachers dig them up illegally. Suppose volunteers counted <strong>1 250</strong> wild flytraps in a protected bog one year and <strong>1 000</strong> the next year. What was the <strong>percent decrease</strong>?", a:"20", u:"%",
+  h:["Change = 1 250 − 1 000 = 250.","Divide the change by the ORIGINAL amount: 250 ÷ 1 250."],
+  s:"1 250 − 1 000 = 250. 250 ÷ 1 250 = 0.2 = a 20% decrease."},
+ {t:"Each lobe of a Venus flytrap trap usually has <strong>3 trigger hairs</strong>, and each trap has <strong>2 lobes</strong>. Misha's plant has <strong>7 traps</strong>, but <strong>2</strong> of them are closed, digesting insects. How many trigger hairs are on the <strong>open</strong> traps?", a:"30", u:"trigger hairs",
+  h:["Trigger hairs per trap: 3 × 2 = 6. How many traps are open?","7 − 2 = 5 open traps. 5 × 6 = ?"],
+  s:"Each trap has 3 × 2 = 6 trigger hairs. 7 − 2 = 5 open traps. 5 × 6 = 30 trigger hairs."},
+ {t:"At a plant sale, Rui buys one Venus flytrap for <strong>$12.50</strong> and some sundews for <strong>$4.25</strong> each. Rui spends <strong>$33.75</strong> in all. Solve 12.50 + 4.25s = 33.75. How many sundews did Rui buy?", a:"5", u:"sundews",
+  h:["Subtract 12.50 from both sides: 4.25s = 21.25.","21.25 ÷ 4.25 = ?"],
+  s:"12.50 + 4.25s = 33.75 → 4.25s = 21.25 → s = 21.25 ÷ 4.25 = 5 sundews."},
+ {t:"Carnivorous plants should be watered with rainwater, not tap water. Misha's rain barrel holds <strong>50 L</strong>. Misha has already used <strong>8 L</strong>, and each watering uses <strong>1.5 L</strong>. Solve 8 + 1.5w ≤ 50. What is the <strong>greatest whole number</strong> of waterings Misha can still do?", a:"28", u:"waterings",
+  h:["Subtract 8 from both sides: 1.5w ≤ 42.","42 ÷ 1.5 = ? With \"at most,\" round down if needed."],
+  s:"8 + 1.5w ≤ 50 → 1.5w ≤ 42 → w ≤ 28. Misha can do at most 28 more waterings (8 + 42 = 50 L exactly)."}
+];
+
+var PRAISE = ["Nice work, Ace!","Correct! Snap! You caught it! 🪰","Yes! Botanist-level math! 🪴","Excellent, Ace. That was a tough one!","Brilliant branching, Ace! 🌿","You think like a botanist! 🔬"];
+var ENCOURAGE = ["Not quite. Check your steps and try again!","Close call. Try again, Ace! Maybe use a hint?","Hmm, not yet. Re-read the question carefully.","Keep going, Ace. Mistakes help your brain grow!"];
+
+function parseAnswer(str){
+  if(str===undefined||str===null) return NaN;
+  var s=String(str).trim().toLowerCase();
+  s=s.replace(/[\u2212\u2013]/g,"-");
+  s=s.replace(/(\d),(?=\d{3}(\D|$))/g,"$1");
+  s=s.replace(/[^0-9.\/\- ]/g," ").replace(/\s+/g," ").trim();
+  s=s.replace(/\s*\/\s*/g,"/");
+  var m;
+  if((m=s.match(/^(-?\d+) (\d+)\/(\d+)$/))){ var w=parseFloat(m[1]),n=parseFloat(m[2]),d=parseFloat(m[3]); if(d===0)return NaN; return w<0? w-n/d : w+n/d; }
+  if((m=s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/))){ var d2=parseFloat(m[2]); if(d2===0)return NaN; return parseFloat(m[1])/d2; }
+  s=s.replace(/ /g,"");
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return parseFloat(s);
+  return NaN;
+}
+function isCorrect(input,key){
+  var a=parseAnswer(input), k=parseAnswer(key);
+  if(isNaN(a)) return false;
+  var isInt=Math.abs(k-Math.round(k))<1e-12;
+  var tol=isInt?1e-9:0.005;
+  return Math.abs(a-k)<=tol;
+}
+
+function isRomanCorrect(input,key){ return String(input).replace(/\s+/g,"").toUpperCase()===key; }
+var state=[];
+function render(){
+  var box=document.getElementById("questions");
+  QUESTIONS.forEach(function(q,i){
+    state.push({correct:false,tries:0,hints:0});
+    var d=document.createElement("div");
+    d.className="box q"; d.id="q"+i;
+    d.innerHTML='<div><span class="qnum">'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text"'+(q.r?' placeholder="e.g. MMXXVI"':'')+' id="in'+i+'" aria-label="Answer to question '+(i+1)+'" autocomplete="off"> <span class="unit">'+q.u+'</span>'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i");
+    if(b.className==="check") check(i);
+    else if(b.className==="hint") hint(i);
+    else if(b.className==="sol") document.getElementById("sol"+i).style.display="block";
+  });
+  box.addEventListener("keydown",function(e){
+    if(e.key==="Enter"&&e.target.tagName==="INPUT"){ check(+e.target.id.slice(2)); }
+  });
+}
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function check(i){
+  var val=document.getElementById("in"+i).value;
+  var fb=document.getElementById("fb"+i), card=document.getElementById("q"+i);
+  if(val.trim()===""){fb.className="fb bad";fb.textContent="Type an answer first, Ace!";return;}
+  var isR=!!QUESTIONS[i].r;
+  if(isR&&!/^[ivxlcdm\s]+$/i.test(val)){fb.className="fb bad";fb.textContent="Use only Roman numeral letters: I, V, X, L, C, D, M.";return;}
+  if(!isR&&isNaN(parseAnswer(val))){fb.className="fb bad";fb.textContent="I can't read that as a number. Try something like 42, 3.5, 3/4 or 1 3/4.";return;}
+  state[i].tries++;
+  if(isR?isRomanCorrect(val,QUESTIONS[i].a):isCorrect(val,QUESTIONS[i].a)){
+    state[i].correct=true; card.className="box q right"; fb.className="fb good";
+    fb.textContent="✅ "+pick(PRAISE)+(state[i].tries===1?" (first try!)":"");
+  } else {
+    state[i].correct=false; card.className="box q wrong"; fb.className="fb bad";
+    fb.textContent="❌ "+pick(ENCOURAGE);
+    if(state[i].tries>=2) card.querySelector(".sol").style.display="inline-block";
+  }
+  updateScore();
+}
+function hint(i){
+  var q=QUESTIONS[i], s=state[i], hb=document.getElementById("hints"+i);
+  if(s.hints<q.h.length){
+    var p=document.createElement("p"); p.textContent="💡 Hint "+(s.hints+1)+": "+q.h[s.hints]; hb.appendChild(p); s.hints++;
+  }
+  if(s.hints>=q.h.length) document.querySelector("#q"+i+" .hint").disabled=true;
+  updateScore();
+}
+function counts(){
+  var c=0,first=0,h=0;
+  state.forEach(function(s){ if(s.correct){c++; if(s.tries===1)first++;} h+=s.hints; });
+  return {correct:c,first:first,hints:h};
+}
+function updateScore(){
+  var k=counts();
+  document.getElementById("scoreText").textContent="Score: "+k.correct+" / "+QUESTIONS.length+" correct · hints used: "+k.hints;
+}
+function finish(){
+  var k=counts(), n=QUESTIONS.length, pct=Math.round(100*k.correct/n);
+  var msg;
+  if(pct===100) msg="🏆 PERFECT SCORE! Incredible work, Ace. You'd make a fantastic botanist! 🪴🪰";
+  else if(pct>=85) msg="🌟 Outstanding, Ace! That's a Grade 6–7 level performance!";
+  else if(pct>=65) msg="💪 Great effort, Ace! Review the ones you missed and try them again.";
+  else if(pct>=40) msg="👍 Good start, Ace! These problems are tough. Use the hints and solutions to learn the tricks, then try again.";
+  else msg="🌱 These are challenge problems, well above grade level. Every great botanist started with one curious look at a plant! Go through the worked examples and try again, Ace!";
+  var f=document.getElementById("final");
+  f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+k.correct+" / "+n+" ("+pct+"%)</h2>"+
+    "<p>Correct on the first try: "+k.first+" · Hints used: "+k.hints+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+render();
+updateScore();
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
