@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading (Dec. 14): Follow the North Star: The Underground Railroad to Canada</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .passage{font-family:Georgia,"Times New Roman",serif;font-size:1.1em;line-height:1.8}
+  .passage h3{text-align:center;font-family:"Segoe UI",Verdana,sans-serif;color:#e65100;font-size:1.4em;margin:4px 0 14px}
+  .passage p{text-indent:1.5em;margin:0 0 14px}
+  mark.v{background:#fff59d;padding:0 3px;border-radius:4px;font-weight:bold}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .q{border-left:8px solid #ffcc80}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .tag{display:inline-block;font-size:.7em;background:#ef6c00;color:#fff;border-radius:8px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{color:#e65100;font-weight:normal}
+  select{font-size:.95em;padding:6px 8px;border-radius:8px;border:2px solid #ffb74d;max-width:100%;font-family:inherit}
+  .vrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 6px;border-bottom:1px dashed #eee}
+  .vrow .w{font-weight:bold;min-width:140px}
+  .vrow.right{background:#f1f8e9} .vrow.wrong{background:#fff5f5}
+  .mark{font-size:1.2em;min-width:30px}
+  button.main{font-size:1em;padding:10px 20px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ef6c00;color:#fff;margin-top:10px}
+  button.main:hover{background:#e65100}
+  button.sec{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffe082;color:#5d4037}
+  textarea{width:100%;box-sizing:border-box;font-size:1em;font-family:inherit;padding:10px;border:2px solid #ffb74d;border-radius:10px;min-height:120px}
+  #model{display:none;background:#fff3e0;border-radius:10px;padding:10px 14px;margin-top:10px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffca28;color:#3e2723}
+  #final{display:none;text-align:center;border:4px solid #43a047;font-size:1.1em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>📖 Reading Week 78: Follow the North Star: The Underground Railroad to Canada</h1>
+
+<div class="box tipbox">
+  <strong>Before you read, Ace:</strong> Historians have a saying: "The past is a foreign country; they do things differently there." To understand why people in history made the choices they did, you need to know the <strong>historical context</strong>: the laws, beliefs, technology, dangers and events of their time and place. Today's skill is <strong>reading with historical context</strong>.
+  <ul>
+    <li><strong>Ask the context questions:</strong> <em>When</em> and <em>where</em> did this happen? What <strong>laws</strong> were in place? What <strong>technology</strong> did people have (or not have)? What did many people <strong>believe</strong> back then? What <strong>big events</strong> were going on?</li>
+    <li><strong>Context explains choices.</strong> A choice that seems strange today often makes sense once you know the context. For example, people walked hundreds of kilometres instead of driving because cars hadn't been invented yet!</li>
+    <li><strong>Context explains words.</strong> Names and expressions come from their time. Watch for a word in today's passage that was borrowed from the newest invention of the 1830s.</li>
+    <li><strong>Avoid "presentism."</strong> Presentism means judging the past only by today's knowledge and tools, as if people back then should have known or had what we have now. Understanding context does <em>not</em> mean excusing wrong actions. Slavery was wrong, and many people at the time knew it and fought it. Context helps us understand <em>how</em> and <em>why</em> things happened.</li>
+    <li><strong>Context changes over time.</strong> A new law or event can change everything. Watch for a year in the passage when the context suddenly changed and Canada became much more important.</li>
+    <li><strong>Context checks:</strong> today's passage has three blue 🕰️ boxes. When you reach one, stop and answer the question it asks, in your head or on scrap paper.</li>
+    <li><strong>Word detective:</strong> Latin <strong>abolere</strong> = "to destroy, do away with" gave us <strong>abolish</strong> and <strong>abolitionist</strong> · Latin <strong>emancipare</strong> = "to set free" (literally "to release from the hand") gave us <strong>emancipation</strong> · Latin <strong>fugere</strong> = "to flee" gave us <strong>fugitive</strong> and <strong>refuge</strong>.</li>
+    <li><strong>Words in <mark class="v">yellow</mark></strong> are vocabulary words. Use the sentence around them (the <em>context</em>) to figure out what they mean.</li>
+  </ul>
+</div>
+
+<div class="box passage" id="passage">
+<h3>Follow the North Star: The Underground Railroad to Canada</h3>
+<p>On a cold, starry night in the 1850s, a woman crouches at the edge of a forest in Maryland. She cannot read a map, and she owns no compass. Instead, she looks up at the sky, finds the Big Dipper, follows the two stars at the end of its "cup," and spots a faint, steady star. It is the North Star, and it never moves across the sky the way other stars seem to. If she keeps walking toward it, she will be walking north, toward freedom. Her name is Harriet Tubman, and she is one of thousands of people who travelled on the <strong>Underground Railroad</strong>.</p>
+
+<p><strong>A world with slavery.</strong> To understand the Underground Railroad, we first have to understand the world it grew out of. In the early 1800s, millions of Black people in the southern United States were enslaved. The law treated them as property, not as people. They could be bought and sold, families could be torn apart, and they were forced to work without pay. In many places, it was even against the law to teach an enslaved person to read. Yet enslaved people resisted in many ways, and the boldest form of resistance was escape.</p>
+
+<p><strong>Not underground, and not a railroad.</strong> The Underground Railroad was not a tunnel, and it had no trains. It was a secret <mark class="v">network</mark> of people, Black and white, free and formerly enslaved, who helped freedom seekers travel north. Its name came from its time. In the 1830s, steam railways were the newest, most exciting invention in North America, so helpers borrowed railway words as a code. Guides were called "conductors," safe houses were "stations," the people who hid travellers were "stationmasters," and freedom seekers were sometimes called "passengers" or "cargo." A message saying "two packages are arriving at the station tonight" sounded innocent to anyone listening in.</p>
+
+<p style="text-indent:0;border:2px dashed #1565c0;background:#e3f2fd;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">🕰️ <strong>Context check #1:</strong> Why did helpers use <strong>railway words</strong> instead of, say, airplane words? What does that tell you about the <strong>technology</strong> of the time? Why did they need a code at all?</p>
+
+<p><strong>A dangerous journey.</strong> Most freedom seekers travelled on foot, usually at night, and hid during the day in barns, cellars, attics and swamps. There were no phones, flashlights or GPS. People followed rivers, the North Star and directions whispered from one helper to the next. The journey was <mark class="v">perilous</mark>. Slave catchers with dogs hunted for runaways, and posters offered rewards for their capture. A single stranger who reported them could end everything. Some travellers walked for weeks or months, crossing hundreds of kilometres of forests, farms and freezing rivers.</p>
+
+<p><strong>Why Canada?</strong> At first, many freedom seekers hoped to reach the northern United States, where slavery had been ended state by state. Then, in 1850, the United States passed the <strong>Fugitive Slave Act</strong>. This harsh law said that people who had escaped could be captured even in free states and returned to slavery, and that ordinary citizens could be punished for helping them. Suddenly, no place in the United States was truly safe. The context had changed, and the destination changed with it. British North America, the colonies that would later become Canada, was now the place to go. In Upper Canada, a 1793 law had begun to limit slavery, and on August 1, 1834, slavery had been <mark class="v">abolished</mark> across the entire British Empire. Canada had become a <mark class="v">refuge</mark>. Freedom seekers sang about "the Promised Land," and some called Canada "Canaan." Historians estimate that between 30 000 and 40 000 people reached Canada this way.</p>
+
+<p style="text-indent:0;border:2px dashed #1565c0;background:#e3f2fd;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">🕰️ <strong>Context check #2:</strong> What <strong>law</strong> changed in 1850, and how did that change make people's destination change? Explain the "before" and "after" in one sentence each.</p>
+
+<p><strong>Conductors and stationmasters.</strong> Harriet Tubman escaped slavery in 1849. Instead of staying safe, she went back again and again, making about 13 trips and guiding about 70 people, including members of her own family. For several years in the 1850s she made her home in St. Catharines, Ontario, a major "end of the line." She later said that she "never lost a passenger." Many helpers were members of religious groups such as the Quakers, who believed slavery was wrong. Others were free Black people in northern cities, who took enormous risks to hide strangers in their homes.</p>
+
+<p><strong>Building new lives.</strong> Arriving in Canada was a beginning, not an ending. Freedom seekers had to find food, work and shelter, often with nothing but the clothes they wore, in a land with bitter winters. Many settled in Ontario, in towns such as Windsor, Chatham, Amherstburg and St. Catharines. Josiah Henson, who escaped with his family in 1830, helped start the Dawn Settlement near Dresden, Ontario, with a school where people could learn trades. The Elgin Settlement at Buxton, <mark class="v">founded</mark> in 1849, had its own farms, church and school, and its school became so good that some white families sent their children there too. Mary Ann Shadd, a free Black woman, moved to Canada and in 1853 helped start a newspaper, <em>The Provincial Freeman</em>, becoming one of the first Black women in North America to publish a newspaper. Far to the west, in 1858, several hundred Black Americans from California moved to Victoria, on Vancouver Island, at the invitation of Governor James Douglas.</p>
+
+<p><strong>Freedom, but not equality.</strong> Canada was not a perfect "Promised Land." Slavery had existed in New France and in the British colonies before 1834, and after the Underground Railroad, Black Canadians still faced <mark class="v">discrimination</mark>. Some were refused service in hotels and shops, and in parts of Ontario and Nova Scotia, Black children were made to attend separate schools. The last segregated school in Ontario did not close until 1965, and in Nova Scotia the last one closed in 1983. Freedom seekers and their descendants kept working for fairness, and that work continues today.</p>
+
+<p style="text-indent:0;border:2px dashed #1565c0;background:#e3f2fd;border-radius:10px;padding:6px 12px;margin:4px 0 16px;font-family:'Segoe UI',Verdana,sans-serif;font-size:.8em">🕰️ <strong>Context check #3:</strong> If someone said, "Canada was completely fair to everyone back then," what details from this section would you use to give them a fuller picture of the context?</p>
+
+<p><strong>A living <mark class="v">legacy</mark>.</strong> After the American Civil War ended slavery in the United States in 1865, some families returned south to find lost relatives, but many stayed and helped build Canada. Today, museums such as the Buxton National Historic Site and Museum and Uncle Tom's Cabin Historic Site in Dresden share their stories. In 2021, Canada officially recognized August 1 as Emancipation Day. In 2016, the Bank of Canada announced that Viola Desmond, a Black businesswoman from Nova Scotia who stood up against segregation in a movie theatre in 1946, would appear on the $10 bill. The North Star still shines in the same spot in the sky. When we look up at it, we can remember the courage of the people who followed it.</p>
+<p style="text-indent:0;font-size:.8em;color:#546e7a;text-align:right">About 1 150 words, including three context checks.</p>
+</div>
+
+<h2>Part 1: Comprehension</h2>
+<p>Click the best answer. You'll find out right away if you're correct. Only your <strong>first click</strong> counts toward your score, but you can keep trying to find the right answer.</p>
+<div id="mc"></div>
+
+<h2>Part 2: Think Deeper (not scored)</h2>
+<div class="box">
+  <p><strong>Be the context detective!</strong> In <strong>one paragraph of five to seven sentences</strong>: choose <strong>two choices or facts</strong> from the passage that might seem strange to someone today (for example, walking at night, using railway words or following the North Star). For each one, explain how the <strong>historical context</strong> (laws, technology, dangers or beliefs of the time) makes it make sense. Then explain how the year <strong>1850</strong> changed the context. Finish with one thing you think everyone in Canada should remember about the Underground Railroad.</p>
+  <textarea id="openAns" placeholder="One choice that might seem strange today is ...&#10;It makes sense in its context because ...&#10;Another fact is ... This was because, back then, ...&#10;In 1850, the context changed when ...&#10;I think everyone should remember ..."></textarea>
+  <p><button type="button" class="sec" id="showModel">Compare with a model answer</button></p>
+  <div id="model"><strong>Model answer:</strong><br>One choice that might seem strange today is walking hundreds of kilometres at night instead of driving or flying. It makes sense in its context because cars and planes didn't exist yet, and travelling in the dark helped freedom seekers hide from slave catchers. Another fact is that helpers called guides "conductors" and safe houses "stations." This was because, back in the 1830s, steam railways were the newest invention, so railway words made a clever code that sounded innocent. In 1850, the context changed when the Fugitive Slave Act let people be captured even in the northern free states, so Canada, where slavery had been abolished in 1834, became the safest destination. I think everyone in Canada should remember that freedom seekers showed enormous courage, but also that they still faced discrimination here, so the work for fairness continues.</div>
+</div>
+
+<h2>Part 3: Vocabulary</h2>
+<div class="box">
+  <h3 style="margin-top:0">A. Match each word to its meaning</h3>
+  <p>Choose the meaning that fits how the word is used in the passage.</p>
+  <div id="vmatch"></div>
+  <h3>B. Fill in the blank</h3>
+  <p>Choose the vocabulary word that best completes each sentence.</p>
+  <div id="vfill"></div>
+  <button type="button" class="main" id="checkVocab">Check my vocabulary</button>
+  <div class="fb" id="vocabFb"></div>
+</div>
+
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText"></span>
+  <button type="button" id="finishBtn">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var MC = [
+ {q:"What is the <strong>main idea</strong> of the passage?", tag:"Main idea",
+  o:["The Underground Railroad was a secret train line built under the ground.", "Harriet Tubman was the only person who helped freedom seekers.", "The Underground Railroad was a secret network that helped thousands of people escape slavery and build new lives, especially in Canada, and its story makes sense best when you understand its historical context.", "Canada never had any unfair laws."],
+  a:2, e:"The passage explains what the Underground Railroad was, why people escaped, why Canada became the goal, how people built new lives and how the story is remembered."},
+ {q:"What does <strong>historical context</strong> mean?", tag:"The skill",
+  o:["The laws, beliefs, technology and events of a time and place that help explain what people did", "The exact page number where a fact appears", "A list of famous people's birthdays", "A guess about what will happen in the future"],
+  a:0, e:"Historical context is the background of a time and place: its laws, beliefs, technology, dangers and big events."},
+ {q:"According to the passage, why did helpers use words such as \"conductor\" and \"station\"?", tag:"Context: technology",
+  o:["Because the helpers all worked for railway companies", "Because the freedom seekers really rode trains under the ground", "Because airplanes had not been invented, so they used ship words", "Because steam railways were the newest, most exciting invention of the 1830s, and railway words made a good secret code"],
+  a:3, e:"\"In the 1830s, steam railways were the newest, most exciting invention in North America, so helpers borrowed railway words as a code.\" The name comes from its time."},
+ {q:"Which event <strong>changed the context</strong> so that Canada became the main destination?", tag:"Context: law",
+  o:["The invention of the steam railway", "The Fugitive Slave Act of 1850", "The founding of the Elgin Settlement", "Emancipation Day in 2021"],
+  a:1, e:"After the 1850 Fugitive Slave Act, people who had escaped could be captured even in free states, so \"no place in the United States was truly safe.\""},
+ {q:"Why did most freedom seekers travel at night and use the North Star?", tag:"Context: technology",
+  o:["Because darkness helped them hide, and there were no phones, flashlights or GPS, so the steady North Star showed which way was north", "Because trains only ran at night", "Because the law said people could only travel at night", "Because the North Star was brighter than the Sun"],
+  a:0, e:"Travelling at night helped them avoid slave catchers, and with \"no phones, flashlights or GPS,\" the North Star, which \"never moves across the sky the way other stars seem to,\" pointed north."},
+ {q:"What does the word <strong>perilous</strong> most likely mean in \"The journey was perilous\"?", tag:"Vocabulary in context",
+  o:["Short and easy", "Boring", "Full of danger", "Expensive"],
+  a:2, e:"The next sentences describe slave catchers with dogs, reward posters and strangers who could report travellers. Those are dangers, so <em>perilous</em> means full of danger."},
+ {q:"Which statement is an example of <strong>presentism</strong>?", tag:"Avoiding presentism",
+  o:["\"Freedom seekers used the North Star because they had no GPS.\"", "\"The railway words were a code because railways were new in the 1830s.\"", "\"Slavery was wrong, and many people at the time knew it and fought it.\"", "\"Why didn't the freedom seekers just text each other where the safe houses were?\""],
+  a:3, e:"Presentism judges the past by today's tools and knowledge. Nobody in the 1850s could text! The other three statements correctly use the context of the time."},
+ {q:"What happened on <strong>August 1, 1834</strong>?", tag:"Key detail",
+  o:["Harriet Tubman escaped", "Slavery was abolished across the entire British Empire", "The Fugitive Slave Act was passed", "Mary Ann Shadd started her newspaper"],
+  a:1, e:"\"On August 1, 1834, slavery had been abolished across the entire British Empire.\" Today, August 1 is Emancipation Day in Canada."},
+ {q:"Why does the author say that arriving in Canada was \"a beginning, not an ending\"?", tag:"Author's meaning",
+  o:["Because freedom seekers still had to find food, work and shelter and build new lives, often with almost nothing", "Because most freedom seekers went straight back home", "Because the journey started in Canada", "Because Canada had no winter"],
+  a:0, e:"The section explains that people arrived \"often with nothing but the clothes they wore\" and had to build homes, farms, schools and communities."},
+ {q:"How does the section \"Freedom, but not equality\" add to the <strong>historical context</strong>?", tag:"Fuller picture",
+  o:["It proves the Underground Railroad never happened.", "It shows that Canada was a perfect Promised Land.", "It shows that Canada offered freedom but Black Canadians still faced discrimination, such as segregated schools, so the picture is more complicated than a simple happy ending.", "It explains how to build a log cabin."],
+  a:2, e:"The author gives a fuller picture: slavery had existed in Canada before 1834, and discrimination and segregated schools continued, in Nova Scotia until 1983."},
+ {q:"Which detail from the passage connects the story to <strong>British Columbia</strong>?", tag:"Key detail",
+  o:["Harriet Tubman lived in Victoria.", "In 1858, several hundred Black Americans from California moved to Victoria at the invitation of Governor James Douglas.", "The Dawn Settlement was near Vancouver.", "The Fugitive Slave Act was passed in BC."],
+  a:1, e:"\"Far to the west, in 1858, several hundred Black Americans from California moved to Victoria, on Vancouver Island, at the invitation of Governor James Douglas.\""},
+ {q:"Why might the Elgin Settlement's school attracting some white families have been <strong>surprising</strong> in its historical context?", tag:"Inference",
+  o:["Because white families didn't have children", "Because the school taught only railway codes", "Because schools were illegal in Canada", "Because at that time many people unfairly believed Black communities could not succeed, and schools were often kept separate, so the school's success challenged those beliefs"],
+  a:3, e:"Knowing the context (discrimination and separate schools) helps you see why a Black settlement's school being so good that white families chose it was remarkable."},
+ {q:"Which sentence from the passage uses a <strong>time-and-place clue</strong> that helps set the historical context?", tag:"Context clues",
+  o:["\"On a cold, starry night in the 1850s, a woman crouches at the edge of a forest in Maryland.\"", "\"It is the North Star.\"", "\"Down it slides.\"", "\"The North Star still shines in the same spot in the sky.\""],
+  a:0, e:"\"In the 1850s\" (when) and \"in Maryland\" (where) place the reader in a specific time and place right away."},
+ {q:"Misha says, \"If I had lived back then, I would have just taken a plane to Canada.\" What is the <strong>best</strong> response?", tag:"Applying the skill",
+  o:["\"Good idea. Planes were cheap back then.\"", "\"That's presentism: airplanes weren't invented until the 1900s, so in the 1850s people mostly had to walk, hide and use the North Star. The context explains their choices.\"", "\"Canada didn't exist, so nobody could go there.\"", "\"Planes only flew at night, so that would have worked.\""],
+  a:1, e:"The first airplane flight was in 1903. Thinking about the technology of the 1850s helps us understand why the journey was so long and dangerous."}
+];
+
+var VOCAB = ["network", "perilous", "abolished", "refuge", "founded", "discrimination", "legacy"];
+var DEFS = {
+ network:"a group of people or places that are connected and work together",
+ perilous:"full of danger",
+ abolished:"officially ended a law, system or practice",
+ refuge:"a place that gives safety and protection from danger",
+ founded:"started or set up a town, school, group or organization",
+ discrimination:"unfair treatment of people because of their race, religion, background or other differences",
+ legacy:"something important that is handed down from the past and is still remembered or felt today"
+};
+var FILL = [
+ {s:"Rui's school ____ its cell phone ban after students proved that tablets help them learn.", a:"abolished"},
+ {s:"During the thunderstorm, the old barn was a ____ for Misha and the sheep.", a:"refuge"},
+ {s:"Crossing the icy mountain pass without a guide would be ____.", a:"perilous"},
+ {s:"Misha's grandmother ____ the town library in 1975, and it still has her photo by the door.", a:"founded"}
+];
+var FILL_OPTIONS = ["legacy", "abolished", "network", "perilous", "discrimination", "refuge", "founded"];
+
+var PRAISE=["Nice work, Ace!","Correct! Follow that star! ⭐","Yes! Great context detective work! 🕰️","Excellent thinking, Ace!","Right on track! 📜"];
+
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function shuffled(arr,seed){var a=arr.slice(),s=seed;for(var i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;var j=Math.floor(s/233280*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+var mcState=MC.map(function(){return {answered:false,firstRight:false,done:false};});
+var vocabScore=0, vocabChecked=false;
+var VOCAB_TOTAL=VOCAB.length+FILL.length;
+
+function buildMC(){
+  var box=document.getElementById("mc");
+  MC.forEach(function(item,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="mc"+i;
+    var html="<div><strong>"+(i+1)+".</strong> "+item.q+(item.tag?'<span class="tag">'+item.tag+'</span>':"")+"</div>";
+    item.o.forEach(function(opt,j){ html+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+". "+opt+"</button>"; });
+    html+='<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML=html; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    answerMC(+b.getAttribute("data-i"),+b.getAttribute("data-j"),b);
+  });
+}
+function answerMC(i,j,btn){
+  var st=mcState[i], item=MC[i], fb=document.getElementById("mcfb"+i), card=document.getElementById("mc"+i);
+  if(st.done) return;
+  var right=(j===item.a);
+  if(!st.answered){ st.answered=true; st.firstRight=right; }
+  if(right){
+    st.done=true; btn.classList.add("sel-right"); card.className="box q right";
+    fb.className="fb good"; fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+item.e+"</span>";
+  } else {
+    btn.classList.add("sel-wrong"); card.className="box q wrong";
+    fb.className="fb bad"; fb.innerHTML="❌ Not quite, Ace. Look back at the passage and try another answer.";
+  }
+  updateScore();
+}
+function buildVocab(){
+  var m=document.getElementById("vmatch");
+  var defOrder=shuffled(VOCAB,44);
+  VOCAB.forEach(function(w,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vm"+i;
+    var sel='<select id="vsel'+i+'" aria-label="Meaning of '+w+'"><option value="">- choose a meaning -</option>';
+    defOrder.forEach(function(k){ sel+='<option value="'+k+'">'+DEFS[k]+'</option>'; });
+    sel+="</select>";
+    row.innerHTML='<span class="mark" id="vmk'+i+'"></span><span class="w">'+w+'</span>'+sel;
+    m.appendChild(row);
+  });
+  var f=document.getElementById("vfill");
+  FILL.forEach(function(item,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vf"+i;
+    var sel='<select id="fsel'+i+'" aria-label="Blank '+(i+1)+'"><option value="">- choose -</option>';
+    FILL_OPTIONS.forEach(function(w){ sel+='<option value="'+w+'">'+w+'</option>'; });
+    sel+="</select>";
+    var parts=item.s.split("____");
+    row.innerHTML='<span class="mark" id="vfk'+i+'"></span><span>'+(i+1)+'. '+parts[0]+sel+parts[1]+'</span>';
+    f.appendChild(row);
+  });
+}
+function checkVocab(){
+  var score=0, blank=0;
+  VOCAB.forEach(function(w,i){
+    var v=document.getElementById("vsel"+i).value, ok=(v===w);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vm"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vmk"+i).textContent=ok?"✅":"❌";
+  });
+  FILL.forEach(function(item,i){
+    var v=document.getElementById("fsel"+i).value, ok=(v===item.a);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vf"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vfk"+i).textContent=ok?"✅":"❌";
+  });
+  vocabScore=score; vocabChecked=true;
+  var fb=document.getElementById("vocabFb");
+  if(score===VOCAB_TOTAL){ fb.className="fb good"; fb.textContent="🌟 "+score+" / "+VOCAB_TOTAL+". Perfect! Your vocabulary shines like the North Star, Ace! ⭐🌟"; }
+  else { fb.className="fb bad"; fb.textContent=score+" / "+VOCAB_TOTAL+" correct"+(blank?" ("+blank+" left blank)":"")+". Fix the ❌ ones and check again. Try finding the word in the passage for clues!"; }
+  updateScore();
+}
+function scores(){
+  var mc=0,answered=0; mcState.forEach(function(s){ if(s.firstRight) mc++; if(s.answered) answered++; });
+  return {mc:mc,answered:answered,vocab:vocabScore};
+}
+function updateScore(){
+  var s=scores();
+  document.getElementById("scoreText").textContent="Comprehension: "+s.mc+" / "+MC.length+" · Vocabulary: "+(vocabChecked?s.vocab:"-")+" / "+VOCAB_TOTAL;
+}
+function finish(){
+  if(!vocabChecked) checkVocab();
+  var s=scores(), total=MC.length+VOCAB_TOTAL, got=s.mc+s.vocab, pct=Math.round(100*got/total);
+  var msg = pct===100 ? "🏆 A perfect score! Outstanding reading, Ace!" :
+            pct>=80 ? "🌟 Fantastic work, Ace! You read like a Grade 7 student!" :
+            pct>=60 ? "💪 Solid effort, Ace! Reread the paragraphs for the questions you missed." :
+                      "🌱 This was a challenging passage. Read it once more, slowly, and try again. You've got this, Ace!";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+got+" / "+total+" ("+pct+"%)</h2>"+
+    "<p>Comprehension (first tries): "+s.mc+" / "+MC.length+(s.answered<MC.length?" (you skipped "+(MC.length-s.answered)+")":"")+"<br>Vocabulary: "+s.vocab+" / "+VOCAB_TOTAL+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+buildMC(); buildVocab(); updateScore();
+document.getElementById("checkVocab").addEventListener("click",checkVocab);
+document.getElementById("finishBtn").addEventListener("click",finish);
+document.getElementById("showModel").addEventListener("click",function(){document.getElementById("model").style.display="block";});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
