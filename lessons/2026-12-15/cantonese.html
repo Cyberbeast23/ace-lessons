@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cantonese (Dec. 15): Mars &amp; Space Mission Words (火星任務)</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .char{font-size:2.2em;font-weight:bold;color:#e65100;line-height:1.2}
+  .jyut{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:2px 8px;border-radius:8px;font-size:1.05em}
+  .card{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;align-items:center;border-left:8px solid #ef6c00;padding-left:14px}
+  .card .meta{grid-column:2}
+  .ex{margin-top:8px;background:#fff3e0;border-radius:10px;padding:8px 12px;font-size:.95em}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .vrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 6px;border-bottom:1px dashed #eee}
+  .vrow .w{font-weight:bold;min-width:120px;font-size:1.3em}
+  .vrow.right{background:#f1f8e9} .vrow.wrong{background:#fff5f5}
+  select{font-size:.95em;padding:6px 8px;border-radius:8px;border:2px solid #ffb74d;max-width:100%;font-family:inherit}
+  .mark{font-size:1.2em;min-width:30px}
+  button.main{font-size:1em;padding:10px 20px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ef6c00;color:#fff;margin-top:10px}
+  button.main:hover{background:#e65100}
+  input[type=text]{font-size:1.05em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;width:220px;font-family:inherit}
+  button.check{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ef6c00;color:#fff}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;background:#ffca28;color:#3e2723}
+  #final{display:none;text-align:center;border:4px solid #43a047;font-size:1.1em}
+  .tone{font-size:.85em;color:#ef6c00}
+
+  .audio-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 4px}
+  button.speak,button.record,button.play-mine,button.play-model,button.audio-ctrl{
+    font-size:1.05em;padding:14px 18px;min-height:52px;min-width:52px;
+    border:none;border-radius:14px;cursor:pointer;font-weight:bold;font-family:inherit;
+    touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+  }
+  button.speak,button.play-model,button.audio-ctrl.hear{background:#ef6c00;color:#fff}
+  button.speak:hover,button.play-model:hover,button.audio-ctrl.hear:hover{background:#e65100}
+  button.speak.playing{background:#43a047}
+  button.record{background:#e53935;color:#fff}
+  button.record:hover{background:#c62828}
+  button.record.recording{background:#ffca28;color:#3e2723;animation:pulse 1s infinite}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+  button.play-mine{background:#00897b;color:#fff}
+  button.play-mine:hover{background:#00695c}
+  button.play-mine:disabled{opacity:.45;cursor:not-allowed}
+  button.audio-ctrl.stop{background:#546e7a;color:#fff}
+  button.audio-ctrl.stop:hover{background:#37474f}
+  .practice{margin-top:14px;padding-top:12px;border-top:2px dashed #ffcc80}
+  .practice-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .rec-status{margin-top:8px;font-weight:bold;color:#ef6c00;font-size:.95em}
+  .rec-status.rec-on{color:#c62828}
+  .mic-msg{margin-top:8px;background:#fff3e0;border-left:6px solid #ef6c00;border-radius:10px;padding:10px 14px;font-size:.95em;color:#e65100}
+  .box[data-audio]{position:relative}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>🗣️ Cantonese Week 79: Mars &amp; Space Mission Words 火星任務 (Hong Kong)</h1>
+<p>Ace, you already know numbers up to 100, plus greetings, family, food, school, body parts, colours, sky &amp; space words, what to say at the doctor's, nature words, question words, music words, trains &amp; travel, brain &amp; sleep words, bees &amp; gardens, electricity &amp; lights, land, people &amp; respect, ice, snow &amp; giant animals, community, rules &amp; voting, weather &amp; storms, germ-fighter words, ancient China words, flight words, gold rush words, kitchen &amp; flavour words, cartoon &amp; movie words, fossil &amp; sea-creature words, emergency &amp; hospital words, map &amp; direction words, robot words, sports words, night &amp; Halloween words, ancient sea reptile words, money &amp; shopping words, bike &amp; riding words, eye &amp; seeing words, dinosaur &amp; fossil words, night-sky words, Viking explorer words, fire-safety words, art &amp; invention words, tide &amp; seashore words, digestion &amp; eating words, clean water words, history &amp; mountain words, stargazing words, fins-to-feet words, origami &amp; shape words, ice hockey &amp; team words, canoe &amp; fur-trade words, snowy mountain &amp; rescue words, healthy-teeth words, skyscraper &amp; building words, ancient-civilization words, pterosaur words, garbage &amp; recycling words, mushroom &amp; mould words, Arctic explorer &amp; shipwreck words, chocolate &amp; sweet-treat words, tunnel &amp; underground words, science &amp; medicine words, octopus &amp; sea-life words, nest, egg &amp; baby words, fireworks &amp; New Year words, canal, ship &amp; ocean words, food bank &amp; helping words, ancient-world and number words, body and movement words, snow and winter words, ships and sailing words, roller coaster and theme park words, armoured dinosaur words, kidney and body-filter words, carnivorous plant words, and freedom and journey words. Today, while your other lessons explore <strong>Mars and whether humans could live there</strong>, you'll learn <strong>Mars and space mission words</strong>: Mars, planet, spaceship, oxygen, to land, to explore, base and life. You already know 太空人 (taai3 hung1 jan4, astronaut), 火箭 (fo2 zin3, rocket), 地球 (dei6 kau4, Earth) and 紅色 (hung4 sik1, red), so you'll spot familiar pieces! We use <strong>Traditional Chinese</strong> characters and Jyutping with tone numbers, the Hong Kong way.</p>
+
+<div class="box tipbox">
+  <strong>How to read Jyutping (sounds):</strong>
+  <ul>
+    <li>Letters show the sound. Numbers show the <strong>tone</strong> (the musical pitch): 1 high, 2 rising, 3 mid, 4 low/falling, 5 low rising, 6 low.</li>
+    <li>Today's words use <strong>all six tones</strong>! 星 <span class="jyut">sing1</span> is tone 1 (high and flat), 火 <span class="jyut">fo2</span> is tone 2 (rising), 太 <span class="jyut">taai3</span> is tone 3 (middle and flat), 球 <span class="jyut">kau4</span> is tone 4 (low and falling), 氧 <span class="jyut">joeng5</span> is tone 5 (low rising) and 地 <span class="jyut">dei6</span> is tone 6 (low and flat). Listen closely: 落 <span class="jyut">lok6</span> and 索 <span class="jyut">sok3</span> end with a quick, cut-off stop (k), like a tiny hiccup!</li>
+    <li><strong>Listening/speaking tip:</strong> Say each word out loud three times while looking at the characters. Tap Hear model, then Record and compare!</li>
+  </ul>
+</div>
+
+<h2>Part 1: Learn Today's Words</h2>
+<div class="box tipbox" style="background:#fff3e0;border-left-color:#ef6c00"><strong>Listen &amp; practise:</strong> Tap <em>Hear model</em> to hear the word (Hong Kong voice). Then tap <em>Record</em>, say it out loud, and compare with <em>Play my try</em> + <em>Play model</em>. Recordings stay on this device only for this visit — nothing is uploaded.</div>
+<div class="audio-bar">
+  <button type="button" class="audio-ctrl hear" id="playAll">🔊 Play all words</button>
+  <button type="button" class="audio-ctrl stop" id="stopAudio">⏹️ Stop</button>
+  <span class="tone">Plays every word with English first (greetings + family + food + school + body + colours + sky &amp; space + numbers 11–100 + at the doctor + nature + question words + music + trains &amp; travel + brain &amp; sleep + bees &amp; gardens + electricity &amp; lights).</span>
+</div>
+<div id="cards"></div>
+
+<div class="box tipbox">
+  <strong>Mars &amp; space mission tips for Ace:</strong>
+  <ul>
+    <li>火星 <span class="jyut">fo2 sing1</span> = Mars: 火 (fire) + 星 (star), "the fire star," because it glows red in the night sky.</li>
+    <li>星球 <span class="jyut">sing1 kau4</span> = planet: 星 (star) + 球 (ball). You already know 球 from 地球 (Earth)!</li>
+    <li>太空船 <span class="jyut">taai3 hung1 syun4</span> = spaceship: 太空 (outer space) + 船 (boat), a "space boat." You know 太空 from 太空人 (astronaut).</li>
+    <li>氧氣 <span class="jyut">joeng5 hei3</span> = oxygen: 氧 (oxygen) + 氣 (gas, air). Mars has hardly any!</li>
+    <li>降落 <span class="jyut">gong3 lok6</span> = to land (from the sky): 降 (to come down) + 落 (to fall, go down). Planes 降落 at the airport, too.</li>
+    <li>探索 <span class="jyut">taam3 sok3</span> = to explore: 探 (to search, to probe) + 索 (to look for).</li>
+    <li>基地 <span class="jyut">gei1 dei6</span> = base: 基 (foundation) + 地 (ground, place). 火星基地 <span class="jyut">fo2 sing1 gei1 dei6</span> = a Mars base.</li>
+    <li>生命 <span class="jyut">sang1 meng6</span> = life (living things): 生 (to live, to be born) + 命 (life). 火星有冇生命？ is the big question scientists are asking!</li>
+  </ul>
+</div>
+
+<h2>Part 2: Match the Meaning</h2>
+<div class="box">
+  <p>Match each Cantonese phrase to its English meaning.</p>
+  <div id="vmatch"></div>
+  <button type="button" class="main" id="checkMatch">Check my matching</button>
+  <div class="fb" id="matchFb"></div>
+</div>
+
+<h2>Part 3: What Would You Say?</h2>
+<p>Click the best Cantonese phrase for each situation. Only your <strong>first click</strong> counts toward your score.</p>
+<div id="mc"></div>
+
+<h2>Part 4: Type the Jyutping</h2>
+<p>Look at the Chinese characters and type the Jyutping (with tone numbers). Spelling must match, including the numbers. Example: <span class="jyut">jin1</span></p>
+<div id="fill"></div>
+
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText"></span>
+  <button type="button" id="finishBtn">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script src="../../audio/cantonese/player.js"></script>
+<script>
+var WORDS = [
+ {zh:"火星", jy:"fo2 sing1", audio:"614-fo2-sing1-mars.mp3", en:"Mars",
+  ex_zh:"火星係紅色嘅。", ex_jy:"fo2 sing1 hai6 hung4 sik1 ge3.", ex_en:"Mars is red."},
+ {zh:"星球", jy:"sing1 kau4", audio:"615-sing1-kau4-planet.mp3", en:"planet",
+  ex_zh:"地球係一個星球。", ex_jy:"dei6 kau4 hai6 jat1 go3 sing1 kau4.", ex_en:"Earth is a planet."},
+ {zh:"太空船", jy:"taai3 hung1 syun4", audio:"616-taai3-hung1-syun4-spaceship.mp3", en:"spaceship",
+  ex_zh:"太空船飛去火星。", ex_jy:"taai3 hung1 syun4 fei1 heoi3 fo2 sing1.", ex_en:"The spaceship flies to Mars."},
+ {zh:"氧氣", jy:"joeng5 hei3", audio:"617-joeng5-hei3-oxygen.mp3", en:"oxygen",
+  ex_zh:"火星冇乜嘢氧氣。", ex_jy:"fo2 sing1 mou5 mat1 je5 joeng5 hei3.", ex_en:"Mars has hardly any oxygen."},
+ {zh:"降落", jy:"gong3 lok6", audio:"618-gong3-lok6-land.mp3", en:"to land (from the sky)",
+  ex_zh:"太空船降落喇！", ex_jy:"taai3 hung1 syun4 gong3 lok6 laa3!", ex_en:"The spaceship has landed!"},
+ {zh:"探索", jy:"taam3 sok3", audio:"619-taam3-sok3-explore.mp3", en:"to explore",
+  ex_zh:"Rui 想探索火星。", ex_jy:"Rui soeng2 taam3 sok3 fo2 sing1.", ex_en:"Rui wants to explore Mars."},
+ {zh:"基地", jy:"gei1 dei6", audio:"620-gei1-dei6-base.mp3", en:"base (a home or work station)",
+  ex_zh:"Misha 住喺火星基地。", ex_jy:"Misha zyu6 hai2 fo2 sing1 gei1 dei6.", ex_en:"Misha lives at the Mars base."},
+ {zh:"生命", jy:"sang1 meng6", audio:"621-sang1-meng6-life.mp3", en:"life, living things",
+  ex_zh:"火星有冇生命？", ex_jy:"fo2 sing1 jau5 mou5 sang1 meng6?", ex_en:"Is there life on Mars?"}
+];
+
+var PRAISE=["Nice work, Ace!","正確！ Correct!","Yes! 好叻! 🌟","Excellent, Ace!","好犀利！ Awesome! 🚀"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+function shuffled(arr,seed){var a=arr.slice(),s=seed;for(var i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;var j=Math.floor(s/233280*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+function buildCards(){
+  var box=document.getElementById("cards");
+  WORDS.forEach(function(w,i){
+    var d=document.createElement("div"); d.className="box";
+    if(w.audio){ d.setAttribute("data-audio", w.audio); d.setAttribute("data-audio-label", w.zh+" "+w.jy); }
+    d.innerHTML='<div class="card">'+
+      '<div class="char">'+(i+1)+'. '+w.zh+'</div>'+
+      '<div class="meta"><div><span class="jyut">'+w.jy+'</span> <span class="tone">← tap Hear model, then Record</span></div>'+
+      '<div><strong>'+w.en+'</strong></div></div></div>'+
+      '<div class="ex"><strong>Example:</strong> '+w.ex_zh+'<br><span class="jyut">'+w.ex_jy+'</span><br><em>'+w.ex_en+'</em></div>'+
+      '<div class="practice"></div>';
+    box.appendChild(d);
+  });
+}
+
+var matchScore=0, matchChecked=false;
+function buildMatch(){
+  var m=document.getElementById("vmatch");
+  var order=shuffled(WORDS.map(function(w){return w.jy;}),16);
+  WORDS.forEach(function(w,i){
+    var row=document.createElement("div"); row.className="vrow"; row.id="vm"+i;
+    var sel='<select id="vsel'+i+'" aria-label="Meaning of '+w.zh+'"><option value="">- choose English -</option>';
+    order.forEach(function(jy){
+      var en=WORDS.find(function(x){return x.jy===jy;}).en;
+      sel+='<option value="'+jy+'">'+en+'</option>';
+    });
+    sel+='</select>';
+    row.innerHTML='<span class="mark" id="vmk'+i+'"></span><span class="w">'+w.zh+'</span><span class="jyut">'+w.jy+'</span>'+sel;
+    m.appendChild(row);
+  });
+}
+function checkMatch(){
+  var score=0, blank=0;
+  WORDS.forEach(function(w,i){
+    var v=document.getElementById("vsel"+i).value, ok=(v===w.jy);
+    if(!v) blank++;
+    if(ok) score++;
+    document.getElementById("vm"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vmk"+i).textContent=ok?"✅":"❌";
+  });
+  matchScore=score; matchChecked=true;
+  var fb=document.getElementById("matchFb");
+  if(score===WORDS.length){ fb.className="fb good"; fb.textContent="🌟 "+score+" / "+WORDS.length+". Perfect matching, Ace!"; }
+  else { fb.className="fb bad"; fb.textContent=score+" / "+WORDS.length+" correct"+(blank?" ("+blank+" blank)":"")+". Fix the ❌ ones and check again."; }
+  updateScore();
+}
+
+var MC = [
+ {q:"The red planet, fourth from the Sun, that people dream of visiting next.",
+  o:["火星", "基地", "探索", "星球"], a:0,
+  e:"火星 (fo2 sing1) = Mars. 火星係紅色嘅。 = Mars is red."},
+ {q:"A big round world that travels around the Sun, like Earth or Mars.",
+  o:["氧氣", "星球", "探索", "火星"], a:1,
+  e:"星球 (sing1 kau4) = planet. 地球係一個星球。 = Earth is a planet."},
+ {q:"The vehicle that carries astronauts through outer space.",
+  o:["探索", "基地", "太空船", "氧氣"], a:2,
+  e:"太空船 (taai3 hung1 syun4) = spaceship. 太空船飛去火星。 = The spaceship flies to Mars."},
+ {q:"The gas in the air that people need to breathe.",
+  o:["生命", "火星", "探索", "氧氣"], a:3,
+  e:"氧氣 (joeng5 hei3) = oxygen. 火星冇乜嘢氧氣。 = Mars has hardly any oxygen."},
+ {q:"What a spaceship or a plane does when it comes down from the sky and touches the ground.",
+  o:["降落", "探索", "星球", "基地"], a:0,
+  e:"降落 (gong3 lok6) = to land (from the sky). 太空船降落喇！ = The spaceship has landed!"},
+ {q:"To travel through a new place to find out what is there.",
+  o:["太空船", "探索", "星球", "降落"], a:1,
+  e:"探索 (taam3 sok3) = to explore. Rui 想探索火星。 = Rui wants to explore Mars."},
+ {q:"A home and work station where a crew lives, like the first camp on Mars.",
+  o:["太空船", "氧氣", "基地", "降落"], a:2,
+  e:"基地 (gei1 dei6) = base (a home or work station). Misha 住喺火星基地。 = Misha lives at the Mars base."},
+ {q:"Living things, such as plants, animals and tiny microbes.",
+  o:["火星", "氧氣", "降落", "生命"], a:3,
+  e:"生命 (sang1 meng6) = life, living things. 火星有冇生命？ = Is there life on Mars?"}
+];
+var mcState=MC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildMC(){
+  var box=document.getElementById("mc");
+  MC.forEach(function(item,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="mc"+i;
+    var html="<div><strong>"+(i+1)+".</strong> "+item.q+"</div>";
+    item.o.forEach(function(opt,j){ html+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+". "+opt+"</button>"; });
+    html+='<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML=html; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=mcState[i], item=MC[i];
+    if(st.done)return;
+    var right=(j===item.a);
+    if(!st.answered){ st.answered=true; st.firstRight=right; }
+    var fb=document.getElementById("mcfb"+i), card=document.getElementById("mc"+i);
+    if(right){ st.done=true; b.classList.add("sel-right"); card.className="box q right"; fb.className="fb good"; fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+item.e+"</span>"; }
+    else { b.classList.add("sel-wrong"); card.className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite, Ace. Think about Mars, planets, spaceships, oxygen, landing, exploring, bases and life, and try again."; }
+    updateScore();
+  });
+}
+
+var FILL = [
+ {zh:"火星", a:"fo2 sing1"},
+ {zh:"星球", a:"sing1 kau4"},
+ {zh:"太空船", a:"taai3 hung1 syun4"},
+ {zh:"氧氣", a:"joeng5 hei3"},
+ {zh:"降落", a:"gong3 lok6"},
+ {zh:"探索", a:"taam3 sok3"},
+ {zh:"基地", a:"gei1 dei6"},
+ {zh:"生命", a:"sang1 meng6"}
+];
+var fillState=FILL.map(function(){return{correct:false,tries:0};});
+function normJy(s){return String(s).trim().toLowerCase().replace(/\s+/g," ");}
+function buildFill(){
+  var box=document.getElementById("fill");
+  FILL.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Type Jyutping for <span class="char" style="font-size:1.4em">'+it.zh+'</span></div>'+
+      '<div class="row"><input type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Jyutping '+it.zh+'">'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button></div><div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON"||!b.classList.contains("check"))return;
+    fillCheck(+b.getAttribute("data-i"));
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.tagName==="INPUT")fillCheck(+e.target.id.slice(2));});
+}
+function fillCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=fillState[i];
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the Jyutping first, Ace!";return;}
+  st.tries++;
+  if(normJy(val)===normJy(FILL[i].a)||(FILL[i].alt&&normJy(val)===normJy(FILL[i].alt))){
+    st.correct=true; document.getElementById("f"+i).className="box q right";
+    fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE)+(st.tries===1?" (first try!)":"");
+  } else {
+    st.correct=false; document.getElementById("f"+i).className="box q wrong";
+    fb.className="fb bad"; fb.textContent="❌ Not quite. Check letters, spaces, and tone numbers. Answer looks like: ceot1 hoi2";
+  }
+  updateScore();
+}
+
+function scores(){
+  var mc=0; mcState.forEach(function(s){if(s.firstRight)mc++;});
+  var f=0; fillState.forEach(function(s){if(s.correct)f++;});
+  return {match:matchScore, mc:mc, fill:f};
+}
+function updateScore(){
+  var s=scores();
+  document.getElementById("scoreText").textContent="Match: "+(matchChecked?s.match:"-")+"/"+WORDS.length+" · Situations: "+s.mc+"/"+MC.length+" · Jyutping: "+s.fill+"/"+FILL.length;
+}
+function finish(){
+  if(!matchChecked) checkMatch();
+  var s=scores(), total=WORDS.length+MC.length+FILL.length, got=s.match+s.mc+s.fill, pct=Math.round(100*got/total);
+  var msg = pct===100 ? "🏆 完美！ Perfect score, Ace! You're a Cantonese-speaking astronaut! 🚀🔴" :
+            pct>=80 ? "🌟 Fantastic work, Ace! Tonight, tell Dad: 我想去火星探索！ (ngo5 soeng2 heoi3 fo2 sing1 taam3 sok3! I want to go explore Mars!)" :
+            pct>=60 ? "💪 Solid effort! Review the cards and try the ❌ ones again." :
+                      "🌱 New words take practice! Look at Part 1 again, say each phrase three times, then retry.";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+got+" / "+total+" ("+pct+"%)</h2>"+
+    "<p>Matching: "+s.match+"/"+WORDS.length+" · Situations (first try): "+s.mc+"/"+MC.length+" · Jyutping typing: "+s.fill+"/"+FILL.length+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#ef6c00'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+buildCards(); buildMatch(); buildMC(); buildFill(); updateScore();
+if(window.AceCantoneseAudio) AceCantoneseAudio.wireLesson({playAllBtn:"#playAll",stopBtn:"#stopAudio"});
+document.getElementById("checkMatch").addEventListener("click",checkMatch);
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

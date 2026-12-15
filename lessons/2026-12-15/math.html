@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math (Dec. 15): Destination Mars! Mission Planner's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .example{border-left:8px solid #ef6c00}
+  .example h3{margin:0 0 6px;color:#e65100}
+  .step{margin:4px 0 4px 10px}
+  code,.mono{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:1px 6px;border-radius:5px}
+  .q{border-left:8px solid #90a4ae}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .qnum{font-weight:bold;color:#e65100}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  input[type=text]{font-size:1.05em;padding:8px 12px;border:2px solid #ffcc80;border-radius:10px;width:190px}
+  input[type=text]:focus{outline:none;border-color:#ef6c00;box-shadow:0 0 0 3px #ffe0b2}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold}
+  .check{background:#ef6c00;color:#fff} .check:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037} .hint:hover{background:#ffd54f}
+  .sol{background:#ce93d8;color:#311b92}
+  .unit{color:#546e7a}
+  .fb{margin-top:8px;font-weight:bold;min-height:1em}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .hints{margin-top:8px;color:#e65100;background:#fff3e0;border-radius:10px;padding:0 12px}
+  .hints p{margin:6px 0;padding:6px 0}
+  .solution{margin-top:8px;background:#f3e5f5;border-radius:10px;padding:8px 12px;display:none}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{background:#ffca28;color:#3e2723}
+  #final{display:none;font-size:1.15em;text-align:center;border:4px solid #43a047}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>🔴 Math Week 79: Destination Mars! Mission Planner's Math Lab</h1>
+<p>Ace, Mars is the planet humans most want to visit next. It's hundreds of millions of kilometres away, colder than Antarctica, and wrapped in an air so thin you could never breathe it. Mission planners at space agencies (including the Canadian Space Agency) work with gigantic numbers, so they write them in <strong>scientific notation</strong> and use the <strong>laws of exponents</strong> to multiply and divide them quickly. Today you're the mission planner. You'll use <strong>the laws of exponents and multiplying and dividing in scientific notation (NEW!), gravity percents, ratios, elapsed time on a Martian day, integers and the mean, percents, equations and inequalities</strong>.</p>
+<div class="box tipbox"><strong>Real-life note:</strong> The Mars facts in these problems are real or rounded: Mars is on average about 228 million km from the Sun, its gravity is about 38% of Earth's, a Martian day (a <em>sol</em>) lasts about 24 h 40 min, a Martian year lasts 687 Earth days, Olympus Mons is about 21.9 km tall, and the Ingenuity helicopter was planned for 5 flights but made 72. Crew sizes, food and cargo are made up for practice. 🚀</div>
+
+<h2>Part 1: Learn the Moves</h2>
+
+<div class="box tipbox">
+  <strong>The 4-Step Problem Solver (a mission planner's checklist):</strong>
+  <ol>
+    <li><strong>Read</strong>: What is the question actually asking? Underline the numbers and units (km, km/s, s, min, h, kg, °C, %).</li>
+    <li><strong>Plan</strong>: Which tool fits? A law of exponents, scientific notation, a percent, a ratio, elapsed time, a mean, an equation or an inequality?</li>
+    <li><strong>Solve</strong>: Do one step at a time and write each step down.</li>
+    <li><strong>Check</strong>: Is my answer reasonable? With exponents, check a small case the long way: 10² × 10³ = 100 × 1 000 = 100 000 = 10⁵. ✓</li>
+  </ol>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 1: The product law of exponents (NEW!)</h3>
+  <p class="step">When you <strong>multiply</strong> powers with the <strong>same base</strong>, keep the base and <strong>add</strong> the exponents: <strong>a<sup>m</sup> × a<sup>n</sup> = a<sup>m+n</sup></strong>. Example: 10<sup>4</sup> × 10<sup>3</sup> = 10<sup>7</sup>, because (10 × 10 × 10 × 10) × (10 × 10 × 10) is seven 10s multiplied together. It works for any base: 2<sup>3</sup> × 2<sup>2</sup> = 2<sup>5</sup> = 32.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 2: The quotient law of exponents (NEW!)</h3>
+  <p class="step">When you <strong>divide</strong> powers with the same base, keep the base and <strong>subtract</strong> the exponents: <strong>a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup></strong>. Example: 10<sup>9</sup> ÷ 10<sup>6</sup> = 10<sup>3</sup> = 1 000. Why? Six of the 10s on top cancel with the six 10s on the bottom, leaving three.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 3: The power-of-a-power law (NEW!)</h3>
+  <p class="step">When you raise a power to another power, <strong>multiply</strong> the exponents: <strong>(a<sup>m</sup>)<sup>n</sup> = a<sup>m×n</sup></strong>. Example: (10<sup>2</sup>)<sup>4</sup> = 10<sup>2</sup> × 10<sup>2</sup> × 10<sup>2</sup> × 10<sup>2</sup> = 10<sup>8</sup>. <strong>Careful:</strong> the laws only work when the bases match. 2<sup>3</sup> × 10<sup>2</sup> can't be combined this way!</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 4: Multiplying in scientific notation (NEW!)</h3>
+  <p class="step">A number in scientific notation looks like <strong>a × 10<sup>n</sup></strong>, where a is at least 1 but less than 10. To multiply, multiply the front numbers and <strong>add</strong> the exponents: (2 × 10<sup>5</sup>) × (4 × 10<sup>3</sup>) = (2 × 4) × 10<sup>5+3</sup> = <strong>8 × 10<sup>8</sup></strong>. If the front number becomes 10 or more, fix it: (5 × 10<sup>4</sup>) × (3 × 10<sup>2</sup>) = 15 × 10<sup>6</sup> = <strong>1.5 × 10<sup>7</sup></strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 5: Dividing in scientific notation (NEW!)</h3>
+  <p class="step">Divide the front numbers and <strong>subtract</strong> the exponents: (9 × 10<sup>8</sup>) ÷ (3 × 10<sup>5</sup>) = (9 ÷ 3) × 10<sup>8−5</sup> = <strong>3 × 10<sup>3</sup></strong> = 3 000. If the front number drops below 1, fix it: 0.6 × 10<sup>4</sup> = <strong>6 × 10<sup>3</sup></strong> = 6 000.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 6: Percents, ratios and the mean (review)</h3>
+  <p class="step">Mars's gravity is about <strong>38%</strong> of Earth's, so a backpack that feels like 20 kg on Earth would feel like 0.38 × 20 = <strong>7.6 kg</strong> on Mars. Mean of −50, −60 and −70 °C: (−50 − 60 − 70) ÷ 3 = −180 ÷ 3 = <strong>−60 °C</strong>. With an &quot;at most&quot; inequality, round <em>down</em> to a whole number.</p>
+</div>
+
+<h2>Part 2: The Challenge (15 problems)</h2>
+<p>Type your answer and press <strong>Check</strong> (or Enter). Negative numbers like <span class="mono">-35</span>, fractions like <span class="mono">3/4</span>, mixed numbers like <span class="mono">1 3/4</span>, or decimals like <span class="mono">1.75</span> are fine. Don't type the units or % signs, and you may use spaces or commas in big numbers (1 000 000). Stuck? Press <strong>Hint</strong>. After 2 tries, you can see a full solution.</p>
+
+<div id="questions"></div>
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText">Score: 0 / 15 correct</span>
+  <button id="finishBtn" type="button">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var NAME = "Ace";
+var TABLE = '';
+var QUESTIONS = [
+ {t:"Use the product law of exponents: <strong>10<sup>8</sup> × 10<sup>5</sup> = 10<sup>?</sup></strong>. What is the missing exponent? (NEW!)", a:"13", u:"",
+  h:["When you multiply powers with the same base, keep the base.","Add the exponents: 8 + 5 = ?"],
+  s:"10<sup>8</sup> × 10<sup>5</sup> = 10<sup>8+5</sup> = 10<sup>13</sup>. The missing exponent is 13."},
+ {t:"Use the quotient law of exponents: <strong>10<sup>11</sup> ÷ 10<sup>3</sup> = 10<sup>?</sup></strong>. What is the missing exponent? (NEW!)", a:"8", u:"",
+  h:["When you divide powers with the same base, keep the base.","Subtract the exponents: 11 − 3 = ?"],
+  s:"10<sup>11</sup> ÷ 10<sup>3</sup> = 10<sup>11−3</sup> = 10<sup>8</sup>. The missing exponent is 8."},
+ {t:"Use the power-of-a-power law: <strong>(10<sup>3</sup>)<sup>4</sup> = 10<sup>?</sup></strong>. What is the missing exponent? (NEW!)", a:"12", u:"",
+  h:["(10<sup>3</sup>)<sup>4</sup> means 10<sup>3</sup> × 10<sup>3</sup> × 10<sup>3</sup> × 10<sup>3</sup>.","Multiply the exponents: 3 × 4 = ?"],
+  s:"(10<sup>3</sup>)<sup>4</sup> = 10<sup>3×4</sup> = 10<sup>12</sup>. (Check: 3 + 3 + 3 + 3 = 12. ✓)"},
+ {t:"Misha simplifies <strong>2<sup>5</sup> × 2<sup>3</sup> ÷ 2<sup>4</sup></strong> using the laws of exponents. What is the value of the expression as an ordinary number? (NEW!)", a:"16", u:"",
+  h:["Product law first: 2<sup>5</sup> × 2<sup>3</sup> = 2<sup>8</sup>.","Quotient law: 2<sup>8</sup> ÷ 2<sup>4</sup> = 2<sup>4</sup>. Now work out 2 × 2 × 2 × 2."],
+  s:"2<sup>5</sup> × 2<sup>3</sup> ÷ 2<sup>4</sup> = 2<sup>5+3−4</sup> = 2<sup>4</sup> = 16. (Check: 32 × 8 ÷ 16 = 256 ÷ 16 = 16. ✓)"},
+ {t:"Radio signals travel at the speed of light, about <strong>3 × 10<sup>5</sup> km/s</strong>. A message from a Mars rover takes about <strong>1.2 × 10<sup>3</sup> s</strong> (20 minutes) to reach Earth. How far did it travel? Write your answer as <strong>a × 10<sup>8</sup> km</strong> and type only the number a. (NEW!)", a:"3.6", u:"× 10⁸ km",
+  h:["Distance = speed × time = (3 × 10<sup>5</sup>) × (1.2 × 10<sup>3</sup>).","Multiply the front numbers (3 × 1.2) and add the exponents (5 + 3)."],
+  s:"(3 × 1.2) × 10<sup>5+3</sup> = 3.6 × 10<sup>8</sup> km, which is 360 million kilometres!"},
+ {t:"Mars is on average about <strong>2.28 × 10<sup>8</sup> km</strong> from the Sun. Light travels about <strong>3 × 10<sup>5</sup> km/s</strong>. How many <strong>seconds</strong> does sunlight take to reach Mars? (NEW!)", a:"760", u:"s",
+  h:["Time = distance ÷ speed. Divide the front numbers: 2.28 ÷ 3 = 0.76.","Subtract the exponents: 8 − 5 = 3. So the time is 0.76 × 10<sup>3</sup> s. Write that as an ordinary number."],
+  s:"(2.28 ÷ 3) × 10<sup>8−5</sup> = 0.76 × 10<sup>3</sup> = 7.6 × 10<sup>2</sup> = 760 s, a little under 13 minutes."},
+ {t:"Gravity on Mars is about <strong>38%</strong> of Earth's, so you could jump about 1 ÷ 0.38 times as high. If Rui can jump <strong>0.5 m</strong> high on Earth, about how high could he jump on Mars? Round to the <strong>nearest tenth of a metre</strong>.", a:"1.3", u:"m",
+  h:["Divide the Earth jump height by 0.38.","0.5 ÷ 0.38 ≈ 1.316. Round to one decimal place."],
+  s:"0.5 ÷ 0.38 ≈ 1.316, which rounds to about 1.3 m, more than twice as high as on Earth!"},
+ {t:"Olympus Mons on Mars, the tallest volcano in the Solar System, is about <strong>21.9 km</strong> tall. Mount Everest is about <strong>8.849 km</strong> tall. About how many times as tall as Everest is Olympus Mons? Round to the <strong>nearest tenth</strong>.", a:"2.5", u:"times",
+  h:["Divide the taller height by the shorter height.","21.9 ÷ 8.849 ≈ 2.47. Round to one decimal place."],
+  s:"21.9 ÷ 8.849 ≈ 2.47, which rounds to 2.5. Olympus Mons is about two and a half Everests tall!"},
+ {t:"A Martian year lasts <strong>687</strong> Earth days. Misha is <strong>10</strong> Earth years old (use 365 days per year). How old is Misha in <strong>Mars years</strong>? Round to the <strong>nearest tenth</strong>.", a:"5.3", u:"Mars years",
+  h:["First find Misha's age in days: 10 × 365.","3 650 ÷ 687 ≈ 5.31. Round to one decimal place."],
+  s:"10 × 365 = 3 650 days. 3 650 ÷ 687 ≈ 5.31, so Misha is about 5.3 Mars years old."},
+ {t:"A Martian day, called a <strong>sol</strong>, lasts about <strong>24 h 40 min</strong>. A rover team on Earth works on \"Mars time\" for <strong>30 sols</strong>. How many <strong>hours</strong> longer is 30 sols than 30 Earth days?", a:"20", u:"h",
+  h:["Each sol is 40 minutes longer than an Earth day.","30 × 40 min = 1 200 min. Change minutes to hours."],
+  s:"30 × 40 = 1 200 minutes extra. 1 200 ÷ 60 = 20 hours. No wonder the team's schedule kept drifting!"},
+ {t:"Near the Martian equator, the ground can warm to about <strong>20 °C</strong> at midday and drop to about <strong>−73 °C</strong> at night. What is the difference between these two temperatures, in degrees?", a:"93", u:"°C",
+  h:["Find the distance from 20 down to 0, then from 0 down to −73.","20 + 73 = ?"],
+  s:"20 − (−73) = 20 + 73 = 93 degrees. That's a huge daily swing!"},
+ {t:"A rover recorded these low temperatures over five sols: <strong>−61 °C, −58 °C, −65 °C, −70 °C, −56 °C</strong>. What was the <strong>mean</strong> low temperature? (Type a negative number, like −5.)", a:"-62", u:"°C",
+  h:["Add all five temperatures: −61 + (−58) + (−65) + (−70) + (−56).","The sum is −310. Divide by 5."],
+  s:"Sum = −310. Mean = −310 ÷ 5 = −62 °C."},
+ {t:"NASA's Ingenuity helicopter, which arrived on Mars with the Perseverance rover in 2021, was planned to make <strong>5</strong> flights. It actually made <strong>72</strong>. The number of flights it made was what <strong>percent</strong> of the number planned?", a:"1440", u:"%",
+  h:["Percent = (actual ÷ planned) × 100.","72 ÷ 5 = 14.4. Multiply by 100."],
+  s:"72 ÷ 5 = 14.4 = 1 440%. Ingenuity made more than fourteen times as many flights as planned!"},
+ {t:"Rui's practice Mars base has <strong>450 kg</strong> of food. The crew eats <strong>2.5 kg</strong> each day. Solve 450 − 2.5d = 100 to find after how many <strong>days</strong> only 100 kg of food will be left.", a:"140", u:"days",
+  h:["Subtract 100 from 450 to see how much food is eaten: 2.5d = 350.","350 ÷ 2.5 = ?"],
+  s:"450 − 2.5d = 100 → 2.5d = 350 → d = 350 ÷ 2.5 = 140 days."},
+ {t:"A cargo lander can carry at most <strong>1 250 kg</strong>. Life-support supplies already use <strong>320 kg</strong>, and each science instrument has a mass of <strong>55 kg</strong>. Solve 320 + 55n ≤ 1 250. What is the <strong>greatest whole number</strong> of instruments the lander can carry?", a:"16", u:"instruments",
+  h:["Subtract 320 from both sides: 55n ≤ 930.","930 ÷ 55 ≈ 16.9. With \"at most,\" round down."],
+  s:"320 + 55n ≤ 1 250 → 55n ≤ 930 → n ≤ 16.9. The greatest whole number is 16 instruments (320 + 880 = 1 200 kg; 17 would need 1 255 kg)."}
+];
+
+var PRAISE = ["Nice work, Ace!","Correct! Ready for launch! 🚀","Yes! Mission-control math! 🛰️","Excellent, Ace. That was a tough one!","Brilliant exponent work, Ace! 🧮","You think like a NASA planner! 🔴"];
+var ENCOURAGE = ["Not quite. Check your steps and try again!","Close call. Try again, Ace! Maybe use a hint?","Hmm, not yet. Re-read the question carefully.","Keep going, Ace. Mistakes help your brain grow!"];
+
+function parseAnswer(str){
+  if(str===undefined||str===null) return NaN;
+  var s=String(str).trim().toLowerCase();
+  s=s.replace(/[\u2212\u2013]/g,"-");
+  s=s.replace(/(\d),(?=\d{3}(\D|$))/g,"$1");
+  s=s.replace(/[^0-9.\/\- ]/g," ").replace(/\s+/g," ").trim();
+  s=s.replace(/\s*\/\s*/g,"/");
+  var m;
+  if((m=s.match(/^(-?\d+) (\d+)\/(\d+)$/))){ var w=parseFloat(m[1]),n=parseFloat(m[2]),d=parseFloat(m[3]); if(d===0)return NaN; return w<0? w-n/d : w+n/d; }
+  if((m=s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/))){ var d2=parseFloat(m[2]); if(d2===0)return NaN; return parseFloat(m[1])/d2; }
+  s=s.replace(/ /g,"");
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return parseFloat(s);
+  return NaN;
+}
+function isCorrect(input,key){
+  var a=parseAnswer(input), k=parseAnswer(key);
+  if(isNaN(a)) return false;
+  var isInt=Math.abs(k-Math.round(k))<1e-12;
+  var tol=isInt?1e-9:0.005;
+  return Math.abs(a-k)<=tol;
+}
+
+function isRomanCorrect(input,key){ return String(input).replace(/\s+/g,"").toUpperCase()===key; }
+var state=[];
+function render(){
+  var box=document.getElementById("questions");
+  QUESTIONS.forEach(function(q,i){
+    state.push({correct:false,tries:0,hints:0});
+    var d=document.createElement("div");
+    d.className="box q"; d.id="q"+i;
+    d.innerHTML='<div><span class="qnum">'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text"'+(q.r?' placeholder="e.g. MMXXVI"':'')+' id="in'+i+'" aria-label="Answer to question '+(i+1)+'" autocomplete="off"> <span class="unit">'+q.u+'</span>'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i");
+    if(b.className==="check") check(i);
+    else if(b.className==="hint") hint(i);
+    else if(b.className==="sol") document.getElementById("sol"+i).style.display="block";
+  });
+  box.addEventListener("keydown",function(e){
+    if(e.key==="Enter"&&e.target.tagName==="INPUT"){ check(+e.target.id.slice(2)); }
+  });
+}
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function check(i){
+  var val=document.getElementById("in"+i).value;
+  var fb=document.getElementById("fb"+i), card=document.getElementById("q"+i);
+  if(val.trim()===""){fb.className="fb bad";fb.textContent="Type an answer first, Ace!";return;}
+  var isR=!!QUESTIONS[i].r;
+  if(isR&&!/^[ivxlcdm\s]+$/i.test(val)){fb.className="fb bad";fb.textContent="Use only Roman numeral letters: I, V, X, L, C, D, M.";return;}
+  if(!isR&&isNaN(parseAnswer(val))){fb.className="fb bad";fb.textContent="I can't read that as a number. Try something like 42, 3.5, 3/4 or 1 3/4.";return;}
+  state[i].tries++;
+  if(isR?isRomanCorrect(val,QUESTIONS[i].a):isCorrect(val,QUESTIONS[i].a)){
+    state[i].correct=true; card.className="box q right"; fb.className="fb good";
+    fb.textContent="✅ "+pick(PRAISE)+(state[i].tries===1?" (first try!)":"");
+  } else {
+    state[i].correct=false; card.className="box q wrong"; fb.className="fb bad";
+    fb.textContent="❌ "+pick(ENCOURAGE);
+    if(state[i].tries>=2) card.querySelector(".sol").style.display="inline-block";
+  }
+  updateScore();
+}
+function hint(i){
+  var q=QUESTIONS[i], s=state[i], hb=document.getElementById("hints"+i);
+  if(s.hints<q.h.length){
+    var p=document.createElement("p"); p.textContent="💡 Hint "+(s.hints+1)+": "+q.h[s.hints]; hb.appendChild(p); s.hints++;
+  }
+  if(s.hints>=q.h.length) document.querySelector("#q"+i+" .hint").disabled=true;
+  updateScore();
+}
+function counts(){
+  var c=0,first=0,h=0;
+  state.forEach(function(s){ if(s.correct){c++; if(s.tries===1)first++;} h+=s.hints; });
+  return {correct:c,first:first,hints:h};
+}
+function updateScore(){
+  var k=counts();
+  document.getElementById("scoreText").textContent="Score: "+k.correct+" / "+QUESTIONS.length+" correct · hints used: "+k.hints;
+}
+function finish(){
+  var k=counts(), n=QUESTIONS.length, pct=Math.round(100*k.correct/n);
+  var msg;
+  if(pct===100) msg="🏆 PERFECT SCORE! Incredible work, Ace. You'd make a fantastic mission planner! 🚀🔴";
+  else if(pct>=85) msg="🌟 Outstanding, Ace! That's a Grade 6–7 level performance!";
+  else if(pct>=65) msg="💪 Great effort, Ace! Review the ones you missed and try them again.";
+  else if(pct>=40) msg="👍 Good start, Ace! These problems are tough. Use the hints and solutions to learn the tricks, then try again.";
+  else msg="🌱 These are challenge problems, well above grade level. Every great space scientist started by looking up at the night sky and asking questions! Go through the worked examples and try again, Ace!";
+  var f=document.getElementById("final");
+  f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+k.correct+" / "+n+" ("+pct+"%)</h2>"+
+    "<p>Correct on the first try: "+k.first+" · Hints used: "+k.hints+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+render();
+updateScore();
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
