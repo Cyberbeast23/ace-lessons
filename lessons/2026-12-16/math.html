@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math (Dec. 16): Mr. Watson, Come Here! Telephone Engineer's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .example{border-left:8px solid #ef6c00}
+  .example h3{margin:0 0 6px;color:#e65100}
+  .step{margin:4px 0 4px 10px}
+  code,.mono{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:1px 6px;border-radius:5px}
+  .q{border-left:8px solid #90a4ae}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .qnum{font-weight:bold;color:#e65100}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  input[type=text]{font-size:1.05em;padding:8px 12px;border:2px solid #ffcc80;border-radius:10px;width:190px}
+  input[type=text]:focus{outline:none;border-color:#ef6c00;box-shadow:0 0 0 3px #ffe0b2}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold}
+  .check{background:#ef6c00;color:#fff} .check:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037} .hint:hover{background:#ffd54f}
+  .sol{background:#ce93d8;color:#311b92}
+  .unit{color:#546e7a}
+  .fb{margin-top:8px;font-weight:bold;min-height:1em}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .hints{margin-top:8px;color:#e65100;background:#fff3e0;border-radius:10px;padding:0 12px}
+  .hints p{margin:6px 0;padding:6px 0}
+  .solution{margin-top:8px;background:#f3e5f5;border-radius:10px;padding:8px 12px;display:none}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{background:#ffca28;color:#3e2723}
+  #final{display:none;font-size:1.15em;text-align:center;border:4px solid #43a047}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>☎️ Math Week 80: Mr. Watson, Come Here! Telephone Engineer's Math Lab</h1>
+<p>Ace, 150 years ago, in 1876, Alexander Graham Bell, who worked out his big idea at his family's home near Brantford, Ontario, sent the first words ever spoken over a telephone wire. Telephone engineers have used math ever since: to compare phone plans, plan networks of wires, and measure how fast signals travel. Today you're the telephone engineer. You'll use <strong>equations with variables on both sides and finding the break-even point (NEW!), counting connections in a network, speed of sound, ratios, elapsed years, percent increase, the mean, unit conversions, a two-step equation and an inequality</strong>.</p>
+<div class="box tipbox"><strong>Real-life note:</strong> The telephone facts in these problems are real or rounded: Bell was born on March 3, 1847, the first telephone call happened on March 10, 1876, Bell's voice travelled about 13 km from Brantford to Paris, Ontario, on August 10, 1876, the first call across North America (New York to San Francisco, about 5 500 km) was in 1915, and Bell's HD-4 hydrofoil reached about 114 km/h in 1919. Phone plans, operators' call counts and Misha's savings are made up for practice. ☎️</div>
+
+<h2>Part 1: Learn the Moves</h2>
+
+<div class="box tipbox">
+  <strong>The 4-Step Problem Solver (a telephone engineer's checklist):</strong>
+  <ol>
+    <li><strong>Read</strong>: What is the question actually asking? Underline the numbers and units (km, m, m/s, km/h, s, min, ms, $, %).</li>
+    <li><strong>Plan</strong>: Which tool fits? An equation with variables on both sides, a formula, a rate, a percent, a mean, a unit conversion or an inequality?</li>
+    <li><strong>Solve</strong>: Do one step at a time and write each step down. Whatever you do to one side of an equation, do to the other.</li>
+    <li><strong>Check</strong>: Substitute your answer back into the <em>original</em> equation. Both sides must come out equal!</li>
+  </ol>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 1: Variables on both sides (NEW!)</h3>
+  <p class="step">Sometimes the variable shows up on <strong>both sides</strong>: <strong>7x + 4 = 3x + 20</strong>. Step 1: get all the x-terms on one side by subtracting the <em>smaller</em> x-term from both sides: 7x − 3x + 4 = 20, so <strong>4x + 4 = 20</strong>. Now it's a two-step equation you already know!</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 2: Finish the job (NEW!)</h3>
+  <p class="step">From 4x + 4 = 20: subtract 4 from both sides → <strong>4x = 16</strong>. Divide both sides by 4 → <strong>x = 4</strong>. <strong>Check</strong> in the original: 7(4) + 4 = 32 and 3(4) + 20 = 32. Both sides match. ✓</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 3: The break-even point (NEW!)</h3>
+  <p class="step">Phone plan X costs $30 plus $0.05 a minute. Plan Y costs $12 plus $0.20 a minute. When do they cost the same? Write <strong>30 + 0.05m = 12 + 0.20m</strong>. Subtract 0.05m: 30 = 12 + 0.15m. Subtract 12: 18 = 0.15m. Divide: <strong>m = 120 minutes</strong>. That's the <strong>break-even point</strong>: below 120 minutes, Plan Y is cheaper; above it, Plan X is.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 4: Brackets first (NEW!)</h3>
+  <p class="step">For <strong>3(x + 5) = x + 27</strong>, use the distributive property first: 3x + 15 = x + 27. Subtract x: 2x + 15 = 27. Subtract 15: 2x = 12. Divide: <strong>x = 6</strong>. Check: 3(6 + 5) = 33 and 6 + 27 = 33. ✓</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 5: Counting connections (review of formulas)</h3>
+  <p class="step">To join every pair of 5 phones with its own wire, each phone needs a wire to the 4 others: 5 × 4 = 20, but that counts each wire twice (A to B and B to A), so divide by 2: <strong>n(n − 1) ÷ 2 = 5 × 4 ÷ 2 = 10 wires</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 6: Speed, time and unit conversions (review)</h3>
+  <p class="step">Time = distance ÷ speed. Sound in air travels about <strong>343 m/s</strong>, so it takes 686 ÷ 343 = <strong>2 s</strong> to travel 686 m. To change km/h to m/s, divide by 3.6: 72 km/h ÷ 3.6 = <strong>20 m/s</strong>. With an &quot;at most&quot; inequality, round <em>down</em> to a whole number.</p>
+</div>
+
+<h2>Part 2: The Challenge (15 problems)</h2>
+<p>Type your answer and press <strong>Check</strong> (or Enter). Negative numbers like <span class="mono">-35</span>, fractions like <span class="mono">3/4</span>, mixed numbers like <span class="mono">1 3/4</span>, or decimals like <span class="mono">1.75</span> are fine. Don't type the units or % signs, and you may use spaces or commas in big numbers (1 000 000). Stuck? Press <strong>Hint</strong>. After 2 tries, you can see a full solution.</p>
+
+<div id="questions"></div>
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText">Score: 0 / 15 correct</span>
+  <button id="finishBtn" type="button">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var NAME = "Ace";
+var TABLE = '';
+var QUESTIONS = [
+ {t:"Solve the equation with variables on both sides: <strong>5x + 12 = 3x + 30</strong>. What is x? (NEW!)", a:"9", u:"",
+  h:["Subtract 3x from both sides so the variable is on one side only: 2x + 12 = 30.","Now subtract 12 from both sides and divide by 2."],
+  s:"5x + 12 = 3x + 30 → 2x + 12 = 30 → 2x = 18 → x = 9. Check: 5(9) + 12 = 57 and 3(9) + 30 = 57. ✓"},
+ {t:"Rui compares two phone plans. <strong>Plan A</strong> costs $25 a month plus <strong>$0.10</strong> per minute of long-distance calling. <strong>Plan B</strong> costs $10 a month plus <strong>$0.25</strong> per minute. Solve <strong>25 + 0.10m = 10 + 0.25m</strong> to find the number of minutes, m, at which both plans cost the same. (NEW!)", a:"100", u:"minutes",
+  h:["Subtract 0.10m from both sides: 25 = 10 + 0.15m.","Subtract 10 from both sides: 15 = 0.15m. Now divide 15 by 0.15."],
+  s:"25 + 0.10m = 10 + 0.25m → 15 = 0.15m → m = 100 minutes. Check: Plan A = 25 + 10 = $35 and Plan B = 10 + 25 = $35. ✓ (Under 100 minutes, Plan B is cheaper; over 100, Plan A wins.)"},
+ {t:"Distribute first, then solve: <strong>4(x + 3) = 2x + 26</strong>. What is x? (NEW!)", a:"7", u:"",
+  h:["Distribute the 4: 4x + 12 = 2x + 26.","Subtract 2x from both sides, then subtract 12, then divide by 2."],
+  s:"4x + 12 = 2x + 26 → 2x + 12 = 26 → 2x = 14 → x = 7. Check: 4(7 + 3) = 40 and 2(7) + 26 = 40. ✓"},
+ {t:"In 1880, two switchboard operators are connecting calls. Rui has already connected <strong>75</strong> calls and connects <strong>15</strong> more each hour. Misha has connected <strong>30</strong> calls and connects <strong>24</strong> more each hour. Solve <strong>75 + 15h = 30 + 24h</strong>. After how many <strong>hours</strong> will they have connected the same number of calls? (NEW!)", a:"5", u:"hours",
+  h:["Subtract 15h from both sides: 75 = 30 + 9h.","Subtract 30 from both sides: 45 = 9h. Divide by 9."],
+  s:"75 + 15h = 30 + 24h → 45 = 9h → h = 5 hours. Check: Rui 75 + 75 = 150 and Misha 30 + 120 = 150. ✓"},
+ {t:"Early telephones were joined by wires. To connect <strong>every pair</strong> of n telephones with its own wire, you need <strong>n(n − 1) ÷ 2</strong> wires. How many wires would <strong>20</strong> telephones need? (That's why telephone exchanges were invented!)", a:"190", u:"wires",
+  h:["Substitute n = 20: 20 × (20 − 1) ÷ 2.","20 × 19 = 380. Now divide by 2."],
+  s:"20 × 19 ÷ 2 = 380 ÷ 2 = 190 wires. With an exchange, each phone needs just one wire to the switchboard: only 20 wires!"},
+ {t:"On August 10, 1876, Alexander Graham Bell's telephone carried a voice about <strong>13 km</strong> along a wire, from Brantford to Paris, Ontario. Sound travels through air at about <strong>343 m/s</strong>. If a shout could travel that far through the air, about how many <strong>seconds</strong> would it take? Round to the <strong>nearest second</strong>.", a:"38", u:"s",
+  h:["Change 13 km to metres: 13 000 m.","Time = distance ÷ speed = 13 000 ÷ 343 ≈ 37.9. Round to the nearest whole number."],
+  s:"13 000 ÷ 343 ≈ 37.9, which rounds to 38 s. The electric signal in the wire arrived almost instantly!"},
+ {t:"In 1915, Bell in New York made the first telephone call across North America to Thomas Watson in San Francisco, about <strong>5 500 km</strong> away. About how many times as far was that as the <strong>13 km</strong> Brantford-to-Paris call of 1876? Round to the <strong>nearest whole number</strong>.", a:"423", u:"times",
+  h:["Divide the longer distance by the shorter one.","5 500 ÷ 13 ≈ 423.08. Round to the nearest whole number."],
+  s:"5 500 ÷ 13 ≈ 423.1, so the 1915 call went about 423 times as far."},
+ {t:"Bell was born on <strong>March 3, 1847</strong>. The first successful telephone call (\"Mr. Watson, come here!\") happened on <strong>March 10, 1876</strong>. How old was Bell, in whole years, on the day of that call?", a:"29", u:"years old",
+  h:["1876 − 1847 = ?","His birthday (March 3) had already passed by March 10, so he had already turned that age."],
+  s:"1876 − 1847 = 29, and his birthday had passed one week earlier, so Bell was 29 years old."},
+ {t:"A small town's telephone company grew from <strong>250</strong> customers to <strong>900</strong> customers. What was the <strong>percent increase</strong>?", a:"260", u:"%",
+  h:["Find the increase first: 900 − 250.","Percent increase = increase ÷ original × 100 = 650 ÷ 250 × 100."],
+  s:"Increase = 650. 650 ÷ 250 = 2.6 = 260% increase."},
+ {t:"Misha timed five phone calls to her grandparents: <strong>4.5, 7, 3.25, 12</strong> and <strong>8.25</strong> minutes. What was the <strong>mean</strong> length of a call, in minutes?", a:"7", u:"min",
+  h:["Add the five times: 4.5 + 7 + 3.25 + 12 + 8.25.","The total is 35. Divide by 5."],
+  s:"4.5 + 7 + 3.25 + 12 + 8.25 = 35. 35 ÷ 5 = 7 minutes."},
+ {t:"Bell started out trying to send musical notes along a wire. A tuning fork for the note A vibrates <strong>440</strong> times per second. How many times does it vibrate in <strong>2.5 minutes</strong>?", a:"66000", u:"vibrations",
+  h:["Change 2.5 minutes to seconds: 2.5 × 60.","150 s × 440 vibrations per second = ?"],
+  s:"2.5 × 60 = 150 s. 150 × 440 = 66 000 vibrations."},
+ {t:"In 1919, Bell's hydrofoil boat, the HD-4, set a world water speed record of about <strong>114 km/h</strong> on Bras d'Or Lake in Nova Scotia. What is that speed in <strong>metres per second</strong>? Round to the <strong>nearest tenth</strong>.", a:"31.7", u:"m/s",
+  h:["To change km/h to m/s, divide by 3.6 (1 000 m ÷ 3 600 s).","114 ÷ 3.6 ≈ 31.67. Round to one decimal place."],
+  s:"114 ÷ 3.6 ≈ 31.67, which rounds to 31.7 m/s."},
+ {t:"Today, many phone calls travel as flashes of light through fibre-optic cables. Light in a fibre travels about <strong>200 000 km/s</strong>. How many <strong>milliseconds</strong> does it take to travel <strong>5 000 km</strong>? (1 s = 1 000 ms)", a:"25", u:"ms",
+  h:["Time = distance ÷ speed = 5 000 ÷ 200 000 seconds.","That's 0.025 s. Multiply by 1 000 to get milliseconds."],
+  s:"5 000 ÷ 200 000 = 0.025 s = 25 ms. That's faster than a blink!"},
+ {t:"Misha is saving for a <strong>$259</strong> phone. She already has <strong>$67</strong> and saves <strong>$16</strong> each week. Solve <strong>67 + 16w = 259</strong>. How many <strong>weeks</strong> will it take?", a:"12", u:"weeks",
+  h:["Subtract 67 from both sides: 16w = 192.","192 ÷ 16 = ?"],
+  s:"67 + 16w = 259 → 16w = 192 → w = 12 weeks."},
+ {t:"Rui's prepaid phone card costs <strong>$12</strong> to start, plus <strong>$0.35</strong> per minute, and he can spend <strong>at most $30</strong>. Solve <strong>12 + 0.35m ≤ 30</strong>. What is the <strong>greatest whole number</strong> of minutes he can talk?", a:"51", u:"minutes",
+  h:["Subtract 12 from both sides: 0.35m ≤ 18.","18 ÷ 0.35 ≈ 51.4. With \"at most,\" round down."],
+  s:"12 + 0.35m ≤ 30 → 0.35m ≤ 18 → m ≤ 51.4. The greatest whole number is 51 minutes (51 × 0.35 = $17.85, total $29.85; 52 minutes would cost $30.20)."}
+];
+
+var PRAISE = ["Nice work, Ace!","Correct! Loud and clear! ☎️","Yes! Your answer came through perfectly! 📞","Excellent, Ace. That was a tough one!","Brilliant equation work, Ace! 🧮","You think like an inventor! 💡"];
+var ENCOURAGE = ["Not quite. Check your steps and try again!","Close call. Try again, Ace! Maybe use a hint?","Hmm, not yet. Re-read the question carefully.","Keep going, Ace. Mistakes help your brain grow!"];
+
+function parseAnswer(str){
+  if(str===undefined||str===null) return NaN;
+  var s=String(str).trim().toLowerCase();
+  s=s.replace(/[\u2212\u2013]/g,"-");
+  s=s.replace(/(\d),(?=\d{3}(\D|$))/g,"$1");
+  s=s.replace(/[^0-9.\/\- ]/g," ").replace(/\s+/g," ").trim();
+  s=s.replace(/\s*\/\s*/g,"/");
+  var m;
+  if((m=s.match(/^(-?\d+) (\d+)\/(\d+)$/))){ var w=parseFloat(m[1]),n=parseFloat(m[2]),d=parseFloat(m[3]); if(d===0)return NaN; return w<0? w-n/d : w+n/d; }
+  if((m=s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/))){ var d2=parseFloat(m[2]); if(d2===0)return NaN; return parseFloat(m[1])/d2; }
+  s=s.replace(/ /g,"");
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return parseFloat(s);
+  return NaN;
+}
+function isCorrect(input,key){
+  var a=parseAnswer(input), k=parseAnswer(key);
+  if(isNaN(a)) return false;
+  var isInt=Math.abs(k-Math.round(k))<1e-12;
+  var tol=isInt?1e-9:0.005;
+  return Math.abs(a-k)<=tol;
+}
+
+function isRomanCorrect(input,key){ return String(input).replace(/\s+/g,"").toUpperCase()===key; }
+var state=[];
+function render(){
+  var box=document.getElementById("questions");
+  QUESTIONS.forEach(function(q,i){
+    state.push({correct:false,tries:0,hints:0});
+    var d=document.createElement("div");
+    d.className="box q"; d.id="q"+i;
+    d.innerHTML='<div><span class="qnum">'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text"'+(q.r?' placeholder="e.g. MMXXVI"':'')+' id="in'+i+'" aria-label="Answer to question '+(i+1)+'" autocomplete="off"> <span class="unit">'+q.u+'</span>'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i");
+    if(b.className==="check") check(i);
+    else if(b.className==="hint") hint(i);
+    else if(b.className==="sol") document.getElementById("sol"+i).style.display="block";
+  });
+  box.addEventListener("keydown",function(e){
+    if(e.key==="Enter"&&e.target.tagName==="INPUT"){ check(+e.target.id.slice(2)); }
+  });
+}
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function check(i){
+  var val=document.getElementById("in"+i).value;
+  var fb=document.getElementById("fb"+i), card=document.getElementById("q"+i);
+  if(val.trim()===""){fb.className="fb bad";fb.textContent="Type an answer first, Ace!";return;}
+  var isR=!!QUESTIONS[i].r;
+  if(isR&&!/^[ivxlcdm\s]+$/i.test(val)){fb.className="fb bad";fb.textContent="Use only Roman numeral letters: I, V, X, L, C, D, M.";return;}
+  if(!isR&&isNaN(parseAnswer(val))){fb.className="fb bad";fb.textContent="I can't read that as a number. Try something like 42, 3.5, 3/4 or 1 3/4.";return;}
+  state[i].tries++;
+  if(isR?isRomanCorrect(val,QUESTIONS[i].a):isCorrect(val,QUESTIONS[i].a)){
+    state[i].correct=true; card.className="box q right"; fb.className="fb good";
+    fb.textContent="✅ "+pick(PRAISE)+(state[i].tries===1?" (first try!)":"");
+  } else {
+    state[i].correct=false; card.className="box q wrong"; fb.className="fb bad";
+    fb.textContent="❌ "+pick(ENCOURAGE);
+    if(state[i].tries>=2) card.querySelector(".sol").style.display="inline-block";
+  }
+  updateScore();
+}
+function hint(i){
+  var q=QUESTIONS[i], s=state[i], hb=document.getElementById("hints"+i);
+  if(s.hints<q.h.length){
+    var p=document.createElement("p"); p.textContent="💡 Hint "+(s.hints+1)+": "+q.h[s.hints]; hb.appendChild(p); s.hints++;
+  }
+  if(s.hints>=q.h.length) document.querySelector("#q"+i+" .hint").disabled=true;
+  updateScore();
+}
+function counts(){
+  var c=0,first=0,h=0;
+  state.forEach(function(s){ if(s.correct){c++; if(s.tries===1)first++;} h+=s.hints; });
+  return {correct:c,first:first,hints:h};
+}
+function updateScore(){
+  var k=counts();
+  document.getElementById("scoreText").textContent="Score: "+k.correct+" / "+QUESTIONS.length+" correct · hints used: "+k.hints;
+}
+function finish(){
+  var k=counts(), n=QUESTIONS.length, pct=Math.round(100*k.correct/n);
+  var msg;
+  if(pct===100) msg="🏆 PERFECT SCORE! Incredible work, Ace. You'd make a fantastic telephone engineer! ☎️⚡";
+  else if(pct>=85) msg="🌟 Outstanding, Ace! That's a Grade 6–7 level performance!";
+  else if(pct>=65) msg="💪 Great effort, Ace! Review the ones you missed and try them again.";
+  else if(pct>=40) msg="👍 Good start, Ace! These problems are tough. Use the hints and solutions to learn the tricks, then try again.";
+  else msg="🌱 These are challenge problems, well above grade level. Every great inventor, including Bell, had experiments that failed before one worked! Go through the worked examples and try again, Ace!";
+  var f=document.getElementById("final");
+  f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+k.correct+" / "+n+" ("+pct+"%)</h2>"+
+    "<p>Correct on the first try: "+k.first+" · Hints used: "+k.hints+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+render();
+updateScore();
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

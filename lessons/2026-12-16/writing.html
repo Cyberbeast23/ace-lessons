@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Dec. 16): Patent Application (Protect Your Invention!) + Grammar Clinic</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#fff8f0;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .senses{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .senses .side{border-radius:14px;padding:10px 16px;background:#fff3e0}
+  .ts{background:#ffcc80;border-radius:5px;padding:1px 3px}
+  .ev{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+  .ex{background:#ffe0b2;border-radius:5px;padding:1px 3px}
+  .cs{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .legend span{display:inline-block;margin:4px 8px 4px 0;font-size:.85em}
+  .model{font-family:Georgia,"Times New Roman",serif;font-size:1.05em;line-height:1.9}
+  .row{padding:10px 6px;border-bottom:1px dashed #ddd}
+  .row.right{background:#f1f8e9} .row.wrong{background:#fff5f5}
+  select{font-size:.9em;padding:5px 8px;border-radius:8px;border:2px solid #ffb74d;font-family:inherit}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .explain{font-weight:normal;color:#e65100}
+  .bad-sent{font-family:Consolas,"Courier New",monospace;background:#ffebee;padding:6px 10px;border-radius:8px;display:inline-block;margin:6px 0}
+  input.fix{width:100%;box-sizing:border-box;font-size:1em;padding:8px 12px;border:2px solid #ffb74d;border-radius:10px;font-family:inherit}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold;font-family:inherit}
+  .go{background:#ef6c00;color:#fff} .go:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037}
+  .blue{background:#1e88e5;color:#fff}
+  .purple{background:#8e24aa;color:#fff}
+  .grey{background:#cfd8dc;color:#263238}
+  .btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  textarea{width:100%;box-sizing:border-box;min-height:300px;font-size:1.05em;line-height:1.7;font-family:Georgia,"Times New Roman",serif;padding:14px;border:3px solid #ffb74d;border-radius:12px}
+  textarea:focus{outline:none;border-color:#ef6c00}
+  .counter{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:8px 0;font-weight:bold}
+  .meter{flex:1;min-width:200px;height:18px;background:#e0e0e0;border-radius:9px;overflow:hidden}
+  .meter div{height:100%;width:0;background:#ffb300;transition:width .2s}
+  .checklist label{display:block;padding:6px 4px;cursor:pointer}
+  .checklist input{transform:scale(1.4);margin-right:10px}
+  .prompts label{display:block;background:#fff3e0;border-radius:10px;padding:10px 14px;margin:8px 0;cursor:pointer}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;font-size:.85em}
+  .flow span.st{background:#e3f2fd;border:2px solid #1e88e5;border-radius:8px;padding:4px 10px;font-weight:bold;color:#0d47a1}
+  .flow span.ar{color:#1e88e5;font-weight:bold}
+  .prompts input{transform:scale(1.3);margin-right:8px}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .w5{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:10px 0}
+  .w5 label{display:block;font-weight:bold;color:#e65100}
+  .w5 input{width:100%;box-sizing:border-box;font-size:.95em;padding:6px 10px;border:2px solid #ffb74d;border-radius:8px;font-family:inherit}
+  #printArea{display:none}
+  @media print{
+    body{background:#fff;font-size:14pt}
+    .wrap,#scoreBox{display:none !important}
+    #printArea{display:block;font-family:Georgia,serif;line-height:1.8}
+    #printArea h1{font-size:18pt;margin:0 0 6pt}
+    #printArea .meta{font-size:11pt;color:#444}
+    #printArea .text{white-space:pre-wrap;border-top:1px solid #999;padding-top:10pt;margin-top:10pt}
+    #printArea .lines{margin-top:24pt;border-top:1px solid #999;padding-top:6pt;font-size:11pt}
+  }
+  .spk{background:#bbdefb;border-radius:5px;padding:1px 3px}
+  .stg{background:#ffe0b2;border-radius:5px;padding:1px 3px;font-style:italic}
+  .inr{background:#e1bee7;border-radius:5px;padding:1px 3px}
+  .fin{background:#c8e6c9;border-radius:5px;padding:1px 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>✍️ Writing Week 80: Patent Application — Protect Your Invention! ☎️💡</h1>
+<p>On February 14, 1876, Alexander Graham Bell's lawyer hurried to the patent office in Washington with a document describing a new way to send voices by wire. A few hours later, a rival filed his own papers on the same idea. Bell's <strong>patent</strong> became one of the most valuable ever granted. A patent is a legal document that says, "This invention is mine, and here is <em>exactly</em> how it works." Inventors still write them today. A good <strong>patent application</strong> is a special kind of technical writing: it explains a problem, describes an invention so precisely that a skilled person could build it, points to a labelled drawing with numbered parts, and ends with <strong>claims</strong> that say what is new. Today, Ace, you'll write a patent application for an invention of your own, using what you learned about how the telephone works and your new reading skill, <strong>interactions among people, events and ideas</strong>, to explain where your idea came from.</p>
+
+<h2>Part 1: The Lesson</h2>
+<div class="box">
+  <h3 style="margin-top:0">The six parts of a patent application 📜</h3>
+  <div class="flow"><span class="st">Title &amp; field</span><span class="ar">→</span><span class="st">Background</span><span class="ar">→</span><span class="st">Summary</span><span class="ar">→</span><span class="st">Drawing &amp; parts list</span><span class="ar">→</span><span class="st">Detailed description</span><span class="ar">→</span><span class="st">Claims</span></div>
+  <div class="senses">
+    <div class="side"><strong>1. Title &amp; field:</strong> a short, exact name for the invention and the area it belongs to. <em>Title: Tree-Fort String Telephone with Amplifying Cones. Field: sound and communication devices.</em></div>
+    <div class="side"><strong>2. Background:</strong> the problem your invention solves and why earlier solutions aren't good enough. This is where you can mention what inspired you.</div>
+    <div class="side"><strong>3. Summary:</strong> one or two sentences that say what the invention is and what it does better.</div>
+    <div class="side"><strong>4. Drawing &amp; parts list:</strong> a labelled sketch, with each part given a number: <em>cone (10), cup (12), string (14)</em>. You'll describe the drawing in words.</div>
+    <div class="side"><strong>5. Detailed description:</strong> step by step, how the parts fit together and how the invention works, using the part numbers, metric measurements and the present tense.</div>
+    <div class="side"><strong>6. Claims:</strong> numbered statements of exactly what is new and protected, written in a special pattern: <em>1. A telephone comprising: a cup; a string; and ...</em></div>
+  </div>
+  <h3>Five rules of great patent writing</h3>
+  <ul>
+    <li><strong>Be exact, not exciting:</strong> a patent is not an advertisement. Write "a 15 cm paper cone," not "an amazing super-cone."</li>
+    <li><strong>Use the part numbers every time:</strong> "the string (14) passes through a hole in the cup (12)." The reader always knows which part you mean.</li>
+    <li><strong>Explain how, not just what:</strong> say <em>why</em> it works. "The cone collects sound waves and directs them onto the bottom of the cup, so more vibration travels along the string."</li>
+    <li><strong>Use the present tense:</strong> describe the invention as it always works: "The magnet <em>pulls</em> the diaphragm," not "pulled" or "will pull."</li>
+    <li><strong>Show what is new:</strong> the background and claims must make clear what your invention does that earlier ones didn't.</li>
+  </ul>
+  <p><strong>Writer's rule:</strong> a stranger with your patent and a workbench should be able to build your invention without asking you a single question.</p>
+</div>
+
+<div class="box tipbox">
+  <h3 style="margin-top:0">Mini-lesson: grammar for precise technical writing 🖋️</h3>
+  <p><strong>Present tense for how things work:</strong> ❌ <em>When you speak, the cup vibrated and will shake the string.</em> ✅ <em>When a person speaks, the cup vibrates and shakes the string.</em></p>
+  <p><strong>Numbers with metric units:</strong> use numerals, a space and the unit symbol, with no period and no "s": <em>15 cm, 2.5 m, 30 g</em> (not <em>15cm</em> or <em>15 cms.</em>). Spell out a number that starts a sentence.</p>
+  <p><strong>Semicolons in a complex list:</strong> in claims, a colon introduces the parts, and semicolons separate them, with "and" before the last: <em>A telephone comprising: a cup; a string attached to the cup; and a cone.</em></p>
+  <p><strong>Precise position words:</strong> <em>above, beneath, inside, attached to, parallel to, at the centre of, 5 cm from</em> tell exactly where each part goes.</p>
+  <p><strong>Canadian spelling:</strong> <em>fibre, centre, metre, colour, aluminum, grey</em> and <em>defence</em>.</p>
+</div>
+
+<div class="box">
+  <h3 style="margin-top:0">Model patent application: "Tree-Fort String Telephone with Amplifying Cones"</h3>
+  <p class="legend"><span class="spk">Title, field &amp; background</span><span class="stg">Summary &amp; drawing</span><span class="inr">Detailed description</span><span class="fin">Claims</span></p>
+  <div class="model">
+  <p><span class="spk"><strong>TITLE: TREE-FORT STRING TELEPHONE WITH AMPLIFYING CONES</strong><br>Inventor: Rui. Field: sound and communication devices.<br><strong>Background.</strong> Children often build telephones from two cups and a string. Sound travels along a tight string as vibrations, just as Alexander Graham Bell learned that sound is vibrating air. However, ordinary cup telephones are quiet, and voices become hard to hear when the string is longer than about 10 m. Tree-fort friends who live across a backyard need a louder device that still uses no batteries.</span></p>
+  <p><span class="stg"><strong>Summary.</strong> This invention is a string telephone that adds a paper cone to each cup, which collects more sound and makes voices clearer over distances of up to 25 m.<br><strong>Drawing.</strong> Figure 1 shows the telephone from the side: cone (10), cup (12), string (14), button stopper (16) and tension clip (18).</span></p>
+  <p><span class="inr"><strong>Detailed description.</strong> Each cup (12) is a 350 mL paper cup. A cone (10), made from a 20 cm circle of thin card, is glued to the rim of each cup (12). The string (14) is 25 m of waxed cotton thread. It passes through a small hole at the centre of the bottom of each cup (12) and is tied to a button stopper (16) inside, so it cannot slip out. When a person speaks into the cone (10), the cone directs the sound waves onto the bottom of the cup (12), which vibrates. The vibrations travel along the tight string (14) to the second cup, which vibrates in the same pattern and recreates the voice. A tension clip (18) fastened to a branch keeps the string tight, because a loose string does not carry vibrations.</span></p>
+  <p><span class="fin"><strong>Claims.</strong> I claim:<br>1. A string telephone comprising: two cups (12); a string (14) joining the bottoms of the cups; and a paper cone (10) attached to the rim of each cup.<br>2. The string telephone of claim 1, further comprising a tension clip (18) that keeps the string tight.</span></p>
+  </div>
+  <p><strong>Notice:</strong> the background explains the <strong>problem</strong> (quiet over long distances) and connects the idea to Bell's discovery that sound is vibration. Every part has a <strong>number</strong> that is used again and again. Measurements use <strong>numerals and metric units</strong> (<em>350 mL, 20 cm, 25 m</em>). The description is in the <strong>present tense</strong> (<em>speaks, directs, vibrates</em>) and explains <em>why</em> it works (<em>because a loose string does not carry vibrations</em>). The claims use a <strong>colon</strong> and <strong>semicolons</strong>, and claim 2 builds on claim 1. Notice, too, that it never brags; it just describes.</p>
+</div>
+
+<h2>Part 2: Name That Part</h2>
+<div class="box">
+  <p>Each sentence comes from a patent application for a "Doorbell Light for Deaf Visitors," written by a Grade 6 student named Misha. Choose which <strong>part of the patent application</strong> each sentence belongs to.</p>
+  <div id="labelRows"></div>
+  <div class="btnrow"><button type="button" class="go" id="checkLabels">Check my answers</button></div>
+  <div class="fb" id="labelFb"></div>
+</div>
+
+<h2>Part 3: Grammar Clinic ☎️</h2>
+<div class="box tipbox">Patent writers must be precise! <strong>Section A:</strong> pick the correct choice. <strong>Section B:</strong> type the sentence again with <em>all</em> mistakes fixed. We use <strong>Canadian spelling</strong> (fibre, centre, metre). Today, watch <strong>the present tense, numerals with metric units, colons and semicolons in lists, capital letters</strong> and <strong>Canadian spelling</strong>.</div>
+<h3>Section A: Pick the correct choice</h3>
+<div id="gmc"></div>
+<h3>Section B: Fix the sentence</h3>
+<p>Retype the whole sentence correctly, with capital letters and punctuation. Each one has <strong>at least two</strong> mistakes.</p>
+<div id="gfix"></div>
+
+<h2>Part 4: Your Turn to Write</h2>
+<div class="box">
+  <h3 style="margin-top:0">Step 1: Choose your invention</h3>
+  <p>Pick <strong>one</strong> prompt. Write a patent application with all <strong>six parts</strong>. Give at least <strong>four parts</strong> numbers and use those numbers in your description, include at least <strong>three metric measurements</strong>, write the description in the <strong>present tense</strong>, and finish with at least <strong>one claim</strong> that uses a colon and semicolons. In the background, explain what <strong>inspired</strong> your idea (a person, an event or an idea, just like Bell!). If you mention people, call them <strong>Rui</strong> and <strong>Misha</strong>.</p>
+  <div class="prompts" id="prompts">
+    <label><input type="radio" name="prompt" value="Option A: Patent for a communication device" checked> 📞 <strong>Option A: Talk Across the Distance.</strong> Invent a new device that helps people communicate: a hospital-room call button, a quiet signal for a deaf classmate, or a walkie-talkie for a hiking trip.</label>
+    <label><input type="radio" name="prompt" value="Option B: Patent for a medical helper device"> 🩺 <strong>Option B: Doctor's Helper.</strong> Invent a tool that helps a doctor or patient: a better stethoscope, a pill reminder that flashes and buzzes, or a hearing helper.</label>
+    <label><input type="radio" name="prompt" value="Option C: Patent for an invention of your choice"> 💡 <strong>Option C: Your Choice.</strong> Invent anything that solves a real problem at home, at school or in your community, and describe it precisely enough for a stranger to build.</label>
+  </div>
+  <p><strong>Plan your patent:</strong> jot a few words in each box. (These notes save with your writing.)</p>
+  <div class="w5" id="w5">
+    <div><label for="w5who">Title and field</label><input id="w5who" type="text" autocomplete="off"></div>
+    <div><label for="w5place">Background (the problem and what inspired you)</label><input id="w5place" type="text" autocomplete="off"></div>
+    <div><label for="w5facts">Summary (what it is and what it does better)</label><input id="w5facts" type="text" autocomplete="off"></div>
+    <div><label for="w5senses">Drawing parts with numbers (10), (12), (14) ...</label><input id="w5senses" type="text" autocomplete="off"></div>
+    <div><label for="w5feel">How it works (steps, measurements, why)</label><input id="w5feel" type="text" autocomplete="off"></div>
+    <div><label for="w5closing">Claim 1 (A ... comprising: ...; ...; and ...)</label><input id="w5closing" type="text" autocomplete="off"></div>
+  </div>
+
+  <h3>Step 2: Write your patent application</h3>
+  <p><strong>Goal:</strong> a patent application of <strong>150 to 300 words</strong> with a title and field, background, summary, drawing and parts list, detailed description and claims. Bonus: draw your Figure 1 on paper with the part numbers and show Dad! Read it out loud: could a stranger build your invention?</p>
+  <p><button type="button" class="hint" id="templateBtn">📋 Add the layout for me</button></p>
+  <label for="essay"><strong>Write here, Ace:</strong></label>
+  <textarea id="essay" placeholder="TITLE: ...&#10;Inventor: Ace. Field: ...&#10;&#10;Background: ...&#10;&#10;Summary: This invention is ...&#10;&#10;Drawing: Figure 1 shows ... (10), ... (12), ... (14), ... (16).&#10;&#10;Detailed description: ...&#10;&#10;Claims. I claim:&#10;1. A ... comprising: ...; ...; and ..."></textarea>
+  <div class="counter">
+    <span id="wc">0 words</span>
+    <span id="sc">0 sentences</span>
+    <div class="meter" aria-hidden="true"><div id="meterBar"></div></div>
+  </div>
+  <div class="fb" id="wcMsg">Aim for 150 to 300 words.</div>
+  <p style="font-size:.8em;color:#607d8b" id="saveNote">Your writing is saved automatically in this browser as you type.</p>
+
+
+  <h3>Self-check before you finish ✅</h3>
+  <div class="checklist" id="checklist">
+    <label><input type="checkbox"> My patent has an exact <strong>title</strong> and names the <strong>field</strong>.</label>
+    <label><input type="checkbox"> My <strong>background</strong> explains the problem, why earlier solutions aren't good enough, and what <strong>inspired</strong> me.</label>
+    <label><input type="checkbox"> My <strong>summary</strong> says what the invention is and what it does better in one or two sentences.</label>
+    <label><input type="checkbox"> At least four parts have <strong>numbers</strong>, and I used the numbers in my description.</label>
+    <label><input type="checkbox"> My description explains <strong>how</strong> and <strong>why</strong> it works, in the <strong>present tense</strong>.</label>
+    <label><input type="checkbox"> I used at least three <strong>metric measurements</strong> written correctly (15 cm, 2.5 m).</label>
+    <label><input type="checkbox"> My <strong>claim</strong> uses "comprising," a <strong>colon</strong> and <strong>semicolons</strong>.</label>
+    <label><input type="checkbox"> I wrote exactly, not like an advertisement, and checked capital letters and <strong>Canadian spelling</strong>.</label>
+  </div>
+  <div class="btnrow">
+    <button type="button" class="blue" id="downloadBtn">⬇️ Download my writing (for Dad)</button>
+    <button type="button" class="purple" id="printBtn">🖨️ Print my writing</button>
+    <button type="button" class="grey" id="clearBtn">Start over</button>
+  </div>
+  <div class="fb" id="doneMsg"></div>
+</div>
+
+<div id="scoreBox"><span id="scoreText"></span><span>Patent granted, Ace! ☎️💡</span></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+var NAME="Ace";
+var PRAISE=["Nice work, Ace!","Correct! Great editing eye!","Yes! Five stars! ⭐","Excellent, writer Ace!","Patent granted! 💡"];
+function pick(a){return a[Math.floor(Math.random()*a.length)];}
+
+var LABELS=["Title & field", "Background", "Summary", "Drawing & parts list", "Detailed description", "Claims"];
+var LABEL_ITEMS=[
+ {s:"TITLE: FLASHING DOORBELL LIGHT FOR DEAF VISITORS. Field: home safety and communication devices.", a:"Title & field"},
+ {s:"An ordinary doorbell makes only a sound, so a person who is deaf, like my neighbour, cannot tell when someone is at the door.", a:"Background"},
+ {s:"This invention is a doorbell that turns on a bright flashing lamp in every room, so visitors can be noticed without sound.", a:"Summary"},
+ {s:"Figure 1 shows the button (20), the radio transmitter (22), the receiver (24) and the lamp (26).", a:"Drawing & parts list"},
+ {s:"When a visitor presses the button (20), the transmitter (22) sends a radio signal to the receiver (24), which makes the 8 cm lamp (26) flash three times.", a:"Detailed description"},
+ {s:"1. A doorbell system comprising: a button; a radio transmitter; a receiver; and a flashing lamp.", a:"Claims"}
+];
+var labelScore=0, labelChecked=false;
+function buildLabels(){
+  var box=document.getElementById("labelRows");
+  LABEL_ITEMS.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="row"; d.id="lr"+i;
+    var sel='<select id="ls'+i+'" aria-label="Job of sentence '+(i+1)+'"><option value="">- choose -</option>';
+    LABELS.forEach(function(l){sel+='<option>'+l+'</option>';});
+    sel+='</select>';
+    d.innerHTML='<strong>'+(i+1)+'.</strong> '+it.s+'<br>'+sel+' <span id="lm'+i+'"></span>';
+    box.appendChild(d);
+  });
+}
+function checkLabels(){
+  var sc=0;
+  LABEL_ITEMS.forEach(function(it,i){
+    var ok=document.getElementById("ls"+i).value===it.a; if(ok)sc++;
+    document.getElementById("lr"+i).className="row "+(ok?"right":"wrong");
+    document.getElementById("lm"+i).textContent=ok?"✅":"❌";
+  });
+  labelScore=sc; labelChecked=true;
+  var fb=document.getElementById("labelFb");
+  if(sc===LABEL_ITEMS.length){fb.className="fb good";fb.textContent="🌟 "+sc+" / "+LABEL_ITEMS.length+". "+pick(PRAISE)+" You know exactly how a patent application is built!";}
+  else{fb.className="fb bad";fb.textContent=sc+" / "+LABEL_ITEMS.length+". Hint: an exact name and an area of science = title and field; the problem and why ordinary devices fail = background; \"This invention is ...\" = summary; a figure with numbered parts = drawing and parts list; step-by-step how it works with measurements = detailed description; numbered statements with \"comprising\" = claims.";}
+  updateScore();
+}
+
+var GMC=[
+ {q:"Which sentence uses the <strong>present tense</strong> correctly to explain how a telephone works?",
+  o:["When a person spoke, the diaphragm vibrated and will change the current.", "When a person speaks, the diaphragm vibrates and changes the electric current.", "When a person will speak, the diaphragm vibrated and changes the current.", "When a person speaking, the diaphragm vibrate and change the current."], a:1,
+  e:"Patent descriptions explain how an invention <em>always</em> works, so every verb is in the present tense: <em>speaks, vibrates, changes</em>."},
+ {q:"Which sentence writes the <strong>measurements</strong> correctly?",
+  o:["The cone is 20cm wide and the string is 25 m. long.", "The cone is 20 cms wide and the string is 25 metre long.", "The cone is 20 cm wide, and the string is 25 m long.", "The cone is twenty-cm wide and the string is 25M long."], a:2,
+  e:"Use a numeral, a space and the unit symbol: <em>20 cm, 25 m</em>. Symbols never take an <em>s</em> or a period."},
+ {q:"Which claim uses the <strong>colon and semicolons</strong> correctly?",
+  o:["A telephone comprising: a mouthpiece; a diaphragm; a magnet; and a receiver.", "A telephone comprising; a mouthpiece: a diaphragm: a magnet and a receiver.", "A telephone: comprising a mouthpiece, a diaphragm; a magnet; and, a receiver.", "A telephone comprising a mouthpiece; a diaphragm, a magnet, and; a receiver."], a:0,
+  e:"A colon introduces the list of parts after <em>comprising</em>, and semicolons separate the parts, with <em>and</em> before the last one."},
+ {q:"Which sentence uses <strong>Canadian spelling</strong>?",
+  o:["The fiber cable runs through the center of the 3 meter pipe.", "The fibre cable runs through the centre of the 3 m pipe.", "The fibre cable runs through the center of the 3 meter pipe.", "The fiber cable runs through the centre of the 3 metre pipe."], a:1,
+  e:"Canadian spelling uses <em>fibre</em> and <em>centre</em>, and the symbol <em>m</em> stands for metres."}
+];
+var gmcState=GMC.map(function(){return{answered:false,firstRight:false,done:false};});
+function buildGMC(){
+  var box=document.getElementById("gmc");
+  GMC.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="g"+i;
+    var h='<div><strong>'+(i+1)+'.</strong> '+it.q+'</div>';
+    it.o.forEach(function(o,j){h+='<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+o+'</button>';});
+    h+='<div class="fb" id="gfb'+i+'"></div>';
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest?e.target.closest(".opt"):e.target; if(!b||!b.classList.contains("opt"))return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=gmcState[i], it=GMC[i];
+    if(st.done)return;
+    var ok=j===it.a; if(!st.answered){st.answered=true;st.firstRight=ok;}
+    var fb=document.getElementById("gfb"+i);
+    if(ok){st.done=true;b.classList.add("sel-right");document.getElementById("g"+i).className="box q right";fb.className="fb good";fb.innerHTML="✅ "+pick(PRAISE)+' <span class="explain">'+it.e+'</span>';}
+    else{b.classList.add("sel-wrong");document.getElementById("g"+i).className="box q wrong";fb.className="fb bad";fb.textContent="❌ Not quite, Ace. Look closely and try again.";}
+    updateScore();
+  });
+}
+
+var GFIX=[
+ {bad:"alexander graham bell tested his telephone in brantford ontario in 1876",
+  ok:["Alexander Graham Bell tested his telephone in Brantford, Ontario, in 1876.","Alexander Graham Bell tested his telephone in Brantford, Ontario in 1876."],
+  hint:"Capitalize the person's full name, the city and the province. Put a comma between the city and the province (and after the province), and end with a period."},
+ {bad:"when misha presses the button the lamp flashed and the buzzer will sound",
+  ok:["When Misha presses the button, the lamp flashes and the buzzer sounds."],
+  hint:"Capitalize the first word and Misha. Add a comma after the opening clause (When Misha presses the button). Keep every verb in the present tense: flashes, sounds. End with a period."},
+ {bad:"rui's cup telephone uses a 10m string, two cups and a 15cms cone",
+  ok:["Rui's cup telephone uses a 10 m string, two cups and a 15 cm cone.","Rui's cup telephone uses a 10 m string, two cups, and a 15 cm cone."],
+  hint:"Capitalize Rui. Write measurements with a space and the unit symbol, with no s: 10 m, 15 cm. End with a period."}
+];
+
+var gfixState=GFIX.map(function(){return{tries:0,correct:false,firstRight:false};});
+function norm(s){return s.replace(/[\u2018\u2019\u02BC]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/\s+/g," ").trim();}
+function checkFixAnswer(i,val){var v=norm(val);return GFIX[i].ok.some(function(a){return norm(a)===v;});}
+function buildGFix(){
+  var box=document.getElementById("gfix");
+  GFIX.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> Fix: <span class="bad-sent">'+it.bad+'</span></div>'+
+     '<input class="fix" type="text" id="fi'+i+'" autocomplete="off" spellcheck="false" aria-label="Corrected sentence '+(i+1)+'">'+
+     '<div class="btnrow"><button type="button" class="go" data-act="check" data-i="'+i+'">Check</button><button type="button" class="hint" data-act="hint" data-i="'+i+'">Hint 💡</button><button type="button" class="grey" data-act="show" data-i="'+i+'" style="display:none">Show answer</button></div>'+
+     '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i"), act=b.getAttribute("data-act"), fb=document.getElementById("ffb"+i);
+    if(act==="hint"){fb.className="fb";fb.style.color="#5d4037";fb.textContent="💡 "+GFIX[i].hint;return;}
+    fb.style.color="";
+    if(act==="show"){fb.className="fb";fb.innerHTML='Answer: <em>'+GFIX[i].ok[0]+'</em>'+(GFIX[i].ok.length>1?' (other correct versions are accepted too)':'');return;}
+    fixCheck(i);
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.classList.contains("fix"))fixCheck(+e.target.id.slice(2));});
+}
+function fixCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=gfixState[i];
+  fb.style.color="";
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the corrected sentence first, Ace!";return;}
+  st.tries++;
+  if(checkFixAnswer(i,val)){ if(st.tries===1)st.firstRight=true; st.correct=true; document.getElementById("f"+i).className="box q right"; fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE); }
+  else { st.correct=false; document.getElementById("f"+i).className="box q wrong"; fb.className="fb bad"; fb.textContent="❌ Not quite. Check every capital letter, apostrophe, comma, and spelling. Try again!"; if(st.tries>=2)document.querySelector('#f'+i+' [data-act=show]').style.display="inline-block"; }
+  updateScore();
+}
+
+function updateScore(){
+  var g=0; gmcState.forEach(function(s){if(s.firstRight)g++;});
+  var f=0; gfixState.forEach(function(s){if(s.correct)f++;});
+  var total=LABEL_ITEMS.length+GMC.length+GFIX.length, got=labelScore+g+f;
+  document.getElementById("scoreText").textContent="Score: "+got+" / "+total+"  (labels "+(labelChecked?labelScore:"-")+"/"+LABEL_ITEMS.length+" · grammar A "+g+"/"+GMC.length+" · grammar B "+f+"/"+GFIX.length+")";
+}
+
+var W5=["who","place","facts","senses","feel","closing"];
+function w5Save(){try{localStorage.setItem(KEY+"-5w",JSON.stringify(W5.map(function(k){return document.getElementById("w5"+k).value;})));}catch(e){}}
+function w5Restore(){try{var d=JSON.parse(localStorage.getItem(KEY+"-5w")||"null");if(d)d.forEach(function(x,i){document.getElementById("w5"+W5[i]).value=x;});}catch(e){}}
+function w5Summary(){return W5.map(function(k){var l=document.querySelector('label[for="w5'+k+'"]');return (l?l.textContent:k)+": "+document.getElementById("w5"+k).value;}).join("\n");}
+function addTemplate(){
+  var t=document.getElementById("essay");
+  var tpl="TITLE: ...\nInventor: Ace. Field: ...\n\nBackground: People often ... However, ... This idea was inspired by ...\n\nSummary: This invention is ... It ...\n\nDrawing: Figure 1 shows the ... (10), the ... (12), the ... (14) and the ... (16).\n\nDetailed description: The ... (10) is ... cm long. It is attached to ... When ..., the ... (12) ... because ...\n\nClaims. I claim:\n1. A ... comprising: a ...; a ...; and a ...";
+  if(t.value.trim()&&!confirm("Add the patent layout below what you've already written?"))return;
+  t.value=(t.value.trim()?t.value.replace(/\s+$/,"")+"\n\n":"")+tpl; updateCount(); t.focus();
+}
+var KEY="ace-writing-2026-12-16";
+function countWords(t){var m=t.trim().match(/[A-Za-zÀ-ÿ0-9]+(?:['’\-][A-Za-zÀ-ÿ0-9]+)*/g);return m?m.length:0;}
+function countSentences(t){var m=t.match(/[^.!?]*[A-Za-z0-9][^.!?]*[.!?]+/g);return m?m.length:0;}
+function currentPrompt(){var r=document.querySelector('input[name=prompt]:checked');return r?r.value:"";}
+function updateCount(){
+  var t=document.getElementById("essay").value, w=countWords(t), s=countSentences(t);
+  document.getElementById("wc").textContent=w+(w===1?" word":" words");
+  document.getElementById("sc").textContent=s+(s===1?" sentence":" sentences");
+  var bar=document.getElementById("meterBar"); bar.style.width=Math.min(100,w/300*100)+"%";
+  var msg=document.getElementById("wcMsg");
+  if(w<150){bar.style.background="#ffb300";msg.className="fb";msg.textContent=w===0?"Aim for 150 to 300 words.":"Keep going, Ace! "+(150-w)+" more words to reach the goal.";}
+  else if(w<=300){bar.style.background="#43a047";msg.className="fb good";msg.textContent="🎯 You're in the target zone! Nice work, Ace!";}
+  else{bar.style.background="#1e88e5";msg.className="fb";msg.textContent="That's a long patent! Patent examiners prefer exact, tidy writing. Could you cut your weakest sentence or two?";}
+  try{localStorage.setItem(KEY,JSON.stringify({text:t,prompt:currentPrompt(),checks:checkStates()}));}catch(e){document.getElementById("saveNote").textContent="(This browser can't auto-save here, so use the Download button before closing!)";}
+}
+function checkStates(){return Array.prototype.map.call(document.querySelectorAll("#checklist input"),function(c){return c.checked;});}
+function checklistText(){
+  return Array.prototype.map.call(document.querySelectorAll("#checklist label"),function(l){return (l.querySelector("input").checked?"[x] ":"[ ] ")+l.textContent.trim();}).join("\n");
+}
+function buildReport(){
+  var t=document.getElementById("essay").value;
+  return "Writing Week 80: "+NAME+"\nDate: "+new Date().toLocaleString("en-CA")+"\nPrompt: "+currentPrompt()+
+    "\nWords: "+countWords(t)+"   Sentences: "+countSentences(t)+"\nPlanning notes:\n"+w5Summary()+
+    "\n\n----- "+NAME+"'s writing -----\n\n"+t+"\n\n----- Self-check -----\n"+checklistText()+
+    "\n\n----- Parent feedback -----\n\n\n";
+}
+function download(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  var blob=new Blob([buildReport().replace(/\n/g,"\r\n")],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=NAME+"-writing-2026-12-16"+".txt";
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
+  var dm=document.getElementById("doneMsg"); dm.className="fb good"; dm.textContent="📄 Saved! Look in your Downloads folder and show Dad. Great job finishing, Ace!";
+}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function printIt(){
+  var t=document.getElementById("essay").value;
+  if(!t.trim()){document.getElementById("doneMsg").className="fb bad";document.getElementById("doneMsg").textContent="Write something first, Ace!";return;}
+  document.getElementById("printArea").innerHTML="<h1>Writing Week 80: "+NAME+"</h1><div class='meta'>"+esc(new Date().toLocaleString("en-CA"))+"<br><strong>Prompt:</strong> "+esc(currentPrompt())+"<br>Words: "+countWords(t)+" · Sentences: "+countSentences(t)+"</div><div class='text'>"+esc(t)+"</div><div class='lines'><strong>Self-check:</strong><br>"+esc(checklistText()).replace(/\n/g,"<br>")+"</div><div class='lines'><strong>Parent feedback:</strong><br><br><br><br></div>";
+  window.print();
+}
+function restore(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null"); if(!d)return;
+    document.getElementById("essay").value=d.text||"";
+    Array.prototype.forEach.call(document.querySelectorAll("input[name=prompt]"),function(r){r.checked=(r.value===d.prompt);});
+    if(!document.querySelector("input[name=prompt]:checked"))document.querySelector("input[name=prompt]").checked=true;
+    var cs=document.querySelectorAll("#checklist input"); (d.checks||[]).forEach(function(v,i){if(cs[i])cs[i].checked=v;});
+  }catch(e){}
+}
+buildLabels(); buildGMC(); buildGFix(); restore(); w5Restore(); updateCount(); updateScore();
+W5.forEach(function(k){document.getElementById("w5"+k).addEventListener("input",w5Save);});
+document.getElementById("templateBtn").addEventListener("click",addTemplate);
+document.getElementById("checkLabels").addEventListener("click",checkLabels);
+document.getElementById("essay").addEventListener("input",updateCount);
+document.getElementById("checklist").addEventListener("change",function(){updateCount(); if(checkStates().every(Boolean)){var dm=document.getElementById("doneMsg");dm.className="fb good";dm.textContent="✅ All boxes checked! Now download or print it for Dad. Awesome work, Ace!";}});
+document.getElementById("prompts").addEventListener("change",updateCount);
+document.getElementById("downloadBtn").addEventListener("click",download);
+document.getElementById("printBtn").addEventListener("click",printIt);
+document.getElementById("clearBtn").addEventListener("click",function(){ if(confirm("Erase your writing and start over?")){document.getElementById("essay").value="";Array.prototype.forEach.call(document.querySelectorAll("#checklist input"),function(c){c.checked=false;});document.getElementById("doneMsg").textContent="";updateCount();} });
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
