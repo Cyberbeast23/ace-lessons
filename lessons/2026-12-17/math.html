@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math (Dec. 17): More Than Skin Deep! Dermatologist's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .example{border-left:8px solid #ef6c00}
+  .example h3{margin:0 0 6px;color:#e65100}
+  .step{margin:4px 0 4px 10px}
+  code,.mono{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:1px 6px;border-radius:5px}
+  .q{border-left:8px solid #90a4ae}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .qnum{font-weight:bold;color:#e65100}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+  input[type=text]{font-size:1.05em;padding:8px 12px;border:2px solid #ffcc80;border-radius:10px;width:190px}
+  input[type=text]:focus{outline:none;border-color:#ef6c00;box-shadow:0 0 0 3px #ffe0b2}
+  button{font-size:.95em;padding:8px 16px;border:none;border-radius:10px;cursor:pointer;font-weight:bold}
+  .check{background:#ef6c00;color:#fff} .check:hover{background:#e65100}
+  .hint{background:#ffe082;color:#5d4037} .hint:hover{background:#ffd54f}
+  .sol{background:#ce93d8;color:#311b92}
+  .unit{color:#546e7a}
+  .fb{margin-top:8px;font-weight:bold;min-height:1em}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .hints{margin-top:8px;color:#e65100;background:#fff3e0;border-radius:10px;padding:0 12px}
+  .hints p{margin:6px 0;padding:6px 0}
+  .solution{margin-top:8px;background:#f3e5f5;border-radius:10px;padding:8px 12px;display:none}
+  #scoreBox{position:sticky;bottom:0;background:#e65100;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{background:#ffca28;color:#3e2723}
+  #final{display:none;font-size:1.15em;text-align:center;border:4px solid #43a047}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>🧴 Math Week 81: More Than Skin Deep! Dermatologist's Math Lab</h1>
+<p>Ace, your skin is your body's largest organ. It is waterproof, it heals itself, it cools you down with sweat, and it is always growing, along with your hair and nails. Skin doctors, called <strong>dermatologists</strong>, use math every day: to track how fast a wound is healing, to estimate how much of the body a burn covers, and to compare sunscreens. Today you're the dermatologist. You'll use <strong>linear relations: finding the rate of change and the starting value from a table, writing a rule like y = mx + b, and using it to predict (NEW!), plus area unit conversions, large numbers, the burn "rule of nines," percents, division with remainders, ratios, the mean, rates, an equation with variables on both sides and an inequality</strong>.</p>
+<div class="box tipbox"><strong>Real-life note:</strong> The skin facts in these problems are real or rounded: an adult's skin covers about 1.5 to 2 m², you shed roughly 30 000 to 40 000 dead skin cells every minute, the outer layer of your skin (the epidermis) replaces itself about every 4 weeks, fingernails grow about 3 mm a month (about 0.1 mm a day), and doctors really use the "rule of nines" to estimate burns. SPF 30 sunscreen blocks about 97% of the sun's UVB rays and SPF 50 blocks about 98%. Hair lengths, wound sizes, sunscreen bottles and Misha's shopping are made up for practice. 🧴</div>
+
+<h2>Part 1: Learn the Moves</h2>
+
+<div class="box tipbox">
+  <strong>The 4-Step Problem Solver (a dermatologist's checklist):</strong>
+  <ol>
+    <li><strong>Read</strong>: What is the question actually asking? Underline the numbers and units (mm, cm, m², cm², kg, L, mL, min, days, $, %).</li>
+    <li><strong>Plan</strong>: Which tool fits? A rate of change, a linear rule, a unit conversion, a percent, a mean, an equation or an inequality?</li>
+    <li><strong>Solve</strong>: Do one step at a time and write each step down.</li>
+    <li><strong>Check</strong>: Does your answer make sense for a real body? (Hair doesn't grow a metre a week!) Substitute it back to test.</li>
+  </ol>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 1: Rate of change from a table (NEW!)</h3>
+  <p class="step">A <strong>linear relation</strong> changes by the same amount each step. Misha's hair: week 0 → 120 mm, week 2 → 125 mm, week 4 → 130 mm. The <strong>rate of change</strong> = change in length ÷ change in time = (125 − 120) ÷ (2 − 0) = 5 ÷ 2 = <strong>2.5 mm per week</strong>. Careful: the weeks jump by 2, so divide by 2!</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 2: The starting value and the rule y = mx + b (NEW!)</h3>
+  <p class="step">Every linear rule has two parts: the <strong>rate</strong> m (how much it changes each step) and the <strong>starting value</strong> b (the value when x = 0). For the hair, m = 2.5 and b = 120, so the rule is <strong>L = 2.5w + 120</strong>. Table: x = 1, 2, 3 and y = 9, 13, 17. The rate is 4 (y goes up 4 each step). Go back one step from x = 1: 9 − 4 = 5, so b = 5 and <strong>y = 4x + 5</strong>. Check: 4(3) + 5 = 17 ✓.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 3: Predict with the rule (NEW!)</h3>
+  <p class="step">Use L = 2.5w + 120 to predict the length after 30 weeks: 2.5 × 30 + 120 = 75 + 120 = <strong>195 mm</strong>. To work <em>backwards</em> (when will it reach 170 mm?), solve 2.5w + 120 = 170 → 2.5w = 50 → <strong>w = 20 weeks</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 4: Two points and a falling rule (NEW!)</h3>
+  <p class="step">Rui's tube of cream holds 200 mL and he uses 8 mL a day: <strong>V = 200 − 8d</strong>. The rate is <strong>negative</strong> (−8) because the amount goes <em>down</em>. It is empty when V = 0: 200 − 8d = 0 → 8d = 200 → <strong>d = 25 days</strong>. If you only know two points, like (day 5, 160 mL) and (day 10, 120 mL), the rate is (120 − 160) ÷ (10 − 5) = −40 ÷ 5 = −8.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 5: Area units: m² and cm² (review)</h3>
+  <p class="step">1 m = 100 cm, so 1 m² = 100 cm × 100 cm = <strong>10 000 cm²</strong>. That means 1.5 m² = 15 000 cm². To find a percent of an area, change the percent to a decimal and multiply: 20% of 1.5 m² = 0.20 × 1.5 = <strong>0.3 m²</strong>.</p>
+</div>
+
+<div class="box example">
+  <h3>Worked Example 6: The rule of nines (real medicine!)</h3>
+  <p class="step">Emergency doctors estimate how much skin a burn covers with the <strong>rule of nines</strong> for adults: head 9%, each arm 9%, each leg 18%, front of the body 18%, back of the body 18%, and the groin 1% (total 100%). A burn on one arm and one leg covers about 9% + 18% = <strong>27%</strong> of the body's skin.</p>
+</div>
+
+<h2>Part 2: The Challenge (15 problems)</h2>
+<p>Type your answer and press <strong>Check</strong> (or Enter). Negative numbers like <span class="mono">-35</span>, fractions like <span class="mono">3/4</span>, mixed numbers like <span class="mono">1 3/4</span>, or decimals like <span class="mono">1.75</span> are fine. Don't type the units or % signs, and you may use spaces or commas in big numbers (1 000 000). Stuck? Press <strong>Hint</strong>. After 2 tries, you can see a full solution.</p>
+
+<div id="questions"></div>
+<div class="box" id="final"></div>
+<div id="scoreBox">
+  <span id="scoreText">Score: 0 / 15 correct</span>
+  <button id="finishBtn" type="button">I'm done! Show my final score</button>
+</div>
+</div>
+
+<script>
+var NAME = "Ace";
+var TABLE = '';
+var QUESTIONS = [
+ {t:"Misha's hair was measured every 2 weeks: <strong>week 0: 150 mm, week 2: 155 mm, week 4: 160 mm, week 6: 165 mm</strong>. What is the <strong>rate of change</strong>, in millimetres per week? (NEW!)", a:"2.5", u:"mm per week",
+  h:["Find how much the length changes from one measurement to the next: 155 − 150.","The length grows 5 mm every 2 weeks. Divide 5 by 2."],
+  s:"Rate of change = (155 − 150) ÷ (2 − 0) = 5 ÷ 2 = 2.5 mm per week. (Real hair grows about 1 cm a month, so this is realistic!)"},
+ {t:"Misha's hair length follows the rule <strong>L = 2.5w + 150</strong>, where L is the length in millimetres and w is the number of weeks. Use the rule to predict the length after <strong>20 weeks</strong>. (NEW!)", a:"200", u:"mm",
+  h:["Substitute w = 20 into the rule: L = 2.5 × 20 + 150.","2.5 × 20 = 50. Now add the starting value."],
+  s:"L = 2.5(20) + 150 = 50 + 150 = 200 mm."},
+ {t:"A table follows a linear rule <strong>y = mx + b</strong>: when x = 1, y = 7; when x = 2, y = 11; when x = 3, y = 15; when x = 4, y = 19. What is the <strong>starting value b</strong> (the value of y when x = 0)? (NEW!)", a:"3", u:"",
+  h:["First find the rate m: y goes up by 4 each time x goes up by 1.","Go back one step from x = 1 to x = 0: subtract 4 from 7."],
+  s:"m = 4. Going back one step: 7 − 4 = 3, so b = 3 and the rule is y = 4x + 3. Check: 4(4) + 3 = 19 ✓."},
+ {t:"Rui measured his thumbnail. On <strong>day 10</strong> of his experiment it stuck out <strong>13 mm</strong>, and on <strong>day 40</strong> it stuck out <strong>16 mm</strong> (he didn't trim it). If it grew at a steady rate, how long was it on <strong>day 0</strong>, in mm? (NEW!)", a:"12", u:"mm",
+  h:["Rate = change in length ÷ change in days = (16 − 13) ÷ (40 − 10).","The rate is 3 ÷ 30 = 0.1 mm per day. Going back 10 days from day 10 removes 10 × 0.1 mm."],
+  s:"Rate = 3 ÷ 30 = 0.1 mm per day. From day 10 back to day 0 is 10 days: 13 − 10 × 0.1 = 13 − 1 = 12 mm. Rule: L = 0.1d + 12. Check: 0.1(40) + 12 = 16 ✓."},
+ {t:"Misha's bottle of sunscreen holds <strong>240 mL</strong>. At summer camp she uses <strong>15 mL</strong> each day, so the amount left is <strong>V = 240 − 15d</strong>. After how many <strong>days</strong> will the bottle be empty? (NEW!)", a:"16", u:"days",
+  h:["The bottle is empty when V = 0: 240 − 15d = 0.","Add 15d to both sides: 240 = 15d. Now divide."],
+  s:"240 − 15d = 0 → 15d = 240 → d = 16 days. The rate of change is −15 mL per day: negative, because the amount goes down."},
+ {t:"An adult's skin covers about <strong>2 m²</strong>. How many <strong>square centimetres</strong> is that? (Careful: 1 m² is not 100 cm²!)", a:"20000", u:"cm²",
+  h:["1 m² is a square 100 cm long and 100 cm wide.","1 m² = 100 × 100 = 10 000 cm². Multiply by 2."],
+  s:"1 m² = 10 000 cm², so 2 m² = 20 000 cm². That's about the size of a single bed sheet!"},
+ {t:"You shed about <strong>35 000</strong> dead skin cells every minute. At that rate, about how many <strong>million</strong> skin cells do you shed in one day (24 hours)? Type your answer in millions (for example, 2.5 means 2 500 000).", a:"50.4", u:"million cells",
+  h:["How many minutes are in a day? 24 × 60.","1 440 minutes × 35 000 cells per minute = ? Then divide by 1 000 000."],
+  s:"24 × 60 = 1 440 minutes. 1 440 × 35 000 = 50 400 000 cells = 50.4 million cells a day. Much of the dust in a house is old skin!"},
+ {t:"Using the <strong>rule of nines</strong>, a patient has burns covering <strong>one whole arm</strong> and the <strong>entire front of the body</strong>. About what <strong>percent</strong> of the body's skin is burned?", a:"27", u:"%",
+  h:["One arm = 9%. The front of the body = 18%.","Add them."],
+  s:"9% + 18% = 27% of the body's skin."},
+ {t:"That same patient's skin covers about <strong>1.8 m²</strong> in total. About how many <strong>square metres</strong> of skin is burned (27% of 1.8 m²)? Give your answer to the <strong>nearest thousandth</strong>.", a:"0.486", u:"m²",
+  h:["Change 27% to a decimal: 0.27.","0.27 × 1.8 = ?"],
+  s:"0.27 × 1.8 = 0.486 m² (that's 4 860 cm²)."},
+ {t:"The epidermis, your outer layer of skin, replaces itself about every <strong>28 days</strong>. How many <strong>complete</strong> replacements happen in a <strong>365-day</strong> year?", a:"13", u:"replacements",
+  h:["Divide 365 by 28.","365 ÷ 28 = 13 remainder 1. Only complete replacements count."],
+  s:"28 × 13 = 364, so 365 ÷ 28 = 13 remainder 1: 13 complete replacements. You get about 13 brand-new outer skins every year!"},
+ {t:"SPF 30 sunscreen blocks about <strong>97%</strong> of UVB rays, so about <strong>3%</strong> get through. SPF 50 blocks about <strong>98%</strong>, so about <strong>2%</strong> get through. How many <strong>times as much</strong> UVB gets through SPF 30 as through SPF 50?", a:"1.5", u:"times",
+  h:["Compare what gets <em>through</em>, not what is blocked: 3% and 2%.","3 ÷ 2 = ?"],
+  s:"3% ÷ 2% = 1.5, so 1.5 times as much UVB reaches your skin with SPF 30. A higher SPF helps, but only a little, which is why reapplying matters most!"},
+ {t:"Misha checked the noon <strong>UV index</strong> for five summer days: <strong>2.5, 4, 7.5, 9</strong> and <strong>7</strong>. What was the <strong>mean</strong> UV index?", a:"6", u:"",
+  h:["Add the five values: 2.5 + 4 + 7.5 + 9 + 7.","The total is 30. Divide by 5."],
+  s:"2.5 + 4 + 7.5 + 9 + 7 = 30. 30 ÷ 5 = 6, which counts as a \"high\" UV day: time for a hat and sunscreen!"},
+ {t:"Sweat cools your skin as it evaporates. During a hot soccer game, Rui sweats about <strong>0.8 L</strong> per hour. How many <strong>millilitres</strong> of sweat does he lose in a <strong>75-minute</strong> game?", a:"1000", u:"mL",
+  h:["75 minutes = 1.25 hours.","0.8 L × 1.25 = 1 L. Change litres to millilitres (× 1 000)."],
+  s:"75 min = 1.25 h. 0.8 × 1.25 = 1 L = 1 000 mL. He should drink plenty of water!"},
+ {t:"Two scrapes are healing. Misha's scrape is <strong>18 mm</strong> long and shrinks by <strong>1.5 mm</strong> a day. Rui's scrape is <strong>12 mm</strong> long and shrinks by <strong>0.75 mm</strong> a day. Solve <strong>18 − 1.5d = 12 − 0.75d</strong>. After how many <strong>days</strong> will the scrapes be the same length?", a:"8", u:"days",
+  h:["Add 1.5d to both sides: 18 = 12 + 0.75d.","Subtract 12: 6 = 0.75d. Now divide 6 by 0.75."],
+  s:"18 − 1.5d = 12 − 0.75d → 6 = 0.75d → d = 8 days. Check: 18 − 12 = 6 mm and 12 − 6 = 6 mm ✓."},
+ {t:"Misha has <strong>at most $40</strong> to spend. She buys a sun hat for <strong>$14.50</strong> and then tubes of sunscreen at <strong>$6.25</strong> each. Solve <strong>14.50 + 6.25t ≤ 40</strong>. What is the <strong>greatest whole number</strong> of tubes she can buy?", a:"4", u:"tubes",
+  h:["Subtract 14.50 from both sides: 6.25t ≤ 25.50.","25.50 ÷ 6.25 = 4.08. With \"at most,\" round down."],
+  s:"6.25t ≤ 25.50 → t ≤ 4.08, so 4 tubes (4 × 6.25 = $25, total $39.50; 5 tubes would cost $45.75)."}
+];
+
+var PRAISE = ["Nice work, Ace!","Correct! Smooth as healthy skin! 🧴","Yes! Doctor-level thinking! 🩺","Excellent, Ace. That was a tough one!","Brilliant linear-rule work, Ace! 📈","You think like a dermatologist! 🔬"];
+var ENCOURAGE = ["Not quite. Check your steps and try again!","Close call. Try again, Ace! Maybe use a hint?","Hmm, not yet. Re-read the question carefully.","Keep going, Ace. Mistakes help your brain grow!"];
+
+function parseAnswer(str){
+  if(str===undefined||str===null) return NaN;
+  var s=String(str).trim().toLowerCase();
+  s=s.replace(/[\u2212\u2013]/g,"-");
+  s=s.replace(/(\d),(?=\d{3}(\D|$))/g,"$1");
+  s=s.replace(/[^0-9.\/\- ]/g," ").replace(/\s+/g," ").trim();
+  s=s.replace(/\s*\/\s*/g,"/");
+  var m;
+  if((m=s.match(/^(-?\d+) (\d+)\/(\d+)$/))){ var w=parseFloat(m[1]),n=parseFloat(m[2]),d=parseFloat(m[3]); if(d===0)return NaN; return w<0? w-n/d : w+n/d; }
+  if((m=s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/))){ var d2=parseFloat(m[2]); if(d2===0)return NaN; return parseFloat(m[1])/d2; }
+  s=s.replace(/ /g,"");
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return parseFloat(s);
+  return NaN;
+}
+function isCorrect(input,key){
+  var a=parseAnswer(input), k=parseAnswer(key);
+  if(isNaN(a)) return false;
+  var isInt=Math.abs(k-Math.round(k))<1e-12;
+  var tol=isInt?1e-9:0.005;
+  return Math.abs(a-k)<=tol;
+}
+
+function isRomanCorrect(input,key){ return String(input).replace(/\s+/g,"").toUpperCase()===key; }
+var state=[];
+function render(){
+  var box=document.getElementById("questions");
+  QUESTIONS.forEach(function(q,i){
+    state.push({correct:false,tries:0,hints:0});
+    var d=document.createElement("div");
+    d.className="box q"; d.id="q"+i;
+    d.innerHTML='<div><span class="qnum">'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text"'+(q.r?' placeholder="e.g. MMXXVI"':'')+' id="in'+i+'" aria-label="Answer to question '+(i+1)+'" autocomplete="off"> <span class="unit">'+q.u+'</span>'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target; if(b.tagName!=="BUTTON")return;
+    var i=+b.getAttribute("data-i");
+    if(b.className==="check") check(i);
+    else if(b.className==="hint") hint(i);
+    else if(b.className==="sol") document.getElementById("sol"+i).style.display="block";
+  });
+  box.addEventListener("keydown",function(e){
+    if(e.key==="Enter"&&e.target.tagName==="INPUT"){ check(+e.target.id.slice(2)); }
+  });
+}
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function check(i){
+  var val=document.getElementById("in"+i).value;
+  var fb=document.getElementById("fb"+i), card=document.getElementById("q"+i);
+  if(val.trim()===""){fb.className="fb bad";fb.textContent="Type an answer first, Ace!";return;}
+  var isR=!!QUESTIONS[i].r;
+  if(isR&&!/^[ivxlcdm\s]+$/i.test(val)){fb.className="fb bad";fb.textContent="Use only Roman numeral letters: I, V, X, L, C, D, M.";return;}
+  if(!isR&&isNaN(parseAnswer(val))){fb.className="fb bad";fb.textContent="I can't read that as a number. Try something like 42, 3.5, 3/4 or 1 3/4.";return;}
+  state[i].tries++;
+  if(isR?isRomanCorrect(val,QUESTIONS[i].a):isCorrect(val,QUESTIONS[i].a)){
+    state[i].correct=true; card.className="box q right"; fb.className="fb good";
+    fb.textContent="✅ "+pick(PRAISE)+(state[i].tries===1?" (first try!)":"");
+  } else {
+    state[i].correct=false; card.className="box q wrong"; fb.className="fb bad";
+    fb.textContent="❌ "+pick(ENCOURAGE);
+    if(state[i].tries>=2) card.querySelector(".sol").style.display="inline-block";
+  }
+  updateScore();
+}
+function hint(i){
+  var q=QUESTIONS[i], s=state[i], hb=document.getElementById("hints"+i);
+  if(s.hints<q.h.length){
+    var p=document.createElement("p"); p.textContent="💡 Hint "+(s.hints+1)+": "+q.h[s.hints]; hb.appendChild(p); s.hints++;
+  }
+  if(s.hints>=q.h.length) document.querySelector("#q"+i+" .hint").disabled=true;
+  updateScore();
+}
+function counts(){
+  var c=0,first=0,h=0;
+  state.forEach(function(s){ if(s.correct){c++; if(s.tries===1)first++;} h+=s.hints; });
+  return {correct:c,first:first,hints:h};
+}
+function updateScore(){
+  var k=counts();
+  document.getElementById("scoreText").textContent="Score: "+k.correct+" / "+QUESTIONS.length+" correct · hints used: "+k.hints;
+}
+function finish(){
+  var k=counts(), n=QUESTIONS.length, pct=Math.round(100*k.correct/n);
+  var msg;
+  if(pct===100) msg="🏆 PERFECT SCORE! Incredible work, Ace. You'd make a fantastic dermatologist! 🧴🩺";
+  else if(pct>=85) msg="🌟 Outstanding, Ace! That's a Grade 6–7 level performance!";
+  else if(pct>=65) msg="💪 Great effort, Ace! Review the ones you missed and try them again.";
+  else if(pct>=40) msg="👍 Good start, Ace! These problems are tough. Use the hints and solutions to learn the tricks, then try again.";
+  else msg="🌱 These are challenge problems, well above grade level. Every doctor learned these skills one step at a time, and your brain heals and grows stronger with practice, just like skin! Go through the worked examples and try again, Ace!";
+  var f=document.getElementById("final");
+  f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+k.correct+" / "+n+" ("+pct+"%)</h2>"+
+    "<p>Correct on the first try: "+k.first+" · Hints used: "+k.hints+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+render();
+updateScore();
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
