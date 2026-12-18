@@ -22,6 +22,11 @@ Show the total number of hints used across all questions in **both** the score b
 (requested by Kevin, 2026-12-18), e.g. "Score: 0 / 15 · Hints used: 0" in the score bar, and "Hints used: X" in the final summary.
 Each newly revealed hint counts once; clicking Hint again after all hints for a question are already shown must not increase the count.
 
+## No solution on a correct math answer (required for every math page)
+When Ace gets a math question right, do not show the solution (requested by Kevin, 2026-12-18).
+A correct answer on try 1, or on try 2 after 1 miss, must keep the solution box (the "#sol" + i element) hidden and keep the "Show solution" button hidden.
+The solution still appears automatically after 2 wrong attempts.
+
 ## Autosave (required for every lesson page)
 `assets/autosave.js` saves every text/number/textarea input, select, radio and checkbox to `localStorage`
 (keyed by page path + field id/name/DOM index), restores answers on load, and shows a small "✓ Saved" badge.

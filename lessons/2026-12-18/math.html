@@ -171,7 +171,8 @@ function checkOne(i){
   if(isCorrect(inp.value,q.a)){
     st.correct=true; card.className="box q right"; fb.className="fb good";
     fb.textContent="✅ "+PRAISE[i%PRAISE.length];
-    document.getElementById("sol"+i).style.display="block";
+    // Correct answer: do not show the solution; keep the "Show solution" button hidden too.
+    card.querySelector(".sol").style.display="none";
   } else {
     st.correct=false; card.className="box q wrong"; fb.className="fb bad";
     fb.textContent="❌ "+ENCOURAGE[(st.tries-1)%ENCOURAGE.length];
