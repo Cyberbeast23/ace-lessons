@@ -10,6 +10,13 @@ Daily practice lessons (math, reading, writing, and sometimes Cantonese). Each f
    `<!-- LESSONS-START -->` comment (newest first).
 3. Commit and push to `main`; GitHub Pages redeploys automatically.
 
+## Math solutions after 2 wrong attempts (required for every math page)
+If Ace gets a math question wrong 2 times, that question's step-by-step solution must appear automatically
+(requested by Kevin, 2026-12-18). On the 1st wrong attempt, keep the solution hidden and show the normal
+encouragement feedback. On the 2nd wrong attempt (`st.tries >= 2` in `checkOne(i)`), set
+`document.getElementById("sol"+i).style.display = "block"` and hide the redundant "Show solution" button.
+Keep autosave and all questions/answers intact.
+
 ## Autosave (required for every lesson page)
 `assets/autosave.js` saves every text/number/textarea input, select, radio and checkbox to `localStorage`
 (keyed by page path + field id/name/DOM index), restores answers on load, and shows a small "✓ Saved" badge.

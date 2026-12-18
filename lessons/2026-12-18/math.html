@@ -175,7 +175,12 @@ function checkOne(i){
   } else {
     st.correct=false; card.className="box q wrong"; fb.className="fb bad";
     fb.textContent="❌ "+ENCOURAGE[(st.tries-1)%ENCOURAGE.length];
-    if(st.tries>=2) card.querySelector(".sol").style.display="inline-block";
+    if(st.tries>=2){
+      // After 2 wrong attempts, reveal the step-by-step solution automatically.
+      document.getElementById("sol"+i).style.display="block";
+      card.querySelector(".sol").style.display="none";
+      fb.textContent+=" Here is the step-by-step solution below. Read through it, then try a similar question on your own.";
+    }
   }
   updateScore();
 }
