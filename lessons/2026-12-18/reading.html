@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading (Dec. 18): Living Cities Beneath the Waves: How Coral Reefs Thrive and Survive</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:#eef7fb;color:#162a36}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#01579b}
+  h1{color:#0277bd;font-size:2em;margin:10px 0}
+  h2{color:#00838f;margin-top:34px;border-bottom:3px solid #81d4fa;padding-bottom:4px}
+  h3{color:#01579b;margin-top:22px}
+  .box{background:#fff;border-radius:16px;padding:20px 24px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .skill{background:#e1f5fe;border-left:8px solid #0288d1}
+  .passage p{margin:14px 0}
+  .gloss{border-bottom:2px dotted #0288d1;cursor:help;font-weight:600;color:#01579b}
+  .stop{background:#fff8e1;border-left:8px solid #ffb300;border-radius:12px;padding:14px 18px;margin:18px 0}
+  .stop strong{color:#e65100}
+  .q{border-left:8px solid #90a4ae}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opts{display:grid;gap:10px;margin-top:12px}
+  .opt{text-align:left;font-size:.96em;padding:10px 14px;border:2px solid #b3e5fc;border-radius:10px;background:#f7fcff;color:#162a36;cursor:pointer;font-weight:500}
+  .opt:hover{background:#e1f5fe;border-color:#0288d1}
+  .opt.picked-right{background:#c8e6c9;border-color:#2e7d32;font-weight:bold}
+  .opt.picked-wrong{background:#ffcdd2;border-color:#c62828}
+  .fb{margin-top:10px;font-weight:bold;min-height:1em}
+  .fb.good{color:#2e7d32} .fb.bad{color:#c62828}
+  .vrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 12px;margin:10px 0;border-radius:10px;background:#f5fbff;border-left:6px solid #81d4fa}
+  .vrow.right{background:#f1f8e9;border-left-color:#43a047}
+  .vrow.wrong{background:#fff5f5;border-left-color:#e53935}
+  .vrow select{font-size:.95em;padding:6px 10px;border:2px solid #81d4fa;border-radius:8px;max-width:100%}
+  textarea{width:100%;box-sizing:border-box;font-family:inherit;font-size:.98em;padding:12px;border:2px solid #81d4fa;border-radius:10px;min-height:110px}
+  button.primary{background:#0277bd;color:#fff;border:none;border-radius:10px;padding:10px 18px;font-size:.98em;font-weight:bold;cursor:pointer}
+  button.primary:hover{background:#01579b}
+  #model{display:none;background:#e8f5e9;border-left:6px solid #43a047;padding:14px 18px;border-radius:10px;margin-top:12px}
+  #scoreBox{position:sticky;bottom:0;background:#01579b;color:#fff;border-radius:16px 16px 0 0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:30px}
+  #scoreBox button{background:#ffca28;color:#3e2723;border:none;border-radius:10px;padding:8px 16px;font-weight:bold;cursor:pointer}
+  #final{display:none;font-size:1.15em;text-align:center;border:4px solid #43a047}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="home" href="../../index.html">&larr; Back to all lessons</a>
+<h1>🪸 Reading Week 82: Living Cities Beneath the Waves</h1>
+<p><em>How Coral Reefs Thrive and Survive</em> — a marine-biology feature for Ace.</p>
+
+<div class="box skill">
+  <h3>🔎 Reading Skill: Cause-and-Effect Chains &amp; Systems Thinking</h3>
+  <p>In nature, one change rarely stops at a single effect. Instead, it triggers a <strong>cause-and-effect chain</strong> (A causes B, which causes C, which can even loop back to affect A!). Today, as you read, trace the chain: ask <em>"What caused this?"</em>, <em>"What happens next?"</em>, and <em>"Which effects are direct and which are indirect?"</em> Watch for the three yellow <strong>Chain Checks</strong> tucked into the article.</p>
+</div>
+
+<div class="box passage">
+  <h3>1. Not a Rock, Not a Plant</h3>
+  <p>From an aeroplane flying over northeastern Australia, the Great Barrier Reef looks like a turquoise ribbon painted across the sea. It stretches more than <strong>2 300 kilometres</strong> — long enough to reach from Vancouver all the way to Winnipeg — and it is the largest structure ever built by living things. Yet if Ace, Rui, and Misha pulled on snorkels and dove down for a close-up look, they would discover a surprise: those towering stony castles are not rocks or plants at all. They are built by millions of tiny, soft-bodied animals called <span class="gloss" title="A tiny, tube-shaped marine animal related to jellyfish and sea anemones that builds a hard limestone cup">coral polyps</span>.</p>
+  <p>Each polyp is only a few millimetres wide, about the size of a sesame seed, and looks like a miniature upside-down jellyfish with a ring of stinging tentacles around its mouth. By night, polyps reach out to catch drifting microscopic animals. By day, they pull inside protective cups they build from <strong>calcium carbonate</strong> — the same mineral found in chalk and seashells. Over thousands of years, generation after generation of polyps build on top of older skeletons, creating rocky reefs strong enough to break ocean storm waves.</p>
+
+  <h3>2. The Greatest Partnership in the Sea</h3>
+  <p>Most tropical reef waters are crystal clear because they contain very few floating nutrients. How, then, can a bustling city of coral grow in what is basically an underwater desert? The secret is <span class="gloss" title="A close partnership between two different species in which both sides benefit">mutualism</span>. Living right inside the clear skin of each coral polyp are millions of microscopic photosynthetic algae called <strong>zooxanthellae</strong> (zoh-oh-zan-THEL-ee). The coral gives the algae a safe, sunlit apartment and supplies carbon dioxide. In return, the algae use sunlight to make sugars and pass up to <strong>90 percent</strong> of that food straight to the coral! Those tiny algae also give healthy coral its dazzling golds, purples, and greens.</p>
+
+  <div class="stop">
+    <strong>🔗 Chain Check #1:</strong> Trace the link! Why does crystal-clear, shallow tropical water help coral reefs grow? <em>(Hint: Connect clear shallow water &rarr; sunlight &rarr; algae &rarr; coral food and skeleton-building.)</em>
+  </div>
+
+  <h3>3. Builders of Islands and White Sand</h3>
+  <p>Coral reefs cover <strong>less than 1 percent</strong> of the ocean floor, yet they provide food and shelter for about <strong>25 percent</strong> of all marine species. Sea turtles graze on seaweeds that would otherwise smother the coral; reef sharks keep fish populations balanced; and colourful parrotfish crunch dead coral with beak-like teeth to eat the algae inside, grinding the limestone into fine white beach sand. One large parrotfish can produce roughly 90 kilograms of sand in a single year!</p>
+  <p>Reefs can even reshape geography. In 1842, the naturalist <strong>Charles Darwin</strong> solved a mystery that puzzled sailors: why do ring-shaped coral islands called <span class="gloss" title="A ring-shaped coral reef or chain of islands enclosing a shallow central lagoon">atolls</span> sit in the middle of deep oceans where coral could never start growing from the dark sea floor? Darwin realized that a reef first grows around the shallow rim of a volcanic island (a <em>fringing reef</em>). Over millions of years, the heavy volcano slowly sinks, but the coral keeps growing upward toward the sunlight, forming a <em>barrier reef</em> and finally a ring-shaped <em>atoll</em> surrounding a calm turquoise <span class="gloss" title="A shallow body of coastal water sheltered from the open sea by a reef or sandbar">lagoon</span>.</p>
+
+  <div class="stop">
+    <strong>🔗 Chain Check #2:</strong> Follow Darwin's three-stage chain: <strong>Volcanic island sinks slowly &rarr; coral grows upward toward sunlight &rarr; ?</strong> Why would the coral die if the volcano sank much faster than the polyps could build?
+  </div>
+
+  <h3>4. When the Reef Turns Ghost-White</h3>
+  <p>Because the partnership between coral and algae is finely tuned, even a small rise in ocean temperature — just <strong>1 to 2 &deg;C</strong> above normal summer highs for several weeks — breaks the deal. Overheated algae start releasing harmful chemicals inside the polyp's tissues. To protect itself, the stressed coral expels its algae. Without the colourful algae inside, the coral's clear tissue reveals the stark white limestone skeleton underneath, a crisis called <strong>coral bleaching</strong>. A bleached coral is not dead yet, but it has lost its main food source. If the water cools quickly, algae can move back in and the coral recovers; if the heat lingers, the coral starves.</p>
+  <p>Warming water is not the only threat. The ocean absorbs roughly a quarter of the extra carbon dioxide humans release by burning fossil fuels. When carbon dioxide dissolves in seawater, it forms weak carbonic acid, a process called <span class="gloss" title="The gradual lowering of ocean pH as seawater absorbs extra carbon dioxide from the air">ocean acidification</span>. More acidic water reduces the carbonate building blocks polyps need to make their skeletons — like trying to build a brick house when half your bricks disappear. Add plastic pollution, muddy runoff from coastal building, and overfishing of algae-eating fish, and the reef faces rapid <span class="gloss" title="The wearing down or decline in the health and quality of a habitat">degradation</span>.</p>
+
+  <h3>5. Hope in the Coral Nurseries</h3>
+  <p>The story is not over. Scientists around the world are racing to help reefs survive. Marine biologist <strong>Ruth Gates</strong> pioneered research into "super corals" — naturally heat-tolerant corals that survived past heatwaves — and began selectively breeding them to strengthen future reefs. In underwater coral nurseries from Florida to Australia, divers hang tiny broken coral fragments on PVC "trees" where they grow fast in clean currents before being glued back onto damaged reefs. Meanwhile, countries are creating <strong>marine protected areas</strong> where fishing and pollution are restricted, giving parrotfish and sea turtles room to keep the reef clean. Every reef-saving effort works on two fronts at once: local <span class="gloss" title="The process of repairing and bringing back a damaged ecosystem">restoration</span> buys time, while cutting global greenhouse-gas emissions cools the sea for good.</p>
+
+  <div class="stop">
+    <strong>🔗 Chain Check #3:</strong> Look at paragraph 5. How does protecting parrotfish and sea turtles indirectly help coral polyps survive? Trace the cause-and-effect chain!
+  </div>
+</div>
+
+<h2>Part 1: Comprehension &amp; Systems Thinking (8 Questions)</h2>
+<div id="mc"></div>
+
+<h2>Part 2: Vocabulary in Context (6 Words)</h2>
+<div class="box">
+  <p>Match each word from the article to its best meaning, then click <strong>Check Vocabulary</strong>.</p>
+  <div id="vocab"></div>
+  <button type="button" class="primary" id="checkVocab">Check Vocabulary</button>
+  <div class="fb" id="vocabFb"></div>
+</div>
+
+<h2>Part 3: Short-Answer Challenge</h2>
+<div class="box">
+  <p><strong>Prompt:</strong> Ace is explaining coral bleaching to Rui and Misha. In 3–5 clear sentences, trace the <strong>cause-and-effect chain</strong> from warmer ocean water to a bleached reef — and explain one way scientists or communities can break the chain of reef degradation.</p>
+  <textarea id="shortAns" placeholder="Write your 3–5 sentence explanation here..."></textarea>
+  <div style="margin-top:10px">
+    <button type="button" class="primary" id="showModel">Compare with Model Answer</button>
+  </div>
+  <div id="model">
+    <strong>Model Answer:</strong> When ocean water stays 1 to 2 &deg;C warmer than normal for weeks, the symbiotic algae inside coral polyps become stressed and release harmful chemicals. To protect themselves, the polyps expel the algae, leaving their clear tissues over a white limestone skeleton — a process called coral bleaching. Without the algae supplying up to 90% of their food, the corals can starve if the water does not cool down soon. Communities and scientists can help break the chain of degradation by cutting greenhouse-gas emissions to slow ocean warming, protecting algae-eating parrotfish and sea turtles, and replanting heat-tolerant corals from underwater nurseries.
+  </div>
+</div>
+
+<div id="scoreBox">
+  <div id="scoreText">Comprehension: 0 / 8 · Vocabulary: - / 6</div>
+  <button type="button" id="finishBtn">Finish &amp; See Final Score 🏁</button>
+</div>
+<div class="box" id="final"></div>
+</div>
+
+<script>
+var MC = [
+  {q:"1. What actually builds the stony structure of a coral reef?",
+   opts:["Hard underwater plants that turn into rock when they die","Tiny soft-bodied animals called coral polyps that secrete calcium carbonate cups","Volcanic lava that cools into colourful branches","Schools of parrotfish packing beach sand together"],
+   a:1, exp:"Coral polyps are tiny animals that build protective cups of calcium carbonate; over thousands of years their skeletons form massive reefs."},
+  {q:"2. Why is the relationship between coral polyps and zooxanthellae called mutualism?",
+   opts:["Both live in deep, dark water where no predators can reach them","The coral eats the algae whenever food is scarce","Both partners benefit: the coral gives shelter and carbon dioxide, and the algae supply up to 90% of the coral's food","Neither partner depends on sunlight to survive"],
+   a:2, exp:"Mutualism means both species benefit — the algae get a safe sunlit home and CO₂, while the coral receives food and colour."},
+  {q:"3. According to Charles Darwin's atoll theory, what is the correct order of reef stages as a volcanic island slowly sinks?",
+   opts:["Atoll → barrier reef → fringing reef","Barrier reef → atoll → fringing reef","Fringing reef → barrier reef → atoll","Lagoon → fringing reef → volcano"],
+   a:2, exp:"A fringing reef grows around the island shore, becomes a barrier reef as the island sinks, and ends as a ring-shaped atoll around a lagoon."},
+  {q:"4. What is the DIRECT cause of a coral turning ghost-white during a bleaching event?",
+   opts:["The coral expels its colourful algae because the overheated algae release harmful chemicals","Salt crystals freeze onto the outside of the reef","Parrotfish scrape all the colour off the polyps","Carbonic acid instantly paints the limestone white"],
+   a:0, exp:"Stressed by heat, the coral expels its colourful zooxanthellae, revealing the white calcium-carbonate skeleton beneath its clear tissue."},
+  {q:"5. Why does the author compare ocean acidification to 'trying to build a brick house when half your bricks disappear'?",
+   opts:["Because acid rain melts beach sand into mud","Because more acidic seawater reduces the carbonate building blocks polyps need to grow skeletons","Because coral polyps only live inside sunken brick ships","Because warmer water makes limestone float away"],
+   a:1, exp:"Ocean acidification lowers the availability of carbonate ions — the 'bricks' polyps need to construct calcium-carbonate skeletons."},
+  {q:"6. Which cause-and-effect chain best explains why overfishing parrotfish and sea turtles harms coral reefs?",
+   opts:["Fewer grazers → seaweeds grow unchecked → seaweeds smother coral polyps","Fewer grazers → water gets colder → coral freezes","Fewer grazers → volcanoes sink faster → atolls vanish","Fewer grazers → sunlight disappears → water turns muddy"],
+   a:0, exp:"Parrotfish and sea turtles graze on seaweeds; without them, seaweeds can overgrow and smother the coral."},
+  {q:"7. What was Ruth Gates's key idea for helping reefs survive a warmer future?",
+   opts:["Moving all coral reefs into freshwater lakes","Replacing living coral with plastic statues","Studying and breeding naturally heat-tolerant 'super corals' to strengthen future reefs","Stopping all ocean currents around the Great Barrier Reef"],
+   a:2, exp:"Ruth Gates studied corals that naturally survived heatwaves and worked on selectively breeding heat-tolerant corals."},
+  {q:"8. What is the author's main takeaway in Section 5 about saving coral reefs?",
+   opts:["Coral nurseries alone can solve ocean warming without any other changes","Bleached corals are always dead and cannot recover","Saving reefs requires both local restoration (nurseries, protected areas) and cutting global greenhouse-gas emissions","Reefs are too small to matter to ocean biodiversity"],
+   a:2, exp:"Section 5 emphasizes acting on two fronts: local restoration buys time while cutting greenhouse-gas emissions tackles the root cause."}
+];
+
+var VOCAB = [
+  {w:"polyp", def:"A tiny, soft-bodied marine animal that builds a hard limestone cup"},
+  {w:"mutualism", def:"A partnership between two species in which both sides benefit"},
+  {w:"atoll", def:"A ring-shaped coral reef enclosing a shallow central lagoon"},
+  {w:"lagoon", def:"A shallow, calm body of water sheltered from the open sea by a reef"},
+  {w:"acidification", def:"The lowering of ocean pH as seawater absorbs extra carbon dioxide"},
+  {w:"restoration", def:"The process of repairing and bringing back a damaged ecosystem"}
+];
+var VOCAB_TOTAL = VOCAB.length;
+var DEFS = VOCAB.map(function(v){return v.def;}).sort();
+
+var mcState = [], vocabScore = 0, vocabChecked = false;
+function buildMC(){
+  var box=document.getElementById("mc");
+  MC.forEach(function(item,i){
+    mcState.push({answered:false,firstRight:false});
+    var d=document.createElement("div"); d.className="box q"; d.id="mc"+i;
+    var h="<div><strong>"+item.q+"</strong></div><div class='opts'>";
+    item.opts.forEach(function(o,j){ h+="<button type='button' class='opt' data-i='"+i+"' data-j='"+j+"'>"+o+"</button>"; });
+    h+="</div><div class='fb' id='mcfb"+i+"'></div>";
+    d.innerHTML=h; box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest(".opt"); if(!b) return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), item=MC[i], st=mcState[i], card=document.getElementById("mc"+i), fb=document.getElementById("mcfb"+i);
+    if(!st.answered){ st.answered=true; st.firstRight=(j===item.a); }
+    if(j===item.a){
+      b.classList.add("picked-right"); card.className="box q right"; fb.className="fb good";
+      fb.textContent="✅ Correct! "+item.exp;
+    } else {
+      b.classList.add("picked-wrong"); card.className="box q wrong"; fb.className="fb bad";
+      fb.textContent="❌ Not quite — check the passage and try another option!";
+    }
+    updateScore();
+  });
+}
+function buildVocab(){
+  var box=document.getElementById("vocab");
+  VOCAB.forEach(function(v,i){
+    var d=document.createElement("div"); d.className="vrow"; d.id="vf"+i;
+    var opts="<option value=''>-- Choose meaning --</option>"+DEFS.map(function(df){return "<option value='"+df.replace(/'/g,"&#39;")+"'>"+df+"</option>";}).join("");
+    d.innerHTML="<strong style='min-width:140px'>"+v.w+"</strong> <select id='vs"+i+"'>"+opts+"</select> <span id='vfk"+i+"'></span>";
+    box.appendChild(d);
+  });
+}
+function checkVocab(){
+  var score=0, blank=0;
+  VOCAB.forEach(function(v,i){
+    var val=document.getElementById("vs"+i).value;
+    if(!val) blank++;
+    var ok=(val===v.def);
+    if(ok) score++;
+    document.getElementById("vf"+i).className="vrow "+(ok?"right":"wrong");
+    document.getElementById("vfk"+i).textContent=ok?"✅":"❌";
+  });
+  vocabScore=score; vocabChecked=true;
+  var fb=document.getElementById("vocabFb");
+  if(score===VOCAB_TOTAL){ fb.className="fb good"; fb.textContent="🌟 "+score+" / "+VOCAB_TOTAL+". Perfect! You know your reef vocabulary, Ace! 🪸"; }
+  else { fb.className="fb bad"; fb.textContent=score+" / "+VOCAB_TOTAL+" correct"+(blank?" ("+blank+" left blank)":"")+". Fix the ❌ ones and check again!"; }
+  updateScore();
+}
+function scores(){
+  var mc=0,answered=0; mcState.forEach(function(s){ if(s.firstRight) mc++; if(s.answered) answered++; });
+  return {mc:mc,answered:answered,vocab:vocabScore};
+}
+function updateScore(){
+  var s=scores();
+  document.getElementById("scoreText").textContent="Comprehension: "+s.mc+" / "+MC.length+" · Vocabulary: "+(vocabChecked?s.vocab:"-")+" / "+VOCAB_TOTAL;
+}
+function finish(){
+  if(!vocabChecked) checkVocab();
+  var s=scores(), total=MC.length+VOCAB_TOTAL, got=s.mc+s.vocab, pct=Math.round(100*got/total);
+  var msg = pct===100 ? "🏆 A perfect score! Outstanding systems thinking, Ace!" :
+            pct>=80 ? "🌟 Fantastic work, Ace! You read like a Grade 7 marine scientist!" :
+            pct>=60 ? "💪 Solid effort, Ace! Reread the sections for the questions you missed." :
+                      "🌱 This was a rich science article. Read it once more slowly and retry!";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+got+" / "+total+" ("+pct+"%)</h2>"+
+    "<p>Comprehension (first tries): "+s.mc+" / "+MC.length+(s.answered<MC.length?" (you skipped "+(MC.length-s.answered)+")":"")+"<br>Vocabulary: "+s.vocab+" / "+VOCAB_TOTAL+"</p><p>"+msg+"</p>"+
+    "<p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+buildMC(); buildVocab(); updateScore();
+document.getElementById("checkVocab").addEventListener("click",checkVocab);
+document.getElementById("finishBtn").addEventListener("click",finish);
+document.getElementById("showModel").addEventListener("click",function(){document.getElementById("model").style.display="block";});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
