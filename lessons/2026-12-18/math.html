@@ -67,7 +67,7 @@
 <div id="questions"></div>
 
 <div id="scoreBox">
-  <div id="scoreText">Score: 0 / 15</div>
+  <div id="scoreText">Score: 0 / 15 · Hints used: 0</div>
   <button type="button" id="finishBtn">Finish &amp; See Final Score 🏁</button>
 </div>
 <div class="box" id="final"></div>
@@ -190,12 +190,17 @@ function showHint(i){
     var p=document.createElement("p"); p.innerHTML="💡 <strong>Hint "+(st.hints+1)+":</strong> "+q.h[st.hints];
     hbox.appendChild(p); st.hints++;
   } else {
+    // All hints for this question are already shown: do not count again.
     document.getElementById("q"+i).querySelector(".sol").style.display="inline-block";
   }
+  updateScore();
+}
+function totalHints(){
+  return state.reduce(function(t,s){return t+s.hints;},0);
 }
 function updateScore(){
   var n=state.filter(function(s){return s.correct;}).length;
-  document.getElementById("scoreText").textContent="Score: "+n+" / "+QUESTIONS.length;
+  document.getElementById("scoreText").textContent="Score: "+n+" / "+QUESTIONS.length+" · Hints used: "+totalHints();
 }
 function finish(){
   QUESTIONS.forEach(function(_,i){ if(document.getElementById("in"+i).value.trim() && !state[i].correct) checkOne(i); });
@@ -205,10 +210,11 @@ function finish(){
             pct>=60 ? "💪 Solid effort, Ace! Check the solutions on the ones you missed and try them again." :
                       "🌱 Circle formulas take practice! Review the mini-lesson at the top and retry the tricky ones.";
   var f=document.getElementById("final"); f.style.display="block";
-  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+n+" / "+QUESTIONS.length+" ("+pct+"%)</h2><p>"+msg+"</p><p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+n+" / "+QUESTIONS.length+" ("+pct+"%)</h2><p><strong>Hints used: "+totalHints()+"</strong></p><p>"+msg+"</p><p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
   f.scrollIntoView({behavior:"smooth"});
 }
 render();
+updateScore();
 document.getElementById("questions").addEventListener("click",function(e){
   var b=e.target.closest("button"); if(!b) return;
   var i=+b.getAttribute("data-i");

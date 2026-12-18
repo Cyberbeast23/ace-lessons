@@ -17,6 +17,11 @@ encouragement feedback. On the 2nd wrong attempt (`st.tries >= 2` in `checkOne(i
 `document.getElementById("sol"+i).style.display = "block"` and hide the redundant "Show solution" button.
 Keep autosave and all questions/answers intact.
 
+## Math hint counter (required for every math page)
+Show the total number of hints used across all questions in **both** the score bar and the final summary
+(requested by Kevin, 2026-12-18), e.g. "Score: 0 / 15 · Hints used: 0" in the score bar, and "Hints used: X" in the final summary.
+Each newly revealed hint counts once; clicking Hint again after all hints for a question are already shown must not increase the count.
+
 ## Autosave (required for every lesson page)
 `assets/autosave.js` saves every text/number/textarea input, select, radio and checkbox to `localStorage`
 (keyed by page path + field id/name/DOM index), restores answers on load, and shows a small "✓ Saved" badge.
