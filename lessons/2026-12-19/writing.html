@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing (Dec. 19): Museum Audio-Guide Script — Walking Through Pompeii!</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f3f9;color:#231f2e}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#512da8}
+  h1{color:#4527a0;font-size:2em;margin:10px 0}
+  h2{color:#512da8;margin-top:34px;border-bottom:3px solid #d1c4e9;padding-bottom:4px}
+  h3{color:#4527a0}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .model{background:#faf7ff;border-left:8px solid #673ab7}
+  .mini{background:#fff8e1;border-left:8px solid #f9a825}
+  .scorebar{position:sticky;top:0;z-index:10;background:#4527a0;color:#fff;padding:10px 18px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+  .btn{background:#ffe082;color:#231f2e;border:none;border-radius:10px;padding:8px 16px;font-weight:bold;font-size:.95em;cursor:pointer}
+  .btn.primary{background:#5e35b1;color:#fff}
+  .btn.danger{background:#ffcdd2;color:#b71c1c}
+  label.field{display:block;font-weight:bold;color:#4527a0;margin-top:14px}
+  input[type=text],textarea{width:100%;box-sizing:border-box;font-size:.95em;padding:10px 12px;border:2px solid #d1c4e9;border-radius:10px;font-family:inherit;line-height:1.5;margin-top:4px}
+  textarea{min-height:105px}
+  .checklist label{display:block;margin:6px 0;cursor:pointer}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#673ab7;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32}
+  .fb.bad{color:#c62828}
+  .preview{background:#ede7f6;border-radius:12px;padding:16px;white-space:pre-wrap;display:none;margin-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="home" href="../../index.html">&larr; Back to Ace's Lesson Hub</a>
+  <h1>✍️ Writing (Dec. 19): Museum Audio-Guide Script — Walking Through Pompeii!</h1>
+  <p><strong>Saturday, December 19, 2026 &middot; Informational &amp; Vivid Scriptwriting + Grammar Clinic (Grade 5&ndash;7)</strong></p>
+
+  <div class="scorebar">
+    <span id="statusText">Words written: 0 &middot; Grammar Clinic: 0 / 6</span>
+    <button type="button" class="btn" id="previewBtn">🎧 Preview Full Script</button>
+  </div>
+
+  <div class="box">
+    <h2 style="margin-top:0;border:none">🎧 Today's Writing Mission</h2>
+    <p>Imagine you, Rui, and Misha have been hired by a Canadian museum to write a <strong>4-stop audio-guide script</strong> for its new Pompeii exhibition. Unlike a textbook, an audio guide speaks directly to visitors ("Look down at the glass case in front of you..."), uses sharp <strong>sensory details</strong>, and weaves in a real <strong>primary-source quote</strong> smoothly.</p>
+  </div>
+
+  <div class="box model">
+    <h3 style="margin-top:0">🌟 Model Audio-Guide Stop (by Ace, with Rui &amp; Misha's Exhibit Notes)</h3>
+    <p><strong>[SOUND EFFECT: Soft crackling of a wood-fired oven, then footsteps on stone]</strong></p>
+    <p><strong>NARRATOR (Ace):</strong> Welcome to Stop 4: <em>The Bakery of Modestus</em>. Step closer to the glass case on your left. Do you see that dark, round loaf scored into eight neat wedges? It looks like a charcoal hockey puck, yet nearly two thousand years ago it was a warm loaf of Roman bread rising inside a brick oven. On that fateful day in 79 CE, bakers had just slid 81 loaves into the oven when volcanic pumice began rattling against the roof tiles.</p>
+    <p>Across the bay, 17-year-old eyewitness Pliny the Younger described the towering cloud as "like an umbrella pine, for it rose to a great height on a sort of trunk and then split off into branches." Within hours, superheated ash sealed the bakery shut, carbonizing the bread instead of burning it away. Today, archaeologists study loaves like this to learn what ordinary Romans ate — and why preserving delicate artefacts matters for future generations. When you are ready, press <strong>5</strong> to walk toward the Roman Forum.</p>
+  </div>
+
+  <h2>Your 4-Stop Pompeii Audio-Guide Script</h2>
+  <div class="box">
+    <p style="margin-top:0">Pick your own Pompeii gallery stops (for example: <em>The Street-Food Counter (Thermopolium)</em>, <em>Pliny's Letter</em>, <em>Fiorelli's Plaster Casts</em>, or <em>The Carbonized Scrolls of Herculaneum</em>). Your writing saves automatically as you type!</p>
+
+    <label class="field" for="wTitle">Exhibition Title &amp; Sound Effect Cue</label>
+    <input type="text" id="wTitle" placeholder="e.g. Voices Beneath the Ash — [SFX: Distant rumble and waves on the Bay of Naples]">
+
+    <label class="field" for="wStop1">Stop 1: Welcome &amp; Scene-Setting Hook (address the visitor directly; set the scene in 79 CE)</label>
+    <textarea id="wStop1" placeholder="Welcome to Stop 1... Step closer and imagine..."></textarea>
+
+    <label class="field" for="wStop2">Stop 2: Daily Life Artefact (use at least 3 vivid sensory details — sight, sound, smell, or texture)</label>
+    <textarea id="wStop2" placeholder="Look inside the centre display case..."></textarea>
+
+    <label class="field" for="wStop3">Stop 3: Eyewitness Voice (integrate a short quote from Pliny the Younger using a signal phrase and accurate quotation marks)</label>
+    <textarea id="wStop3" placeholder="Across the bay, eyewitness Pliny the Younger wrote that..."></textarea>
+
+    <label class="field" for="wStop4">Stop 4: Modern Science &amp; Closing Takeaway (explain how archaeology or X-ray scans protect history, and give a memorable sign-off)</label>
+    <textarea id="wStop4" placeholder="Nearly two thousand years later, scientists and archaeologists..."></textarea>
+
+    <div class="checklist" style="margin-top:16px;padding-top:12px;border-top:2px dashed #d1c4e9">
+      <strong>Self-Check Before You Finish:</strong>
+      <label><input type="checkbox" id="ck1"> I spoke directly to the museum visitor ("Look...", "Step closer...", "Imagine...").</label>
+      <label><input type="checkbox" id="ck2"> I included at least 3 vivid sensory details.</label>
+      <label><input type="checkbox" id="ck3"> I introduced a primary-source quote with a signal phrase and correct punctuation.</label>
+      <label><input type="checkbox" id="ck4"> I used Canadian spelling (e.g. <em>archaeologist, artefact, centre, colour, metres, harbour</em>).</label>
+    </div>
+
+    <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+      <button type="button" class="btn primary" id="previewBtn2">🎧 Preview Combined Script</button>
+      <button type="button" class="btn danger" id="resetBtn">🗑️ Clear My Script</button>
+    </div>
+    <div id="previewBox" class="preview"></div>
+  </div>
+
+  <h2>Mini-Lesson: Integrating Quotations &amp; Canadian Spelling</h2>
+  <div class="box mini">
+    <ul>
+      <li><strong>Signal phrase + comma:</strong> Put a comma after verbs like <em>wrote</em> or <em>explained</em> before a full quoted sentence.<br>
+        <em>Example:</em> Pliny the Younger wrote, "In places it looked white, elsewhere blotched and dirty."</li>
+      <li><strong>Woven quote (no comma after "that"):</strong> When you weave a phrase right into your own sentence using <em>that</em> or <em>as</em>, skip the comma.<br>
+        <em>Example:</em> Rui noticed that Pliny described the cloud as "like an umbrella pine."</li>
+      <li><strong>Commas and periods inside quotation marks:</strong> In Canadian and North American style, periods and commas go <strong>inside</strong> the closing quotation mark.</li>
+      <li><strong>Canadian spelling watch:</strong> <em>archaeology / archaeologist</em> (ae), <em>artefact</em> (e), <em>centre / metres / amphitheatre</em> (-re), <em>colour / harbour</em> (-our).</li>
+    </ul>
+  </div>
+
+  <h2>Grammar Clinic (6 Questions)</h2>
+  <div id="clinic"></div>
+</div>
+
+<script>
+var FIELDS = ["wTitle","wStop1","wStop2","wStop3","wStop4"];
+function countWords(){
+  var txt = FIELDS.map(function(id){ return document.getElementById(id).value; }).join(" ").trim();
+  return txt ? txt.split(/\s+/).length : 0;
+}
+function updateStatus(){
+  var g = clinicState.filter(function(s){return s.firstRight;}).length;
+  document.getElementById("statusText").textContent = "Words written: "+countWords()+" · Grammar Clinic: "+g+" / "+CLINIC.length;
+}
+FIELDS.forEach(function(id){
+  document.getElementById(id).addEventListener("input", updateStatus);
+});
+
+function showPreview(){
+  var box = document.getElementById("previewBox");
+  var parts = [
+    "🎧 " + (document.getElementById("wTitle").value.trim() || "(Untitled Audio Guide)"),
+    "\n--- STOP 1: WELCOME ---\n" + (document.getElementById("wStop1").value.trim() || "(Not written yet)"),
+    "\n--- STOP 2: DAILY LIFE ARTEFACT ---\n" + (document.getElementById("wStop2").value.trim() || "(Not written yet)"),
+    "\n--- STOP 3: EYEWITNESS VOICE ---\n" + (document.getElementById("wStop3").value.trim() || "(Not written yet)"),
+    "\n--- STOP 4: MODERN SCIENCE & TAKEAWAY ---\n" + (document.getElementById("wStop4").value.trim() || "(Not written yet)")
+  ];
+  box.textContent = parts.join("\n");
+  box.style.display = "block";
+  box.scrollIntoView({behavior:"smooth"});
+}
+document.getElementById("previewBtn").addEventListener("click", showPreview);
+document.getElementById("previewBtn2").addEventListener("click", showPreview);
+
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Are you sure you want to clear all of your Pompeii audio-guide script? This cannot be undone.")) return;
+  FIELDS.forEach(function(id){
+    var el = document.getElementById(id);
+    el.value = "";
+    el.dispatchEvent(new Event("input", {bubbles:true}));
+  });
+  ["ck1","ck2","ck3","ck4"].forEach(function(id){
+    var el = document.getElementById(id);
+    el.checked = false;
+    el.dispatchEvent(new Event("change", {bubbles:true}));
+  });
+  document.getElementById("previewBox").style.display = "none";
+  updateStatus();
+});
+
+var CLINIC = [
+  {q:"Which sentence punctuates the direct quotation correctly?",
+   opts:[
+     'Misha said "The pumice layer was nearly three metres deep".',
+     'Misha said, "The pumice layer was nearly three metres deep."',
+     'Misha said, "The pumice layer was nearly three metres deep".'
+   ], a:1},
+  {q:"Which sentence weaves a short quote into the sentence smoothly (no unnecessary comma after <em>that</em>)?",
+   opts:[
+     'Ace explained that Pliny compared the cloud to "an umbrella pine."',
+     'Ace explained that, Pliny compared the cloud to "an umbrella pine."',
+     'Ace explained that Pliny compared the cloud to, "an umbrella pine".'
+   ], a:0},
+  {q:"Pick the sentence with correct <strong>Canadian spelling</strong>:",
+   opts:[
+     'The archeologist measured the amphitheater in meters near the harbor.',
+     'The archaeologist measured the amphitheatre in metres near the harbour.',
+     'The archaeologist measured the amphitheater in metres near the harbor.'
+   ], a:1},
+  {q:"Which sentence uses an <strong>active, engaging voice</strong> best suited for a museum audio guide?",
+   opts:[
+     'The charred loaf of bread was looked at by visitors in the gallery.',
+     'Step closer and examine the charred loaf of bread sealed inside this glass case.',
+     'It is noted by archaeologists that bread was baked in ovens.'
+   ], a:1},
+  {q:"Choose the correctly punctuated sentence using a <strong>colon</strong> to introduce a formal quote:",
+   opts:[
+     'Pliny the Younger captured the terrifying sky in one vivid line: "In places it looked white, elsewhere blotched and dirty."',
+     'Pliny the Younger captured: "In places it looked white, elsewhere blotched and dirty."',
+     'Pliny the Younger wrote: that "In places it looked white, elsewhere blotched and dirty."'
+   ], a:0},
+  {q:"Which sentence uses <strong>its</strong> vs. <strong>it's</strong> correctly?",
+   opts:[
+     "Pompeii lost it's roofs under the ash, and its amazing how much survived.",
+     "Pompeii lost its roofs under the ash, and it's amazing how much survived.",
+     "Pompeii lost its' roofs under the ash, and it's amazing how much survived."
+   ], a:1}
+];
+
+var clinicState = [];
+var cBox = document.getElementById("clinic");
+CLINIC.forEach(function(item, i){
+  clinicState.push({done:false, firstRight:false});
+  var d = document.createElement("div"); d.className = "box q"; d.id = "c"+i;
+  d.innerHTML = '<div><strong>'+(i+1)+'.</strong> '+item.q+'</div>' +
+    item.opts.map(function(o,j){ return '<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+o+'</button>'; }).join("") +
+    '<div class="fb" id="cfb'+i+'"></div>';
+  cBox.appendChild(d);
+});
+cBox.addEventListener("click", function(e){
+  var b = e.target.closest("button.opt"); if(!b) return;
+  var i = +b.getAttribute("data-i"), j = +b.getAttribute("data-j");
+  var st = clinicState[i], card = document.getElementById("c"+i), fb = document.getElementById("cfb"+i);
+  if(j === CLINIC[i].a){
+    if(!st.done) st.firstRight = true;
+    st.done = true; b.classList.add("sel-right"); card.className = "box q right";
+    fb.className = "fb good"; fb.textContent = "✅ Crisp grammar, Ace!";
+  } else {
+    st.done = true; b.classList.add("sel-wrong"); card.className = "box q wrong";
+    fb.className = "fb bad"; fb.textContent = "❌ Check the Mini-Lesson above and try again.";
+  }
+  updateStatus();
+});
+updateStatus();
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

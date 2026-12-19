@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cantonese (Dec. 19): Volcanoes, History &amp; Museums (火山、歷史同博物館)</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f5f0eb;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#bf360c}
+  h1{color:#e65100;font-size:2em;margin:10px 0}
+  h2{color:#ef6c00;margin-top:36px;border-bottom:3px solid #ffcc80;padding-bottom:4px}
+  h3{color:#ef6c00}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .char{font-size:2.2em;font-weight:bold;color:#e65100;line-height:1.2}
+  .jyut{font-family:Consolas,"Courier New",monospace;background:#fff3e0;padding:2px 8px;border-radius:8px;font-size:1.05em}
+  .card{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;align-items:center;border-left:8px solid #ef6c00;padding-left:14px}
+  .card .meta{grid-column:2}
+  .ex{margin-top:8px;background:#fff3e0;border-radius:10px;padding:8px 12px;font-size:.95em}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ffb74d;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32}
+  .fb.bad{color:#c62828}
+  .scorebar{position:sticky;top:0;z-index:10;background:#e65100;color:#fff;padding:10px 18px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+  .scorebar button,.btn{background:#ffe082;color:#2c2416;border:none;border-radius:10px;padding:8px 16px;font-weight:bold;font-size:.95em;cursor:pointer}
+  .btn.primary{background:#ef6c00;color:#fff}
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+  .match-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #e0e0e0}
+  select{font-size:.95em;padding:6px 10px;border:2px solid #ffcc80;border-radius:8px;font-family:inherit;background:#fff}
+  input[type=text]{font-size:1em;padding:7px 12px;border:2px solid #ffcc80;border-radius:8px;width:220px;font-family:inherit}
+  .dialogue p{margin:8px 0}
+  .speaker{font-weight:bold;color:#bf360c}
+  #final{display:none;background:#fff8e1;border:3px solid #ef6c00}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="home" href="../../index.html">&larr; Back to Ace's Lesson Hub</a>
+  <h1>🗣️ Cantonese (Dec. 19): Volcanoes, History &amp; Museums</h1>
+  <p><strong>火山、歷史同博物館</strong> &middot; <em>fo2 saan1, lik6 si2 tung4 bok3 mat6 gun2</em></p>
+
+  <div class="box tipbox">
+    <p style="margin-top:0"><strong>Hi Ace!</strong> Today we are exploring <strong>Pompeii</strong>, an ancient Roman city buried by Mount Vesuvius in 79 CE. Tap <strong>Hear model</strong> on each card to listen to the Hong Kong Cantonese pronunciation, then tap <strong>Record</strong> to practise saying it yourself and compare!</p>
+    <div class="toolbar">
+      <button type="button" class="btn primary" id="playAll">▶️ Play all 8 words</button>
+      <button type="button" class="btn" id="stopAudio">⏹️ Stop</button>
+    </div>
+  </div>
+
+  <div class="scorebar">
+    <span id="scoreText">Match: -/8 &middot; Situations: 0/4 &middot; Jyutping: 0/4</span>
+    <button type="button" id="finishBtn">Finish &amp; See Score 🏁</button>
+  </div>
+
+  <h2>1. Today's 8 New Words &amp; Phrases</h2>
+  <div id="cards"></div>
+
+  <h2>2. Mini-Dialogue: At the Pompeii Exhibit (喺龐貝展覽)</h2>
+  <div class="box dialogue">
+    <p><span class="speaker">Ace:</span> Rui、Misha，我哋今日去<strong>博物館</strong>睇<strong>古代</strong>龐貝嘅展覽！<br>
+    <span class="jyut">Rui, Misha, ngo5 dei6 gam1 jat6 heoi3 bok3 mat6 gun2 tai2 gu2 doi6 pong4 bui3 ge3 zin2 laam5!</span><br>
+    <em>"Rui, Misha, today we're going to the museum to see the ancient Pompeii exhibit!"</em></p>
+
+    <p><span class="speaker">Rui:</span> 係呀！兩千年前，維蘇威<strong>火山爆發</strong>，好多<strong>火山灰</strong>落咗落嚟。<br>
+    <span class="jyut">hai6 aa3! loeng5 cin1 nin4 cin4, wai4 sou1 wai1 fo2 saan1 baau3 faat3, hou2 do1 fo2 saan1 fui1 lok6 zo2 lok6 lai4.</span><br>
+    <em>"Yes! Two thousand years ago, Mount Vesuvius erupted, and lots of volcanic ash fell down."</em></p>
+
+    <p><span class="speaker">Misha:</span> 雖然成個城市被<strong>埋藏</strong>咗，但係好多嘢都<strong>保存</strong>得好好。<br>
+    <span class="jyut">seoi1 jin4 seng4 go3 sing4 si5 bei6 maai4 cong4 zo2, daan6 hai6 hou2 do1 je5 dou1 bou2 cyun4 dak1 hou2 hou2.</span><br>
+    <em>"Even though the whole city was buried, so many things were preserved really well."</em></p>
+
+    <p><span class="speaker">Ace:</span> 呢段<strong>歷史</strong>真係好有趣！<br>
+    <span class="jyut">ni1 dyun6 lik6 si2 zan1 hai6 hou2 jau5 ceoi3!</span><br>
+    <em>"This piece of history is really interesting!"</em></p>
+  </div>
+
+  <h2>3. Match the Characters to English</h2>
+  <div class="box">
+    <div id="matchBox"></div>
+    <p style="margin-bottom:0"><button type="button" class="btn primary" id="checkMatchBtn">Check Matching</button> <span id="matchFb" class="fb"></span></p>
+  </div>
+
+  <h2>4. Which Word Fits the Situation?</h2>
+  <div id="mcBox"></div>
+
+  <h2>5. Type the Jyutping (with Tone Numbers)</h2>
+  <p>Type the Jyutping for each word below (spaces between syllables, tone numbers 1&ndash;6).</p>
+  <div id="fillBox"></div>
+
+  <div class="box" id="final"></div>
+</div>
+
+<script>
+var WORDS = [
+  {ch:"火山", jy:"fo2 saan1", en:"volcano", audio:"../../audio/cantonese/646-fo2-saan1-volcano.mp3",
+   ex:"呢座火山好大。(ni1 zo6 fo2 saan1 hou2 daai6.) — This volcano is huge.",
+   tip:"Literally 'fire' (火 fo2) + 'mountain' (山 saan1)!"},
+  {ch:"火山灰", jy:"fo2 saan1 fui1", en:"volcanic ash", audio:"../../audio/cantonese/647-fo2-saan1-fui1-volcanic-ash.mp3",
+   ex:"火山灰蓋住咗成個城市。(fo2 saan1 fui1 koi3 zyu6 zo2 seng4 go3 sing4 si5.) — Volcanic ash covered the whole city.",
+   tip:"Just add 灰 (fui1, ash/grey) to 火山 (fo2 saan1)!"},
+  {ch:"爆發", jy:"baau3 faat3", en:"to erupt / burst out", audio:"../../audio/cantonese/648-baau3-faat3-erupt.mp3",
+   ex:"維蘇威火山喺公元79年爆發。(wai4 sou1 wai1 fo2 saan1 hai2 gung1 jyun4 cat1 sap6 gau2 nin4 baau3 faat3.) — Mount Vesuvius erupted in 79 CE.",
+   tip:"Both tones are mid-level 3 (baau3 faat3) with crisp -t ending on faat3."},
+  {ch:"歷史", jy:"lik6 si2", en:"history", audio:"../../audio/cantonese/649-lik6-si2-history.mp3",
+   ex:"Ace 同 Rui 都好鍾意讀歷史。(Ace tung4 Rui dou1 hou2 zung1 ji3 duk6 lik6 si2.) — Ace and Rui both love studying history.",
+   tip:"lik6 (low checked tone 6) + si2 (high rising tone 2)."},
+  {ch:"博物館", jy:"bok3 mat6 gun2", en:"museum", audio:"../../audio/cantonese/650-bok3-mat6-gun2-museum.mp3",
+   ex:"Misha 喺博物館見到羅馬硬幣。(Misha hai2 bok3 mat6 gun2 gin3 dou2 lo4 maa5 ngaang6 bai6.) — Misha saw Roman coins at the museum.",
+   tip:"館 (gun2) means 'hall' or 'building' (just like 圖書館 library!)."},
+  {ch:"古代", jy:"gu2 doi6", en:"ancient / long ago", audio:"../../audio/cantonese/651-gu2-doi6-ancient.mp3",
+   ex:"古代羅馬人好叻起路。(gu2 doi6 lo4 maa5 jan4 hou2 lek1 hei2 lou6.) — Ancient Romans were great at building roads.",
+   tip:"古 (gu2, old/ancient) + 代 (doi6, era/generation)."},
+  {ch:"埋藏", jy:"maai4 cong4", en:"buried / hidden underground", audio:"../../audio/cantonese/652-maai4-cong4-buried.mp3",
+   ex:"好多寶物埋藏喺地底。(hou2 do1 bou2 mat6 maai4 cong4 hai2 dei6 dai2.) — Many treasures are buried underground.",
+   tip:"Both syllables use low falling tone 4 (maai4 cong4)."},
+  {ch:"保存", jy:"bou2 cyun4", en:"to preserve / keep safe", audio:"../../audio/cantonese/653-bou2-cyun4-preserve.mp3",
+   ex:"考古學家要好好保存文物。(haau2 gu2 hok6 gaa1 jiu3 hou2 hou2 bou2 cyun4 man4 mat6.) — Archaeologists must carefully preserve artefacts.",
+   tip:"保 (bou2, protect) + 存 (cyun4, keep/store)."}
+];
+
+var MC = [
+  {q:"Ace wants to tell Dad they are visiting a <strong>museum</strong> this weekend. Which word should he use?",
+   opts:["火山 (fo2 saan1)","博物館 (bok3 mat6 gun2)","埋藏 (maai4 cong4)","爆發 (baau3 faat3)"], a:1},
+  {q:"Rui points to a diagram showing Mount Vesuvius <strong>erupting</strong>. Which word means 'to erupt'?",
+   opts:["爆發 (baau3 faat3)","保存 (bou2 cyun4)","歷史 (lik6 si2)","古代 (gu2 doi6)"], a:0},
+  {q:"Misha explains that ash helped <strong>preserve</strong> Pompeii's bakeries and frescoes. Which word means 'to preserve'?",
+   opts:["火山灰 (fo2 saan1 fui1)","埋藏 (maai4 cong4)","保存 (bou2 cyun4)","火山 (fo2 saan1)"], a:2},
+  {q:"What does <strong>火山灰 (fo2 saan1 fui1)</strong> mean?",
+   opts:["ancient history","volcanic ash","museum hall","buried treasure"], a:1}
+];
+
+var FILL = [
+  {ch:"火山", en:"volcano", a:"fo2 saan1"},
+  {ch:"歷史", en:"history", a:"lik6 si2"},
+  {ch:"古代", en:"ancient", a:"gu2 doi6"},
+  {ch:"保存", en:"to preserve", a:"bou2 cyun4"}
+];
+
+var PRAISE = ["好叻呀，Ace！","答啱咗！ (daap3 ngaam1 zo2!)","Brilliant Cantonese, Ace!","Spot on! 🌟"];
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function normJy(s){return String(s||"").trim().toLowerCase().replace(/\s+/g," ");}
+
+function buildCards(){
+  var box=document.getElementById("cards");
+  WORDS.forEach(function(w,i){
+    var d=document.createElement("div");
+    d.className="box card";
+    d.setAttribute("data-audio",w.audio);
+    d.innerHTML='<div class="char">'+w.ch+'</div>'+
+      '<div class="meta"><div><span class="jyut">'+w.jy+'</span> &mdash; <strong>'+w.en+'</strong></div>'+
+      '<div class="ex"><strong>Example:</strong> '+w.ex+'<br><span style="color:#6d4c41">💡 '+w.tip+'</span></div>'+
+      '<div class="practice" style="margin-top:8px"></div></div>';
+    box.appendChild(d);
+  });
+}
+
+var matchChecked=false, matchScore=0;
+function buildMatch(){
+  var box=document.getElementById("matchBox");
+  var enOpts=WORDS.map(function(w){return w.en;}).slice().sort();
+  WORDS.forEach(function(w,i){
+    var row=document.createElement("div"); row.className="match-row";
+    var opts='<option value="">-- pick English meaning --</option>'+enOpts.map(function(e){return '<option value="'+e+'">'+e+'</option>';}).join("");
+    row.innerHTML='<div><strong style="font-size:1.3em;color:#e65100">'+w.ch+'</strong> <span class="jyut">'+w.jy+'</span></div><select id="ms'+i+'">'+opts+'</select>';
+    box.appendChild(row);
+  });
+  document.getElementById("checkMatchBtn").addEventListener("click",checkMatch);
+}
+function checkMatch(){
+  var right=0;
+  WORDS.forEach(function(w,i){
+    var sel=document.getElementById("ms"+i);
+    if(sel.value===w.en){right++; sel.style.borderColor="#43a047"; sel.style.background="#f1f8e9";}
+    else {sel.style.borderColor="#e53935"; sel.style.background="#fff5f5";}
+  });
+  matchChecked=true; matchScore=right;
+  var fb=document.getElementById("matchFb");
+  fb.className="fb "+(right===WORDS.length?"good":"bad");
+  fb.textContent=right===WORDS.length?"✅ All 8 matched! 好叻呀！":"You matched "+right+" / "+WORDS.length+". Fix the red ones and check again!";
+  updateScore();
+}
+
+var mcState=[];
+function buildMC(){
+  var box=document.getElementById("mcBox");
+  MC.forEach(function(m,i){
+    mcState.push({done:false,firstRight:false});
+    var d=document.createElement("div"); d.className="box q"; d.id="mc"+i;
+    d.innerHTML='<div><strong>'+(i+1)+'.</strong> '+m.q+'</div>'+
+      m.opts.map(function(o,j){return '<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+o+'</button>';}).join("")+
+      '<div class="fb" id="mcfb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest("button.opt"); if(!b)return;
+    var i=+b.getAttribute("data-i"), j=+b.getAttribute("data-j"), st=mcState[i], card=document.getElementById("mc"+i), fb=document.getElementById("mcfb"+i);
+    if(j===MC[i].a){
+      if(!st.done) st.firstRight=true;
+      st.done=true; b.classList.add("sel-right"); card.className="box q right";
+      fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE);
+    } else {
+      st.done=true; b.classList.add("sel-wrong"); card.className="box q wrong";
+      fb.className="fb bad"; fb.textContent="❌ Try another choice!";
+    }
+    updateScore();
+  });
+}
+
+var fillState=[];
+function buildFill(){
+  var box=document.getElementById("fillBox");
+  FILL.forEach(function(f,i){
+    fillState.push({correct:false,tries:0});
+    var d=document.createElement("div"); d.className="box q"; d.id="f"+i;
+    d.innerHTML='<div><strong style="font-size:1.3em;color:#e65100">'+f.ch+'</strong> ('+f.en+')</div>'+
+      '<div style="margin-top:8px"><input type="text" id="fi'+i+'" placeholder="e.g. fo2 saan1" autocomplete="off"> '+
+      '<button type="button" class="btn primary fcheck" data-i="'+i+'">Check</button></div>'+
+      '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click",function(e){
+    var b=e.target.closest("button.fcheck"); if(!b)return;
+    fillCheck(+b.getAttribute("data-i"));
+  });
+  box.addEventListener("keydown",function(e){if(e.key==="Enter"&&e.target.tagName==="INPUT")fillCheck(+e.target.id.slice(2));});
+}
+function fillCheck(i){
+  var val=document.getElementById("fi"+i).value, fb=document.getElementById("ffb"+i), st=fillState[i];
+  if(!val.trim()){fb.className="fb bad";fb.textContent="Type the Jyutping first, Ace!";return;}
+  st.tries++;
+  if(normJy(val)===normJy(FILL[i].a)){
+    st.correct=true; document.getElementById("f"+i).className="box q right";
+    fb.className="fb good"; fb.textContent="✅ "+pick(PRAISE)+(st.tries===1?" (first try!)":"");
+  } else {
+    st.correct=false; document.getElementById("f"+i).className="box q wrong";
+    fb.className="fb bad"; fb.textContent="❌ Not quite. Check letters, spaces, and tone numbers (e.g. fo2 saan1).";
+  }
+  updateScore();
+}
+
+function scores(){
+  var mc=0; mcState.forEach(function(s){if(s.firstRight)mc++;});
+  var f=0; fillState.forEach(function(s){if(s.correct)f++;});
+  return {match:matchScore, mc:mc, fill:f};
+}
+function updateScore(){
+  var s=scores();
+  document.getElementById("scoreText").textContent="Match: "+(matchChecked?s.match:"-")+"/"+WORDS.length+" · Situations: "+s.mc+"/"+MC.length+" · Jyutping: "+s.fill+"/"+FILL.length;
+}
+function finish(){
+  if(!matchChecked) checkMatch();
+  var s=scores(), total=WORDS.length+MC.length+FILL.length, got=s.match+s.mc+s.fill, pct=Math.round(100*got/total);
+  var msg = pct===100 ? "🏆 完美！ Perfect score, Ace! You're a Cantonese-speaking historian! 🏛️🌋" :
+            pct>=80 ? "🌟 Fantastic work, Ace! Tonight, tell Dad: 我想去博物館睇古代歷史！ (ngo5 soeng2 heoi3 bok3 mat6 gun2 tai2 gu2 doi6 lik6 si2! I want to go to the museum to see ancient history!)" :
+                      "💪 Good practice, Ace! Replay the audio clips and try the tricky ones again.";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+got+" / "+total+" ("+pct+"%)</h2><p>"+msg+"</p><p style='font-size:.85em;color:#6d4c41'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+
+buildCards();
+buildMatch();
+buildMC();
+buildFill();
+updateScore();
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../audio/cantonese/player.js"></script>
+<script>
+if(window.AceCantoneseAudio){
+  AceCantoneseAudio.wireLesson({playAllBtn:"#playAll",stopBtn:"#stopAudio"});
+}
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

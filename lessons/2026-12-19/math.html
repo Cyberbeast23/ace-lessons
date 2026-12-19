@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math (Dec. 19): Buried in Ash! Pompeii Archaeologist's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f7f3ee;color:#2c2416}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#8d2e1a}
+  h1{color:#a8321a;font-size:2em;margin:10px 0}
+  h2{color:#8d2e1a;margin-top:34px;border-bottom:3px solid #e6b8a2;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .lesson{background:#fff8f0;border-left:8px solid #c84b31}
+  .formula{font-family:Consolas,"Courier New",monospace;background:#fbe9e7;padding:4px 10px;border-radius:8px;font-weight:bold;color:#8d2e1a;display:inline-block;margin:2px 0}
+  .scorebar{position:sticky;top:0;z-index:10;background:#8d2e1a;color:#fff;padding:10px 18px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+  .scorebar button{background:#ffb74d;color:#2c2416;border:none;border-radius:10px;padding:8px 16px;font-weight:bold;font-size:.95em;cursor:pointer}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .qnum{font-weight:bold;color:#a8321a}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+  input[type=text]{font-size:1em;padding:8px 12px;border:2px solid #bcaaa4;border-radius:10px;width:180px;font-family:inherit}
+  input[type=text]:focus{outline:none;border-color:#c84b31}
+  .unit{font-weight:bold;color:#5d4037}
+  button.check{background:#c84b31;color:#fff;border:none;border-radius:10px;padding:8px 16px;font-size:.95em;font-weight:bold;cursor:pointer}
+  button.hint{background:#ffe0b2;color:#5d4037;border:none;border-radius:10px;padding:8px 14px;font-size:.9em;font-weight:bold;cursor:pointer}
+  button.sol{background:#e0e0e0;color:#2c2416;border:none;border-radius:10px;padding:8px 14px;font-size:.9em;font-weight:bold;cursor:pointer}
+  .fb{margin-top:8px;font-weight:bold}
+  .fb.good{color:#2e7d32}
+  .fb.bad{color:#c62828}
+  .hints p{margin:6px 0;background:#fff8e1;border-left:5px solid #ffb300;padding:6px 12px;border-radius:8px;font-size:.95em}
+  .solution{display:none;margin-top:10px;background:#e8f5e9;border-left:5px solid #43a047;padding:8px 14px;border-radius:8px;font-size:.95em}
+  #final{display:none;background:#fff8e1;border:3px solid #c84b31}
+  .diagram{display:flex;justify-content:center;margin:12px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="home" href="../../index.html">&larr; Back to Ace's Lesson Hub</a>
+  <h1>🏛️ Buried in Ash! Pompeii Archaeologist's Math Lab</h1>
+  <p><strong>Saturday, December 19, 2026 &middot; 15 Challenges (Grade 5&ndash;7)</strong></p>
+
+  <div class="box lesson">
+    <h2 style="margin-top:0;border:none">📐 Today's NEW Skill: Surface Area &amp; Volume of Prisms</h2>
+    <p>When archaeologists excavate Pompeii, they measure 3D shapes every day — rectangular wooden artefact crates, trenches dug through volcanic ash, rainwater basins, and triangular stone roof blocks. Every prism has two identical parallel ends (<strong>bases</strong>) connected by rectangular faces.</p>
+    <ul>
+      <li><strong>Rectangular Prism Volume:</strong> <span class="formula">V = l &times; w &times; h</span> (measured in cubic units: cm&sup3; or m&sup3;; remember <strong>1 m&sup3; = 1 000 L</strong>)</li>
+      <li><strong>Rectangular Prism Surface Area:</strong> Add all 6 faces (3 matching pairs): <span class="formula">SA = 2(lw + lh + wh)</span> (for an <em>open-top</em> box or cistern, leave off the top face: <span class="formula">lw + 2lh + 2wh</span>!)</li>
+      <li><strong>Triangular Prism Volume:</strong> Area of the triangular base times the prism's length: <span class="formula">V = (&frac12; &times; b &times; h) &times; L</span></li>
+      <li><strong>Triangular Prism Surface Area:</strong> Add the 2 triangular ends + the 3 rectangular sides: <span class="formula">SA = 2(&frac12;bh) + (s&sub1; + s&sub2; + s&sub3;) &times; L</span></li>
+    </ul>
+    <div class="diagram">
+      <svg width="340" height="120" viewBox="0 0 340 120" aria-label="Rectangular prism and triangular prism diagrams">
+        <rect x="20" y="38" width="90" height="58" fill="#fbe9e7" stroke="#8d2e1a" stroke-width="2.5"/>
+        <polygon points="20,38 50,18 140,18 110,38" fill="#ffccbc" stroke="#8d2e1a" stroke-width="2.5"/>
+        <polygon points="110,38 140,18 140,76 110,96" fill="#ffab91" stroke="#8d2e1a" stroke-width="2.5"/>
+        <text x="65" y="112" text-anchor="middle" font-size="13" fill="#5d4037" font-weight="bold">Rectangular Prism</text>
+        <polygon points="195,96 240,26 285,96" fill="#fbe9e7" stroke="#8d2e1a" stroke-width="2.5"/>
+        <polygon points="240,26 278,12 323,82 285,96" fill="#ffab91" stroke="#8d2e1a" stroke-width="2.5"/>
+        <line x1="240" y1="26" x2="240" y2="96" stroke="#c84b31" stroke-width="1.8" stroke-dasharray="4 3"/>
+        <text x="258" y="112" text-anchor="middle" font-size="13" fill="#5d4037" font-weight="bold">Triangular Prism</text>
+      </svg>
+    </div>
+    <p style="margin-bottom:0"><strong>Rules:</strong> Read carefully, watch your metric units, and use Hints 💡 if you get stuck. If you miss a question twice, the step-by-step solution will appear automatically so you can learn from it!</p>
+  </div>
+
+  <div class="scorebar">
+    <span id="scoreText">Score: 0 / 15 &middot; Hints used: 0</span>
+    <button type="button" id="finishBtn">Finish &amp; Check All 🏁</button>
+  </div>
+
+  <div id="questions"></div>
+  <div class="box" id="final"></div>
+</div>
+
+<script>
+var QUESTIONS = [
+  {
+    t:"<strong>[NEW — Surface Area]</strong> Ace and Rui pack a fragile Pompeii fresco panel into a closed rectangular wooden crate measuring <strong>80 cm</strong> long, <strong>50 cm</strong> wide, and <strong>30 cm</strong> tall. What is the total surface area of the crate?",
+    u:"cm&sup2;", a:"15800",
+    h:["Use SA = 2(lw + lh + wh). First find the areas of the three different face sizes: 80 &times; 50, 80 &times; 30, and 50 &times; 30.","4 000 + 2 400 + 1 500 = 7 900. Now multiply by 2 because each face has an opposite twin."],
+    s:"SA = 2(80&times;50 + 80&times;30 + 50&times;30) = 2(4 000 + 2 400 + 1 500) = 2(7 900) = <strong>15 800 cm&sup2;</strong>."
+  },
+  {
+    t:"<strong>[NEW — Volume]</strong> Misha helps map a rectangular excavation trench dug <strong>6.5 m</strong> long, <strong>4 m</strong> wide, and <strong>2.4 m</strong> deep through layers of volcanic pumice. What volume of pumice and ash was removed?",
+    u:"m&sup3;", a:"62.4",
+    h:["Volume of a rectangular prism is V = l &times; w &times; h.","Start with 6.5 &times; 4 = 26, then multiply 26 &times; 2.4."],
+    s:"V = 6.5 &times; 4 &times; 2.4 = 26 &times; 2.4 = <strong>62.4 m&sup3;</strong>."
+  },
+  {
+    t:"<strong>[NEW — Working Backwards]</strong> A rectangular rainwater basin (<em>impluvium</em>) in a Pompeii courtyard holds <strong>5 400 L</strong> (which equals <strong>5.4 m&sup3;</strong>) of water when full. The basin is <strong>3 m</strong> long and <strong>2.25 m</strong> wide. How deep is it in <strong>centimetres</strong>?",
+    u:"cm", a:"80",
+    h:["First find the base area: 3 &times; 2.25 = 6.75 m&sup2;. Divide volume (5.4 m&sup3;) by base area to get depth in metres.","5.4 &divide; 6.75 = 0.8 m. Convert metres to centimetres by multiplying by 100."],
+    s:"Base area = 3 &times; 2.25 = 6.75 m&sup2;. Depth = 5.4 &divide; 6.75 = 0.8 m = <strong>80 cm</strong>."
+  },
+  {
+    t:"<strong>[NEW — Triangular Prism Volume]</strong> Archaeologists recover a triangular-prism stone roof block from a Roman shrine. Its triangular end has base <strong>1.6 m</strong> and height <strong>0.9 m</strong>, and the block is <strong>2.5 m</strong> long. What is its volume?",
+    u:"m&sup3;", a:"1.8",
+    h:["First find the area of the triangular base: A = &frac12; &times; 1.6 &times; 0.9.","A = 0.8 &times; 0.9 = 0.72 m&sup2;. Multiply by the length (2.5 m)."],
+    s:"Triangle area = &frac12; &times; 1.6 &times; 0.9 = 0.72 m&sup2;. Volume = 0.72 &times; 2.5 = <strong>1.8 m&sup3;</strong>."
+  },
+  {
+    t:"<strong>[NEW — Triangular Prism Surface Area]</strong> Ace designs a closed glass triangular-prism display case for a Roman oil lamp. Each triangular end has base <strong>12 cm</strong>, height <strong>8 cm</strong>, and two slanted sides of <strong>10 cm</strong> each. The case is <strong>25 cm</strong> long. What is its total surface area?",
+    u:"cm&sup2;", a:"896",
+    h:["Find the two triangular ends first: 2 &times; (&frac12; &times; 12 &times; 8) = 12 &times; 8 = 96 cm&sup2;.","The three rectangular sides wrap around the triangle's perimeter (12 + 10 + 10 = 32 cm) and are 25 cm long: 32 &times; 25 = 800 cm&sup2;. Add the two parts."],
+    s:"Two triangles = 2(&frac12; &times; 12 &times; 8) = 96 cm&sup2;. Three rectangles = (12 + 10 + 10) &times; 25 = 32 &times; 25 = 800 cm&sup2;. Total SA = 96 + 800 = <strong>896 cm&sup2;</strong>."
+  },
+  {
+    t:"<strong>[NEW — Open-Top Surface Area]</strong> An open-top rectangular Roman water cistern (floor + 4 walls, <em>no lid</em>) is <strong>5 m</strong> long, <strong>3 m</strong> wide, and <strong>2 m</strong> deep. How many square metres of waterproof mortar are needed to coat the inside?",
+    u:"m&sup2;", a:"47",
+    h:["Only count the floor once (5 &times; 3), not twice!","Floor = 15 m&sup2;. Two long walls = 2(5 &times; 2) = 20 m&sup2;. Two short walls = 2(3 &times; 2) = 12 m&sup2;. Add them up."],
+    s:"SA (no lid) = (5&times;3) + 2(5&times;2) + 2(3&times;2) = 15 + 20 + 12 = <strong>47 m&sup2;</strong>."
+  },
+  {
+    t:"Mount Vesuvius buried Pompeii in <strong>79 CE</strong>, and systematic excavations began in <strong>1748 CE</strong>. How many years passed between the eruption and the start of those excavations?",
+    u:"years", a:"1669",
+    h:["Both dates are CE, so subtract the earlier year from the later year.","Compute 1748 &minus; 79 carefully (try 1748 &minus; 80 + 1)."],
+    s:"1748 &minus; 79 = <strong>1 669 years</strong>."
+  },
+  {
+    t:"During the first stage of the 79 CE eruption, lightweight pumice fell on Pompeii at an average rate of <strong>15 cm per hour</strong> for <strong>18 hours</strong>. How deep was the pumice blanket in <strong>metres</strong>?",
+    u:"m", a:"2.7",
+    h:["Multiply 15 cm/h &times; 18 h to get the depth in centimetres.","15 &times; 18 = 270 cm. Divide by 100 to convert centimetres to metres."],
+    s:"15 &times; 18 = 270 cm = <strong>2.7 m</strong> (taller than a doorway!)."
+  },
+  {
+    t:"Pliny the Elder sailed a rescue ship from Misenum toward Stabiae across the Bay of Naples, a distance of <strong>28 km</strong>, at an average speed of <strong>11.2 km/h</strong>. How many <strong>minutes</strong> did the crossing take?",
+    u:"minutes", a:"150",
+    h:["Time = distance &divide; speed = 28 &divide; 11.2 hours.","28 &divide; 11.2 = 2.5 hours. Multiply by 60 to convert hours to minutes."],
+    s:"Time = 28 &divide; 11.2 = 2.5 hours = 2.5 &times; 60 = <strong>150 minutes</strong>."
+  },
+  {
+    t:"The walled city of Pompeii covers about <strong>66 hectares</strong>. Archaeologists have excavated about <strong>44 hectares</strong> and left the rest buried for future scientists with even better tools. To the nearest tenth of a percent, what percent of Pompeii is still <strong>unexcavated</strong>?",
+    u:"%", a:"33.3",
+    h:["First find the unexcavated area: 66 &minus; 44 = 22 hectares.","Compute (22 &divide; 66) &times; 100% = (1/3) &times; 100%, rounded to one decimal place."],
+    s:"Unexcavated = 66 &minus; 44 = 22 ha. (22 &divide; 66) &times; 100% = 33.333...% &approx; <strong>33.3%</strong>."
+  },
+  {
+    t:"Ace, Rui, and Misha build a replica Roman mosaic using black, white, and terracotta tiles in the ratio <strong>2 : 5 : 3</strong>. If they use <strong>640 tiles</strong> altogether, how many <strong>white</strong> tiles do they use?",
+    u:"tiles", a:"320",
+    h:["Add the ratio parts: 2 + 5 + 3 = 10 parts total.","White tiles are 5 out of 10 parts (half of 640)."],
+    s:"Total parts = 2 + 5 + 3 = 10. White tiles = (5/10) &times; 640 = <strong>320 tiles</strong>."
+  },
+  {
+    t:"<strong>[Circle Review]</strong> A circular Roman arena floor has a <strong>diameter of 60 m</strong>. Using &pi; &approx; 3.14, what is the area of the arena floor?",
+    u:"m&sup2;", a:"2826",
+    h:["Remember A = &pi;r&sup2;, and the radius is HALF the diameter: r = 60 &divide; 2 = 30 m.","Compute 3.14 &times; 30&sup2; = 3.14 &times; 900."],
+    s:"r = 60 &divide; 2 = 30 m. A = 3.14 &times; 30&sup2; = 3.14 &times; 900 = <strong>2 826 m&sup2;</strong>."
+  },
+  {
+    t:"Five Pompeii museum galleries display clay storage jars (<em>amphorae</em>). The <strong>mean</strong> number of jars per gallery is <strong>24</strong>. Four galleries hold <strong>19, 28, 21,</strong> and <strong>30</strong> jars. How many jars are in the fifth gallery?",
+    u:"jars", a:"22",
+    h:["Total jars across all 5 galleries = 5 &times; 24 = 120.","Add the four known galleries: 19 + 28 + 21 + 30 = 98. Subtract from 120."],
+    s:"Total = 5 &times; 24 = 120. Sum of four = 98. Fifth gallery = 120 &minus; 98 = <strong>22 jars</strong>."
+  },
+  {
+    t:"Ace and Misha buy <strong>3 audio-guide passes</strong> and a <strong>$14</strong> archaeological map book at the Pompeii exhibit, spending <strong>$56</strong> in total. If each audio-guide pass costs <em>p</em> dollars (<strong>3p + 14 = 56</strong>), what is <em>p</em>?",
+    u:"dollars", a:"14",
+    h:["Subtract 14 from both sides: 3p = 56 &minus; 14.","Divide 42 by 3."],
+    s:"3p + 14 = 56 &rarr; 3p = 42 &rarr; p = <strong>14 dollars</strong>."
+  },
+  {
+    t:"Rui's school archaeology club has <strong>at most $250</strong> to spend on dig supplies. They spend <strong>$46</strong> on field notebooks and want to buy trowels that cost <strong>$18.50</strong> each (<strong>46 + 18.50t &le; 250</strong>). What is the greatest whole number of trowels they can buy?",
+    u:"trowels", a:"11",
+    h:["Subtract 46 from both sides: 18.50t &le; 204.","Divide 204 &divide; 18.50 &approx; 11.027. With 'at most', round down to a whole number."],
+    s:"18.50t &le; 204 &rarr; t &le; 11.027, so <strong>11 trowels</strong> (46 + 11 &times; 18.50 = $249.50; 12 trowels would cost $268)."
+  }
+];
+
+var PRAISE = ["Nice work, Ace!","Correct! Archaeologist-level precision! 🏛️","Yes! You uncovered the right answer! 🌋","Excellent, Ace. That was a tough one!","Brilliant prism math, Ace! 📐","You're digging deep into Grade 7 geometry!"];
+var ENCOURAGE = ["Not quite. Check your steps and try again!","Close call. Try again, Ace! Maybe use a hint?","Hmm, not yet. Re-read the question and units carefully.","Keep going, Ace. Mistakes help your brain grow!"];
+
+function parseAnswer(str){
+  if(str===undefined||str===null) return NaN;
+  var s=String(str).trim().toLowerCase();
+  s=s.replace(/[\u2212\u2013]/g,"-");
+  s=s.replace(/(\d),(?=\d{3}(\D|$))/g,"$1");
+  s=s.replace(/[^0-9.\/\- ]/g," ").replace(/\s+/g," ").trim();
+  s=s.replace(/\s*\/\s*/g,"/");
+  var m;
+  if((m=s.match(/^(-?\d+) (\d+)\/(\d+)$/))){ var w=parseFloat(m[1]),n=parseFloat(m[2]),d=parseFloat(m[3]); if(d===0)return NaN; return w<0? w-n/d : w+n/d; }
+  if((m=s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/))){ var d2=parseFloat(m[2]); if(d2===0)return NaN; return parseFloat(m[1])/d2; }
+  s=s.replace(/ /g,"");
+  if(/^-?(\d+\.?\d*|\.\d+)$/.test(s)) return parseFloat(s);
+  return NaN;
+}
+function isCorrect(input,key){
+  var a=parseAnswer(input), k=parseAnswer(key);
+  if(isNaN(a)) return false;
+  var isInt=Math.abs(k-Math.round(k))<1e-12;
+  var tol=isInt?1e-9:0.005;
+  return Math.abs(a-k)<=tol;
+}
+
+var state=[];
+function render(){
+  var box=document.getElementById("questions");
+  QUESTIONS.forEach(function(q,i){
+    state.push({correct:false,tries:0,hints:0});
+    var d=document.createElement("div");
+    d.className="box q"; d.id="q"+i;
+    d.innerHTML='<div><span class="qnum">'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text" id="in'+i+'" aria-label="Answer to question '+(i+1)+'" autocomplete="off"> <span class="unit">'+q.u+'</span>'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+}
+function checkOne(i){
+  var q=QUESTIONS[i], st=state[i], inp=document.getElementById("in"+i), fb=document.getElementById("fb"+i), card=document.getElementById("q"+i);
+  if(!inp.value.trim()){ fb.className="fb bad"; fb.textContent="Type an answer first!"; return; }
+  st.tries++;
+  if(isCorrect(inp.value,q.a)){
+    st.correct=true; card.className="box q right"; fb.className="fb good";
+    fb.textContent="✅ "+PRAISE[i%PRAISE.length];
+    card.querySelector(".sol").style.display="none";
+    document.getElementById("sol"+i).style.display="none";
+  } else {
+    st.correct=false; card.className="box q wrong"; fb.className="fb bad";
+    fb.textContent="❌ "+ENCOURAGE[(st.tries-1)%ENCOURAGE.length];
+    if(st.tries>=2){
+      document.getElementById("sol"+i).style.display="block";
+      card.querySelector(".sol").style.display="none";
+      fb.textContent+=" Here is the step-by-step solution below. Read through it, then try a similar question on your own.";
+    }
+  }
+  updateScore();
+}
+function showHint(i){
+  var q=QUESTIONS[i], st=state[i], hbox=document.getElementById("hints"+i);
+  if(st.hints<q.h.length){
+    var p=document.createElement("p"); p.innerHTML="💡 <strong>Hint "+(st.hints+1)+":</strong> "+q.h[st.hints];
+    hbox.appendChild(p); st.hints++;
+  } else {
+    document.getElementById("q"+i).querySelector(".sol").style.display="inline-block";
+  }
+  updateScore();
+}
+function totalHints(){
+  return state.reduce(function(t,s){return t+s.hints;},0);
+}
+function updateScore(){
+  var n=state.filter(function(s){return s.correct;}).length;
+  document.getElementById("scoreText").textContent="Score: "+n+" / "+QUESTIONS.length+" · Hints used: "+totalHints();
+}
+function finish(){
+  QUESTIONS.forEach(function(_,i){ if(document.getElementById("in"+i).value.trim() && !state[i].correct) checkOne(i); });
+  var n=state.filter(function(s){return s.correct;}).length, pct=Math.round(100*n/QUESTIONS.length);
+  var msg = pct===100 ? "🏆 15 out of 15! Perfect score, Ace! You mastered prisms and Pompeii math! 🏛️📐" :
+            pct>=80 ? "🌟 Awesome work, Ace! You think like a real archaeologist and engineer!" :
+            pct>=60 ? "💪 Solid effort, Ace! Check the solutions on the ones you missed and try them again." :
+                      "🌱 Prism surface area and volume take practice! Review the formulas at the top and retry the tricky ones.";
+  var f=document.getElementById("final"); f.style.display="block";
+  f.innerHTML="<h2 style='border:none;margin-top:0'>Final Score: "+n+" / "+QUESTIONS.length+" ("+pct+"%)</h2><p><strong>Hints used: "+totalHints()+"</strong></p><p>"+msg+"</p><p style='font-size:.85em;color:#546e7a'>Finished on "+new Date().toLocaleString("en-CA")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+render();
+updateScore();
+document.getElementById("questions").addEventListener("click",function(e){
+  var b=e.target.closest("button"); if(!b) return;
+  var i=+b.getAttribute("data-i");
+  if(b.classList.contains("check")) checkOne(i);
+  else if(b.classList.contains("hint")) showHint(i);
+  else if(b.classList.contains("sol")) document.getElementById("sol"+i).style.display="block";
+});
+document.getElementById("questions").addEventListener("keydown",function(e){
+  if(e.key==="Enter" && e.target.tagName==="INPUT") checkOne(+e.target.id.slice(2));
+});
+document.getElementById("finishBtn").addEventListener("click",finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
