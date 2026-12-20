@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cantonese (Dec. 20): Stained Glass, Light &amp; Art (彩色玻璃同光線)</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f3f0f8;color:#1e1b2e}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#4a148c}
+  h1{color:#6a1b9a;font-size:2em;margin:10px 0}
+  h2{color:#4a148c;margin-top:36px;border-bottom:3px solid #ce93d8;padding-bottom:4px}
+  h3{color:#6a1b9a}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .tipbox{background:#fff8e1;border-left:8px solid #ffb300}
+  .char{font-size:2.2em;font-weight:bold;color:#6a1b9a;line-height:1.2}
+  .jyut{font-family:Consolas,"Courier New",monospace;background:#f3e5f5;padding:2px 8px;border-radius:8px;font-size:1.05em}
+  .card{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;align-items:center;border-left:8px solid #8e24aa;padding-left:14px}
+  .card .meta{grid-column:2}
+  .ex{margin-top:8px;background:#f8f4ff;border-radius:10px;padding:8px 12px;font-size:.95em}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:8px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ba68c8;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32}
+  .fb.bad{color:#c62828}
+  .scorebar{position:sticky;top:0;z-index:10;background:#6a1b9a;color:#fff;padding:10px 18px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+  .scorebar button,.btn{background:#ffd54f;color:#1e1b2e;border:none;border-radius:10px;padding:8px 16px;font-weight:bold;font-size:.95em;cursor:pointer}
+  .btn.primary{background:#6a1b9a;color:#fff}
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+  .match-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #e0e0e0}
+  select{font-size:.95em;padding:6px 10px;border:2px solid #ce93d8;border-radius:8px;font-family:inherit;background:#fff}
+  input[type=text]{font-size:1em;padding:7px 12px;border:2px solid #ce93d8;border-radius:8px;width:220px;font-family:inherit}
+  .dialogue p{margin:8px 0}
+  .speaker{font-weight:bold;color:#4a148c}
+  #final{display:none;background:#fff8e1;border:3px solid #6a1b9a}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="home" href="../../index.html">&larr; Back to Ace's Lesson Hub</a>
+  <h1>🗣️ Cantonese (Dec. 20): Stained Glass, Light &amp; Art</h1>
+  <p><strong>彩色玻璃同光線</strong> &middot; <em>coi2 sik1 bo1 lei1 tung4 gwong1 sin3</em></p>
+
+  <div class="box tipbox">
+    <p style="margin-top:0"><strong>Hi Ace!</strong> Today we are exploring <strong>stained glass</strong> — how artisans turn sand, metal oxides, and sunlight into glowing windows. Tap <strong>Hear model</strong> on each card to listen to the Cantonese pronunciation, then tap <strong>Record</strong> to practise saying it yourself and compare!</p>
+    <p style="margin-bottom:0"><strong>Tone Tip:</strong> Notice <strong>彩色 (coi2 sik1)</strong> — tone 2 rises like a question ("huh?") and tone 1 stays high and flat! And <strong>光線 (gwong1 sin3)</strong> starts high (tone 1) and steps down to mid-level (tone 3).</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Quiz Score: 0 / 10</div>
+    <button type="button" id="finishBtn">See Final Score</button>
+  </div>
+
+  <div class="toolbar">
+    <button type="button" class="btn primary" id="playAll">▶ Play All 8 Words</button>
+    <button type="button" class="btn" id="stopAudio">⏹ Stop</button>
+  </div>
+
+  <h2>1. Today's 8 Cantonese Words</h2>
+  <div id="cards"></div>
+
+  <h2>2. Mini Dialogue: At the Cathedral Window (喺教堂睇彩窗)</h2>
+  <div class="box dialogue">
+    <p><span class="speaker">Ace:</span> 嘩！呢個<strong>教堂</strong>嘅<strong>彩色</strong>玻璃<strong>窗</strong>好靚呀！<br>
+    <em>Waa3! Ni1 go3 <strong>gaau3 tong4</strong> ge3 <strong>coi2 sik1</strong> bo1 lei1 <strong>coeng1</strong> hou2 leng3 aa3!</em><br>
+    (Whoa! This cathedral's stained-glass window is so beautiful!)</p>
+    <p><span class="speaker">Rui:</span> 你睇啲<strong>光線</strong>穿過<strong>透明</strong>嘅玻璃，成幅<strong>圖案</strong>都喺度<strong>閃耀</strong>！<br>
+    <em>Nei5 tai2 di1 <strong>gwong1 sin3</strong> cyun1 gwo3 <strong>tau3 ming4</strong> ge3 bo1 lei1, seng4 fuk1 <strong>tou4 on3</strong> dou1 hai2 dou6 <strong>sim2 jiu6</strong>!</em><br>
+    (Look at the rays of light shining through the transparent glass — the whole pattern is sparkling!)</p>
+    <p><span class="speaker">Misha:</span> 古代嘅<strong>工匠</strong>真係好犀利，用咗幾百塊玻璃拼出嚟！<br>
+    <em>Gu2 doi6 ge3 <strong>gung1 zoeng6</strong> zan1 hai6 hou2 sai1 lei6, jung6 zo2 gei2 baak3 faai3 bo1 lei1 ping3 ceot1 lai4!</em><br>
+    (The ancient artisans were truly amazing — they pieced it together using hundreds of bits of glass!)</p>
+  </div>
+
+  <h2>3. Quick Listening &amp; Meaning Quiz (6 Questions)</h2>
+  <div id="mcQuiz"></div>
+
+  <h2>4. Match the Characters to English</h2>
+  <div class="box" id="matchBox"></div>
+
+  <h2>5. Type the Jyutping (4 Challenges)</h2>
+  <div id="fillQuiz"></div>
+
+  <div class="box" id="final"></div>
+</div>
+
+<script>
+var WORDS = [
+  {ch:"彩色", jy:"coi2 sik1", en:"colourful / multi-coloured", audio:"654-coi2-sik1-colourful.mp3",
+   ex:"呢塊彩色玻璃好靚。", exJy:"Ni1 faai3 coi2 sik1 bo1 lei1 hou2 leng3.", exEn:"This piece of stained glass is very pretty."},
+  {ch:"窗", jy:"coeng1", en:"window", audio:"655-coeng1-window.mp3",
+   ex:"Ace 企喺大窗前面睇光影。", exJy:"Ace kei5 hai2 daai6 coeng1 cin4 min6 tai2 gwong1 jing2.", exEn:"Ace stands in front of the big window watching the light and shadows."},
+  {ch:"光線", jy:"gwong1 sin3", en:"ray of light / light beam", audio:"656-gwong1-sin3-light-beam.mp3",
+   ex:"早晨嘅光線照入間房。", exJy:"Zou2 san4 ge3 gwong1 sin3 ziu3 jap6 gaan1 fong2.", exEn:"The morning rays of light shine into the room."},
+  {ch:"教堂", jy:"gaau3 tong4", en:"cathedral / church", audio:"657-gaau3-tong4-cathedral.mp3",
+   ex:"呢間古老教堂有圓形玫瑰窗。", exJy:"Ni1 gaan1 gu2 lou5 gaau3 tong4 jau5 jyun4 jing4 mui4 gwai3 coeng1.", exEn:"This old cathedral has a circular rose window."},
+  {ch:"圖案", jy:"tou4 on3", en:"pattern / design", audio:"658-tou4-on3-pattern.mp3",
+   ex:"Rui 畫咗一個對稱嘅星星圖案。", exJy:"Rui waak6 zo2 jat1 go3 deoi3 cing3 ge3 sing1 sing1 tou4 on3.", exEn:"Rui drew a symmetrical star pattern."},
+  {ch:"透明", jy:"tau3 ming4", en:"transparent / clear", audio:"659-tau3-ming4-transparent.mp3",
+   ex:"透明玻璃可以畀陽光穿過。", exJy:"Tau3 ming4 bo1 lei1 ho2 ji5 bei2 joeng4 gwong1 cyun1 gwo3.", exEn:"Transparent glass lets sunlight pass through."},
+  {ch:"工匠", jy:"gung1 zoeng6", en:"artisan / craftsperson", audio:"660-gung1-zoeng6-artisan.mp3",
+   ex:"Misha 想學玻璃工匠點樣切玻璃。", exJy:"Misha soeng2 hok6 bo1 lei1 gung1 zoeng6 dim2 joeng2 cit3 bo1 lei1.", exEn:"Misha wants to learn how glass artisans cut glass."},
+  {ch:"閃耀", jy:"sim2 jiu6", en:"to sparkle / gleam", audio:"661-sim2-jiu6-sparkle.mp3",
+   ex:"藍色玻璃喺陽光下閃耀。", exJy:"Laam4 sik1 bo1 lei1 hai2 joeng4 gwong1 haa6 sim2 jiu6.", exEn:"The blue glass sparkles in the sunlight."}
+];
+
+var MC = [
+  {q:"What does <strong>彩色 (coi2 sik1)</strong> mean?", opts:["colourful / multi-coloured","transparent","window","artisan"], a:0},
+  {q:"Which Cantonese word means <strong>ray of light</strong>?", opts:["教堂 (gaau3 tong4)","光線 (gwong1 sin3)","圖案 (tou4 on3)","窗 (coeng1)"], a:1},
+  {q:"Which characters mean <strong>artisan / craftsperson</strong>?", opts:["閃耀 (sim2 jiu6)","透明 (tau3 ming4)","工匠 (gung1 zoeng6)","彩色 (coi2 sik1)"], a:2},
+  {q:"What does <strong>透明 (tau3 ming4)</strong> mean?", opts:["to sparkle","pattern","cathedral","transparent / clear"], a:3},
+  {q:"Which word means <strong>pattern / design</strong>?", opts:["圖案 (tou4 on3)","光線 (gwong1 sin3)","窗 (coeng1)","工匠 (gung1 zoeng6)"], a:0},
+  {q:"What does <strong>閃耀 (sim2 jiu6)</strong> mean?", opts:["window","to sparkle / gleam","colourful","cathedral"], a:1}
+];
+
+var FILL = [
+  {ch:"彩色", en:"colourful", a:"coi2 sik1"},
+  {ch:"光線", en:"ray of light", a:"gwong1 sin3"},
+  {ch:"圖案", en:"pattern", a:"tou4 on3"},
+  {ch:"工匠", en:"artisan", a:"gung1 zoeng6"}
+];
+
+var PRAISE = ["好叻呀！(Hou2 lek1 aa3 — Awesome!)", "啱晒！(Ngaam1 saai3 — Spot on!)", "好犀利！(Hou2 sai1 lei6 — Impressive!)", "做得好！(Zou6 dak1 hou2 — Well done!)"];
+function pick(a){ return a[Math.floor(Math.random()*a.length)]; }
+function normJy(s){ return s.trim().toLowerCase().replace(/\s+/g," "); }
+
+var mcState = MC.map(function(){ return {done:false, firstRight:false}; });
+var fillState = FILL.map(function(){ return {tries:0, correct:false}; });
+
+function buildCards(){
+  var box = document.getElementById("cards");
+  WORDS.forEach(function(w){
+    var d = document.createElement("div");
+    d.className = "box card";
+    d.setAttribute("data-audio", w.audio);
+    d.innerHTML = '<div class="char">'+w.ch+'</div>'+
+      '<div class="meta"><div><span class="jyut">'+w.jy+'</span> &mdash; <strong>'+w.en+'</strong></div>'+
+      '<div class="ex"><strong>Example:</strong> '+w.ex+'<br><em>'+w.exJy+'</em><br>('+w.exEn+')</div>'+
+      '<div class="practice"></div></div>';
+    box.appendChild(d);
+  });
+}
+
+function buildMC(){
+  var box = document.getElementById("mcQuiz");
+  MC.forEach(function(item, i){
+    var d = document.createElement("div"); d.className = "box q"; d.id = "mc"+i;
+    var html = '<div><strong>Q'+(i+1)+'.</strong> '+item.q+'</div>';
+    item.opts.forEach(function(o, j){
+      html += '<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+o+'</button>';
+    });
+    html += '<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML = html; box.appendChild(d);
+  });
+  box.addEventListener("click", function(e){
+    var b = e.target.closest("button.opt"); if(!b) return;
+    var i = +b.getAttribute("data-i"), j = +b.getAttribute("data-j");
+    var st = mcState[i], card = document.getElementById("mc"+i), fb = document.getElementById("mcfb"+i);
+    if(j === MC[i].a){
+      if(!st.done) st.firstRight = true;
+      st.done = true; b.classList.add("sel-right"); card.className = "box q right";
+      fb.className = "fb good"; fb.textContent = "✅ " + pick(PRAISE);
+    } else {
+      st.done = true; b.classList.add("sel-wrong"); card.className = "box q wrong";
+      fb.className = "fb bad"; fb.textContent = "❌ Try another choice!";
+    }
+    updateScore();
+  });
+}
+
+function buildMatch(){
+  var box = document.getElementById("matchBox");
+  var meanings = WORDS.map(function(w){ return w.en; }).slice().sort();
+  var html = '<p style="margin-top:0">Match each Cantonese word to its English meaning:</p>';
+  WORDS.forEach(function(w, i){
+    html += '<div class="match-row"><strong>'+w.ch+' ('+w.jy+')</strong><select id="ms'+i+'">'+
+      '<option value="">-- Choose meaning --</option>'+
+      meanings.map(function(m){ return '<option value="'+m+'">'+m+'</option>'; }).join("")+
+      '</select></div>';
+  });
+  html += '<div style="margin-top:12px"><button type="button" class="btn primary" id="checkMatch">Check Matches</button> <span id="matchFb" class="fb"></span></div>';
+  box.innerHTML = html;
+  document.getElementById("checkMatch").addEventListener("click", function(){
+    var right = 0;
+    WORDS.forEach(function(w, i){
+      var s = document.getElementById("ms"+i);
+      if(s.value === w.en){ right++; s.style.borderColor = "#43a047"; }
+      else { s.style.borderColor = "#e53935"; }
+    });
+    var fb = document.getElementById("matchFb");
+    fb.className = right === WORDS.length ? "fb good" : "fb bad";
+    fb.textContent = right === WORDS.length ? "✅ All 8 matched! " + pick(PRAISE) : right + " / " + WORDS.length + " matched — check the red borders!";
+  });
+}
+
+function buildFill(){
+  var box = document.getElementById("fillQuiz");
+  FILL.forEach(function(f, i){
+    var d = document.createElement("div"); d.className = "box q"; d.id = "f"+i;
+    d.innerHTML = '<div><strong style="font-size:1.3em;color:#6a1b9a">'+f.ch+'</strong> ('+f.en+')</div>'+
+      '<div style="margin-top:8px"><input type="text" id="fi'+i+'" placeholder="e.g. coi2 sik1" autocomplete="off"> '+
+      '<button type="button" class="btn primary fcheck" data-i="'+i+'">Check</button></div>'+
+      '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click", function(e){
+    var b = e.target.closest("button.fcheck"); if(!b) return;
+    fillCheck(+b.getAttribute("data-i"));
+  });
+  box.addEventListener("keydown", function(e){ if(e.key==="Enter" && e.target.tagName==="INPUT") fillCheck(+e.target.id.slice(2)); });
+}
+function fillCheck(i){
+  var val = document.getElementById("fi"+i).value, fb = document.getElementById("ffb"+i), st = fillState[i];
+  if(!val.trim()){ fb.className = "fb bad"; fb.textContent = "Type the Jyutping first, Ace!"; return; }
+  st.tries++;
+  if(normJy(val) === normJy(FILL[i].a)){
+    st.correct = true; document.getElementById("f"+i).className = "box q right";
+    fb.className = "fb good"; fb.textContent = "✅ " + pick(PRAISE) + (st.tries===1 ? " (first try!)" : "");
+  } else {
+    st.correct = false; document.getElementById("f"+i).className = "box q wrong";
+    fb.className = "fb bad"; fb.textContent = "❌ Not quite. Check letters, spaces, and tone numbers (e.g. coi2 sik1).";
+  }
+  updateScore();
+}
+
+function scores(){
+  var mc = 0; mcState.forEach(function(s){ if(s.firstRight) mc++; });
+  var f = 0; fillState.forEach(function(s){ if(s.correct) f++; });
+  return {mc:mc, f:f, total:mc+f, max:MC.length+FILL.length};
+}
+function updateScore(){
+  var s = scores();
+  document.getElementById("scoreText").textContent = "Quiz Score: " + s.total + " / " + s.max;
+}
+document.getElementById("finishBtn").addEventListener("click", function(){
+  FILL.forEach(function(_, i){ if(document.getElementById("fi"+i).value.trim() && !fillState[i].correct) fillCheck(i); });
+  var s = scores(), pct = Math.round(100 * s.total / s.max);
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Cantonese Score: "+s.total+" / "+s.max+" ("+pct+"%)</h2>"+
+    "<p>Multiple Choice (first try): "+s.mc+" / "+MC.length+" &middot; Jyutping Typing: "+s.f+" / "+FILL.length+"</p>"+
+    "<p>"+(pct>=80 ? "🌟 好叻呀，Ace! Your Cantonese is shining bright!" : "💪 Keep practising with the audio player and try again!")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+});
+
+buildCards(); buildMC(); buildMatch(); buildFill(); updateScore();
+</script>
+<script src="../../audio/cantonese/player.js"></script>
+<script>
+if(window.AceCantoneseAudio){
+  AceCantoneseAudio.wireLesson({playAllBtn:"#playAll", stopBtn:"#stopAudio"});
+}
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

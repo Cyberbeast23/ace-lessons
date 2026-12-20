@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math (Dec. 20): Painting with Light! Stained-Glass Artisan's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:#f3f0f8;color:#1e1b2e}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#4a148c}
+  h1{color:#4a148c;font-size:2em;margin:10px 0}
+  h2{color:#311b92;margin-top:34px;border-bottom:3px solid #ce93d8;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .lesson{background:#f8f4ff;border-left:8px solid #6a1b9a}
+  .formula{font-family:Consolas,"Courier New",monospace;background:#ede7f6;padding:4px 10px;border-radius:8px;font-weight:bold;color:#4a148c;display:inline-block;margin:2px 0}
+  .scorebar{position:sticky;top:0;z-index:10;background:#4a148c;color:#fff;padding:10px 18px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+  .scorebar button{background:#ffd54f;color:#1e1b2e;border:none;border-radius:10px;padding:8px 16px;font-weight:bold;font-size:.95em;cursor:pointer}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .qnum{font-weight:bold;color:#6a1b9a}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+  input[type=text]{font-size:1em;padding:8px 12px;border:2px solid #b39ddb;border-radius:10px;width:180px;font-family:inherit}
+  input[type=text]:focus{outline:none;border-color:#6a1b9a}
+  .unit{font-weight:bold;color:#4a148c}
+  button.check{background:#6a1b9a;color:#fff;border:none;border-radius:10px;padding:8px 16px;font-size:.95em;font-weight:bold;cursor:pointer}
+  button.hint{background:#fff3e0;color:#e65100;border:none;border-radius:10px;padding:8px 14px;font-size:.9em;font-weight:bold;cursor:pointer}
+  button.sol{background:#e0e0e0;color:#1e1b2e;border:none;border-radius:10px;padding:8px 14px;font-size:.9em;font-weight:bold;cursor:pointer}
+  .fb{margin-top:8px;font-weight:bold}
+  .fb.good{color:#2e7d32}
+  .fb.bad{color:#c62828}
+  .hints p{margin:6px 0;background:#fff8e1;border-left:5px solid #ffb300;padding:6px 12px;border-radius:8px;font-size:.95em}
+  .solution{display:none;margin-top:10px;background:#e8f5e9;border-left:5px solid #43a047;padding:8px 14px;border-radius:8px;font-size:.95em}
+  #final{display:none;background:#fff8e1;border:3px solid #6a1b9a}
+  .diagram{display:flex;justify-content:center;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="home" href="../../index.html">&larr; Back to Ace's Lesson Hub</a>
+  <h1>🎨 Painting with Light! Stained-Glass Artisan's Math Lab</h1>
+  <p><strong>Sunday, December 20, 2026 &middot; 15 Challenges (Grade 5&ndash;7)</strong></p>
+
+  <div class="box lesson">
+    <h2 style="margin-top:0;border:none">📐 Today's NEW Skill: Coordinate-Plane Transformations &amp; Symmetry</h2>
+    <p>Stained-glass artisans design towering cathedral rose windows and matching lancet panels using pure geometry! When you map glass corners onto a coordinate grid with centre <span class="formula">(0, 0)</span>, three exact rules move any point <span class="formula">(x, y)</span>:</p>
+    <ul>
+      <li><strong>Translation (Slide):</strong> Moving <em>a</em> units right/left and <em>b</em> units up/down gives <span class="formula">(x + a, y + b)</span> (right &amp; up are positive; left &amp; down are negative).</li>
+      <li><strong>Reflection (Flip):</strong>
+        Across the <strong>y-axis</strong> (left &harr; right): <span class="formula">(x, y) &rarr; (&minus;x, y)</span> (flip the sign of <em>x</em>).<br>
+        Across the <strong>x-axis</strong> (up &harr; down): <span class="formula">(x, y) &rarr; (x, &minus;y)</span> (flip the sign of <em>y</em>).
+      </li>
+      <li><strong>180&deg; Rotation around the origin (0, 0):</strong> A half-turn flips <em>both</em> signs: <span class="formula">(x, y) &rarr; (&minus;x, &minus;y)</span>.</li>
+      <li><strong>Rotational Symmetry:</strong> If a rose window has <em>n</em> identical sections arranged evenly around its centre, its smallest angle of rotation is <span class="formula">360&deg; &divide; n</span>.</li>
+    </ul>
+    <div class="diagram">
+      <svg width="360" height="200" viewBox="0 0 360 200" role="img" aria-label="Coordinate plane showing reflection and a 12-petal rose window">
+        <rect x="8" y="8" width="166" height="184" rx="12" fill="#fff" stroke="#ce93d8" stroke-width="2"/>
+        <line x1="91" y1="22" x2="91" y2="178" stroke="#6a1b9a" stroke-width="2"/>
+        <line x1="20" y1="100" x2="162" y2="100" stroke="#6a1b9a" stroke-width="2"/>
+        <text x="150" y="95" font-size="11" fill="#4a148c" font-weight="bold">x</text>
+        <text x="95" y="32" font-size="11" fill="#4a148c" font-weight="bold">y</text>
+        <polygon points="56,60 76,60 66,85" fill="#1565c0" opacity="0.8"/>
+        <polygon points="126,60 106,60 116,85" fill="#c62828" opacity="0.8"/>
+        <text x="24" y="54" font-size="10" fill="#1565c0">(-x, y)</text>
+        <text x="122" y="54" font-size="10" fill="#c62828">(x, y)</text>
+        <text x="28" y="185" font-size="11" fill="#4a148c" font-weight="bold">Reflection across y-axis</text>
+
+        <rect x="186" y="8" width="166" height="184" rx="12" fill="#fff" stroke="#ce93d8" stroke-width="2"/>
+        <circle cx="269" cy="96" r="62" fill="#ede7f6" stroke="#4a148c" stroke-width="3"/>
+        <circle cx="269" cy="96" r="14" fill="#ffb300" stroke="#4a148c" stroke-width="2"/>
+        <g stroke="#4a148c" stroke-width="1.5">
+          <line x1="269" y1="34" x2="269" y2="158"/>
+          <line x1="207" y1="96" x2="331" y2="96"/>
+          <line x1="238" y1="42" x2="300" y2="150"/>
+          <line x1="300" y1="42" x2="238" y2="150"/>
+          <line x1="215" y1="65" x2="323" y2="127"/>
+          <line x1="215" y1="127" x2="323" y2="65"/>
+        </g>
+        <text x="206" y="185" font-size="11" fill="#4a148c" font-weight="bold">12-section rose: 360&deg;&divide;12=30&deg;</text>
+      </svg>
+    </div>
+    <p style="margin-bottom:0"><strong>Tip:</strong> For negative numbers, type a minus sign right in front, like <code>-3</code>. Your answers autosave as you work!</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Score: 0 / 15 &middot; Hints used: 0</div>
+    <button type="button" id="finishBtn">Finish &amp; See Summary</button>
+  </div>
+
+  <h2>Part 1: Coordinate Transformations &amp; Symmetry (NEW)</h2>
+  <div id="questions"></div>
+
+  <div class="box" id="final"></div>
+</div>
+
+<script>
+var QUESTIONS = [
+  {
+    t: "Ace plots one corner of a diamond-shaped cobalt glass pane at <strong>(3, 5)</strong> on his studio grid. He translates (slides) the pane <strong>4 units right</strong> and <strong>2 units down</strong>. What is the <strong>x-coordinate</strong> of the new corner?",
+    a: 7, u: "",
+    h: [
+      "Moving right adds to the x-coordinate; moving down subtracts from the y-coordinate.",
+      "Start with x = 3 and add 4. (Only the x-coordinate is asked!)"
+    ],
+    s: "Translate (3, 5) by (+4, &minus;2): new point is (3 + 4, 5 &minus; 2) = (7, 3). The x-coordinate is <strong>7</strong>."
+  },
+  {
+    t: "Rui slides a triangular ruby glass pane from <strong>(&minus;2, 6)</strong> by translating it <strong>5 units left</strong> and <strong>9 units down</strong>. What is the <strong>y-coordinate</strong> of the new corner?",
+    a: -3, u: "",
+    h: [
+      "Only the vertical move (9 units down) changes the y-coordinate.",
+      "Compute 6 &minus; 9. Remember, subtracting a bigger number gives a negative integer!"
+    ],
+    s: "Translate (&minus;2, 6) by (&minus;5, &minus;9): new point is (&minus;2 &minus; 5, 6 &minus; 9) = (&minus;7, &minus;3). The y-coordinate is <strong>&minus;3</strong>."
+  },
+  {
+    t: "Misha designs the left half of a symmetrical lancet window. One corner of a golden pane sits at <strong>(&minus;6, 4)</strong>. When he reflects that point across the <strong>y-axis</strong> to mirror the right half, what is the <strong>x-coordinate</strong> of the reflected point?",
+    a: 6, u: "",
+    h: [
+      "Reflecting across the y-axis flips a point horizontally: (x, y) &rarr; (&minus;x, y).",
+      "The opposite of &minus;6 is +6."
+    ],
+    s: "Across the y-axis, (&minus;6, 4) reflects to (6, 4). The x-coordinate is <strong>6</strong>."
+  },
+  {
+    t: "Ace places a turquoise star vertex at <strong>(5, &minus;8)</strong> in the lower half of his grid and reflects it across the <strong>x-axis</strong> to the upper half. What is the <strong>y-coordinate</strong> of the reflected vertex?",
+    a: 8, u: "",
+    h: [
+      "Reflecting across the x-axis flips a point vertically: (x, y) &rarr; (x, &minus;y).",
+      "Flip the sign of y = &minus;8."
+    ],
+    s: "Across the x-axis, (5, &minus;8) reflects to (5, 8). The y-coordinate is <strong>8</strong>."
+  },
+  {
+    t: "In a circular rose window centred at the origin <strong>(0, 0)</strong>, a glass petal tip is at <strong>(4, &minus;7)</strong>. Rui rotates the petal <strong>180&deg;</strong> around the origin to the opposite side of the window. What is the <strong>y-coordinate</strong> of the rotated tip?",
+    a: 7, u: "",
+    h: [
+      "A 180&deg; rotation about (0, 0) flips BOTH signs: (x, y) &rarr; (&minus;x, &minus;y).",
+      "Flip the sign of &minus;7 to get the new y-coordinate."
+    ],
+    s: "Under a 180&deg; rotation, (4, &minus;7) &rarr; (&minus;4, 7). The new y-coordinate is <strong>7</strong>."
+  },
+  {
+    t: "A grand Gothic rose window has <strong>12 identical radial sections</strong> arranged evenly around its centre (rotational symmetry of order 12). What is the <strong>smallest angle of rotation</strong> (in degrees) that turns the window so it matches itself again?",
+    a: 30, u: "&deg;",
+    h: [
+      "A full turn around a circle is 360&deg;.",
+      "Divide 360&deg; equally by the 12 matching sections."
+    ],
+    s: "360&deg; &divide; 12 = <strong>30&deg;</strong>."
+  },
+  {
+    t: "<strong>[Review: Prism Surface Area]</strong> To ship a finished stained-glass medallion safely to an art exhibition, Ace and Rui build a closed rectangular wooden crate that is <strong>80 cm long</strong>, <strong>50 cm wide</strong>, and <strong>20 cm tall</strong>. What is the <strong>total surface area</strong> of the crate?",
+    a: 13200, u: "cm&sup2;",
+    h: [
+      "Use SA = 2(lw + lh + wh) with l = 80, w = 50, h = 20.",
+      "Find the three face areas: 80&times;50 = 4000, 80&times;20 = 1600, 50&times;20 = 1000. Add them, then multiply by 2."
+    ],
+    s: "SA = 2(80&times;50 + 80&times;20 + 50&times;20) = 2(4000 + 1600 + 1000) = 2(6600) = <strong>13 200 cm&sup2;</strong>."
+  },
+  {
+    t: "<strong>[Review: Circle Area]</strong> A circular stained-glass rose window has a <strong>diameter of 4 m</strong>. Using <strong>&pi; &approx; 3.14</strong>, what is the <strong>area</strong> of the window?",
+    a: 12.56, u: "m&sup2;",
+    h: [
+      "First find the radius: r = diameter &divide; 2.",
+      "With r = 2 m, compute A = &pi;r&sup2; = 3.14 &times; 2 &times; 2."
+    ],
+    s: "r = 4 &divide; 2 = 2 m. Area = 3.14 &times; 2&sup2; = 3.14 &times; 4 = <strong>12.56 m&sup2;</strong>."
+  },
+  {
+    t: "<strong>[Review: Linear Relations]</strong> A glass-firing kiln starts at <strong>20 &deg;C</strong> and heats up at a steady rate of <strong>65 &deg;C per hour</strong>, following the rule <strong>T = 65h + 20</strong>. What temperature will the kiln reach after <strong>9 hours</strong>?",
+    a: 605, u: "&deg;C",
+    h: [
+      "Substitute h = 9 into T = 65h + 20.",
+      "First multiply 65 &times; 9 = 585, then add 20."
+    ],
+    s: "T = 65(9) + 20 = 585 + 20 = <strong>605 &deg;C</strong>."
+  },
+  {
+    t: "<strong>[Review: Variables on Both Sides]</strong> Two art shops sell stained-glass kits. Shop A charges a <strong>$18 studio fee plus $4 per glass sheet</strong> (18 + 4s). Shop B charges a <strong>$6 studio fee plus $7 per glass sheet</strong> (6 + 7s). For how many glass sheets <strong>s</strong> do both shops cost the <strong>exact same amount</strong>?",
+    a: 4, u: "sheets",
+    h: [
+      "Set the two expressions equal: 18 + 4s = 6 + 7s.",
+      "Subtract 4s from both sides (18 = 6 + 3s), then subtract 6 from both sides."
+    ],
+    s: "18 + 4s = 6 + 7s &rarr; 12 = 3s &rarr; s = <strong>4 sheets</strong> (both cost $34)."
+  },
+  {
+    t: "<strong>[Ratios]</strong> Traditional glassmakers mix silica sand, soda ash, and limestone in the ratio <strong>7 : 2 : 1</strong> by mass. If Misha's workshop prepares a <strong>45 kg</strong> batch of raw glass mix, how many kilograms of <strong>silica sand</strong> do they need?",
+    a: 31.5, u: "kg",
+    h: [
+      "Add the ratio parts: 7 + 2 + 1 = 10 total parts.",
+      "One part is 45 &divide; 10 = 4.5 kg. Multiply 4.5 by 7 for silica sand."
+    ],
+    s: "Total parts = 10. Each part = 45 &divide; 10 = 4.5 kg. Silica sand = 7 &times; 4.5 = <strong>31.5 kg</strong>."
+  },
+  {
+    t: "<strong>[Percent]</strong> When Ace cuts curved petals from a <strong>250 cm&sup2;</strong> sheet of iridescent blue glass, <strong>16%</strong> of the sheet is trimmed away as scrap. How many cm&sup2; of glass are actually <strong>used</strong> in the window?",
+    a: 210, u: "cm&sup2;",
+    h: [
+      "Find 16% of 250 (0.16 &times; 250), then subtract that scrap from 250.",
+      "16% of 250 = 40 cm&sup2; of scrap. Now compute 250 &minus; 40."
+    ],
+    s: "Scrap = 0.16 &times; 250 = 40 cm&sup2;. Used glass = 250 &minus; 40 = <strong>210 cm&sup2;</strong> (or 84% of 250)."
+  },
+  {
+    t: "<strong>[Polygon Angles]</strong> At the centre of Ace's sun-catcher is a <strong>regular octagon</strong> (8 equal sides and 8 equal interior angles). Using the formula <strong>(n &minus; 2) &times; 180&deg; &divide; n</strong>, what is the measure of <strong>one interior angle</strong>?",
+    a: 135, u: "&deg;",
+    h: [
+      "An octagon has n = 8 sides, so (8 &minus; 2) &times; 180&deg; = 6 &times; 180&deg; = 1080&deg; total.",
+      "Divide 1080&deg; equally among the 8 angles."
+    ],
+    s: "(8 &minus; 2) &times; 180&deg; &divide; 8 = 1080&deg; &divide; 8 = <strong>135&deg;</strong>."
+  },
+  {
+    t: "<strong>[Working Backwards from the Mean]</strong> Five stained-glass panels in a gallery hallway have a <strong>mean (average) of 64 glass pieces</strong> per panel. Four of the panels have <strong>58, 72, 61, and 69</strong> pieces. How many pieces are in the <strong>fifth panel</strong>?",
+    a: 60, u: "pieces",
+    h: [
+      "If 5 panels have a mean of 64, the total across all 5 panels must be 5 &times; 64 = 320.",
+      "Add the four known panels: 58 + 72 + 61 + 69 = 260, then subtract from 320."
+    ],
+    s: "Total pieces = 5 &times; 64 = 320. Known sum = 58 + 72 + 61 + 69 = 260. Fifth panel = 320 &minus; 260 = <strong>60 pieces</strong>."
+  },
+  {
+    t: "<strong>[Inequalities]</strong> Ace, Rui, and Misha have a <strong>$95 budget</strong> for their school stained-glass club. They spend <strong>$23</strong> on lead came and solder, and each sheet of cobalt glass costs <strong>$9</strong>. What is the <strong>maximum whole number of cobalt glass sheets</strong> they can buy?",
+    a: 8, u: "sheets",
+    h: [
+      "Write the inequality: 23 + 9s &le; 95.",
+      "Subtract 23 from 95 to get 9s &le; 72, then divide by 9."
+    ],
+    s: "23 + 9s &le; 95 &rarr; 9s &le; 72 &rarr; s &le; <strong>8 sheets</strong> (23 + 9&times;8 = $95 exactly)."
+  }
+];
+
+var PRAISE = [
+  "Brilliant work, Ace! That shines like cobalt glass!",
+  "Spot on, Ace! Master artisan precision!",
+  "Exact match! Your geometry is crystal clear!",
+  "Awesome job, Ace! You nailed it!",
+  "Terrific calculation, Ace!"
+];
+var ENCOURAGE = [
+  "Not quite yet — double-check your signs and steps, or tap Hint!",
+  "Good try! Let's look closely at how it works."
+];
+
+var state = QUESTIONS.map(function(){ return {tries:0, hints:0, correct:false}; });
+
+function parseNum(s){
+  var clean = String(s).replace(/,/g,"").replace(/\s+/g,"").replace(/[°%$]/g,"").replace(/−/g,"-");
+  var v = Number(clean);
+  return isNaN(v) ? null : v;
+}
+function isCorrect(raw, ans){
+  var v = parseNum(raw);
+  if(v === null) return false;
+  return Math.abs(v - ans) < 0.015;
+}
+function render(){
+  var box = document.getElementById("questions");
+  QUESTIONS.forEach(function(q, i){
+    if(i === 6){
+      var h2 = document.createElement("h2");
+      h2.textContent = "Part 2: Artisan's Spiral Review (Prisms, Circles, Algebra & More)";
+      box.appendChild(h2);
+    }
+    var d = document.createElement("div");
+    d.className = "box q"; d.id = "q" + i;
+    d.innerHTML = '<div><span class="qnum">Q'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text" id="in'+i+'" autocomplete="off" aria-label="Answer for question '+(i+1)+'">'+
+      (q.u ? '<span class="unit">'+q.u+'</span>' : '')+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+}
+function checkOne(i){
+  var q = QUESTIONS[i], st = state[i], inp = document.getElementById("in"+i), fb = document.getElementById("fb"+i), card = document.getElementById("q"+i);
+  if(!inp.value.trim()){ fb.className = "fb bad"; fb.textContent = "Type an answer first!"; return; }
+  st.tries++;
+  if(isCorrect(inp.value, q.a)){
+    st.correct = true; card.className = "box q right"; fb.className = "fb good";
+    fb.textContent = "✅ " + PRAISE[i % PRAISE.length];
+    card.querySelector(".sol").style.display = "none";
+    document.getElementById("sol"+i).style.display = "none";
+  } else {
+    st.correct = false; card.className = "box q wrong"; fb.className = "fb bad";
+    fb.textContent = "❌ " + ENCOURAGE[(st.tries - 1) % ENCOURAGE.length];
+    if(st.tries >= 2){
+      document.getElementById("sol"+i).style.display = "block";
+      card.querySelector(".sol").style.display = "none";
+      fb.textContent += " Here is the step-by-step solution below. Read through it, then try a similar question on your own.";
+    }
+  }
+  updateScore();
+}
+function showHint(i){
+  var q = QUESTIONS[i], st = state[i], hbox = document.getElementById("hints"+i);
+  if(st.hints < q.h.length){
+    var p = document.createElement("p"); p.innerHTML = "💡 <strong>Hint "+(st.hints+1)+":</strong> "+q.h[st.hints];
+    hbox.appendChild(p); st.hints++;
+  } else {
+    document.getElementById("q"+i).querySelector(".sol").style.display = "inline-block";
+  }
+  updateScore();
+}
+function totalHints(){
+  return state.reduce(function(t, s){ return t + s.hints; }, 0);
+}
+function updateScore(){
+  var n = state.filter(function(s){ return s.correct; }).length;
+  document.getElementById("scoreText").textContent = "Score: " + n + " / " + QUESTIONS.length + " · Hints used: " + totalHints();
+}
+function finish(){
+  QUESTIONS.forEach(function(_, i){ if(document.getElementById("in"+i).value.trim() && !state[i].correct) checkOne(i); });
+  var n = state.filter(function(s){ return s.correct; }).length, pct = Math.round(100 * n / QUESTIONS.length);
+  var msg = pct === 100 ? "🏆 15 out of 15! Perfect score, Ace! You mastered transformations and stained-glass geometry! 🎨📐" :
+            pct >= 80 ? "🌟 Awesome work, Ace! You think like a true master artisan and mathematician!" :
+            pct >= 60 ? "💪 Solid effort, Ace! Review the solutions on the tricky ones and try them again." :
+                        "🌱 Coordinate transformations take practice! Review the rules at the top and retry the ones you missed.";
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Score: " + n + " / " + QUESTIONS.length + " (" + pct + "%)</h2><p><strong>Hints used: " + totalHints() + "</strong></p><p>" + msg + "</p><p style='font-size:.85em;color:#546e7a'>Finished on " + new Date().toLocaleString("en-CA") + "</p>";
+  f.scrollIntoView({behavior: "smooth"});
+}
+render();
+updateScore();
+document.getElementById("questions").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b) return;
+  var i = +b.getAttribute("data-i");
+  if(b.classList.contains("check")) checkOne(i);
+  else if(b.classList.contains("hint")) showHint(i);
+  else if(b.classList.contains("sol")) document.getElementById("sol"+i).style.display = "block";
+});
+document.getElementById("questions").addEventListener("keydown", function(e){
+  if(e.key === "Enter" && e.target.tagName === "INPUT") checkOne(+e.target.id.slice(2));
+});
+document.getElementById("finishBtn").addEventListener("click", finish);
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

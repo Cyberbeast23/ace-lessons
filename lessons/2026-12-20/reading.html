@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading (Dec. 20): Painting with Light: How Stained Glass Turns Sand into Stories</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:#f3f0f8;color:#1e1b2e}
+  .wrap{max-width:880px;margin:0 auto;padding:20px 18px 80px}
+  a.home{font-size:.9em;color:#4a148c}
+  h1{color:#4a148c;font-size:2em;margin:10px 0}
+  h2{color:#6a1b9a;margin-top:34px;border-bottom:3px solid #ce93d8;padding-bottom:4px}
+  h3{color:#4a148c;margin-top:22px}
+  .box{background:#fff;border-radius:16px;padding:18px 24px;margin:16px 0;box-shadow:0 3px 10px rgba(0,0,0,.07)}
+  .skill{background:#f8f4ff;border-left:8px solid #6a1b9a}
+  .check{background:#fff8e1;border-left:8px solid #ffb300;border-radius:12px;padding:14px 18px;margin:18px 0}
+  .vocab{background:#ede7f6;border-radius:12px;padding:14px 18px;margin:18px 0;font-size:.95em}
+  .diagram{display:flex;justify-content:center;margin:18px 0}
+  .q{border-left:8px solid #b0bec5}
+  .q.right{border-left-color:#43a047;background:#f1f8e9}
+  .q.wrong{border-left-color:#e53935;background:#fff5f5}
+  .opt{display:block;width:100%;text-align:left;font-size:.95em;background:#fafafa;border:2px solid #e0e0e0;border-radius:10px;padding:9px 14px;margin:8px 0;cursor:pointer;font-family:inherit}
+  .opt:hover{border-color:#ba68c8;background:#fff}
+  .opt.sel-right{background:#c8e6c9;border-color:#43a047}
+  .opt.sel-wrong{background:#ffcdd2;border-color:#e53935}
+  .fb{margin-top:6px;font-weight:bold}
+  .fb.good{color:#2e7d32}
+  .fb.bad{color:#c62828}
+  textarea{width:100%;box-sizing:border-box;font-family:inherit;font-size:.95em;padding:10px 12px;border:2px solid #ce93d8;border-radius:10px;min-height:95px;margin-top:8px}
+  .scorebar{position:sticky;top:0;z-index:10;background:#4a148c;color:#fff;padding:10px 18px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+  .scorebar button,.btn{background:#ffd54f;color:#1e1b2e;border:none;border-radius:10px;padding:8px 16px;font-weight:bold;font-size:.95em;cursor:pointer}
+  #final{display:none;background:#fff8e1;border:3px solid #6a1b9a}
+  .reveal{background:#f3e5f5;border-radius:8px;padding:10px 14px;margin-top:8px;display:none;font-size:.95em}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="home" href="../../index.html">&larr; Back to Ace's Lesson Hub</a>
+  <h1>📖 Painting with Light: How Stained Glass Turns Sand into Stories</h1>
+  <p><strong>Sunday, December 20, 2026 &middot; Reading Skill: Visualizing &amp; Interpreting Technical Processes</strong></p>
+
+  <div class="box skill">
+    <h2 style="margin-top:0;border:none">🔍 Today's Reading Strategy: Reading a Technical Process</h2>
+    <p>When an author explains <em>how something is made</em>, strong readers don't just skim the words — they build a mental movie! As you read today's article, watch for three things:</p>
+    <ol style="margin-bottom:0">
+      <li><strong>Sequence markers</strong> (<em>first, next, once cooled, finally</em>) that show the exact order of steps.</li>
+      <li><strong>Cause-and-effect chains</strong> (<em>because metal oxides absorb certain wavelengths, the glass glows deep blue</em>).</li>
+      <li><strong>Diagram-to-text links</strong> — connect labels on a technical diagram directly to sentences in the passage.</li>
+    </ol>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Quiz Score: 0 / 8</div>
+    <button type="button" id="finishBtn">See Reading Summary</button>
+  </div>
+
+  <article class="box">
+    <h2 style="margin-top:0">1. A Window Made of Fire and Sand</h2>
+    <p>Stepping inside a medieval cathedral on a bright winter morning feels like stepping inside a giant jewel box. High above the stone floor, towering windows glow with royal blue, ruby red, emerald green, and warm amber, casting drifting pools of colour across the flagstones. When Ace, Rui, and Misha visited a historic church with a famous circular rose window during a weekend outing, Misha whispered, "How did people paint on glass so brightly that the colour hasn't faded in eight hundred years?"</p>
+    <p>The surprising answer is that most of the colour is <em>not</em> painted on top at all — it is locked inside the glass itself. Glass begins as a dry recipe of ordinary ingredients: mostly <strong>silica sand</strong> (about 70%), mixed with <strong>soda ash</strong> or potash to lower its melting point, and <strong>limestone</strong> to keep the finished glass from dissolving in rain. Heated inside a brick furnace to roughly <strong>1 500 &deg;C</strong>, the dry powder melts into a glowing, syrup-thick liquid.</p>
+    <p>To colour the molten glass, artisans stir in tiny pinch-sized amounts of <strong>metal oxides</strong>. Each metal changes which wavelengths of sunlight the glass absorbs and which it lets shine through. Adding <strong>cobalt oxide</strong> produces the legendary deep "Chartres blue." <strong>Copper oxide</strong> creates turquoise or green, <strong>manganese</strong> yields rich violet, and microscopic particles of real <strong>gold</strong> suspended in the molten batch create the rarest, most expensive shade of all: glowing ruby red.</p>
+
+    <div class="check">
+      <strong>⏸ Process Check 1 (Cause &amp; Effect):</strong> Why doesn't the blue or ruby colour of medieval stained glass peel off or fade after 800 years? Think of your answer, then tap to check.
+      <div style="margin-top:8px"><button type="button" class="btn revBtn" data-t="rev1">Check Thinking</button></div>
+      <div class="reveal" id="rev1">Because the metal oxides are melted <em>directly into the molten glass</em> at 1 500 &deg;C — the colour is part of the glass's chemistry, not a layer of paint sitting on the surface!</div>
+    </div>
+
+    <h2>2. From Molten Blob to Jigsaw Puzzle of Light</h2>
+    <p>Once the coloured glass is melted, a glassblower gathers a glowing blob on the end of a long iron blowpipe and blows it into a hollow cylinder called a <strong>muff</strong>. After the cylinder cools slightly, the artisan slices it lengthwise, reheats it in a flattening kiln, and gently irons it open into a flat, slightly wavy sheet. Those tiny trapped air bubbles and gentle ripples are not mistakes — they bend incoming sunlight in different directions, giving handmade antique glass its lively, shimmering <strong>lustre</strong>.</p>
+    <p>Next comes the jigsaw puzzle. The master artisan draws a full-size pattern called a <strong>cartoon</strong> on a whitewashed wooden table, marking every coloured piece and every dark dividing line. Centuries ago, before steel-wheeled glass cutters existed, workers scored along the pattern with a red-hot iron tip and snapped each shape cleanly, then nibbled the edges smooth with a notched iron tool called a <strong>grozing iron</strong>.</p>
+    <p>Only <em>after</em> the coloured pieces are cut does actual painting begin. Using <strong>vitreous paint</strong> — a dark paste made of finely ground glass, iron oxide, and vinegar — the artist paints faces, folds of clothing, or leaf veins onto the glass. Then the pieces go into a kiln at about <strong>600 &deg;C</strong>. The heat melts the powdered glass inside the paint so it fuses permanently onto the surface of the pane.</p>
+
+    <div class="diagram">
+      <svg width="460" height="190" viewBox="0 0 460 190" role="img" aria-label="Cross-section diagram of an H-shaped lead came holding two panes of stained glass">
+        <rect x="6" y="6" width="448" height="178" rx="14" fill="#faf8ff" stroke="#ce93d8" stroke-width="2"/>
+        <text x="230" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="#4a148c">Cross-Section: How H-Shaped Lead Came Locks Glass Together</text>
+        <!-- Left glass pane -->
+        <rect x="36" y="82" width="160" height="28" fill="#1565c0" opacity="0.82" stroke="#0d47a1" stroke-width="2"/>
+        <text x="112" y="101" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">Cobalt Glass Pane</text>
+        <!-- Right glass pane -->
+        <rect x="264" y="82" width="160" height="28" fill="#c62828" opacity="0.82" stroke="#8e0000" stroke-width="2"/>
+        <text x="348" y="101" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">Ruby Glass Pane</text>
+        <!-- H-shaped Lead Came -->
+        <path d="M180,68 H280 V82 H242 V110 H280 V124 H180 V110 H218 V82 H180 Z" fill="#546e7a" stroke="#263238" stroke-width="2"/>
+        <!-- Putty / cement dots -->
+        <rect x="196" y="82" width="18" height="6" fill="#ffd54f"/>
+        <rect x="246" y="82" width="18" height="6" fill="#ffd54f"/>
+        <!-- Labels -->
+        <line x1="230" y1="68" x2="230" y2="48" stroke="#263238" stroke-width="1.5"/>
+        <text x="230" y="45" text-anchor="middle" font-size="11" fill="#263238" font-weight="bold">Lead Came ("H" channel)</text>
+        <line x1="205" y1="84" x2="155" y2="56" stroke="#b26a00" stroke-width="1.5"/>
+        <text x="115" y="54" text-anchor="middle" font-size="11" fill="#b26a00" font-weight="bold">Waterproof Putty</text>
+        <line x1="230" y1="124" x2="230" y2="148" stroke="#263238" stroke-width="1.5"/>
+        <text x="230" y="162" text-anchor="middle" font-size="11" fill="#37474f">Heart of the "H" separates the two panes; flanges grip both sides</text>
+      </svg>
+    </div>
+
+    <div class="check">
+      <strong>⏸ Process Check 2 (Diagram-to-Text):</strong> Look closely at the cross-section diagram above. What job do the top and bottom bars (flanges) of the H-shaped lead came do, and what fills the tiny gap between the lead and the glass?
+      <div style="margin-top:8px"><button type="button" class="btn revBtn" data-t="rev2">Check Thinking</button></div>
+      <div class="reveal" id="rev2">The top and bottom flanges grip both faces of each glass pane so the panes can't fall out, while waterproof putty seals the tiny gap against wind and rain!</div>
+    </div>
+
+    <h2>3. Lead, Copper, and Light Across Nine Centuries</h2>
+    <p>To assemble the finished pieces into a weatherproof window, artisans slide each pane into flexible strips of <strong>lead came</strong> shaped like the letter <em>H</em>. Where two lead strips meet, a craftsperson melts a drop of tin-and-lead <strong>solder</strong> with a hot iron to weld the joint solid. Finally, waterproof putty is brushed under the lead edges so the panel won't rattle in winter gales. Those thick dark lines aren't just structural glue — they act like bold ink outlines in a comic book, stopping bright colours from visually bleeding into one another when viewed from thirty metres below.</p>
+    <p>In the 1140s, a French church leader named <strong>Abbot Suger</strong> rebuilt the Abbey of Saint-Denis near Paris with pointed arches and slim stone ribs that carried the roof's weight outward. Suddenly, church walls no longer needed to be thick, windowless fortress stone — they could become towering curtains of glowing glass! This sparked the <strong>Gothic</strong> era, famous for immense circular <strong>rose windows</strong> whose radiating stone tracery mirrors the petals of a flower.</p>
+    <p>Seven centuries later, in the late 1800s, American artist <strong>Louis Comfort Tiffany</strong> revolutionized the craft a second time. Instead of heavy lead strips, Tiffany's workshop wrapped each tiny glass piece in paper-thin adhesive <strong>copper foil</strong> before soldering the seams together. Copper foil let artists curve glass into delicate dragonflies, water lilies, and glowing domes for lampshades. Tiffany also invented milky, swirling <strong>opalescent</strong> glass that mixed multiple colours in a single sheet — no surface painting needed.</p>
+    <p>Canada has its own extraordinary stained-glass heritage, from the glowing memorial windows of Ottawa's Peace Tower to historic cedar-and-glass panels in British Columbia's churches and civic halls. Today, glass conservators act like window doctors: they photograph every fracture, clean centuries of soot with distilled water, and install thin outer sheets of clear protective glass so the medieval originals can keep painting floors with sunlight for another eight hundred years.</p>
+
+    <div class="check">
+      <strong>⏸ Process Check 3 (Compare Processes):</strong> How did Tiffany's copper-foil method allow artisans to build objects that traditional H-shaped lead came could not easily make?
+      <div style="margin-top:8px"><button type="button" class="btn revBtn" data-t="rev3">Check Thinking</button></div>
+      <div class="reveal" id="rev3">Copper foil is paper-thin and wraps tightly around very small, curved pieces of glass, making delicate 3D shapes like rounded lampshades and dragonfly wings possible — whereas thick lead came works best for flatter, larger window panels.</div>
+    </div>
+
+    <div class="vocab">
+      <strong>📚 Key Craft &amp; Science Words:</strong>
+      <strong>Silica</strong> (quartz sand, the main ingredient in glass) &middot;
+      <strong>Cartoon</strong> (a full-size working drawing for a window) &middot;
+      <strong>Vitreous</strong> (glass-like; fusing into glass when fired) &middot;
+      <strong>Lead came</strong> (H-shaped lead strips that hold glass panes together) &middot;
+      <strong>Tracery</strong> (carved stone framework supporting a Gothic window)
+    </div>
+  </article>
+
+  <h2>Part 1: Comprehension Quiz (8 Questions)</h2>
+  <div id="quiz"></div>
+
+  <h2>Part 2: Think &amp; Explain (Short Written Responses)</h2>
+  <div class="box">
+    <p style="margin-top:0"><strong>1. Sequence &amp; Reasoning:</strong> Why MUST an artisan cut the coloured glass pieces <em>before</em> painting fine details with vitreous paint and firing them at 600 &deg;C, instead of painting a giant uncut sheet first?</p>
+    <textarea id="open1" placeholder="Explain using steps from Section 2..."></textarea>
+
+    <p style="margin-top:18px"><strong>2. Architecture &amp; Engineering Connection:</strong> How did Abbot Suger's Gothic stone arches and ribs change what stained-glass artisans were able to create? Use evidence from Section 3.</p>
+    <textarea id="open2" placeholder="Connect the building structure to the windows..."></textarea>
+  </div>
+
+  <div class="box" id="final"></div>
+</div>
+
+<script>
+var QUIZ = [
+  {
+    q: "Why do glassmakers add soda ash and limestone to silica sand?",
+    opts: [
+      "Soda ash colours the glass blue, and limestone makes it opaque.",
+      "Soda ash lowers the melting point of the sand, and limestone prevents the finished glass from dissolving in rain.",
+      "Both ingredients cool the furnace down to 600 °C.",
+      "They replace the need for lead came and solder."
+    ],
+    a: 1
+  },
+  {
+    q: "Which metal produces the rarest, most expensive ruby-red stained glass?",
+    opts: ["Cobalt oxide", "Copper oxide", "Microscopic particles of real gold", "Manganese"],
+    a: 2
+  },
+  {
+    q: "Why are tiny air bubbles and gentle ripples in handmade 'muff' glass considered a strength rather than a defect?",
+    opts: [
+      "They make the glass lighter to ship in wooden crates.",
+      "They bend incoming sunlight in different directions, giving the window a lively, shimmering lustre.",
+      "They keep the vitreous paint from sticking to the surface.",
+      "They stop the glass from needing to be fired in a kiln."
+    ],
+    a: 1
+  },
+  {
+    q: "In stained-glass craft, what is a 'cartoon'?",
+    opts: [
+      "A comic strip drawn about medieval artisans",
+      "A hollow blown-glass cylinder before it is flattened",
+      "A full-size working pattern drawn to guide every glass cut and lead line",
+      "A notched iron tool used to smooth glass edges"
+    ],
+    a: 2
+  },
+  {
+    q: "Based on Section 2, what happens to vitreous paint inside a 600 °C kiln?",
+    opts: [
+      "The vinegar evaporates and the paint flakes off.",
+      "The finely ground glass inside the paint melts and fuses permanently onto the pane.",
+      "The entire coloured pane melts back into liquid sand.",
+      "The paint turns from dark brown into bright cobalt blue."
+    ],
+    a: 1
+  },
+  {
+    q: "According to the text AND the cross-section diagram, what are TWO jobs of lead came?",
+    opts: [
+      "It melts the silica sand and adds metallic colour.",
+      "It physically grips and locks glass panes together AND acts like dark ink outlines that keep bright colours distinct.",
+      "It replaces stone tracery and holds up the cathedral roof.",
+      "It cleans soot off ancient windows and blocks ultraviolet rays."
+    ],
+    a: 1
+  },
+  {
+    q: "Which step comes IMMEDIATELY AFTER sliding glass panes into H-shaped lead came?",
+    opts: [
+      "Blowing molten glass into a hollow muff cylinder",
+      "Drawing the full-size cartoon on a wooden table",
+      "Soldering the joints where lead strips meet and brushing waterproof putty under the edges",
+      "Firing vitreous paint at 600 °C"
+    ],
+    a: 2
+  },
+  {
+    q: "How do modern glass conservators protect 800-year-old windows without replacing the medieval glass?",
+    opts: [
+      "They repaint the glass every ten years with bright acrylic paint.",
+      "They melt the old glass down and blow fresh cylinders.",
+      "They document fractures, clean soot with distilled water, and install clear outer protective glass.",
+      "They swap all lead came for Tiffany copper foil."
+    ],
+    a: 2
+  }
+];
+
+var st = QUIZ.map(function(){ return {done:false, firstRight:false}; });
+
+function buildQuiz(){
+  var box = document.getElementById("quiz");
+  QUIZ.forEach(function(item, i){
+    var d = document.createElement("div"); d.className = "box q"; d.id = "q"+i;
+    var html = '<div><strong>Q'+(i+1)+'.</strong> '+item.q+'</div>';
+    item.opts.forEach(function(o, j){
+      html += '<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+o+'</button>';
+    });
+    html += '<div class="fb" id="fb'+i+'"></div>';
+    d.innerHTML = html; box.appendChild(d);
+  });
+  box.addEventListener("click", function(e){
+    var b = e.target.closest("button.opt"); if(!b) return;
+    var i = +b.getAttribute("data-i"), j = +b.getAttribute("data-j");
+    var card = document.getElementById("q"+i), fb = document.getElementById("fb"+i);
+    if(j === QUIZ[i].a){
+      if(!st[i].done) st[i].firstRight = true;
+      st[i].done = true; b.classList.add("sel-right"); card.className = "box q right";
+      fb.className = "fb good"; fb.textContent = "✅ Spot on, Ace! Great close reading!";
+    } else {
+      st[i].done = true; b.classList.add("sel-wrong"); card.className = "box q wrong";
+      fb.className = "fb bad"; fb.textContent = "❌ Check the article and diagram again — try another choice!";
+    }
+    updateScore();
+  });
+}
+
+document.querySelectorAll(".revBtn").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    var el = document.getElementById(btn.getAttribute("data-t"));
+    el.style.display = el.style.display === "block" ? "none" : "block";
+  });
+});
+
+function updateScore(){
+  var n = st.filter(function(x){ return x.firstRight; }).length;
+  document.getElementById("scoreText").textContent = "Quiz Score: " + n + " / " + QUIZ.length;
+}
+
+document.getElementById("finishBtn").addEventListener("click", function(){
+  var n = st.filter(function(x){ return x.firstRight; }).length, pct = Math.round(100 * n / QUIZ.length);
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Reading Score (first try): "+n+" / "+QUIZ.length+" ("+pct+"%)</h2>"+
+    "<p>"+(pct>=80 ? "🌟 Brilliant reading, Ace! You followed every step of the glassmaking process like a true historian and scientist." : "💪 Good effort, Ace! Re-read the process steps and cross-section diagram for any questions you missed.")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+});
+
+buildQuiz(); updateScore();
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
