@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Math (Dec. 21): From Scales to Skies! Feathered Dinosaur Palaeontologist's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:linear-gradient(160deg,#e8f5e9,#fff8e1);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#1b5e20;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#1b5e20}
+  h2{font-size:1.3em;margin:26px 0 12px;color:#2e7d32;border-bottom:3px solid #c8e6c9;padding-bottom:4px}
+  .intro{background:#fff;border-radius:16px;padding:18px 22px;margin:14px 0;box-shadow:0 4px 14px rgba(0,0,0,.08);border-left:6px solid #2e7d32}
+  .teach{background:#f1f8e9;border:2px solid #81c784;border-radius:16px;padding:18px 22px;margin:16px 0}
+  .teach h3{margin:0 0 8px;color:#1b5e20}
+  .formula{display:inline-block;background:#fff;border:2px solid #2e7d32;border-radius:10px;padding:6px 14px;font-weight:700;font-size:1.1em;color:#1b5e20;margin:6px 8px 6px 0}
+  .scorebar{position:sticky;top:0;z-index:10;background:#1b5e20;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ef9a9a;color:#7f0000}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  .qnum{font-weight:800;color:#1b5e20;margin-right:6px}
+  .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+  input[type="text"]{font-size:1em;padding:9px 12px;border:2px solid #90a4ae;border-radius:10px;width:150px;font-family:inherit}
+  .unit{font-weight:700;color:#37474f}
+  button.check{background:#2e7d32;color:#fff;border:none;border-radius:10px;padding:9px 16px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.hint{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.sol{background:#546e7a;color:#fff;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  .fb{margin-top:10px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .hints p{background:#fffde7;border-left:4px solid #fbc02d;padding:8px 12px;border-radius:8px;margin:8px 0 0;font-size:.95em}
+  .solution{display:none;background:#e8f5e9;border-left:5px solid #2e7d32;padding:10px 14px;border-radius:8px;margin-top:10px;font-size:.95em}
+  #final{display:none;background:#fff;border:4px solid #2e7d32;border-radius:18px;padding:22px;margin-top:24px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .svgwrap{text-align:center;margin:12px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🪶 From Scales to Skies! Feathered Dinosaur Palaeontologist's Math Lab</h1>
+  <div class="intro">
+    Welcome to the field quarry, Ace! Today you, Rui, and Misha are measuring fossil slabs, gliding paths of four-winged dinosaurs like <em>Microraptor</em>, and museum display cases for <em>Archaeopteryx</em>. Use your new superpower — the <strong>Pythagorean Theorem</strong> — plus your spiral review skills to solve all 15 problems!
+  </div>
+
+  <div class="teach">
+    <h3>📐 New Skill: The Pythagorean Theorem (Right Triangles)</h3>
+    <p>In any <strong>right triangle</strong> (a triangle with one 90&deg; corner), the two shorter sides meeting at the right angle are the <strong>legs</strong> (<em>a</em> and <em>b</em>), and the longest side opposite the right angle is the <strong>hypotenuse</strong> (<em>c</em>).</p>
+    <div>
+      <span class="formula">a&sup2; + b&sup2; = c&sup2;</span>
+      <span class="formula">Hypotenuse: c = &radic;(a&sup2; + b&sup2;)</span>
+      <span class="formula">Missing leg: a = &radic;(c&sup2; &minus; b&sup2;)</span>
+    </div>
+    <p><strong>Worked Example:</strong> A right triangle has legs 3 m and 4 m. Then c&sup2; = 3&sup2; + 4&sup2; = 9 + 16 = 25, so <strong>c = &radic;25 = 5 m</strong>! (3–4–5, 5–12–13, 8–15–17, and 7–24–25 are famous whole-number right triangles called <em>Pythagorean triples</em>.)</p>
+    <div class="svgwrap">
+      <svg width="280" height="150" viewBox="0 0 280 150" aria-label="Right triangle diagram showing legs a, b and hypotenuse c">
+        <polygon points="40,125 220,125 40,25" fill="#c8e6c9" stroke="#1b5e20" stroke-width="3"/>
+        <rect x="40" y="109" width="16" height="16" fill="none" stroke="#1b5e20" stroke-width="2"/>
+        <text x="18" y="80" font-size="18" font-weight="bold" fill="#1b5e20">a</text>
+        <text x="125" y="146" font-size="18" font-weight="bold" fill="#1b5e20">b</text>
+        <text x="142" y="68" font-size="18" font-weight="bold" fill="#b71c1c">c (hypotenuse)</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="scorebar">
+    <span id="scoreText">Score: 0 / 15 &middot; Hints used: 0</span>
+    <div>
+      <button type="button" id="finishBtn">Finish &amp; See Summary</button>
+      <button type="button" class="reset" id="resetBtn">Start Over</button>
+    </div>
+  </div>
+
+  <h2>Part 1: Pythagorean Theorem &amp; Fossil Quarry Geometry (Q1&ndash;Q6)</h2>
+  <div id="questions"></div>
+  <div id="final"></div>
+</div>
+
+<script>
+var QUESTIONS = [
+  {
+    t: "Ace measures a right-triangular limestone slab at a fossil quarry. Its two shorter legs measure <strong>6 cm</strong> and <strong>8 cm</strong>. What is the length of the longest side (the <strong>hypotenuse</strong>)?",
+    a: 10, u: "cm",
+    h: [
+      "Use the Pythagorean Theorem: a&sup2; + b&sup2; = c&sup2;, where a = 6 and b = 8.",
+      "Compute 6&sup2; + 8&sup2; = 36 + 64 = 100. Now take the square root of 100!"
+    ],
+    s: "c&sup2; = 6&sup2; + 8&sup2; = 36 + 64 = 100, so c = &radic;100 = <strong>10 cm</strong>."
+  },
+  {
+    t: "Rui models a four-winged <em>Microraptor</em> gliding in a straight line from a conifer branch <strong>9 m</strong> high to a mossy log <strong>12 m</strong> horizontally from the base of the tree. How long is the diagonal glide path?",
+    a: 15, u: "m",
+    h: [
+      "The tree height (9 m) and horizontal ground distance (12 m) form the two legs of a right triangle.",
+      "Calculate 9&sup2; + 12&sup2; = 81 + 144 = 225. What number multiplied by itself equals 225?"
+    ],
+    s: "c&sup2; = 9&sup2; + 12&sup2; = 81 + 144 = 225, so c = &radic;225 = <strong>15 m</strong>."
+  },
+  {
+    t: "Misha builds a rectangular glass display case for a cast of <em>Archaeopteryx</em>. The case is <strong>50 cm</strong> wide and <strong>120 cm</strong> long. What is the length of a straight diagonal brace running from one corner to the opposite corner?",
+    a: 130, u: "cm",
+    h: [
+      "A rectangle's diagonal splits it into two right triangles with legs 50 cm and 120 cm.",
+      "50&sup2; + 120&sup2; = 2,500 + 14,400 = 16,900. (Tip: 5&sup2; + 12&sup2; = 13&sup2;, scaled up by 10!)"
+    ],
+    s: "c&sup2; = 50&sup2; + 120&sup2; = 2,500 + 14,400 = 16,900, so c = &radic;16,900 = <strong>130 cm</strong>."
+  },
+  {
+    t: "Ace leans a <strong>25 m</strong> measuring ladder against a vertical sandstone cliff so the bottom of the ladder sits <strong>7 m</strong> away from the base of the cliff. How high up the cliff does the ladder reach?",
+    a: 24, u: "m",
+    h: [
+      "Here the ladder (25 m) is the hypotenuse c, and 7 m is one leg b. You need the missing leg a!",
+      "Use a&sup2; = c&sup2; &minus; b&sup2; = 25&sup2; &minus; 7&sup2; = 625 &minus; 49 = 576. Take &radic;576."
+    ],
+    s: "a&sup2; = 25&sup2; &minus; 7&sup2; = 625 &minus; 49 = 576, so a = &radic;576 = <strong>24 m</strong>."
+  },
+  {
+    t: "A museum loading ramp used to roll fossil crates has a sloped surface (hypotenuse) of <strong>17 m</strong> and covers a horizontal ground distance of <strong>15 m</strong>. What is the vertical height of the ramp?",
+    a: 8, u: "m",
+    h: [
+      "You know the hypotenuse c = 17 m and one leg b = 15 m. Subtract squares to find the missing leg.",
+      "17&sup2; &minus; 15&sup2; = 289 &minus; 225 = 64. Now find &radic;64!"
+    ],
+    s: "a&sup2; = 17&sup2; &minus; 15&sup2; = 289 &minus; 225 = 64, so a = &radic;64 = <strong>8 m</strong>."
+  },
+  {
+    t: "On a fossil-dig coordinate grid (where 1 unit = 1 m), Ace marks a feather impression at <strong>(2, 1)</strong> and Rui marks a fossilized wishbone at <strong>(8, 9)</strong>. What is the straight-line distance between the two fossils?",
+    a: 10, u: "m",
+    h: [
+      "First find the horizontal change (&Delta;x = 8 &minus; 2) and vertical change (&Delta;y = 9 &minus; 1). Those are the legs of a right triangle!",
+      "Legs are 6 m and 8 m. Now compute &radic;(6&sup2; + 8&sup2;)."
+    ],
+    s: "&Delta;x = 8 &minus; 2 = 6 m and &Delta;y = 9 &minus; 1 = 8 m. Distance = &radic;(6&sup2; + 8&sup2;) = &radic;(36 + 64) = &radic;100 = <strong>10 m</strong>."
+  },
+  {
+    t: "Misha plots the tip of a <em>Velociraptor</em> forearm bone at <strong>(&minus;5, 7)</strong> on his fossil-mapping grid. When he reflects that point across the <strong>x-axis</strong>, what is the <strong>y-coordinate</strong> of the reflected point?",
+    a: -7, u: "",
+    h: [
+      "Reflecting across the x-axis flips a point vertically: (x, y) &rarr; (x, &minus;y).",
+      "The x-coordinate stays &minus;5, and the y-coordinate becomes the opposite of +7."
+    ],
+    s: "Across the x-axis, (&minus;5, 7) reflects to (&minus;5, &minus;7). The y-coordinate is <strong>&minus;7</strong>."
+  },
+  {
+    t: "Ace's field team packs a delicate <em>Sinosauropteryx</em> slab in a foam crate shaped like a <strong>triangular prism</strong>. Its triangular end has a base of <strong>10 cm</strong> and a height of <strong>6 cm</strong>, and the crate is <strong>40 cm</strong> long. What is the crate's volume?",
+    a: 1200, u: "cm&sup3;",
+    h: [
+      "Volume of a triangular prism = (Area of triangular base) &times; length.",
+      "Area of triangle = &frac12; &times; 10 &times; 6 = 30 cm&sup2;. Multiply by 40 cm."
+    ],
+    s: "Base area = &frac12; &times; 10 &times; 6 = 30 cm&sup2;. Volume = 30 &times; 40 = <strong>1,200 cm&sup3;</strong>."
+  },
+  {
+    t: "A circular viewing platform around a feathered <em>Ornithomimus</em> skeleton at the Royal Tyrrell Museum has a <strong>diameter of 8 m</strong>. Using <strong>&pi; &approx; 3.14</strong>, what is the area of the platform?",
+    a: 50.24, u: "m&sup2;",
+    h: [
+      "Careful! You are given the diameter (8 m), so divide by 2 first to get the radius r = 4 m.",
+      "Use A = &pi;r&sup2; = 3.14 &times; 4&sup2; = 3.14 &times; 16."
+    ],
+    s: "Radius r = 8 &divide; 2 = 4 m. Area = 3.14 &times; 4&sup2; = 3.14 &times; 16 = <strong>50.24 m&sup2;</strong>."
+  },
+  {
+    t: "<em>Archaeopteryx</em> lived about <strong>150 million years ago</strong>, and <em>Microraptor</em> lived about <strong>125 million years ago</strong>. How many million years elapsed between <em>Archaeopteryx</em> and <em>Microraptor</em>?",
+    a: 25, u: "million years",
+    h: [
+      "Both times are in millions of years ago, so subtract the more recent time from the older time.",
+      "Compute 150 &minus; 125."
+    ],
+    s: "150 &minus; 125 = <strong>25 million years</strong>."
+  },
+  {
+    t: "In a volcanic-ash quarry in Liaoning, palaeontologists discover feathered theropods and fossilized fish in the ratio <strong>3 : 11</strong>. If the team catalogues <strong>88</strong> fossilized fish, how many feathered theropods did they find?",
+    a: 24, u: "theropods",
+    h: [
+      "Compare 88 fish to the 11 parts for fish: how many times bigger is 88 than 11?",
+      "88 &divide; 11 = 8. Multiply the 3 parts for feathered theropods by 8."
+    ],
+    s: "Scale factor = 88 &divide; 11 = 8. Feathered theropods = 3 &times; 8 = <strong>24</strong>."
+  },
+  {
+    t: "Like feathered dinosaurs, modern birds have hollow bones filled with air sacs. A golden eagle's hollow wing bone weighs <strong>45 g</strong>, whereas a solid bone of the exact same size would weigh <strong>150 g</strong>. By what <strong>percentage</strong> is the hollow bone lighter than the solid bone?",
+    a: 70, u: "%",
+    h: [
+      "First find how many grams lighter it is: 150 &minus; 45 = 105 g.",
+      "Divide the difference by the original solid weight: (105 &divide; 150) &times; 100%."
+    ],
+    s: "Difference = 150 &minus; 45 = 105 g. Percent lighter = (105 &divide; 150) &times; 100% = 0.7 &times; 100% = <strong>70%</strong>."
+  },
+  {
+    t: "Ace, Rui, and Misha measure <strong>4</strong> fossilized tail feathers from a <em>Sinosauropteryx</em> cast. The <strong>mean</strong> length of all 4 feathers is <strong>18 cm</strong>. Three of the feathers measure <strong>15 cm</strong>, <strong>19 cm</strong>, and <strong>21 cm</strong>. How long is the fourth feather?",
+    a: 17, u: "cm",
+    h: [
+      "Total length of all 4 feathers = mean &times; 4 = 18 &times; 4.",
+      "Subtract the sum of the 3 known feathers (15 + 19 + 21 = 55) from 72."
+    ],
+    s: "Total = 4 &times; 18 = 72 cm. Known sum = 15 + 19 + 21 = 55 cm. Fourth feather = 72 &minus; 55 = <strong>17 cm</strong>."
+  },
+  {
+    t: "A museum gift shop sells feathered-dinosaur field guides for <strong>$14</strong> each plus a <strong>$9</strong> flat shipping fee. Ace's science club pays <strong>$121</strong> in total for one order. How many field guides did they buy?",
+    a: 8, u: "guides",
+    h: [
+      "Set up the equation 14g + 9 = 121, where g is the number of guides.",
+      "Subtract 9 from both sides: 14g = 112. Then divide 112 by 14."
+    ],
+    s: "14g + 9 = 121 &rarr; 14g = 112 &rarr; g = 112 &divide; 14 = <strong>8 guides</strong>."
+  },
+  {
+    t: "Rui wants to photograph <strong>at least 85</strong> fossil specimens for his feathered-dinosaur slideshow. He has already photographed <strong>29</strong> specimens and can photograph <strong>7</strong> specimens per hour. What is the <strong>minimum</strong> number of whole hours he needs to reach his goal?",
+    a: 8, u: "hours",
+    h: [
+      "Write the inequality: 29 + 7h &ge; 85.",
+      "Subtract 29 from both sides: 7h &ge; 56. Divide both sides by 7!"
+    ],
+    s: "29 + 7h &ge; 85 &rarr; 7h &ge; 56 &rarr; h &ge; 8. The minimum number of whole hours is <strong>8 hours</strong>."
+  }
+];
+
+var PRAISE = [
+  "Spot-on, Ace! Sharp palaeontologist math!",
+  "Nailed it! Your geometry is soaring!",
+  "Brilliant work, Ace!",
+  "Exact match! Way to think it through!",
+  "Bullseye! Even Archaeopteryx would be impressed!"
+];
+var ENCOURAGE = [
+  "Not quite yet — check your steps or tap Hint!",
+  "Close! Double-check your arithmetic and units."
+];
+
+var state = QUESTIONS.map(function(){ return {tries:0, hints:0, correct:false}; });
+
+function parseNum(s){
+  var clean = String(s).replace(/,/g,"").replace(/s+/g,"").replace(/[°%$]/g,"").replace(/−/g,"-");
+  var v = Number(clean);
+  return isNaN(v) ? null : v;
+}
+function isCorrect(raw, ans){
+  var v = parseNum(raw);
+  if(v === null) return false;
+  return Math.abs(v - ans) < 0.015;
+}
+function render(){
+  var box = document.getElementById("questions");
+  QUESTIONS.forEach(function(q, i){
+    if(i === 6){
+      var h2 = document.createElement("h2");
+      h2.textContent = "Part 2: Palaeontologist's Spiral Review (Reflections, Prisms, Circles, Ratios & Algebra)";
+      box.appendChild(h2);
+    }
+    var d = document.createElement("div");
+    d.className = "box q"; d.id = "q" + i;
+    d.innerHTML = '<div><span class="qnum">Q'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text" id="in'+i+'" autocomplete="off" aria-label="Answer for question '+(i+1)+'">'+
+      (q.u ? '<span class="unit">'+q.u+'</span>' : '')+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+}
+function checkOne(i){
+  var q = QUESTIONS[i], st = state[i], inp = document.getElementById("in"+i), fb = document.getElementById("fb"+i), card = document.getElementById("q"+i);
+  if(!inp.value.trim()){ fb.className = "fb bad"; fb.textContent = "Type an answer first!"; return; }
+  st.tries++;
+  if(isCorrect(inp.value, q.a)){
+    st.correct = true; card.className = "box q right"; fb.className = "fb good";
+    fb.textContent = "✅ " + PRAISE[i % PRAISE.length];
+    card.querySelector(".sol").style.display = "none";
+    document.getElementById("sol"+i).style.display = "none";
+  } else {
+    st.correct = false; card.className = "box q wrong"; fb.className = "fb bad";
+    fb.textContent = "❌ " + ENCOURAGE[(st.tries - 1) % ENCOURAGE.length];
+    if(st.tries >= 2){
+      document.getElementById("sol"+i).style.display = "block";
+      card.querySelector(".sol").style.display = "none";
+      fb.textContent += " Here is the step-by-step solution below. Read through it, then try a similar question on your own.";
+    }
+  }
+  updateScore();
+}
+function showHint(i){
+  var q = QUESTIONS[i], st = state[i], hbox = document.getElementById("hints"+i);
+  if(st.hints < q.h.length){
+    var p = document.createElement("p"); p.innerHTML = "💡 <strong>Hint "+(st.hints+1)+":</strong> "+q.h[st.hints];
+    hbox.appendChild(p); st.hints++;
+  } else {
+    document.getElementById("q"+i).querySelector(".sol").style.display = "inline-block";
+  }
+  updateScore();
+}
+function totalHints(){
+  return state.reduce(function(t, s){ return t + s.hints; }, 0);
+}
+function updateScore(){
+  var n = state.filter(function(s){ return s.correct; }).length;
+  document.getElementById("scoreText").textContent = "Score: " + n + " / " + QUESTIONS.length + " · Hints used: " + totalHints();
+}
+function finish(){
+  QUESTIONS.forEach(function(_, i){ if(document.getElementById("in"+i).value.trim() && !state[i].correct) checkOne(i); });
+  var n = state.filter(function(s){ return s.correct; }).length, pct = Math.round(100 * n / QUESTIONS.length);
+  var hints = totalHints();
+  var msg = pct === 100 ? "🏆 15 out of 15! Perfect score, Ace! You mastered the Pythagorean Theorem and fossil geometry! 🪶📐" :
+            pct >= 80 ? "🌟 Awesome work, Ace! You think like a true palaeontologist and mathematician!" :
+            pct >= 60 ? "💪 Solid effort, Ace! Review the solutions on the tricky ones and try them again." :
+            "🧭 Good start! Walk through the hints and solutions step by step — you've got this!";
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Score: " + n + " / " + QUESTIONS.length + " (" + pct + "%)</h2>" +
+    "<p><strong>Hints used: " + hints + "</strong></p><p>" + msg + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+
+render();
+document.getElementById("questions").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b) return;
+  var i = +b.getAttribute("data-i");
+  if(b.classList.contains("check")) checkOne(i);
+  else if(b.classList.contains("hint")) showHint(i);
+  else if(b.classList.contains("sol")){ document.getElementById("sol"+i).style.display = "block"; b.style.display = "none"; }
+});
+document.getElementById("questions").addEventListener("keydown", function(e){
+  if(e.key === "Enter" && e.target.tagName === "INPUT"){
+    var i = +e.target.id.replace("in","");
+    checkOne(i);
+  }
+});
+document.getElementById("finishBtn").addEventListener("click", finish);
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your math answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

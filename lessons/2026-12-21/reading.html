@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Reading (Dec. 21): From Scales to Skies — How Feathered Dinosaurs Rewrote the Story of Birds</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:linear-gradient(160deg,#e0f2f1,#fff8e1);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#00695c;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#004d40}
+  h2{font-size:1.3em;margin:24px 0 10px;color:#00695c;border-bottom:3px solid #b2dfdb;padding-bottom:4px}
+  .skill{background:#e0f2f1;border:2px solid #26a69a;border-radius:16px;padding:16px 20px;margin:14px 0}
+  .passage{background:#fff;border-radius:18px;padding:22px 26px;margin:16px 0;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+  .passage h3{color:#00695c;margin:20px 0 6px}
+  .passage h3:first-child{margin-top:0}
+  .vocab{background:#fffde7;border-left:5px solid #ffb300;padding:12px 16px;border-radius:10px;margin:14px 0;font-size:.95em}
+  .checkcard{background:#f3e5f5;border:2px solid #ab47bc;border-radius:14px;padding:14px 18px;margin:16px 0}
+  .checkcard h4{margin:0 0 8px;color:#6a1b9a}
+  .scorebar{position:sticky;top:0;z-index:10;background:#00695c;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer}
+  .scorebar button.reset{background:#ef9a9a;color:#7f0000}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  button.opt{display:block;width:100%;text-align:left;background:#f5f7fa;border:2px solid #cfd8dc;border-radius:10px;padding:10px 14px;margin:8px 0;font-size:.95em;font-family:inherit;cursor:pointer}
+  button.opt:hover{background:#e0f2f1;border-color:#26a69a}
+  button.opt.sel-right{background:#c8e6c9;border-color:#2e7d32;font-weight:700}
+  button.opt.sel-wrong{background:#ffcdd2;border-color:#c62828}
+  .fb{margin-top:8px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  textarea{width:100%;box-sizing:border-box;min-height:110px;font-family:inherit;font-size:.98em;padding:12px;border:2px solid #90a4ae;border-radius:12px;margin-top:8px}
+  #final{display:none;background:#fff;border:4px solid #00695c;border-radius:18px;padding:22px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>📖 From Scales to Skies: How Feathered Dinosaurs Rewrote the Story of Birds</h1>
+
+  <div class="skill">
+    <strong>🔎 Reading Focus: Evaluating Scientific Claims &amp; Evidence (CER)</strong><br>
+    In science, a <strong>claim</strong> is only as strong as its <strong>evidence</strong> (observable facts or fossils) and <strong>reasoning</strong> (how the evidence supports the claim). As you read, watch how new fossil discoveries forced scientists to test, challenge, and revise a 150-year-old theory!
+  </div>
+
+  <div class="scorebar">
+    <span id="scoreText">Quiz Score: 0 / 9</span>
+    <div>
+      <button type="button" id="finishBtn">Finish &amp; See Summary</button>
+      <button type="button" class="reset" id="resetBtn">Start Over</button>
+    </div>
+  </div>
+
+  <div class="passage">
+    <h3>1. A Quarry Puzzle in 1861</h3>
+    <p>In 1861, quarry workers splitting fine-grained limestone in Solnhofen, Germany, uncovered a fossil that seemed to break nature's rules. The raven-sized skeleton had sharp dinosaur-like teeth, three clawed fingers on each forelimb, and a long bony tail &mdash; yet fanning out from its arms and tail were unmistakable impressions of modern-looking flight feathers. Scientists named it <em>Archaeopteryx</em> ("ancient wing").</p>
+    <p>Seven years later, British biologist <strong>Thomas Henry Huxley</strong> compared <em>Archaeopteryx</em> with small meat-eating dinosaurs called theropods and made a daring claim: birds were not merely distant cousins of reptiles, but direct descendants of dinosaurs. Many nineteenth-century scientists rejected Huxley's idea. Their main objection was simple: birds have a fused collarbone called a <strong>wishbone</strong> (<em>furcula</em>) that acts like a spring during flight, and at the time, no dinosaur fossil had ever been found with one. For nearly a century, the dinosaur-bird link sat on the shelf.</p>
+
+    <div class="checkcard" id="ec0">
+      <h4>🔬 Evidence Check 1</h4>
+      <p>Why did many 1800s scientists doubt Thomas Henry Huxley's claim that birds evolved from dinosaurs?</p>
+      <div id="ec0-opts"></div>
+      <div class="fb" id="ec0-fb"></div>
+    </div>
+
+    <h3>2. The Volcanic Ash That Changed Everything</h3>
+    <p>The debate roared back to life in the 1960s when palaeontologist <strong>John Ostrom</strong> described <em>Deinonychus</em>, an agile, bird-like predator with a crescent-shaped wrist bone that allowed a folding motion identical to a bird's wing. Soon after, wishbones were discovered in dozens of theropods, including <em>Velociraptor</em> and even <em>Tyrannosaurus rex</em>.</p>
+    <p>Then, in 1996, a farmer in Liaoning Province in northeastern China found a fossil that stunned the world: <em>Sinosauropteryx</em>. Around 125 million years ago, volcanic ash fell gently into ancient lakes, burying dinosaurs so quickly and completely that delicate soft tissues survived. Running along <em>Sinosauropteryx</em>'s spine and tail was a halo of fuzzy, hair-like <strong>protofeathers</strong>. Crucially, <em>Sinosauropteryx</em> had tiny arms and could not fly a single metre. In the years that followed, Chinese palaeontologist <strong>Xu Xing</strong> and colleagues unearthed dozens more feathered species, including <em>Microraptor</em> &mdash; a crow-sized predator with long flight feathers on both its arms <em>and</em> its legs, turning it into a four-winged glider.</p>
+
+    <div class="checkcard" id="ec1">
+      <h4>🔬 Evidence Check 2</h4>
+      <p>Why was the discovery of fuzzy protofeathers on <em>Sinosauropteryx</em> &mdash; a dinosaur that could not fly &mdash; such an important piece of evidence?</p>
+      <div id="ec1-opts"></div>
+      <div class="fb" id="ec1-fb"></div>
+    </div>
+
+    <h3>3. Why Evolve Feathers Before Flight?</h3>
+    <p>If early feathered dinosaurs could not fly, why did feathers evolve in the first place? Palaeontologists point to <strong>exaptation</strong> &mdash; when a body part evolves for one job and is later co-opted for a completely different job. Simple downy filaments trapped warm air next to the skin, acting as <strong>insulation</strong> so small, active theropods could stay warm in cool climates. Larger, fanned feathers helped dinosaurs brood (sit on) their nests to protect eggs, and bright colours helped them attract mates or camouflage themselves from predators.</p>
+    <p>How could anyone know the colour of an animal that died 125 million years ago? In 2010, researcher <strong>Jakob Vinther</strong> and his team examined fossilized feathers under powerful electron microscopes and found microscopic pigment packets called <strong>melanosomes</strong>. Sausage-shaped melanosomes produce black and grey colours, while spherical ones produce rusty ginger-red. By mapping these shapes across <em>Sinosauropteryx</em>, scientists discovered it had a raccoon-like bandit mask and a striking ginger-and-white striped tail!</p>
+
+    <h3>4. Clues in the Bones &mdash; Including Right Here in Canada</h3>
+    <p>Even when rock is too coarse to preserve soft feathers, bones still leave clues. Modern birds have tiny bumps called <strong>quill knobs</strong> along their forearm bones where flight feathers anchor. In 2007, scientists spotted those exact quill knobs on a <em>Velociraptor</em> fossil from Mongolia, proving it wore wing feathers. Closer to home, in 2012, University of Calgary palaeontologist <strong>Darla Zelenitsky</strong> and her team announced a landmark find from Alberta's Badlands: juvenile and adult <em>Ornithomimus</em> fossils preserved in sandstone with traces of downy plumage and wing-like feathered arms. Today, the evidence is overwhelming: birds did not just descend from dinosaurs &mdash; biologically speaking, every robin, hawk, and chickadee outside your window <em>is</em> a living theropod dinosaur!</p>
+
+    <div class="checkcard" id="ec2">
+      <h4>🔬 Evidence Check 3</h4>
+      <p>How did scientists prove <em>Velociraptor</em> had feathers even though no feather impressions were preserved on its Mongolian fossil?</p>
+      <div id="ec2-opts"></div>
+      <div class="fb" id="ec2-fb"></div>
+    </div>
+
+    <div class="vocab">
+      <strong>Word Bank:</strong> <strong>protofeathers</strong> (early, simple hair-like or downy feathers) &middot; <strong>exaptation</strong> (a trait originally evolved for one purpose and later reused for another) &middot; <strong>melanosomes</strong> (microscopic pigment-carrying structures inside cells) &middot; <strong>quill knobs</strong> (tiny bony bumps on a forearm where large feathers attach)
+    </div>
+  </div>
+
+  <h2>Comprehension &amp; Evidence Evaluation (Q1&ndash;Q6)</h2>
+  <div id="quiz"></div>
+
+  <h2>Short-Response Thinking (Autosaved)</h2>
+  <div class="box">
+    <p><strong>Response 1 (Claim &ndash; Evidence &ndash; Reasoning):</strong> Suppose Rui's friend says, "Dinosaurs were all cold, scaly lizards, and birds are completely unrelated." Write a 3&ndash;4 sentence reply using <strong>at least two pieces of fossil evidence</strong> from the passage to explain why modern palaeontologists say birds <em>are</em> living dinosaurs.</p>
+    <textarea id="sr1" placeholder="Write your Claim, Evidence, and Reasoning here..."></textarea>
+  </div>
+  <div class="box">
+    <p><strong>Response 2 (Connecting to Canada):</strong> Why was Darla Zelenitsky's 2012 discovery of feathered <em>Ornithomimus</em> fossils in Alberta's sandstone especially exciting for palaeontologists who previously thought feathered fossils only survived in China's fine volcanic-ash lake beds?</p>
+    <textarea id="sr2" placeholder="Explain what the Alberta discovery changed about where scientists look for feathered dinosaurs..."></textarea>
+  </div>
+
+  <div id="final"></div>
+</div>
+
+<script>
+var CHECKS = [
+  {
+    opts: [
+      "Because no dinosaur fossil had yet been found with a wishbone (furcula).",
+      "Because Archaeopteryx had no teeth or claws.",
+      "Because Solnhofen limestone was too young to hold dinosaurs.",
+      "Because Huxley refused to study theropod skeletons."
+    ],
+    a: 0,
+    exp: "Correct! Nineteenth-century sceptics argued dinosaurs lacked a wishbone — until later discoveries found wishbones in Velociraptor, T. rex, and many other theropods."
+  },
+  {
+    opts: [
+      "It proved that volcanic ash destroys all bones.",
+      "It showed that feathers evolved BEFORE flight, for jobs like warmth or display.",
+      "It proved Sinosauropteryx was actually a modern robin.",
+      "It showed that only four-winged dinosaurs had feathers."
+    ],
+    a: 1,
+    exp: "Exactly! Since Sinosauropteryx could not fly, its fuzzy protofeathers proved feathers first evolved for non-flight purposes like insulation and display."
+  },
+  {
+    opts: [
+      "They found live feathers inside a museum drawer.",
+      "They spotted tiny bony bumps called quill knobs along its forearm bone where feathers anchor.",
+      "They measured the length of its tail and guessed.",
+      "They found melanosomes on its teeth."
+    ],
+    a: 1,
+    exp: "Spot-on! Quill knobs on the forearm bone are direct skeletal evidence that large feathers were anchored there."
+  }
+];
+
+var QUESTIONS = [
+  {
+    q: "1. Which statement best summarizes the main idea of the passage?",
+    opts: [
+      "Archaeopteryx was the only feathered dinosaur that ever lived.",
+      "Over 150 years of fossil discoveries — from skeletons to volcanic-ash imprints and melanosomes — proved that feathers evolved before flight and that birds are living theropod dinosaurs.",
+      "Volcanic ash in Germany preserved the colours of every dinosaur species.",
+      "Feathered dinosaurs lived only in Asia and never reached North America."
+    ],
+    a: 1,
+    exp: "The passage traces how cumulative evidence from Germany, Mongolia, China, and Alberta established that feathers evolved before flight and birds are living dinosaurs."
+  },
+  {
+    q: "2. What is the best example of <em>exaptation</em> described in the passage?",
+    opts: [
+      "Limestone quarry workers splitting rock in Solnhofen.",
+      "Feathers evolving first for insulation and display, then later being reused for gliding and powered flight.",
+      "Volcanic ash falling quickly into ancient lakes.",
+      "Scientists using electron microscopes to study rock grains."
+    ],
+    a: 1,
+    exp: "Exaptation means a trait originally evolved for one function (warmth/display) is later co-opted for a new function (flight)."
+  },
+  {
+    q: "3. Based on Jakob Vinther's melanosome research, what would you infer if a newly discovered dinosaur's wing feathers contained mostly <strong>sausage-shaped</strong> melanosomes?",
+    opts: [
+      "The wing feathers were bright ginger-red.",
+      "The wing feathers were black or grey.",
+      "The dinosaur could not have been a theropod.",
+      "The dinosaur had no feathers at all."
+    ],
+    a: 1,
+    exp: "The passage states that sausage-shaped melanosomes produce black and grey colours, while spherical ones produce ginger-red."
+  },
+  {
+    q: "4. How did John Ostrom's study of <em>Deinonychus</em> in the 1960s strengthen Huxley's earlier claim?",
+    opts: [
+      "It showed that Deinonychus had a crescent-shaped wrist bone enabling a bird-like wing-folding motion.",
+      "It proved Deinonychus lived in Germany in 1861.",
+      "It showed that birds do not have wishbones.",
+      "It proved dinosaurs were slow, cold-blooded lizards."
+    ],
+    a: 0,
+    exp: "Ostrom's anatomical evidence — including the bird-like folding wrist bone — revived and strengthened Huxley's dinosaur-bird hypothesis."
+  },
+  {
+    q: "5. Why were the ancient lakes of Liaoning Province so special for preserving feathered dinosaurs?",
+    opts: [
+      "The lakes were frozen solid all year round.",
+      "Fine volcanic ash buried animals rapidly and gently, preserving delicate soft tissues like protofeathers.",
+      "No fish or plants lived there to disturb the bones.",
+      "Only adult dinosaurs lived near the lakes."
+    ],
+    a: 1,
+    exp: "Rapid, gentle burial in fine volcanic ash protected soft feather structures before they could decay."
+  },
+  {
+    q: "6. Which sentence from the passage is a <strong>scientific claim</strong> rather than a single piece of raw evidence?",
+    opts: [
+      "“Quarry workers splitting fine-grained limestone in Solnhofen, Germany, uncovered a fossil.”",
+      "“Sausage-shaped melanosomes produce black and grey colours.”",
+      "“Biologically speaking, every robin, hawk, and chickadee outside your window is a living theropod dinosaur!”",
+      "“In 2007, scientists spotted those exact quill knobs on a Velociraptor fossil from Mongolia.”"
+    ],
+    a: 2,
+    exp: "Calling modern birds living theropod dinosaurs is a major scientific claim supported by all the skeletal and feather evidence presented throughout the text."
+  }
+];
+
+var totalItems = CHECKS.length + QUESTIONS.length;
+var state = [];
+for(var k=0; k<totalItems; k++) state.push({done:false, firstRight:false});
+
+function updateScore(){
+  var n = state.filter(function(s){ return s.firstRight; }).length;
+  document.getElementById("scoreText").textContent = "Quiz Score: " + n + " / " + totalItems;
+}
+
+function buildChecks(){
+  CHECKS.forEach(function(c, idx){
+    var box = document.getElementById("ec"+idx+"-opts");
+    c.opts.forEach(function(txt, j){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt"; b.textContent = txt;
+      b.addEventListener("click", function(){
+        var fb = document.getElementById("ec"+idx+"-fb");
+        if(j === c.a){
+          if(!state[idx].done) state[idx].firstRight = true;
+          state[idx].done = true; b.classList.add("sel-right");
+          fb.className = "fb good"; fb.textContent = "✅ " + c.exp;
+        } else {
+          state[idx].done = true; b.classList.add("sel-wrong");
+          fb.className = "fb bad"; fb.textContent = "❌ Re-read that section carefully and try again!";
+        }
+        updateScore();
+      });
+      box.appendChild(b);
+    });
+  });
+}
+
+function buildQuiz(){
+  var box = document.getElementById("quiz");
+  QUESTIONS.forEach(function(q, i){
+    var idx = CHECKS.length + i;
+    var d = document.createElement("div");
+    d.className = "box"; d.id = "q"+i;
+    var h = '<p><strong>'+q.q+'</strong></p>';
+    q.opts.forEach(function(o, j){
+      h += '<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+o+'</button>';
+    });
+    h += '<div class="fb" id="qfb'+i+'"></div>';
+    d.innerHTML = h;
+    box.appendChild(d);
+  });
+  box.addEventListener("click", function(e){
+    var b = e.target.closest("button.opt"); if(!b) return;
+    var i = +b.getAttribute("data-i"), j = +b.getAttribute("data-j");
+    var idx = CHECKS.length + i, q = QUESTIONS[i];
+    var card = document.getElementById("q"+i), fb = document.getElementById("qfb"+i);
+    if(j === q.a){
+      if(!state[idx].done) state[idx].firstRight = true;
+      state[idx].done = true; b.classList.add("sel-right"); card.className = "box right";
+      fb.className = "fb good"; fb.textContent = "✅ " + q.exp;
+    } else {
+      state[idx].done = true; b.classList.add("sel-wrong"); card.className = "box wrong";
+      fb.className = "fb bad"; fb.textContent = "❌ Not quite — look back at the evidence in the passage!";
+    }
+    updateScore();
+  });
+}
+
+document.getElementById("finishBtn").addEventListener("click", function(){
+  var n = state.filter(function(s){ return s.firstRight; }).length;
+  var pct = Math.round(100 * n / totalItems);
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Reading Score: " + n + " / " + totalItems + " (" + pct + "%)</h2>" +
+    "<p>" + (pct >= 80 ? "🌟 Outstanding scientific reading, Ace! You evaluated claims and fossil evidence like a real palaeontologist!" : "💪 Nice work! Review the evidence checks above to strengthen your CER skills.") + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear your reading answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+
+buildChecks(); buildQuiz(); updateScore();
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
