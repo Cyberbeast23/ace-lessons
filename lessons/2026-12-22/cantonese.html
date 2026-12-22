@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cantonese (Dec. 22): Search and Rescue &amp; Outdoor Safety (搜索及救援)</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:linear-gradient(160deg,#f3e5f5,#e8f5e9);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#6a1b9a;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#4a148c}
+  h2{font-size:1.3em;margin:26px 0 12px;color:#6a1b9a;border-bottom:3px solid #e1bee7;padding-bottom:4px}
+  .intro{background:#fff;border-radius:16px;padding:16px 20px;margin:14px 0;box-shadow:0 4px 12px rgba(0,0,0,.08);border-left:6px solid #8e24aa}
+  .scorebar{position:sticky;top:0;z-index:10;background:#6a1b9a;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .btn{border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer;font-family:inherit}
+  .btn.primary{background:#8e24aa;color:#fff}
+  .btn.gold{background:#ffb300;color:#1d2a3a}
+  .btn.reset{background:#ef9a9a;color:#7f0000}
+  .audio-bar{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+  .box{background:#fff;border-radius:16px;padding:16px 20px;margin:14px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  .card{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+  .char{font-size:2.3em;font-weight:800;color:#6a1b9a;min-width:120px;text-align:center;background:#faf5ff;border:2px solid #ce93d8;border-radius:14px;padding:10px 12px}
+  .meta{flex:1;min-width:240px}
+  .jyut{font-weight:800;color:#ad1457;font-size:1.05em}
+  .ex{margin-top:8px;font-size:.94em;background:#f8f9fa;padding:8px 12px;border-radius:10px}
+  .practice{margin-top:10px}
+  .dialogue p{margin:10px 0}
+  .speaker{font-weight:800;color:#6a1b9a}
+  button.opt{display:block;width:100%;text-align:left;background:#f5f7fa;border:2px solid #cfd8dc;border-radius:10px;padding:10px 14px;margin:8px 0;font-size:.95em;font-family:inherit;cursor:pointer}
+  button.opt:hover{background:#f3e5f5;border-color:#ab47bc}
+  button.opt.sel-right{background:#c8e6c9;border-color:#2e7d32;font-weight:700}
+  button.opt.sel-wrong{background:#ffcdd2;border-color:#c62828}
+  .match-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:10px 0;flex-wrap:wrap}
+  select,input[type="text"]{font-size:.98em;padding:8px 12px;border:2px solid #b0bec5;border-radius:10px;font-family:inherit}
+  .fb{margin-top:8px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  #final{display:none;border:4px solid #6a1b9a}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🗣️ Cantonese (Dec. 22): Search and Rescue &amp; Outdoor Safety (搜索及救援)</h1>
+  <div class="intro">
+    你好，Ace！(<em>Nei5 hou2, Ace!</em>) Today we are learning <strong>8 new Hong Kong Cantonese words</strong> all about search and rescue, getting lost, and staying safe outdoors in the mountains. Tap any card's speaker button to listen, then record your own voice to compare!
+  </div>
+
+  <div class="scorebar">
+    <span id="scoreText">Quiz Score: 0 / 10</span>
+    <div>
+      <button type="button" class="btn gold" id="finishBtn">Finish &amp; See Summary</button>
+      <button type="button" class="btn reset" id="resetBtn">Start Over</button>
+    </div>
+  </div>
+
+  <h2>1. Today's 8 Cantonese Words (Click to Listen &amp; Record!)</h2>
+  <div class="audio-bar">
+    <button type="button" class="btn primary" id="playAll">🔊 Play All 8 Words</button>
+    <button type="button" class="btn" id="stopAudio" style="background:#cfd8dc;color:#1d2a3a">⏹ Stop</button>
+  </div>
+  <div id="cards"></div>
+
+  <h2>2. Mini Dialogue: Lost on the Trail (喺山徑迷路)</h2>
+  <div class="box dialogue">
+    <p><span class="speaker">Rui:</span> 哎呀！我哋好似<strong>迷路</strong>喇！天就快黑，要<strong>求救</strong>呀！<br>
+    <em>Ai1 jaa3! Ngo5 dei6 hou2 ci5 <strong>mai4 lou6</strong> laa3! Tin1 zau6 faai3 hak1, jiu3 <strong>kau4 gau3</strong> aa3!</em><br>
+    (Oh no! It looks like we are lost! It will be dark soon — we need to call for help!)</p>
+    <p><span class="speaker">Ace:</span> 唔好驚，我哋留喺原地，吹<strong>哨子</strong>三聲，再用<strong>電筒</strong>發出訊號！<br>
+    <em>M4 hou2 geng1, ngo5 dei6 lau4 hai2 jyun4 dei6, ceoi1 <strong>saau3 zi2</strong> saam1 seng1, zoi3 jung6 <strong>din6 tung2</strong> faat3 ceot1 seon3 hou6!</em><br>
+    (Don't be scared. Let's stay where we are, blow the whistle three times, and use the flashlight to send a signal!)</p>
+    <p><span class="speaker">Misha:</span> 你聽！<strong>直升機</strong>嚟喇！<strong>救援</strong><strong>隊伍</strong>搵到我哋，我哋<strong>平安</strong>喇！<br>
+    <em>Nei5 teng1! <strong>Zik6 sing1 gei1</strong> lai4 laa3! <strong>Gau3 wun4</strong> <strong>deoi6 ng5</strong> wan2 dou2 ngo5 dei6, ngo5 dei6 <strong>ping4 on1</strong> laa3!</em><br>
+    (Listen! A helicopter is coming! The rescue team found us — we are safe and sound!)</p>
+  </div>
+
+  <h2>3. Quick Listening &amp; Meaning Quiz (6 Questions)</h2>
+  <div id="mcQuiz"></div>
+
+  <h2>4. Match the Characters to English</h2>
+  <div class="box" id="matchBox"></div>
+
+  <h2>5. Type the Jyutping (4 Challenges)</h2>
+  <div id="fillQuiz"></div>
+
+  <div class="box" id="final"></div>
+</div>
+
+<script>
+var WORDS = [
+  {ch:"救援", jy:"gau3 wun4", en:"rescue / to rescue", audio:"670-gau3-wun4-rescue.mp3",
+   ex:"Ace 睇見救援隊出發去搵失蹤嘅行山人士。", exJy:"Ace tai2 gin3 gau3 wun4 deoi6 ceot1 faat3 heoi3 wan2 sat1 zung1 ge3 haang4 saan1 jan4 si6.", exEn:"Ace sees the rescue team set out to find the missing hiker."},
+  {ch:"直升機", jy:"zik6 sing1 gei1", en:"helicopter", audio:"671-zik6-sing1-gei1-helicopter.mp3",
+   ex:"Rui 聽到直升機喺山上空飛過。", exJy:"Rui teng1 dou2 zik6 sing1 gei1 hai2 saan1 soeng6 hung1 fei1 gwo3.", exEn:"Rui hears a helicopter flying over the mountain."},
+  {ch:"迷路", jy:"mai4 lou6", en:"to get lost / lose one's way", audio:"672-mai4-lou6-get-lost.mp3",
+   ex:"Misha 話如果迷路，就要留喺原地等救援。", exJy:"Misha waa6 jyu4 gwo2 mai4 lou6, zau6 jiu3 lau4 hai2 jyun4 dei6 dang2 gau3 wun4.", exEn:"Misha says that if you get lost, you should stay where you are and wait for rescue."},
+  {ch:"哨子", jy:"saau3 zi2", en:"whistle", audio:"673-saau3-zi2-whistle.mp3",
+   ex:"Ace 背包入面有一個哨子。", exJy:"Ace bui3 baau1 jap6 min6 jau5 jat1 go3 saau3 zi2.", exEn:"Ace has a whistle in his backpack."},
+  {ch:"電筒", jy:"din6 tung2", en:"flashlight / torch", audio:"674-din6-tung2-flashlight.mp3",
+   ex:"天黑喇，Rui 開著電筒照路。", exJy:"Tin1 hak1 laa3, Rui hoi1 zoek6 din6 tung2 ziu3 lou6.", exEn:"It is dark now, so Rui turns on the flashlight to light the way."},
+  {ch:"求救", jy:"kau4 gau3", en:"to call for help / ask to be rescued", audio:"675-kau4-gau3-call-for-help.mp3",
+   ex:"吹哨子三聲係一種求救訊號。", exJy:"Ceoi1 saau3 zi2 saam1 seng1 hai6 jat1 zung2 kau4 gau3 seon3 hou6.", exEn:"Blowing a whistle three times is a signal to call for help."},
+  {ch:"隊伍", jy:"deoi6 ng5", en:"team / squad", audio:"676-deoi6-ng5-team.mp3",
+   ex:"Misha 多謝救援隊伍嘅義工。", exJy:"Misha do1 ze6 gau3 wun4 deoi6 ng5 ge3 ji6 gung1.", exEn:"Misha thanks the volunteers on the rescue team."},
+  {ch:"平安", jy:"ping4 on1", en:"safe and sound / peaceful", audio:"677-ping4-on1-safe-and-sound.mp3",
+   ex:"大家都平安返到屋企，Ace 好開心。", exJy:"Daai6 gaa1 dou1 ping4 on1 faan1 dou3 uk1 kei2, Ace hou2 hoi1 sam1.", exEn:"Everyone returned home safe and sound, and Ace was very happy."}
+];
+
+var MC = [
+  {q:"What does <strong>救援 (gau3 wun4)</strong> mean?", opts:["rescue / to rescue","whistle","helicopter","team / squad"], a:0},
+  {q:"Which Cantonese word means <strong>helicopter</strong>?", opts:["迷路 (mai4 lou6)","直升機 (zik6 sing1 gei1)","電筒 (din6 tung2)","平安 (ping4 on1)"], a:1},
+  {q:"Which characters mean <strong>to get lost</strong>?", opts:["求救 (kau4 gau3)","隊伍 (deoi6 ng5)","迷路 (mai4 lou6)","救援 (gau3 wun4)"], a:2},
+  {q:"What does <strong>哨子 (saau3 zi2)</strong> mean?", opts:["flashlight","team / squad","safe and sound","whistle"], a:3},
+  {q:"Which word means <strong>flashlight / torch</strong>?", opts:["電筒 (din6 tung2)","哨子 (saau3 zi2)","平安 (ping4 on1)","直升機 (zik6 sing1 gei1)"], a:0},
+  {q:"What does <strong>平安 (ping4 on1)</strong> mean?", opts:["to call for help","safe and sound / peaceful","to get lost","rescue"], a:1}
+];
+
+var FILL = [
+  {ch:"救援", en:"rescue", a:"gau3 wun4"},
+  {ch:"哨子", en:"whistle", a:"saau3 zi2"},
+  {ch:"隊伍", en:"team / squad", a:"deoi6 ng5"},
+  {ch:"求救", en:"to call for help", a:"kau4 gau3"}
+];
+
+var PRAISE = ["好叻呀！(Hou2 lek1 aa3 — Awesome!)", "啱晒！(Ngaam1 saai3 — Spot on!)", "好犀利！(Hou2 sai1 lei6 — Impressive!)", "做得好！(Zou6 dak1 hou2 — Well done!)"];
+function pick(a){ return a[Math.floor(Math.random()*a.length)]; }
+function normJy(s){ return s.trim().toLowerCase().replace(/s+/g," "); }
+
+var mcState = MC.map(function(){ return {done:false, firstRight:false}; });
+var fillState = FILL.map(function(){ return {tries:0, correct:false}; });
+
+function buildCards(){
+  var box = document.getElementById("cards");
+  WORDS.forEach(function(w){
+    var d = document.createElement("div");
+    d.className = "box card";
+    d.setAttribute("data-audio", w.audio);
+    d.innerHTML = '<div class="char">'+w.ch+'</div>'+
+      '<div class="meta"><div><span class="jyut">'+w.jy+'</span> &mdash; <strong>'+w.en+'</strong></div>'+
+      '<div class="ex"><strong>Example:</strong> '+w.ex+'<br><em>'+w.exJy+'</em><br>('+w.exEn+')</div>'+
+      '<div class="practice"></div></div>';
+    box.appendChild(d);
+  });
+}
+
+function buildMC(){
+  var box = document.getElementById("mcQuiz");
+  MC.forEach(function(item, i){
+    var d = document.createElement("div"); d.className = "box q"; d.id = "mc"+i;
+    var html = '<div><strong>Q'+(i+1)+'.</strong> '+item.q+'</div>';
+    item.opts.forEach(function(o, j){
+      html += '<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+o+'</button>';
+    });
+    html += '<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML = html; box.appendChild(d);
+  });
+  box.addEventListener("click", function(e){
+    var b = e.target.closest("button.opt"); if(!b) return;
+    var i = +b.getAttribute("data-i"), j = +b.getAttribute("data-j");
+    var st = mcState[i], card = document.getElementById("mc"+i), fb = document.getElementById("mcfb"+i);
+    if(j === MC[i].a){
+      if(!st.done) st.firstRight = true;
+      st.done = true; b.classList.add("sel-right"); card.className = "box q right";
+      fb.className = "fb good"; fb.textContent = "✅ " + pick(PRAISE);
+    } else {
+      st.done = true; b.classList.add("sel-wrong"); card.className = "box q wrong";
+      fb.className = "fb bad"; fb.textContent = "❌ Try another choice!";
+    }
+    updateScore();
+  });
+}
+
+function buildMatch(){
+  var box = document.getElementById("matchBox");
+  var meanings = WORDS.map(function(w){ return w.en; }).slice().sort();
+  var html = '<p style="margin-top:0">Match each Cantonese word to its English meaning:</p>';
+  WORDS.forEach(function(w, i){
+    html += '<div class="match-row"><strong>'+w.ch+' ('+w.jy+')</strong><select id="ms'+i+'">'+
+      '<option value="">-- Choose meaning --</option>'+
+      meanings.map(function(m){ return '<option value="'+m+'">'+m+'</option>'; }).join("")+
+      '</select></div>';
+  });
+  html += '<div style="margin-top:12px"><button type="button" class="btn primary" id="checkMatch">Check Matches</button> <span id="matchFb" class="fb"></span></div>';
+  box.innerHTML = html;
+  document.getElementById("checkMatch").addEventListener("click", function(){
+    var right = 0;
+    WORDS.forEach(function(w, i){
+      var s = document.getElementById("ms"+i);
+      if(s.value === w.en){ right++; s.style.borderColor = "#43a047"; }
+      else { s.style.borderColor = "#e53935"; }
+    });
+    var fb = document.getElementById("matchFb");
+    fb.className = right === WORDS.length ? "fb good" : "fb bad";
+    fb.textContent = right === WORDS.length ? "✅ All 8 matched! " + pick(PRAISE) : right + " / " + WORDS.length + " matched — check the red borders!";
+  });
+}
+
+function buildFill(){
+  var box = document.getElementById("fillQuiz");
+  FILL.forEach(function(f, i){
+    var d = document.createElement("div"); d.className = "box q"; d.id = "f"+i;
+    d.innerHTML = '<div><strong style="font-size:1.3em;color:#6a1b9a">'+f.ch+'</strong> ('+f.en+')</div>'+
+      '<div style="margin-top:8px"><input type="text" id="fi'+i+'" placeholder="e.g. jyu5 mou4" autocomplete="off"> '+
+      '<button type="button" class="btn primary fcheck" data-i="'+i+'">Check</button></div>'+
+      '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click", function(e){
+    var b = e.target.closest("button.fcheck"); if(!b) return;
+    fillCheck(+b.getAttribute("data-i"));
+  });
+  box.addEventListener("keydown", function(e){
+    if(e.key === "Enter" && e.target.tagName === "INPUT"){
+      fillCheck(+e.target.id.replace("fi",""));
+    }
+  });
+}
+
+function fillCheck(i){
+  var val = document.getElementById("fi"+i).value;
+  var st = fillState[i], fb = document.getElementById("ffb"+i);
+  if(!val.trim()){ fb.className = "fb bad"; fb.textContent = "Type the Jyutping first!"; return; }
+  st.tries++;
+  if(normJy(val) === normJy(FILL[i].a)){
+    st.correct = true; document.getElementById("f"+i).className = "box q right";
+    fb.className = "fb good"; fb.textContent = "✅ " + pick(PRAISE) + (st.tries===1 ? " (first try!)" : "");
+  } else {
+    st.correct = false; document.getElementById("f"+i).className = "box q wrong";
+    fb.className = "fb bad"; fb.textContent = "❌ Not quite. Check letters, spaces, and tone numbers (e.g. jyu5 mou4).";
+  }
+  updateScore();
+}
+
+function scores(){
+  var mc = 0; mcState.forEach(function(s){ if(s.firstRight) mc++; });
+  var f = 0; fillState.forEach(function(s){ if(s.correct) f++; });
+  return {mc:mc, f:f, total:mc+f, max:MC.length+FILL.length};
+}
+function updateScore(){
+  var s = scores();
+  document.getElementById("scoreText").textContent = "Quiz Score: " + s.total + " / " + s.max;
+}
+document.getElementById("finishBtn").addEventListener("click", function(){
+  FILL.forEach(function(_, i){ if(document.getElementById("fi"+i).value.trim() && !fillState[i].correct) fillCheck(i); });
+  var s = scores(), pct = Math.round(100 * s.total / s.max);
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Cantonese Score: "+s.total+" / "+s.max+" ("+pct+"%)</h2>"+
+    "<p>Multiple Choice (first try): "+s.mc+" / "+MC.length+" &middot; Jyutping Typing: "+s.f+" / "+FILL.length+"</p>"+
+    "<p>"+(pct>=80 ? "🌟 好叻呀，Ace! You are a search and rescue language star!" : "💪 Keep practising with the audio player and try again!")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear your Cantonese quiz answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+
+buildCards(); buildMC(); buildMatch(); buildFill(); updateScore();
+</script>
+<script src="../../audio/cantonese/player.js"></script>
+<script>
+if(window.AceCantoneseAudio){
+  AceCantoneseAudio.wireLesson({playAllBtn:"#playAll", stopBtn:"#stopAudio"});
+}
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
