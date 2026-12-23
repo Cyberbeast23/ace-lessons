@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Cantonese (Dec. 23): Lighthouses &amp; the Sea Coast (燈塔同海岸)</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:linear-gradient(160deg,#f3e5f5,#e8f5e9);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#6a1b9a;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#4a148c}
+  h2{font-size:1.3em;margin:26px 0 12px;color:#6a1b9a;border-bottom:3px solid #e1bee7;padding-bottom:4px}
+  .intro{background:#fff;border-radius:16px;padding:16px 20px;margin:14px 0;box-shadow:0 4px 12px rgba(0,0,0,.08);border-left:6px solid #8e24aa}
+  .scorebar{position:sticky;top:0;z-index:10;background:#6a1b9a;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .btn{border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer;font-family:inherit}
+  .btn.primary{background:#8e24aa;color:#fff}
+  .btn.gold{background:#ffb300;color:#1d2a3a}
+  .btn.reset{background:#ef9a9a;color:#7f0000}
+  .audio-bar{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+  .box{background:#fff;border-radius:16px;padding:16px 20px;margin:14px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  .card{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+  .char{font-size:2.3em;font-weight:800;color:#6a1b9a;min-width:120px;text-align:center;background:#faf5ff;border:2px solid #ce93d8;border-radius:14px;padding:10px 12px}
+  .meta{flex:1;min-width:240px}
+  .jyut{font-weight:800;color:#ad1457;font-size:1.05em}
+  .ex{margin-top:8px;font-size:.94em;background:#f8f9fa;padding:8px 12px;border-radius:10px}
+  .practice{margin-top:10px}
+  .dialogue p{margin:10px 0}
+  .speaker{font-weight:800;color:#6a1b9a}
+  button.opt{display:block;width:100%;text-align:left;background:#f5f7fa;border:2px solid #cfd8dc;border-radius:10px;padding:10px 14px;margin:8px 0;font-size:.95em;font-family:inherit;cursor:pointer}
+  button.opt:hover{background:#f3e5f5;border-color:#ab47bc}
+  button.opt.sel-right{background:#c8e6c9;border-color:#2e7d32;font-weight:700}
+  button.opt.sel-wrong{background:#ffcdd2;border-color:#c62828}
+  .match-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:10px 0;flex-wrap:wrap}
+  select,input[type="text"]{font-size:.98em;padding:8px 12px;border:2px solid #b0bec5;border-radius:10px;font-family:inherit}
+  .fb{margin-top:8px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  #final{display:none;border:4px solid #6a1b9a}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🗣️ Cantonese (Dec. 23): Lighthouses &amp; the Sea Coast (燈塔同海岸)</h1>
+  <div class="intro">
+    你好，Ace！(<em>Nei5 hou2, Ace!</em>) Today we are learning <strong>8 new Hong Kong Cantonese words</strong> all about lighthouses, fog, the coast, and guiding ships safely at sea. Tap any card's speaker button to listen, then record your own voice to compare!
+  </div>
+
+  <div class="scorebar">
+    <span id="scoreText">Quiz Score: 0 / 10</span>
+    <div>
+      <button type="button" class="btn gold" id="finishBtn">Finish &amp; See Summary</button>
+      <button type="button" class="btn reset" id="resetBtn">Start Over</button>
+    </div>
+  </div>
+
+  <h2>1. Today's 8 Cantonese Words (Click to Listen &amp; Record!)</h2>
+  <div class="audio-bar">
+    <button type="button" class="btn primary" id="playAll">🔊 Play All 8 Words</button>
+    <button type="button" class="btn" id="stopAudio" style="background:#cfd8dc;color:#1d2a3a">⏹ Stop</button>
+  </div>
+  <div id="cards"></div>
+
+  <h2>2. Mini Dialogue: A Foggy Night at the Lighthouse (燈塔嘅大霧之夜)</h2>
+  <div class="box dialogue">
+    <p><span class="speaker">Rui:</span> 你睇！<strong>海岸</strong>嗰度有一座好高嘅<strong>燈塔</strong>！<br>
+    <em>Nei5 tai2! <strong>Hoi2 ngon6</strong> go2 dou6 jau5 jat1 zo6 hou2 gou1 ge3 <strong>dang1 taap3</strong>!</em><br>
+    (Look! There is a very tall lighthouse over there on the coast!)</p>
+    <p><span class="speaker">Ace:</span> 今晚有<strong>霧</strong>，燈塔嘅燈會<strong>照亮</strong>大海，幫船隻<strong>導航</strong>。<br>
+    <em>Gam1 maan5 jau5 <strong>mou6</strong>, dang1 taap3 ge3 dang1 wui5 <strong>ziu3 loeng6</strong> daai6 hoi2, bong1 syun4 zek3 <strong>dou6 hong4</strong>.</em><br>
+    (There is fog tonight. The lighthouse lamp will light up the sea and help ships navigate.)</p>
+    <p><span class="speaker">Misha:</span> 你聽！<strong>霧號</strong>響喇！水手見到燈塔就知道附近有<strong>暗礁</strong>，要小心啲！<br>
+    <em>Nei5 teng1! <strong>Mou6 hou6</strong> hoeng2 laa3! Seoi2 sau2 gin3 dou2 dang1 taap3 zau6 zi1 dou3 fu6 gan6 jau5 <strong>am3 ziu1</strong>, jiu3 siu2 sam1 di1!</em><br>
+    (Listen! The foghorn is sounding! When sailors see the lighthouse, they know there are hidden reefs nearby and must be more careful!)</p>
+  </div>
+
+  <h2>3. Quick Listening &amp; Meaning Quiz (6 Questions)</h2>
+  <div id="mcQuiz"></div>
+
+  <h2>4. Match the Characters to English</h2>
+  <div class="box" id="matchBox"></div>
+
+  <h2>5. Type the Jyutping (4 Challenges)</h2>
+  <div id="fillQuiz"></div>
+
+  <div class="box" id="final"></div>
+</div>
+
+<script>
+var WORDS = [
+  {ch:"燈塔", jy:"dang1 taap3", en:"lighthouse", audio:"678-dang1-taap3-lighthouse.mp3",
+   ex:"Ace 喺海岸見到一座紅白間條嘅燈塔。", exJy:"Ace hai2 hoi2 ngon6 gin3 dou2 jat1 zo6 hung4 baak6 gaan3 tiu4 ge3 dang1 taap3.", exEn:"Ace sees a lighthouse with red and white stripes on the coast."},
+  {ch:"海岸", jy:"hoi2 ngon6", en:"coast / seashore", audio:"679-hoi2-ngon6-coast.mp3",
+   ex:"Rui 沿住海岸行，吹住海風。", exJy:"Rui jyun4 zyu6 hoi2 ngon6 haang4, ceoi1 zyu6 hoi2 fung1.", exEn:"Rui walks along the coast with the sea breeze blowing."},
+  {ch:"霧", jy:"mou6", en:"fog / mist", audio:"680-mou6-fog.mp3",
+   ex:"今朝有大霧，Misha 睇唔到對面嘅島。", exJy:"Gam1 ziu1 jau5 daai6 mou6, Misha tai2 m4 dou2 deoi3 min6 ge3 dou2.", exEn:"There is thick fog this morning, and Misha cannot see the island opposite."},
+  {ch:"霧號", jy:"mou6 hou6", en:"foghorn", audio:"681-mou6-hou6-foghorn.mp3",
+   ex:"有霧嘅時候，燈塔會響起霧號提醒船隻。", exJy:"Jau5 mou6 ge3 si4 hau6, dang1 taap3 wui5 hoeng2 hei2 mou6 hou6 tai4 sing2 syun4 zek3.", exEn:"When there is fog, the lighthouse sounds its foghorn to warn ships."},
+  {ch:"導航", jy:"dou6 hong4", en:"navigation / to navigate", audio:"682-dou6-hong4-navigation.mp3",
+   ex:"Ace 學識用燈塔同地圖幫船導航。", exJy:"Ace hok6 sik1 jung6 dang1 taap3 tung4 dei6 tou4 bong1 syun4 dou6 hong4.", exEn:"Ace learns how to use lighthouses and maps to help ships navigate."},
+  {ch:"照亮", jy:"ziu3 loeng6", en:"to light up / illuminate", audio:"683-ziu3-loeng6-light-up.mp3",
+   ex:"夜晚，燈塔嘅光會照亮附近嘅海面。", exJy:"Je6 maan5, dang1 taap3 ge3 gwong1 wui5 ziu3 loeng6 fu6 gan6 ge3 hoi2 min6.", exEn:"At night, the lighthouse light illuminates the nearby sea."},
+  {ch:"鏡片", jy:"geng3 pin2", en:"lens", audio:"684-geng3-pin2-lens.mp3",
+   ex:"Rui 知道燈塔用好多玻璃鏡片將光集中成一道光束。", exJy:"Rui zi1 dou3 dang1 taap3 jung6 hou2 do1 bo1 lei4 geng3 pin2 zoeng1 gwong1 zaap6 zung1 sing4 jat1 dou6 gwong1 cuk1.", exEn:"Rui knows that a lighthouse uses many glass lenses to focus light into a beam."},
+  {ch:"暗礁", jy:"am3 ziu1", en:"hidden reef / submerged rock", audio:"685-am3-ziu1-hidden-reef.mp3",
+   ex:"Misha 話暗礁藏喺水面下面，對船好危險。", exJy:"Misha waa6 am3 ziu1 cong4 hai2 seoi2 min6 haa6 min6, deoi3 syun4 hou2 ngai4 him2.", exEn:"Misha says hidden reefs lie below the surface of the water and are very dangerous for ships."}
+];
+
+var MC = [
+  {q:"What does <strong>燈塔 (dang1 taap3)</strong> mean?", opts:["lighthouse","fog / mist","foghorn","lens"], a:0},
+  {q:"Which Cantonese word means <strong>fog / mist</strong>?", opts:["海岸 (hoi2 ngon6)","霧 (mou6)","導航 (dou6 hong4)","暗礁 (am3 ziu1)"], a:1},
+  {q:"Which characters mean <strong>coast / seashore</strong>?", opts:["霧號 (mou6 hou6)","鏡片 (geng3 pin2)","海岸 (hoi2 ngon6)","照亮 (ziu3 loeng6)"], a:2},
+  {q:"What does <strong>霧號 (mou6 hou6)</strong> mean?", opts:["lens","hidden reef","to light up","foghorn"], a:3},
+  {q:"Which word means <strong>navigation / to navigate</strong>?", opts:["導航 (dou6 hong4)","霧 (mou6)","燈塔 (dang1 taap3)","海岸 (hoi2 ngon6)"], a:0},
+  {q:"What does <strong>暗礁 (am3 ziu1)</strong> mean?", opts:["foghorn","hidden reef / submerged rock","lens","coast"], a:1}
+];
+
+var FILL = [
+  {ch:"燈塔", en:"lighthouse", a:"dang1 taap3"},
+  {ch:"霧號", en:"foghorn", a:"mou6 hou6"},
+  {ch:"導航", en:"navigation", a:"dou6 hong4"},
+  {ch:"鏡片", en:"lens", a:"geng3 pin2"}
+];
+
+var PRAISE = ["好叻呀！(Hou2 lek1 aa3 — Awesome!)", "啱晒！(Ngaam1 saai3 — Spot on!)", "好犀利！(Hou2 sai1 lei6 — Impressive!)", "做得好！(Zou6 dak1 hou2 — Well done!)"];
+function pick(a){ return a[Math.floor(Math.random()*a.length)]; }
+function normJy(s){ return s.trim().toLowerCase().replace(/s+/g," "); }
+
+var mcState = MC.map(function(){ return {done:false, firstRight:false}; });
+var fillState = FILL.map(function(){ return {tries:0, correct:false}; });
+
+function buildCards(){
+  var box = document.getElementById("cards");
+  WORDS.forEach(function(w){
+    var d = document.createElement("div");
+    d.className = "box card";
+    d.setAttribute("data-audio", w.audio);
+    d.innerHTML = '<div class="char">'+w.ch+'</div>'+
+      '<div class="meta"><div><span class="jyut">'+w.jy+'</span> &mdash; <strong>'+w.en+'</strong></div>'+
+      '<div class="ex"><strong>Example:</strong> '+w.ex+'<br><em>'+w.exJy+'</em><br>('+w.exEn+')</div>'+
+      '<div class="practice"></div></div>';
+    box.appendChild(d);
+  });
+}
+
+function buildMC(){
+  var box = document.getElementById("mcQuiz");
+  MC.forEach(function(item, i){
+    var d = document.createElement("div"); d.className = "box q"; d.id = "mc"+i;
+    var html = '<div><strong>Q'+(i+1)+'.</strong> '+item.q+'</div>';
+    item.opts.forEach(function(o, j){
+      html += '<button type="button" class="opt" data-i="'+i+'" data-j="'+j+'">'+o+'</button>';
+    });
+    html += '<div class="fb" id="mcfb'+i+'"></div>';
+    d.innerHTML = html; box.appendChild(d);
+  });
+  box.addEventListener("click", function(e){
+    var b = e.target.closest("button.opt"); if(!b) return;
+    var i = +b.getAttribute("data-i"), j = +b.getAttribute("data-j");
+    var st = mcState[i], card = document.getElementById("mc"+i), fb = document.getElementById("mcfb"+i);
+    if(j === MC[i].a){
+      if(!st.done) st.firstRight = true;
+      st.done = true; b.classList.add("sel-right"); card.className = "box q right";
+      fb.className = "fb good"; fb.textContent = "✅ " + pick(PRAISE);
+    } else {
+      st.done = true; b.classList.add("sel-wrong"); card.className = "box q wrong";
+      fb.className = "fb bad"; fb.textContent = "❌ Try another choice!";
+    }
+    updateScore();
+  });
+}
+
+function buildMatch(){
+  var box = document.getElementById("matchBox");
+  var meanings = WORDS.map(function(w){ return w.en; }).slice().sort();
+  var html = '<p style="margin-top:0">Match each Cantonese word to its English meaning:</p>';
+  WORDS.forEach(function(w, i){
+    html += '<div class="match-row"><strong>'+w.ch+' ('+w.jy+')</strong><select id="ms'+i+'">'+
+      '<option value="">-- Choose meaning --</option>'+
+      meanings.map(function(m){ return '<option value="'+m+'">'+m+'</option>'; }).join("")+
+      '</select></div>';
+  });
+  html += '<div style="margin-top:12px"><button type="button" class="btn primary" id="checkMatch">Check Matches</button> <span id="matchFb" class="fb"></span></div>';
+  box.innerHTML = html;
+  document.getElementById("checkMatch").addEventListener("click", function(){
+    var right = 0;
+    WORDS.forEach(function(w, i){
+      var s = document.getElementById("ms"+i);
+      if(s.value === w.en){ right++; s.style.borderColor = "#43a047"; }
+      else { s.style.borderColor = "#e53935"; }
+    });
+    var fb = document.getElementById("matchFb");
+    fb.className = right === WORDS.length ? "fb good" : "fb bad";
+    fb.textContent = right === WORDS.length ? "✅ All 8 matched! " + pick(PRAISE) : right + " / " + WORDS.length + " matched — check the red borders!";
+  });
+}
+
+function buildFill(){
+  var box = document.getElementById("fillQuiz");
+  FILL.forEach(function(f, i){
+    var d = document.createElement("div"); d.className = "box q"; d.id = "f"+i;
+    d.innerHTML = '<div><strong style="font-size:1.3em;color:#6a1b9a">'+f.ch+'</strong> ('+f.en+')</div>'+
+      '<div style="margin-top:8px"><input type="text" id="fi'+i+'" placeholder="e.g. jyu5 mou4" autocomplete="off"> '+
+      '<button type="button" class="btn primary fcheck" data-i="'+i+'">Check</button></div>'+
+      '<div class="fb" id="ffb'+i+'"></div>';
+    box.appendChild(d);
+  });
+  box.addEventListener("click", function(e){
+    var b = e.target.closest("button.fcheck"); if(!b) return;
+    fillCheck(+b.getAttribute("data-i"));
+  });
+  box.addEventListener("keydown", function(e){
+    if(e.key === "Enter" && e.target.tagName === "INPUT"){
+      fillCheck(+e.target.id.replace("fi",""));
+    }
+  });
+}
+
+function fillCheck(i){
+  var val = document.getElementById("fi"+i).value;
+  var st = fillState[i], fb = document.getElementById("ffb"+i);
+  if(!val.trim()){ fb.className = "fb bad"; fb.textContent = "Type the Jyutping first!"; return; }
+  st.tries++;
+  if(normJy(val) === normJy(FILL[i].a)){
+    st.correct = true; document.getElementById("f"+i).className = "box q right";
+    fb.className = "fb good"; fb.textContent = "✅ " + pick(PRAISE) + (st.tries===1 ? " (first try!)" : "");
+  } else {
+    st.correct = false; document.getElementById("f"+i).className = "box q wrong";
+    fb.className = "fb bad"; fb.textContent = "❌ Not quite. Check letters, spaces, and tone numbers (e.g. jyu5 mou4).";
+  }
+  updateScore();
+}
+
+function scores(){
+  var mc = 0; mcState.forEach(function(s){ if(s.firstRight) mc++; });
+  var f = 0; fillState.forEach(function(s){ if(s.correct) f++; });
+  return {mc:mc, f:f, total:mc+f, max:MC.length+FILL.length};
+}
+function updateScore(){
+  var s = scores();
+  document.getElementById("scoreText").textContent = "Quiz Score: " + s.total + " / " + s.max;
+}
+document.getElementById("finishBtn").addEventListener("click", function(){
+  FILL.forEach(function(_, i){ if(document.getElementById("fi"+i).value.trim() && !fillState[i].correct) fillCheck(i); });
+  var s = scores(), pct = Math.round(100 * s.total / s.max);
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Cantonese Score: "+s.total+" / "+s.max+" ("+pct+"%)</h2>"+
+    "<p>Multiple Choice (first try): "+s.mc+" / "+MC.length+" &middot; Jyutping Typing: "+s.f+" / "+FILL.length+"</p>"+
+    "<p>"+(pct>=80 ? "🌟 好叻呀，Ace! You are a lighthouse language star!" : "💪 Keep practising with the audio player and try again!")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear your Cantonese quiz answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+
+buildCards(); buildMC(); buildMatch(); buildFill(); updateScore();
+</script>
+<script src="../../audio/cantonese/player.js"></script>
+<script>
+if(window.AceCantoneseAudio){
+  AceCantoneseAudio.wireLesson({playAllBtn:"#playAll", stopBtn:"#stopAudio"});
+}
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
