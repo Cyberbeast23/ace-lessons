@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Reading (Dec. 24): Seeing Inside Without a Cut — X-Rays, Ultrasound &amp; MRI</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:linear-gradient(160deg,#fff3e0,#e3f2fd);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#b71c1c;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#b71c1c}
+  h2{font-size:1.3em;margin:26px 0 10px;color:#c62828;border-bottom:3px solid #ffcdd2;padding-bottom:4px}
+  .skill{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:16px 20px;margin:14px 0}
+  .skill h3{margin:0 0 6px;color:#e65100}
+  .scorebar{position:sticky;top:0;z-index:10;background:#b71c1c;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ffcdd2;color:#7f0000}
+  .article{background:#fff;border-radius:18px;padding:24px 26px;margin:18px 0;box-shadow:0 6px 18px rgba(0,0,0,.09)}
+  .article h3{color:#0d47a1;margin:22px 0 8px;font-size:1.18em}
+  .checkcard{background:#e8f4fd;border:2px solid #64b5f6;border-radius:14px;padding:14px 18px;margin:16px 0}
+  .checkcard strong.tag{color:#0d47a1;display:block;margin-bottom:6px}
+  .opts{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  button.opt{text-align:left;background:#fff;border:2px solid #90a4ae;border-radius:10px;padding:10px 14px;font-size:.95em;font-family:inherit;cursor:pointer}
+  button.opt:hover{background:#f5f9ff;border-color:#1565c0}
+  button.opt.sel-right{background:#e8f5e9;border-color:#2e7d32;font-weight:700}
+  button.opt.sel-wrong{background:#ffebee;border-color:#c62828}
+  .fb{margin-top:8px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07)}
+  textarea{width:100%;box-sizing:border-box;min-height:110px;font-size:.98em;font-family:inherit;padding:12px;border:2px solid #90a4ae;border-radius:12px;margin-top:8px}
+  .vocab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+  .vcard{background:#f5f9ff;border-left:5px solid #1565c0;border-radius:10px;padding:12px 14px}
+  #final{display:none;background:#fff;border:4px solid #b71c1c;border-radius:18px;padding:22px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🩻 Seeing Inside Without a Cut: How X-Rays, Ultrasound, and MRI Work</h1>
+
+  <div class="skill">
+    <h3>🔎 Today's Reading Skill: Cause-and-Effect Chains</h3>
+    <p>In science and medicine, one physical property or invention often triggers a whole chain of results: <strong>Cause &rarr; Effect &rarr; Next Effect</strong>. As you read, watch for signal words like <em>because, therefore, as a result, consequently,</em> and <em>which allows</em>. Complete the three <strong>Cause &amp; Effect Checks</strong> right inside the article!</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Quiz Score: 0 / 9</div>
+    <div>
+      <button type="button" id="finishBtn">See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <article class="article">
+    <p>After gym class, <strong>Rui</strong> landed awkwardly on his wrist while chasing a rebound. At the clinic, <strong>Ace</strong> and <strong>Misha</strong> waited with him and wondered aloud: how can a doctor tell whether a bone is cracked or just bruised without opening the skin? Less than 140 years ago, doctors often had to guess—or perform exploratory surgery. Today, <strong>medical imaging</strong> lets clinicians peer inside the human body painlessly in minutes.</p>
+
+    <h3>1. A Mysterious Glow in a Darkened Lab (1895)</h3>
+    <p>On November 8, 1895, German physicist <strong>Wilhelm R&ouml;ntgen</strong> was experimenting with a glass vacuum tube wrapped in black cardboard. Even though no ordinary light could escape the cardboard, a chemically coated screen across his dark lab began to glow faintly green. Because the invisible rays were completely unknown, R&ouml;ntgen called them <strong>X-rays</strong> (using <em>X</em> for an unknown quantity, just like in algebra).</p>
+    <p>R&ouml;ntgen soon noticed something astonishing: the rays passed easily through soft skin and muscle, but dense objects blocked them. When he asked his wife, Anna, to hold her hand over a photographic plate, the developed image revealed the crisp shadows of her finger bones and her wedding ring. News raced around the globe. Within months, doctors were using radiographs to locate broken bones and swallowed coins. During the First World War, physicist <strong>Marie Curie</strong> equipped twenty mobile X-ray vans—nicknamed <em>petites Curies</em>—so battlefield surgeons could find shrapnel accurately before operating.</p>
+
+    <div class="checkcard">
+      <strong class="tag">⚡ Cause &amp; Effect Check 1: Why do bones appear bright white on a modern X-ray image?</strong>
+      <div class="opts" id="ec0-opts"></div>
+      <div class="fb" id="ec0-fb"></div>
+    </div>
+
+    <h3>2. Listening to Echoes: Medical Ultrasound</h3>
+    <p>X-rays are brilliant for dense calcium in bones, yet they have two limits: they use small doses of ionising radiation, and they do not show soft organs clearly. In the 1950s, Scottish doctor <strong>Ian Donald</strong> borrowed an idea from submarine sonar and bats. Instead of radiation, an <strong>ultrasound</strong> probe sends harmless, high-frequency sound waves—far too high-pitched for human ears to hear—into the body.</p>
+    <p>Whenever those sound waves hit a boundary between different tissues (such as fluid and muscle), part of the wave bounces back as an echo. A computer measures how long each echo takes to return and turns those timings into a live moving picture on a monitor. Because ultrasound uses zero radiation and shows motion in real time, doctors rely on it to watch a beating heart valve, check a developing baby, or guide a needle safely.</p>
+
+    <div class="checkcard">
+      <strong class="tag">⚡ Cause &amp; Effect Check 2: Because ultrasound uses sound echoes instead of ionising radiation, what is a major medical effect?</strong>
+      <div class="opts" id="ec1-opts"></div>
+      <div class="fb" id="ec1-fb"></div>
+    </div>
+
+    <h3>3. Slicing with Computers and Listening to Atoms: CT and MRI</h3>
+    <p>Sometimes a single flat X-ray is not enough because overlapping organs can hide a tiny injury. A <strong>CT (computed tomography)</strong> scanner solves this by rotating an X-ray source in a full circle around the patient, taking hundreds of thin cross-sectional "slices" that a computer stacks into a 3-D model.</p>
+    <p>For the sharpest view of soft tissues like the brain, spinal cord, or a torn knee ligament, doctors often choose <strong>MRI (magnetic resonance imaging)</strong>, pioneered by Nobel Prize winners <strong>Paul Lauterbur</strong> and <strong>Peter Mansfield</strong>. Inside an MRI's giant doughnut-shaped magnet—often 30,000 times stronger than Earth's magnetic field—hydrogen atoms in the body's water molecules line up like tiny compass needles. Harmless radio waves gently nudge those atoms; as they relax back into line, they emit faint radio signals that differ from tissue to tissue. Consequently, MRI maps soft tissue in extraordinary anatomical detail without any X-ray radiation—though patients must leave every bit of metal, from watches to coins, safely outside the scanning room!</p>
+
+    <div class="checkcard">
+      <strong class="tag">⚡ Cause &amp; Effect Check 3: Why must patients remove watches, coins, and jewellery before entering an MRI room?</strong>
+      <div class="opts" id="ec2-opts"></div>
+      <div class="fb" id="ec2-fb"></div>
+    </div>
+
+    <h3>4. Choosing the Right Window</h3>
+    <p>Back at the clinic, Rui's radiograph showed a tiny hairline crack in his radius bone—clear enough to spot right away, so the doctor fitted a light fibreglass cast. "Every imaging tool is a different window," Ace told Misha on the walk home. "X-rays catch bone fractures fast, ultrasound listens with safe echoes, CT builds 3-D slices in emergencies, and MRI maps soft tissue with magnets. Knowing which tool to pick is half the art of being a doctor."</p>
+  </article>
+
+  <h2>📚 Key Medical Vocabulary</h2>
+  <div class="vocab-grid">
+    <div class="vcard"><strong>radiology</strong><br>The branch of medicine that uses imaging technologies to diagnose and treat illness.</div>
+    <div class="vcard"><strong>radiograph</strong><br>An image produced on a detector or film by X-rays passing through the body.</div>
+    <div class="vcard"><strong>ultrasound</strong><br>High-frequency sound waves used to create live images inside the body without radiation.</div>
+    <div class="vcard"><strong>tomography</strong><br>Imaging a 3-D object in thin cross-sectional slices (from Greek <em>tomos</em>, "slice").</div>
+    <div class="vcard"><strong>anatomical</strong><br>Relating to the physical structure of the body and its organs.</div>
+    <div class="vcard"><strong>clinician</strong><br>A doctor, nurse, or health professional who directly cares for patients.</div>
+  </div>
+
+  <h2>🧠 Comprehension Quiz (6 Questions)</h2>
+  <div id="quiz"></div>
+
+  <h2>✍️ Short Written Response</h2>
+  <div class="box">
+    <p><strong>Think like Dr. Ace:</strong> Imagine two patients arrive at a Canadian hospital on the same afternoon. Patient 1 fell off a skateboard and might have a broken collarbone. Patient 2 is a soccer player who twisted a knee and might have a torn ligament (soft tissue), with no broken bone. Using <strong>cause-and-effect</strong> reasoning from the article, explain which imaging scan you would recommend for each patient and why.</p>
+    <textarea id="shortResp" placeholder="Write 4–6 clear sentences using signal words like 'because', 'therefore', or 'as a result'..."></textarea>
+  </div>
+
+  <div id="final"></div>
+</div>
+
+<script>
+var CHECKS = [
+  {
+    opts: [
+      "Bones are made of dense calcium that blocks X-rays from reaching the detector, leaving a bright shadow.",
+      "Bones glow naturally with green light in the dark.",
+      "X-rays only travel through bones and bounce off skin."
+    ],
+    a: 0,
+    exp: "Exactly! Dense calcium in bone absorbs X-rays, whereas soft tissue lets them penetrate to the detector."
+  },
+  {
+    opts: [
+      "Ultrasound can only be used on broken bones.",
+      "Clinicians can safely watch moving organs and developing babies in real time without radiation exposure.",
+      "Patients must wear heavy lead aprons during an ultrasound."
+    ],
+    a: 1,
+    exp: "Spot-on! Zero ionising radiation + live echo timing makes ultrasound safe for pregnancy and moving organs."
+  },
+  {
+    opts: [
+      "Metal objects block sound waves.",
+      "The MRI scanner's powerful superconducting magnet would pull magnetic metal objects with dangerous force and distort the image.",
+      "Metal objects melt inside the scanning room."
+    ],
+    a: 1,
+    exp: "Correct! An MRI magnet is tens of thousands of times stronger than Earth's magnetic field, so magnetic metal is a serious hazard."
+  }
+];
+
+var QUESTIONS = [
+  {
+    q: "1. Why did Wilhelm R&ouml;ntgen choose the letter 'X' when naming X-rays in 1895?",
+    opts: [
+      "Because the glowing screen was shaped like the letter X.",
+      "Because the invisible rays were unknown, just as X represents an unknown quantity in algebra.",
+      "Because it was his tenth laboratory experiment that week.",
+      "Because his wife's ring formed an X shadow."
+    ],
+    a: 1,
+    exp: "R&ouml;ntgen borrowed the algebra symbol X for an unknown quantity."
+  },
+  {
+    q: "2. How did Marie Curie apply R&ouml;ntgen's discovery during the First World War?",
+    opts: [
+      "She invented the first superconducting MRI magnet.",
+      "She equipped twenty mobile X-ray vans so battlefield surgeons could locate shrapnel before operating.",
+      "She discovered how bats use ultrasound echoes.",
+      "She built the first 3-D CT scanner in Scotland."
+    ],
+    a: 1,
+    exp: "Her 'petites Curies' brought X-ray imaging directly to wounded soldiers near the front lines."
+  },
+  {
+    q: "3. Which natural or technological principle inspired Ian Donald's medical ultrasound?",
+    opts: [
+      "Submarine sonar and bat echolocation",
+      "Compass needles aligning with Earth's poles",
+      "Glass vacuum tubes wrapped in black cardboard",
+      "Rotating camera shutters"
+    ],
+    a: 0,
+    exp: "Donald adapted sonar echo timing to map tissue boundaries inside the body."
+  },
+  {
+    q: "4. What problem does a CT scanner solve that a single flat X-ray cannot always solve?",
+    opts: [
+      "CT scanners eliminate all radiation completely.",
+      "CT scanners take hundreds of rotating cross-sectional slices to build a 3-D view so overlapping organs do not hide injuries.",
+      "CT scanners use magnets instead of X-rays.",
+      "CT scanners work only on fingers and wrists."
+    ],
+    a: 1,
+    exp: "Rotating slices stack into a 3-D model, preventing overlapping organs from hiding small details."
+  },
+  {
+    q: "5. Which atoms inside the human body respond to an MRI's magnetic field and radio waves?",
+    opts: [
+      "Calcium atoms in bone",
+      "Iron atoms in watches",
+      "Hydrogen atoms in water molecules",
+      "Oxygen atoms in the air"
+    ],
+    a: 2,
+    exp: "Hydrogen atoms in the body's water align in the magnetic field and emit radio signals after being nudged."
+  },
+  {
+    q: "6. Which sentence best states the MAIN IDEA of the whole article?",
+    opts: [
+      "Wilhelm R&ouml;ntgen won a prize for discovering green light in 1895.",
+      "Different medical imaging tools use different physical principles—X-rays, sound echoes, 3-D slices, and magnets—so doctors can pick the safest, clearest window into the body.",
+      "MRI scanners are always better than X-rays and ultrasound for every injury.",
+      "Rui needed a cast after playing basketball in gym class."
+    ],
+    a: 1,
+    exp: "Each imaging tool works by a different cause-and-effect mechanism and shines at different diagnostic jobs."
+  }
+];
+
+var totalItems = CHECKS.length + QUESTIONS.length;
+var state = [];
+for(var k=0; k<totalItems; k++) state.push({done:false, firstRight:false});
+
+function updateScore(){
+  var n = state.filter(function(s){ return s.firstRight; }).length;
+  document.getElementById("scoreText").textContent = "Quiz Score: " + n + " / " + totalItems;
+}
+
+function buildChecks(){
+  CHECKS.forEach(function(c, idx){
+    var box = document.getElementById("ec"+idx+"-opts");
+    c.opts.forEach(function(txt, j){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt"; b.textContent = txt;
+      b.addEventListener("click", function(){
+        var fb = document.getElementById("ec"+idx+"-fb");
+        if(j === c.a){
+          if(!state[idx].done) state[idx].firstRight = true;
+          state[idx].done = true; b.classList.add("sel-right");
+          fb.className = "fb good"; fb.textContent = "✅ " + c.exp;
+        } else {
+          state[idx].done = true; b.classList.add("sel-wrong");
+          fb.className = "fb bad"; fb.textContent = "❌ Re-read that section carefully and try again!";
+        }
+        updateScore();
+      });
+      box.appendChild(b);
+    });
+  });
+}
+
+function buildQuiz(){
+  var wrap = document.getElementById("quiz");
+  QUESTIONS.forEach(function(q, qi){
+    var idx = CHECKS.length + qi;
+    var card = document.createElement("div");
+    card.className = "box";
+    var h = document.createElement("div"); h.innerHTML = "<strong>" + q.q + "</strong>";
+    var opts = document.createElement("div"); opts.className = "opts";
+    var fb = document.createElement("div"); fb.className = "fb";
+    q.opts.forEach(function(txt, j){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt"; b.textContent = txt;
+      b.addEventListener("click", function(){
+        if(j === q.a){
+          if(!state[idx].done) state[idx].firstRight = true;
+          state[idx].done = true; b.classList.add("sel-right");
+          fb.className = "fb good"; fb.textContent = "✅ " + q.exp;
+        } else {
+          state[idx].done = true; b.classList.add("sel-wrong");
+          fb.className = "fb bad"; fb.textContent = "❌ Not quite — check the evidence in the passage!";
+        }
+        updateScore();
+      });
+      opts.appendChild(b);
+    });
+    card.appendChild(h); card.appendChild(opts); card.appendChild(fb);
+    wrap.appendChild(card);
+  });
+}
+
+document.getElementById("finishBtn").addEventListener("click", function(){
+  var n = state.filter(function(s){ return s.firstRight; }).length;
+  var pct = Math.round(100 * n / totalItems);
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Reading Score (First Try): " + n + " / " + totalItems + " (" + pct + "%)</h2>" +
+    "<p>" + (pct >= 80 ? "🌟 Outstanding diagnostic reading, Dr. Ace! You traced every cause-and-effect chain!" : "💪 Good work, Ace! Review any tricky Cause & Effect checks and re-read those paragraphs.") + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your reading answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+
+buildChecks(); buildQuiz(); updateScore();
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

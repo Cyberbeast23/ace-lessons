@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Math (Dec. 24): Seeing Inside Without a Cut! Radiologist's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:linear-gradient(160deg,#e3f2fd,#e8f5e9);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#0d47a1;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#0d47a1}
+  h2{font-size:1.3em;margin:26px 0 12px;color:#1565c0;border-bottom:3px solid #bbdefb;padding-bottom:4px}
+  .intro{background:#fff;border-radius:16px;padding:18px 22px;margin:14px 0;box-shadow:0 4px 14px rgba(0,0,0,.08);border-left:6px solid #1565c0}
+  .teach{background:#e8f4fd;border:2px solid #64b5f6;border-radius:16px;padding:18px 22px;margin:16px 0}
+  .teach h3{margin:0 0 8px;color:#0d47a1}
+  .formula{display:inline-block;background:#fff;border:2px solid #1565c0;border-radius:10px;padding:6px 14px;font-weight:700;font-size:1.05em;color:#0d47a1;margin:6px 8px 6px 0}
+  .scorebar{position:sticky;top:0;z-index:10;background:#0d47a1;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ef9a9a;color:#7f0000}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  .qnum{font-weight:800;color:#0d47a1;margin-right:6px}
+  .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+  input[type="text"]{font-size:1em;padding:9px 12px;border:2px solid #90a4ae;border-radius:10px;width:150px;font-family:inherit}
+  .unit{font-weight:700;color:#37474f}
+  button.check{background:#1565c0;color:#fff;border:none;border-radius:10px;padding:9px 16px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.hint{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.sol{background:#546e7a;color:#fff;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  .fb{margin-top:10px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .hints p{background:#fffde7;border-left:4px solid #fbc02d;padding:8px 12px;border-radius:8px;margin:8px 0 0;font-size:.95em}
+  .solution{display:none;background:#e8f5e9;border-left:5px solid #2e7d32;padding:10px 14px;border-radius:8px;margin-top:10px;font-size:.95em}
+  #final{display:none;background:#fff;border:4px solid #1565c0;border-radius:18px;padding:22px;margin-top:24px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .svgwrap{text-align:center;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🩻 Seeing Inside Without a Cut! Radiologist's Math Lab</h1>
+  <div class="intro">
+    <p><strong>Welcome, Dr. Ace!</strong> Today you, <strong>Rui</strong>, and <strong>Misha</strong> are touring a hospital radiology department. Radiologists aim X-ray beams, ultrasound probes, and CT scanners at precise angles so they can see clearly inside the body without making a single cut. Your mission: master <strong>angles, parallel lines, and transversals</strong>, then tackle a 7-question spiral review!</p>
+  </div>
+
+  <div class="teach">
+    <h3>📐 New Skill: Angles, Parallel Lines &amp; Transversals</h3>
+    <p>When a straight beam (called a <strong>transversal</strong>) crosses two <strong>parallel</strong> detector rails, it creates predictable angle patterns:</p>
+    <div>
+      <span class="formula">Complementary: a + b = 90&deg;</span>
+      <span class="formula">Supplementary: a + b = 180&deg;</span>
+      <span class="formula">Vertically Opposite: equal</span>
+      <span class="formula">Corresponding (F): equal</span>
+      <span class="formula">Alternate Interior (Z): equal</span>
+      <span class="formula">Co-interior (C): sum = 180&deg;</span>
+    </div>
+    <div class="svgwrap">
+      <svg width="460" height="210" viewBox="0 0 460 210" role="img" aria-label="Parallel lines cut by a transversal showing corresponding, alternate interior, and co-interior angles">
+        <line x1="40" y1="65" x2="420" y2="65" stroke="#0d47a1" stroke-width="4"/>
+        <line x1="40" y1="155" x2="420" y2="155" stroke="#0d47a1" stroke-width="4"/>
+        <polygon points="380,60 392,65 380,70" fill="#0d47a1"/>
+        <polygon points="380,150 392,155 380,160" fill="#0d47a1"/>
+        <line x1="150" y1="18" x2="310" y2="195" stroke="#d84315" stroke-width="4"/>
+        <text x="52" y="55" font-size="14" font-weight="700" fill="#0d47a1">Parallel Rail 1</text>
+        <text x="52" y="145" font-size="14" font-weight="700" fill="#0d47a1">Parallel Rail 2</text>
+        <text x="305" y="34" font-size="14" font-weight="700" fill="#d84315">Transversal (X-ray beam)</text>
+        <circle cx="205" cy="82" r="14" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+        <text x="199" y="87" font-size="15" font-weight="700" fill="#e65100">a</text>
+        <circle cx="242" cy="82" r="14" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+        <text x="236" y="87" font-size="15" font-weight="700" fill="#2e7d32">b</text>
+        <circle cx="288" cy="138" r="14" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+        <text x="282" y="143" font-size="15" font-weight="700" fill="#e65100">c</text>
+        <circle cx="248" cy="138" r="14" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+        <text x="242" y="143" font-size="15" font-weight="700" fill="#2e7d32">d</text>
+        <text x="20" y="202" font-size="13" fill="#37474f">Z-pattern (alternate interior): a = c &nbsp;&middot;&nbsp; C-pattern (co-interior): b + c = 180&deg;</text>
+      </svg>
+    </div>
+    <p><strong>Remember:</strong> On any straight line, neighbouring angles add up to <strong>180&deg;</strong>, and the three interior angles of any triangle always add up to <strong>180&deg;</strong>!</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Score: 0 / 15 &middot; Hints used: 0</div>
+    <div>
+      <button type="button" id="finishBtn">Finish &amp; See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <h2>Part 1: Angles, Parallel Lines &amp; Transversals (NEW)</h2>
+  <div id="questions"></div>
+  <div id="final"></div>
+</div>
+
+<script>
+var QUESTIONS = [
+  {
+    t: "Two X-ray alignment lasers meet at a right angle (<strong>90&deg;</strong>). Ace sets the first laser at <strong>37&deg;</strong> to the scanning table. What is the complementary angle of the second laser?",
+    a: 53, u: "&deg;",
+    h: [
+      "Complementary angles add up to 90&deg;.",
+      "Subtract 37 from 90."
+    ],
+    s: "90&deg; &minus; 37&deg; = <strong>53&deg;</strong>."
+  },
+  {
+    t: "An ultrasound probe rests against a flat scanning bed (a straight angle of <strong>180&deg;</strong>). Ace tilts the probe so it makes a <strong>64&deg;</strong> angle on the left side. What is the supplementary angle on the right side?",
+    a: 116, u: "&deg;",
+    h: [
+      "Angles on a straight line (supplementary angles) add up to 180&deg;.",
+      "Calculate 180 &minus; 64."
+    ],
+    s: "180&deg; &minus; 64&deg; = <strong>116&deg;</strong>."
+  },
+  {
+    t: "Inside the MRI room, two calibration laser lines cross in an X shape. One acute angle measures <strong>48&deg;</strong>. What does the <strong>vertically opposite</strong> angle directly across from it measure?",
+    a: 48, u: "&deg;",
+    h: [
+      "When two straight lines cross, angles directly across from each other are vertically opposite.",
+      "Vertically opposite angles are always equal!"
+    ],
+    s: "Vertically opposite angles are equal, so the angle directly across is <strong>48&deg;</strong>."
+  },
+  {
+    t: "Inside a CT scanner, two parallel detector rails are crossed by a slanted X-ray beam (a transversal). The upper-right <strong>corresponding</strong> angle measures <strong>128&deg;</strong>. What does the lower-right corresponding angle measure?",
+    a: 128, u: "&deg;",
+    h: [
+      "Corresponding angles sit in the matching corner at each intersection (the F-pattern).",
+      "When the two lines are parallel, corresponding angles are equal."
+    ],
+    s: "Corresponding angles on parallel lines are equal, so the lower-right angle is <strong>128&deg;</strong>."
+  },
+  {
+    t: "Rui models two parallel lead-glass shield walls crossed by a test beam. One interior angle on the left side of the beam is <strong>56&deg;</strong>. What is its <strong>alternate interior</strong> angle on the opposite side of the beam?",
+    a: 56, u: "&deg;",
+    h: [
+      "Alternate interior angles form a Z-pattern between two parallel lines.",
+      "Alternate interior angles are always equal."
+    ],
+    s: "By the Z-pattern for parallel lines, alternate interior angles are equal, so the angle is <strong>56&deg;</strong>."
+  },
+  {
+    t: "Misha checks two parallel MRI magnet tracks crossed by a steel support strut. One <strong>co-interior</strong> (same-side interior) angle measures <strong>112&deg;</strong>. What does the other co-interior angle on the same side of the strut measure?",
+    a: 68, u: "&deg;",
+    h: [
+      "Co-interior angles form a C-pattern between parallel lines and add up to 180&deg;.",
+      "Subtract 112 from 180."
+    ],
+    s: "Co-interior angles are supplementary: 180&deg; &minus; 112&deg; = <strong>68&deg;</strong>."
+  },
+  {
+    t: "Two co-interior angles between parallel X-ray rails are <strong>(2x + 15)&deg;</strong> and <strong>(3x + 25)&deg;</strong>. Write an equation and solve for <strong>x</strong>.",
+    a: 28, u: "",
+    h: [
+      "Co-interior angles add up to 180&deg;, so (2x + 15) + (3x + 25) = 180.",
+      "Combine like terms: 5x + 40 = 180. Subtract 40, then divide by 5."
+    ],
+    s: "(2x + 15) + (3x + 25) = 180 &rarr; 5x + 40 = 180 &rarr; 5x = 140 &rarr; x = 140 &divide; 5 = <strong>28</strong>. (Check: 71&deg; + 109&deg; = 180&deg;.)"
+  },
+  {
+    t: "A test ultrasound ray reflects between two parallel walls and forms a triangle with the top wall. One interior angle of the triangle is <strong>42&deg;</strong>, and the second interior angle is <strong>alternate interior</strong> to a <strong>65&deg;</strong> angle on the bottom parallel wall. What is the third angle of the triangle?",
+    a: 73, u: "&deg;",
+    h: [
+      "First find the second angle of the triangle: alternate interior angles on parallel lines are equal, so it is 65&deg;.",
+      "All three angles in a triangle add up to 180&deg;: calculate 180 &minus; (42 + 65)."
+    ],
+    s: "The second angle is 65&deg; (alternate interior). Third angle = 180&deg; &minus; (42&deg; + 65&deg;) = 180&deg; &minus; 107&deg; = <strong>73&deg;</strong>."
+  },
+  {
+    t: "A cylindrical tank of medical contrast liquid has a radius of <strong>10 cm</strong> and a height of <strong>25 cm</strong>. Using <strong>&pi; &approx; 3.14</strong>, what is the volume of the tank in cubic centimetres (V = &pi;r&sup2;h)?",
+    a: 7850, u: "cm&sup3;",
+    h: [
+      "Square the radius first: r&sup2; = 10 &times; 10 = 100.",
+      "Multiply 3.14 &times; 100 &times; 25."
+    ],
+    s: "V = 3.14 &times; 10&sup2; &times; 25 = 3.14 &times; 100 &times; 25 = 314 &times; 25 = <strong>7850 cm&sup3;</strong>."
+  },
+  {
+    t: "An X-ray beam spreads out in similar triangles from the tube to the detector. At <strong>60 cm</strong> from the tube, the beam is <strong>18 cm</strong> wide. At <strong>100 cm</strong> from the tube, how wide is the beam?",
+    a: 30, u: "cm",
+    h: [
+      "Find the scale factor from 60 cm to 100 cm: 100 &divide; 60 = 5/3.",
+      "Multiply 18 cm by 5/3 (or divide 18 by 60 to get 0.3 cm per cm, then multiply by 100)."
+    ],
+    s: "Width / distance = 18 / 60 = 0.3. At 100 cm, width = 0.3 &times; 100 = <strong>30 cm</strong>."
+  },
+  {
+    t: "The radiology clinic's rectangular ultrasound monitor is <strong>24 cm</strong> wide and <strong>18 cm</strong> tall. Use the Pythagorean Theorem (a&sup2; + b&sup2; = c&sup2;) to find the diagonal length of the screen.",
+    a: 30, u: "cm",
+    h: [
+      "Compute 24&sup2; + 18&sup2; = 576 + 324.",
+      "Take the square root of 900."
+    ],
+    s: "c&sup2; = 24&sup2; + 18&sup2; = 576 + 324 = 900, so c = &radic;900 = <strong>30 cm</strong>."
+  },
+  {
+    t: "On Thursday, the hospital imaging centre completed <strong>160</strong> scans in total. Exactly <strong>35%</strong> of them were ultrasounds. How many ultrasound scans were completed?",
+    a: 56, u: "scans",
+    h: [
+      "Convert 35% to 0.35 (or break it into 30% + 5%).",
+      "10% of 160 is 16, so 30% is 48 and 5% is 8. Add them together!"
+    ],
+    s: "0.35 &times; 160 = <strong>56 scans</strong>."
+  },
+  {
+    t: "Over <strong>5 days</strong>, Ace records how many X-ray scans a clinic performs. The mean is <strong>44 scans</strong> per day. The first four days had <strong>38, 46, 41,</strong> and <strong>50</strong> scans. How many scans were performed on the fifth day?",
+    a: 45, u: "scans",
+    h: [
+      "Find the 5-day total first: 5 &times; 44 = 220 scans.",
+      "Add the first four days (38 + 46 + 41 + 50 = 175) and subtract from 220."
+    ],
+    s: "Total for 5 days = 5 &times; 44 = 220. Sum of first four days = 175. Fifth day = 220 &minus; 175 = <strong>45 scans</strong>."
+  },
+  {
+    t: "Rui compares two suppliers for ultrasound gel bottles. Supplier A charges <strong>$40 + $6</strong> per bottle (40 + 6b). Supplier B charges <strong>$16 + $9</strong> per bottle (16 + 9b). For how many bottles <strong>b</strong> do both suppliers charge the exact same amount?",
+    a: 8, u: "bottles",
+    h: [
+      "Set the two expressions equal: 40 + 6b = 16 + 9b.",
+      "Subtract 6b from both sides (40 = 16 + 3b), then subtract 16 and divide by 3."
+    ],
+    s: "40 + 6b = 16 + 9b &rarr; 24 = 3b &rarr; b = <strong>8 bottles</strong>. (Both cost $88.)"
+  },
+  {
+    t: "Misha's hospital equipment cart already weighs <strong>14 kg</strong>. Each lead protective apron adds <strong>4 kg</strong>. The lift safety sign says the cart must weigh <strong>less than 50 kg</strong> (14 + 4a &lt; 50). What is the <strong>maximum</strong> whole number of aprons Misha can load?",
+    a: 8, u: "aprons",
+    h: [
+      "Solve 14 + 4a &lt; 50: subtract 14 from both sides to get 4a &lt; 36.",
+      "Divide by 4: a &lt; 9. Remember, 9 aprons would make exactly 50 kg, which is NOT less than 50 kg!"
+    ],
+    s: "14 + 4a &lt; 50 &rarr; 4a &lt; 36 &rarr; a &lt; 9. The largest whole number strictly less than 9 is <strong>8 aprons</strong> (total 46 kg)."
+  }
+];
+
+var PRAISE = [
+  "Spot-on, Ace! Sharp radiology math!",
+  "Nailed it! Your angle reasoning is crystal clear!",
+  "Brilliant work, Dr. Ace!",
+  "Exact match! Way to think it through!",
+  "Bullseye! Precision worthy of a hospital lab!"
+];
+var ENCOURAGE = [
+  "Not quite yet — check your steps or tap Hint!",
+  "Close! Double-check your arithmetic and angle rules."
+];
+
+var state = QUESTIONS.map(function(){ return {tries:0, hints:0, correct:false}; });
+
+function parseNum(s){
+  var clean = String(s).replace(/,/g,"").replace(/s+/g,"").replace(/[°%$]/g,"").replace(/−/g,"-");
+  var v = Number(clean);
+  return isNaN(v) ? null : v;
+}
+function isCorrect(raw, ans){
+  var v = parseNum(raw);
+  if(v === null) return false;
+  return Math.abs(v - ans) < 0.015;
+}
+function render(){
+  var box = document.getElementById("questions");
+  QUESTIONS.forEach(function(q, i){
+    if(i === 8){
+      var h2 = document.createElement("h2");
+      h2.textContent = "Part 2: Radiologist's Spiral Review (Cylinders, Similar Triangles, Pythagoras, Percent, Mean & Algebra)";
+      box.appendChild(h2);
+    }
+    var d = document.createElement("div");
+    d.className = "box q"; d.id = "q" + i;
+    d.innerHTML = '<div><span class="qnum">Q'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text" id="in'+i+'" autocomplete="off" aria-label="Answer for question '+(i+1)+'">'+
+      (q.u ? '<span class="unit">'+q.u+'</span>' : '')+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+}
+function checkOne(i){
+  var q = QUESTIONS[i], st = state[i], inp = document.getElementById("in"+i), fb = document.getElementById("fb"+i), card = document.getElementById("q"+i);
+  if(!inp.value.trim()){ fb.className = "fb bad"; fb.textContent = "Type an answer first!"; return; }
+  st.tries++;
+  if(isCorrect(inp.value, q.a)){
+    st.correct = true; card.className = "box q right"; fb.className = "fb good";
+    fb.textContent = "✅ " + PRAISE[i % PRAISE.length];
+    card.querySelector(".sol").style.display = "none";
+    document.getElementById("sol"+i).style.display = "none";
+  } else {
+    st.correct = false; card.className = "box q wrong"; fb.className = "fb bad";
+    fb.textContent = "❌ " + ENCOURAGE[(st.tries - 1) % ENCOURAGE.length];
+    if(st.tries >= 2){
+      document.getElementById("sol"+i).style.display = "block";
+      card.querySelector(".sol").style.display = "none";
+      fb.textContent += " Here is the step-by-step solution below. Read through it, then try a similar question on your own.";
+    }
+  }
+  updateScore();
+}
+function showHint(i){
+  var q = QUESTIONS[i], st = state[i], hbox = document.getElementById("hints"+i);
+  if(st.hints < q.h.length){
+    var p = document.createElement("p"); p.innerHTML = "💡 <strong>Hint "+(st.hints+1)+":</strong> "+q.h[st.hints];
+    hbox.appendChild(p); st.hints++;
+  } else {
+    document.getElementById("q"+i).querySelector(".sol").style.display = "inline-block";
+  }
+  updateScore();
+}
+function totalHints(){
+  return state.reduce(function(t, s){ return t + s.hints; }, 0);
+}
+function updateScore(){
+  var n = state.filter(function(s){ return s.correct; }).length;
+  document.getElementById("scoreText").textContent = "Score: " + n + " / " + QUESTIONS.length + " · Hints used: " + totalHints();
+}
+function finish(){
+  QUESTIONS.forEach(function(_, i){ if(document.getElementById("in"+i).value.trim() && !state[i].correct) checkOne(i); });
+  var n = state.filter(function(s){ return s.correct; }).length, pct = Math.round(100 * n / QUESTIONS.length);
+  var hints = totalHints();
+  var msg = pct === 100 ? "🏆 15 out of 15! Perfect score, Dr. Ace! You mastered angles, parallel lines, and transversals! 🩻📐" :
+            pct >= 80 ? "🌟 Awesome work, Ace! You think like a true radiologist and mathematician!" :
+            pct >= 60 ? "💪 Solid effort, Ace! Review the solutions on the tricky ones and try them again." :
+            "🩻 Good start! Walk through the hints and solutions step by step — you've got this!";
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Score: " + n + " / " + QUESTIONS.length + " (" + pct + "%)</h2>" +
+    "<p><strong>Hints used: " + hints + "</strong></p><p>" + msg + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+
+render();
+document.getElementById("questions").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b) return;
+  var i = +b.getAttribute("data-i");
+  if(b.classList.contains("check")) checkOne(i);
+  else if(b.classList.contains("hint")) showHint(i);
+  else if(b.classList.contains("sol")){ document.getElementById("sol"+i).style.display = "block"; b.style.display = "none"; }
+});
+document.getElementById("questions").addEventListener("keydown", function(e){
+  if(e.key === "Enter" && e.target.tagName === "INPUT"){
+    var i = +e.target.id.replace("in","");
+    checkOne(i);
+  }
+});
+document.getElementById("finishBtn").addEventListener("click", finish);
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your math answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
