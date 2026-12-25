@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Reading (Dec. 25): Hidden Beneath the Waves — The Secret Life of Icebergs</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:linear-gradient(160deg,#fff3e0,#e3f2fd);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#b71c1c;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#b71c1c}
+  h2{font-size:1.3em;margin:26px 0 10px;color:#c62828;border-bottom:3px solid #ffcdd2;padding-bottom:4px}
+  .skill{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:16px 20px;margin:14px 0}
+  .skill h3{margin:0 0 6px;color:#e65100}
+  .scorebar{position:sticky;top:0;z-index:10;background:#b71c1c;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ffcdd2;color:#7f0000}
+  .article{background:#fff;border-radius:18px;padding:24px 26px;margin:18px 0;box-shadow:0 6px 18px rgba(0,0,0,.09)}
+  .article h3{color:#0d47a1;margin:22px 0 8px;font-size:1.18em}
+  .checkcard{background:#e8f4fd;border:2px solid #64b5f6;border-radius:14px;padding:14px 18px;margin:16px 0}
+  .checkcard strong.tag{color:#0d47a1;display:block;margin-bottom:6px}
+  .opts{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  button.opt{text-align:left;background:#fff;border:2px solid #90a4ae;border-radius:10px;padding:10px 14px;font-size:.95em;font-family:inherit;cursor:pointer}
+  button.opt:hover{background:#f5f9ff;border-color:#1565c0}
+  button.opt.sel-right{background:#e8f5e9;border-color:#2e7d32;font-weight:700}
+  button.opt.sel-wrong{background:#ffebee;border-color:#c62828}
+  .fb{margin-top:8px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07)}
+  textarea{width:100%;box-sizing:border-box;min-height:110px;font-size:.98em;font-family:inherit;padding:12px;border:2px solid #90a4ae;border-radius:12px;margin-top:8px}
+  .vocab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+  .vcard{background:#f5f9ff;border-left:5px solid #1565c0;border-radius:10px;padding:12px 14px}
+  #final{display:none;background:#fff;border:4px solid #b71c1c;border-radius:18px;padding:22px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🧊 Hidden Beneath the Waves: The Secret Life of Icebergs</h1>
+
+  <div class="skill">
+    <h3>🔎 Today's Reading Skill: Making Inferences from Evidence</h3>
+    <p>An <strong>inference</strong> is a smart conclusion you reach by combining <strong>clues from the text</strong> with <strong>what you already know</strong>. The author does not always say everything directly, so good readers "read between the lines." A strong inference can always be backed up with evidence: <em>The text says ___, and I know ___, so I can infer ___.</em> Complete the three <strong>Inference Checks</strong> right inside the article!</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Quiz Score: 0 / 9</div>
+    <div>
+      <button type="button" id="finishBtn">See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <article class="article">
+    <p>On a chilly spring morning, <strong>Ace</strong>, <strong>Rui</strong>, and <strong>Misha</strong> stood on a rocky cliff in Newfoundland and watched a gleaming white giant drift past. It was taller than a ten-storey building, and seabirds circled its jagged peaks. "It looks huge," said Rui, "but my uncle says most of an iceberg is hidden underwater." Ace nodded. "That's why sailors say, 'That's only the tip of the iceberg!'" But where do these frozen giants come from, and why do they float at all?</p>
+
+    <h3>1. Born on Land: From Snowflakes to Glaciers</h3>
+    <p>Surprisingly, an iceberg begins its life on land, not in the sea. High on Greenland's enormous <strong>ice sheet</strong>, snow falls year after year and almost never melts completely. As new snow piles on top, the weight squeezes the older snow underneath. Air is slowly pressed out, and the snow turns into dense, blue-tinted <strong>glacial ice</strong>.</p>
+    <p>Ice may look solid, but under its own tremendous weight it behaves a little like very stiff honey. Pulled by gravity, a <strong>glacier</strong> creeps downhill toward the coast, sometimes only a few centimetres a day, sometimes tens of metres. As it bends over bumps and dips, deep cracks called <strong>crevasses</strong> split its surface. Some Greenland glaciers race toward the sea at more than 30 metres a day.</p>
+
+    <div class="checkcard">
+      <strong class="tag">💡 Inference Check 1: Glacial ice often looks blue, and scientists find very few air bubbles trapped inside it. What can you infer about how glacial ice formed?</strong>
+      <div class="opts" id="ec0-opts"></div>
+      <div class="fb" id="ec0-fb"></div>
+    </div>
+
+    <h3>2. Calving: When a Glacier Gives Birth to an Iceberg</h3>
+    <p>When a glacier reaches the ocean, its front edge pushes out over the water. Seawater is denser than ice, so the floating ice tongue is pushed upward. At the same time, waves and tides bend and crack it. Eventually, enormous chunks break off with a thunderous roar and splash into the sea. This dramatic event is called <strong>calving</strong>, and each newly freed chunk is an iceberg.</p>
+    <p>Greenland alone calves tens of thousands of icebergs every year. Ocean currents then carry many of them south along the coast of Labrador and Newfoundland, through a stretch of cold water nicknamed <strong>Iceberg Alley</strong>. Along the way, warmer water and waves wear them down. Icebergs come in many shapes: <strong>tabular</strong> icebergs are flat-topped like tables, while <strong>pinnacled</strong> icebergs have sharp spires. Scientists also sort them by size, from giant bergs down to small pieces called <strong>bergy bits</strong> and <strong>growlers</strong>. Growlers are named for the growling sound they make as trapped air bubbles pop.</p>
+
+    <h3>3. The Tip of the Iceberg: Why Ice Floats</h3>
+    <p>Most solids sink in their own liquid, but water is unusual. When water freezes, its molecules lock into an open crystal pattern with tiny spaces between them, so ice takes up slightly more room than the same amount of liquid water. That makes ice <strong>less dense</strong> than liquid water. Pure ice has a density of about 0.92 grams per cubic centimetre, while cold seawater has a density of about 1.03 grams per cubic centimetre.</p>
+    <p>Because the iceberg is less dense, it floats, but only just. A floating object sinks until it pushes aside (displaces) a mass of water equal to its own mass. Since seawater is only a little denser than ice, the iceberg must sink quite far to displace enough water. As a result, roughly <strong>seven-eighths to nine-tenths</strong> of an iceberg's volume stays hidden below the surface. The exact fraction depends on the density of the ice and of the seawater around it.</p>
+
+    <div class="checkcard">
+      <strong class="tag">💡 Inference Check 2: A sailor sees only a small, rounded bump of ice barely poking above the waves. What can you infer about the ice hidden underneath?</strong>
+      <div class="opts" id="ec1-opts"></div>
+      <div class="fb" id="ec1-fb"></div>
+    </div>
+
+    <h3>4. A Tragedy That Changed Ocean Safety</h3>
+    <p>Icebergs can be dangerous because so much of them is hidden, and because the underwater part can stretch outward like a shelf. On the night of April 14, 1912, the huge passenger ship <em>Titanic</em> struck an iceberg in the North Atlantic and sank in less than three hours. More than 1,500 people died.</p>
+    <p>After the disaster, nations that sailed the North Atlantic met and agreed to act. In 1914, they created the <strong>International Ice Patrol</strong>, which tracks icebergs drifting toward shipping lanes and warns ships about them. At first, patrol ships searched by sight and radio reports. Today, the Ice Patrol also uses aircraft, radar, and satellites to follow the ice. Ships now steer well clear of dangerous areas, and serious iceberg collisions have become rare.</p>
+
+    <div class="checkcard">
+      <strong class="tag">💡 Inference Check 3: The passage says growlers are small, yet sailors treat them with great caution. Using what you learned about floating ice, why might a small growler still be dangerous to a ship?</strong>
+      <div class="opts" id="ec2-opts"></div>
+      <div class="fb" id="ec2-fb"></div>
+    </div>
+
+    <h3>5. Icebergs as Time Capsules and Water Sources</h3>
+    <p>Icebergs are not only hazards; they are also scientific treasures. Air bubbles trapped deep inside glacial ice hold tiny samples of the atmosphere from thousands of years ago. By studying ice cores drilled from glaciers, scientists learn how Earth's climate has changed over time. Icebergs are made of <strong>fresh water</strong>, because they began as snow on land, not salty seawater. As they melt, they release nutrients such as iron into the ocean, which can feed tiny ocean plants called phytoplankton.</p>
+    <p>Back on the cliff, Misha watched the iceberg slowly turn, flashing a bright turquoise blue beneath the surface. "Every iceberg is a traveller," Ace said. "It started as a snowflake on Greenland, rode a glacier to the sea, and drifted thousands of kilometres south. And the part we can see is only the beginning of its story."</p>
+  </article>
+
+  <h2>📚 Key Science Vocabulary</h2>
+  <div class="vocab-grid">
+    <div class="vcard"><strong>glacier</strong><br>A huge, slow-moving mass of ice formed on land from layers of packed snow.</div>
+    <div class="vcard"><strong>calving</strong><br>The breaking off of large chunks of ice from the edge of a glacier or ice shelf, forming icebergs.</div>
+    <div class="vcard"><strong>crevasse</strong><br>A deep crack in the surface of a glacier.</div>
+    <div class="vcard"><strong>density</strong><br>How much mass is packed into a certain volume (density = mass &divide; volume).</div>
+    <div class="vcard"><strong>tabular</strong><br>Flat-topped, shaped like a table.</div>
+    <div class="vcard"><strong>displace</strong><br>To push something aside and take its place, as a floating object pushes water aside.</div>
+  </div>
+
+  <h2>🧠 Comprehension Quiz (6 Questions)</h2>
+  <div id="quiz"></div>
+
+  <h2>✍️ Short Written Response</h2>
+  <div class="box">
+    <p><strong>Think like Ace the iceberg scientist:</strong> A younger student says, "Icebergs are just big chunks of frozen seawater, and what you see is most of what there is." Using <strong>evidence from the passage</strong> and at least one <strong>inference</strong>, explain why this statement is wrong in two ways: where iceberg ice comes from, and how much of an iceberg is hidden.</p>
+    <textarea id="shortResp" placeholder="Write 4–6 clear sentences. Try the pattern: 'The text says ___, and I know ___, so I can infer ___.'"></textarea>
+  </div>
+
+  <div id="final"></div>
+</div>
+
+<script>
+var CHECKS = [
+  {
+    opts: [
+      "It formed quickly when seawater froze overnight.",
+      "It was squeezed for a very long time, so most of the air was pressed out and the ice became dense.",
+      "It was painted blue by minerals from the ocean floor."
+    ],
+    a: 1,
+    exp: "Good inference! The passage says the weight of new snow presses air out of older snow, so dense ice with few bubbles must have been squeezed for a long time."
+  },
+  {
+    opts: [
+      "There is probably a much larger mass of ice hidden below the surface.",
+      "The ice underneath has completely melted away.",
+      "The bump is the whole iceberg, because ice floats on top of the water."
+    ],
+    a: 0,
+    exp: "Exactly! Since roughly seven-eighths to nine-tenths of an iceberg is underwater, a small visible bump can hide a huge mass of ice."
+  },
+  {
+    opts: [
+      "Growlers are hotter than boiling water.",
+      "Growlers can be hard to see, and even a small piece of ice is very hard and heavy, so hitting one could damage a ship.",
+      "Growlers make loud noises that scare the crew."
+    ],
+    a: 1,
+    exp: "Strong inference! Small pieces of ice are hard to spot, especially in fog or darkness, and solid ice can still damage a ship's hull."
+  }
+];
+
+var QUESTIONS = [
+  {
+    q: "1. Where does the ice in an iceberg begin its life?",
+    opts: [
+      "In the salty ocean, when seawater freezes in winter",
+      "On land, as snow that piles up and is squeezed into glacial ice",
+      "In rivers that freeze from the bottom up",
+      "In clouds, as hailstones that fall into the sea"
+    ],
+    a: 1,
+    exp: "Icebergs begin as snow on land, which is packed into glacial ice and carried to the sea by glaciers."
+  },
+  {
+    q: "2. What is calving?",
+    opts: [
+      "The melting of an iceberg into growlers",
+      "The cracking of a glacier into crevasses",
+      "The breaking off of large chunks of ice from a glacier's edge, forming icebergs",
+      "The tracking of icebergs by satellite"
+    ],
+    a: 2,
+    exp: "Calving happens when chunks break off the glacier's front edge and splash into the sea."
+  },
+  {
+    q: "3. Why is ice less dense than liquid water?",
+    opts: [
+      "Ice contains salt, which makes it lighter.",
+      "When water freezes, its molecules lock into an open crystal pattern with tiny spaces, so ice takes up slightly more room.",
+      "Cold temperatures remove mass from the water.",
+      "Ice is full of large air pockets like a sponge."
+    ],
+    a: 1,
+    exp: "The open crystal pattern means the same mass of water takes up more volume as ice, so ice is less dense and floats."
+  },
+  {
+    q: "4. Why does so much of an iceberg stay hidden underwater?",
+    opts: [
+      "Ice is much denser than seawater, so it sinks almost completely.",
+      "Ice is only a little less dense than seawater, so it must sink quite far to displace a mass of water equal to its own mass.",
+      "Ocean currents push icebergs down from above.",
+      "The top of the iceberg melts away in the sunshine."
+    ],
+    a: 1,
+    exp: "Ice (about 0.92 g/cm³) is only slightly less dense than seawater (about 1.03 g/cm³), so most of the iceberg sits below the surface."
+  },
+  {
+    q: "5. What happened as a result of the Titanic disaster in 1912?",
+    opts: [
+      "Ships stopped crossing the North Atlantic forever.",
+      "Nations created the International Ice Patrol in 1914 to track icebergs and warn ships.",
+      "Icebergs stopped drifting into Iceberg Alley.",
+      "Scientists learned that icebergs are made of salt water."
+    ],
+    a: 1,
+    exp: "After the tragedy, North Atlantic nations agreed to form the International Ice Patrol in 1914."
+  },
+  {
+    q: "6. Which sentence best states the MAIN IDEA of the whole article?",
+    opts: [
+      "Icebergs are dangerous and should always be avoided.",
+      "Icebergs begin as snow on land, break off glaciers, float with most of their ice hidden, and are both hazards and scientific treasures.",
+      "The Titanic was the largest ship ever built.",
+      "Growlers are named after a growling sound."
+    ],
+    a: 1,
+    exp: "The article follows icebergs from their birth on land to their journey, floating, dangers, and scientific value."
+  }
+];
+var totalItems = CHECKS.length + QUESTIONS.length;
+var state = [];
+for(var k=0; k<totalItems; k++) state.push({done:false, firstRight:false});
+
+function updateScore(){
+  var n = state.filter(function(s){ return s.firstRight; }).length;
+  document.getElementById("scoreText").textContent = "Quiz Score: " + n + " / " + totalItems;
+}
+
+function buildChecks(){
+  CHECKS.forEach(function(c, idx){
+    var box = document.getElementById("ec"+idx+"-opts");
+    c.opts.forEach(function(txt, j){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt"; b.textContent = txt;
+      b.addEventListener("click", function(){
+        var fb = document.getElementById("ec"+idx+"-fb");
+        if(j === c.a){
+          if(!state[idx].done) state[idx].firstRight = true;
+          state[idx].done = true; b.classList.add("sel-right");
+          fb.className = "fb good"; fb.textContent = "✅ " + c.exp;
+        } else {
+          state[idx].done = true; b.classList.add("sel-wrong");
+          fb.className = "fb bad"; fb.textContent = "❌ Re-read that section carefully and try again!";
+        }
+        updateScore();
+      });
+      box.appendChild(b);
+    });
+  });
+}
+
+function buildQuiz(){
+  var wrap = document.getElementById("quiz");
+  QUESTIONS.forEach(function(q, qi){
+    var idx = CHECKS.length + qi;
+    var card = document.createElement("div");
+    card.className = "box";
+    var h = document.createElement("div"); h.innerHTML = "<strong>" + q.q + "</strong>";
+    var opts = document.createElement("div"); opts.className = "opts";
+    var fb = document.createElement("div"); fb.className = "fb";
+    q.opts.forEach(function(txt, j){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt"; b.textContent = txt;
+      b.addEventListener("click", function(){
+        if(j === q.a){
+          if(!state[idx].done) state[idx].firstRight = true;
+          state[idx].done = true; b.classList.add("sel-right");
+          fb.className = "fb good"; fb.textContent = "✅ " + q.exp;
+        } else {
+          state[idx].done = true; b.classList.add("sel-wrong");
+          fb.className = "fb bad"; fb.textContent = "❌ Not quite — check the evidence in the passage!";
+        }
+        updateScore();
+      });
+      opts.appendChild(b);
+    });
+    card.appendChild(h); card.appendChild(opts); card.appendChild(fb);
+    wrap.appendChild(card);
+  });
+}
+
+document.getElementById("finishBtn").addEventListener("click", function(){
+  var n = state.filter(function(s){ return s.firstRight; }).length;
+  var pct = Math.round(100 * n / totalItems);
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Reading Score (First Try): " + n + " / " + totalItems + " (" + pct + "%)</h2>" +
+    "<p>" + (pct >= 80 ? "🌟 Outstanding reading, Ace! You made smart inferences from the evidence!" : "💪 Good work, Ace! Review any tricky Inference Checks and re-read those paragraphs.") + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your reading answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+
+buildChecks(); buildQuiz(); updateScore();
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
