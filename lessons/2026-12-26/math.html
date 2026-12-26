@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Math (Dec. 26): City of Gold and Books! Caravan Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:linear-gradient(160deg,#e3f2fd,#e8f5e9);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#0d47a1;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#0d47a1}
+  h2{font-size:1.3em;margin:26px 0 12px;color:#1565c0;border-bottom:3px solid #bbdefb;padding-bottom:4px}
+  .intro{background:#fff;border-radius:16px;padding:18px 22px;margin:14px 0;box-shadow:0 4px 14px rgba(0,0,0,.08);border-left:6px solid #1565c0}
+  .teach{background:#e8f4fd;border:2px solid #64b5f6;border-radius:16px;padding:18px 22px;margin:16px 0}
+  .teach h3{margin:0 0 8px;color:#0d47a1}
+  .formula{display:inline-block;background:#fff;border:2px solid #1565c0;border-radius:10px;padding:6px 14px;font-weight:700;font-size:1.05em;color:#0d47a1;margin:6px 8px 6px 0}
+  .scorebar{position:sticky;top:0;z-index:10;background:#0d47a1;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ef9a9a;color:#7f0000}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  .qnum{font-weight:800;color:#0d47a1;margin-right:6px}
+  .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+  input[type="text"]{font-size:1em;padding:9px 12px;border:2px solid #90a4ae;border-radius:10px;width:150px;font-family:inherit}
+  .unit{font-weight:700;color:#37474f}
+  button.check{background:#1565c0;color:#fff;border:none;border-radius:10px;padding:9px 16px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.hint{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.sol{background:#546e7a;color:#fff;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  .fb{margin-top:10px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .hints p{background:#fffde7;border-left:4px solid #fbc02d;padding:8px 12px;border-radius:8px;margin:8px 0 0;font-size:.95em}
+  .solution{display:none;background:#e8f5e9;border-left:5px solid #2e7d32;padding:10px 14px;border-radius:8px;margin-top:10px;font-size:.95em}
+  #final{display:none;background:#fff;border:4px solid #1565c0;border-radius:18px;padding:22px;margin-top:24px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .svgwrap{text-align:center;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🐪 City of Gold and Books! Timbuktu Caravan Math Lab</h1>
+  <div class="intro">
+    <p><strong>Welcome, Ace!</strong> Today you, <strong>Rui</strong>, and <strong>Misha</strong> run a classroom simulation of the camel caravans that once crossed the Sahara to Timbuktu, a great centre of trade and learning in West Africa. (All numbers below are invented for practice.) Your mission: master <strong>distance, speed, and time</strong>, including multi-step journeys and unit conversions, then tackle a 5-question spiral review!</p>
+  </div>
+
+  <div class="teach">
+    <h3>🧭 New Skill: Distance, Speed &amp; Time</h3>
+    <p>Speed tells how much distance is covered in a certain amount of time. Rearrange one relationship to find whichever quantity is missing:</p>
+    <div>
+      <span class="formula">Distance = speed &times; time</span>
+      <span class="formula">Speed = distance &divide; time</span>
+      <span class="formula">Time = distance &divide; speed</span>
+    </div>
+    <div class="svgwrap">
+      <svg width="520" height="150" viewBox="0 0 520 150" role="img" aria-label="Two caravans 100 kilometres apart travelling toward each other at 20 and 30 kilometres per day">
+        <line x1="40" y1="85" x2="480" y2="85" stroke="#8d6e63" stroke-width="3"/>
+        <circle cx="50" cy="85" r="9" fill="#e65100"/>
+        <circle cx="470" cy="85" r="9" fill="#1565c0"/>
+        <path d="M65 60 H200 l-12 -8 m12 8 l-12 8" fill="none" stroke="#e65100" stroke-width="3"/>
+        <path d="M455 60 H320 l12 -8 m-12 8 l12 8" fill="none" stroke="#1565c0" stroke-width="3"/>
+        <text x="65" y="40" font-size="15" font-weight="700" fill="#e65100">Ace: 20 km/day</text>
+        <text x="335" y="40" font-size="15" font-weight="700" fill="#1565c0">Rui: 30 km/day</text>
+        <text x="260" y="112" text-anchor="middle" font-size="15" fill="#37474f">100 km apart</text>
+        <text x="260" y="138" text-anchor="middle" font-size="14" fill="#37474f">Gap closes at 50 km/day &rarr; they meet after 100 &divide; 50 = 2 days</text>
+      </svg>
+    </div>
+    <p><strong>Average speed:</strong> Always use <strong>total distance &divide; total time</strong>. Include rest stops if the question asks about the entire journey.</p>
+    <p><strong>Matching units:</strong> 1 km = 1,000 m; 1 hour = 60 minutes = 3,600 seconds. To change km/h to m/s, multiply by 1,000 and divide by 3,600. To change m/s to km/h, multiply by 3,600 and divide by 1,000. Remember that 1.5 hours is 1 hour 30 minutes, <em>not</em> 1 hour 50 minutes!</p>
+    <p><strong>Two travellers:</strong> If they move <strong>toward each other</strong>, add their speeds. If one <strong>catches up</strong> with another moving in the same direction, subtract their speeds.</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Score: 0 / 15 &middot; Hints used: 0</div>
+    <div>
+      <button type="button" id="finishBtn">Finish &amp; See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <h2>Part 1: Distance, Speed &amp; Time (NEW)</h2>
+  <div id="questions"></div>
+  <div id="final"></div>
+</div>
+
+<script>
+var QUESTIONS = [
+  {
+    "t": "Ace plans a classroom simulation of a camel caravan crossing the Sahara. The caravan travels a steady <strong>36 km per day</strong> for <strong>8 days</strong>. How far does it travel?",
+    "a": 288,
+    "u": "km",
+    "h": [
+      "Distance = speed &times; time.",
+      "Multiply 36 &times; 8."
+    ],
+    "s": "Step 1: Use d = v &times; t.<br>Step 2: d = 36 &times; 8 = <strong>288 km</strong>."
+  },
+  {
+    "t": "Rui's caravan covers <strong>455 km</strong> in <strong>13 days</strong>. What is its average speed in kilometres per day?",
+    "a": 35,
+    "u": "km/day",
+    "h": [
+      "Speed = distance &divide; time.",
+      "Divide 455 by 13. Think: 13 &times; 30 = 390."
+    ],
+    "s": "Step 1: Use v = d &divide; t.<br>Step 2: 455 &divide; 13 = <strong>35 km/day</strong>. Check: 13 &times; 35 = 390 + 65 = 455."
+  },
+  {
+    "t": "Misha's caravan must travel <strong>612 km</strong> to reach the next oasis. It averages <strong>34 km per day</strong>. How many days will the journey take?",
+    "a": 18,
+    "u": "days",
+    "h": [
+      "Time = distance &divide; speed.",
+      "Divide 612 by 34."
+    ],
+    "s": "Step 1: Use t = d &divide; v.<br>Step 2: 612 &divide; 34 = <strong>18 days</strong>. Check: 34 &times; 18 = 340 + 272 = 612."
+  },
+  {
+    "t": "Ace records a camel walking at <strong>5.4 km/h</strong>. Convert this speed to <strong>metres per second</strong>.",
+    "a": 1.5,
+    "u": "m/s",
+    "h": [
+      "1 km = 1,000 m, and 1 hour = 3,600 seconds.",
+      "5.4 km = 5,400 m. Now divide by 3,600."
+    ],
+    "s": "Step 1: 5.4 km = 5.4 &times; 1,000 = 5,400 m.<br>Step 2: 1 hour = 60 &times; 60 = 3,600 s.<br>Step 3: 5,400 &divide; 3,600 = <strong>1.5 m/s</strong>."
+  },
+  {
+    "t": "Rui's caravan moves at a steady <strong>1.25 m/s</strong> for <strong>2 hours and 40 minutes</strong>. How far does it travel, in <strong>kilometres</strong>?",
+    "a": 12,
+    "u": "km",
+    "h": [
+      "Convert the time to seconds first: 2 hours = 7,200 s and 40 minutes = 2,400 s.",
+      "The total time is 9,600 s. Multiply by 1.25, then divide the metres by 1,000."
+    ],
+    "s": "Step 1: Time = 7,200 + 2,400 = 9,600 s.<br>Step 2: Distance = 1.25 &times; 9,600 = 12,000 m.<br>Step 3: 12,000 &divide; 1,000 = <strong>12 km</strong>."
+  },
+  {
+    "t": "Ace's caravan travels for <strong>4 hours at 5 km/h</strong>, rests for <strong>3 hours</strong> at an oasis, and then travels for <strong>3 hours at 6 km/h</strong>. What is its average speed for the <strong>entire</strong> journey, including the rest?",
+    "a": 3.8,
+    "u": "km/h",
+    "h": [
+      "Average speed = total distance &divide; total time. Do not simply average the speeds.",
+      "Total distance = 20 + 18 = 38 km. Total time = 4 + 3 + 3 = 10 hours."
+    ],
+    "s": "Step 1: Distance = (4 &times; 5) + (3 &times; 6) = 20 + 18 = 38 km.<br>Step 2: Time = 4 + 3 + 3 = 10 hours.<br>Step 3: Average speed = 38 &divide; 10 = <strong>3.8 km/h</strong>."
+  },
+  {
+    "t": "Ace and Rui start <strong>378 km</strong> apart in a simulation and travel toward each other along the same route. Ace's caravan travels <strong>33 km/day</strong>, and Rui's travels <strong>30 km/day</strong>. After how many days do they meet?",
+    "a": 6,
+    "u": "days",
+    "h": [
+      "When two travellers move toward each other, add their speeds to find how quickly the gap closes.",
+      "The gap closes by 33 + 30 = 63 km each day."
+    ],
+    "s": "Step 1: Combined speed = 33 + 30 = 63 km/day.<br>Step 2: Time = 378 &divide; 63 = <strong>6 days</strong>.<br>Check: 33 &times; 6 + 30 &times; 6 = 198 + 180 = 378 km."
+  },
+  {
+    "t": "Ace sets out at <strong>6:35 a.m.</strong> His caravan travels <strong>30 km at 4 km/h</strong> and stops <strong>twice for 25 minutes</strong> each time. It must arrive by <strong>4:00 p.m.</strong> How many minutes early does it arrive?",
+    "a": 65,
+    "u": "minutes",
+    "h": [
+      "Travelling time = 30 &divide; 4 = 7.5 hours = 7 hours 30 minutes. Add 50 minutes of stops.",
+      "Total time = 8 hours 20 minutes, so Ace arrives at 2:55 p.m. Compare this with 4:00 p.m."
+    ],
+    "s": "Step 1: 30 &divide; 4 = 7.5 hours = 7 h 30 min.<br>Step 2: Stops = 2 &times; 25 = 50 min. Total = 8 h 20 min.<br>Step 3: 6:35 a.m. + 8 h 20 min = 2:55 p.m.<br>Step 4: From 2:55 p.m. to 4:00 p.m. = <strong>65 minutes</strong>."
+  },
+  {
+    "t": "Misha's caravan travels <strong>120 km</strong>. It covers the first half of the <strong>distance</strong> at <strong>4 km/h</strong> and the second half at <strong>6 km/h</strong>. What is its average speed for the whole trip?",
+    "a": 4.8,
+    "u": "km/h",
+    "h": [
+      "Each half is 60 km. Find the time needed for each half.",
+      "First half: 60 &divide; 4 = 15 hours. Second half: 60 &divide; 6 = 10 hours."
+    ],
+    "s": "Step 1: Each half = 120 &divide; 2 = 60 km.<br>Step 2: Times = 60 &divide; 4 = 15 h and 60 &divide; 6 = 10 h, for a total of 25 h.<br>Step 3: Average speed = 120 &divide; 25 = <strong>4.8 km/h</strong>. (It is not 5 km/h, because the caravan spends more time at the slower speed.)"
+  },
+  {
+    "t": "In a simulation, Rui's caravan starts <strong>18 km ahead</strong> of Ace's and travels <strong>28 km/day</strong>. Ace follows in the same direction at <strong>34 km/day</strong>, and both start at the same time. How far has <strong>Ace</strong> travelled when he catches up with Rui?",
+    "a": 102,
+    "u": "km",
+    "h": [
+      "Moving in the same direction, Ace closes the gap by the difference between the speeds.",
+      "Ace gains 34 &minus; 28 = 6 km per day, so he catches up in 18 &divide; 6 = 3 days."
+    ],
+    "s": "Step 1: Closing speed = 34 &minus; 28 = 6 km/day.<br>Step 2: Time = 18 &divide; 6 = 3 days.<br>Step 3: Ace's distance = 34 &times; 3 = <strong>102 km</strong>. Check: Rui travels 84 km, and 84 + 18 = 102 km."
+  },
+  {
+    "t": "Ace and Rui share <strong>840 manuscript pages</strong> to catalogue in the ratio <strong>3 : 4</strong>. How many <strong>more</strong> pages does Rui catalogue than Ace?",
+    "a": 120,
+    "u": "pages",
+    "h": [
+      "There are 3 + 4 = 7 equal parts.",
+      "One part = 840 &divide; 7 = 120 pages. Rui has one more part than Ace."
+    ],
+    "s": "Step 1: Total parts = 3 + 4 = 7.<br>Step 2: One part = 840 &divide; 7 = 120 pages.<br>Step 3: Ace has 360 and Rui has 480. Difference = 480 &minus; 360 = <strong>120 pages</strong>."
+  },
+  {
+    "t": "A model library catalogue lists <strong>1,250 manuscripts</strong>. Of these, <strong>18%</strong> are about medicine and <strong>24%</strong> are about astronomy. How many manuscripts are about <strong>neither</strong> subject?",
+    "a": 725,
+    "u": "manuscripts",
+    "h": [
+      "Add the two percentages, then subtract from 100%.",
+      "18% + 24% = 42%, so 58% are about neither subject."
+    ],
+    "s": "Step 1: 18% + 24% = 42%.<br>Step 2: 100% &minus; 42% = 58%.<br>Step 3: 0.58 &times; 1,250 = <strong>725 manuscripts</strong>."
+  },
+  {
+    "t": "Misha packs manuscripts into <strong>6 boxes</strong>, with the same number in each box, and has <strong>14 loose manuscripts</strong> left over. He has <strong>158 manuscripts</strong> altogether. How many manuscripts are in each box?",
+    "a": 24,
+    "u": "manuscripts",
+    "h": [
+      "Write an equation: 6x + 14 = 158.",
+      "Subtract 14 from both sides, then divide by 6."
+    ],
+    "s": "Step 1: 6x + 14 = 158.<br>Step 2: 6x = 158 &minus; 14 = 144.<br>Step 3: x = 144 &divide; 6 = <strong>24 manuscripts</strong>."
+  },
+  {
+    "t": "On Ace's map, <strong>1 cm represents 25 km</strong>. Two oases are <strong>7.6 cm</strong> apart on the map. A caravan travels between them at <strong>38 km/day</strong>. How many days does the trip take?",
+    "a": 5,
+    "u": "days",
+    "h": [
+      "First find the actual distance: 7.6 &times; 25.",
+      "The actual distance is 190 km. Divide by 38 km/day."
+    ],
+    "s": "Step 1: Distance = 7.6 &times; 25 = 190 km.<br>Step 2: Time = 190 &divide; 38 = <strong>5 days</strong>."
+  },
+  {
+    "t": "Rui records five desert temperatures in a data set: <strong>&minus;4&deg;C, 2&deg;C, 10&deg;C, 16&deg;C,</strong> and one missing reading. The mean of all five readings is <strong>6&deg;C</strong>. What is the missing temperature?",
+    "a": 6,
+    "u": "&deg;C",
+    "h": [
+      "The five temperatures must add up to 5 &times; 6.",
+      "The total is 30&deg;C. The four known readings add up to 24&deg;C."
+    ],
+    "s": "Step 1: Required total = 5 &times; 6 = 30&deg;C.<br>Step 2: Known sum = &minus;4 + 2 + 10 + 16 = 24&deg;C.<br>Step 3: Missing reading = 30 &minus; 24 = <strong>6&deg;C</strong>."
+  }
+];
+
+var PRAISE = [
+  "Spot-on, Ace! Sharp caravan math!",
+  "Nailed it! Your speed and time reasoning is crystal clear!",
+  "Brilliant work, Dr. Ace!",
+  "Exact match! Way to think it through!",
+  "Bullseye! Precision worthy of a master caravan navigator!"
+];
+var ENCOURAGE = [
+  "Not quite yet — check your steps or tap Hint!",
+  "Close! Double-check your arithmetic and unit conversions."
+];
+
+var state = QUESTIONS.map(function(){ return {tries:0, hints:0, correct:false}; });
+
+function parseNum(s){
+  var clean = String(s).replace(/,/g,"").replace(/\s+/g,"").replace(/[°%$]/g,"").replace(/−/g,"-");
+  var v = Number(clean);
+  return isNaN(v) ? null : v;
+}
+function isCorrect(raw, ans){
+  var v = parseNum(raw);
+  if(v === null) return false;
+  return Math.abs(v - ans) < 0.015;
+}
+function render(){
+  var box = document.getElementById("questions");
+  QUESTIONS.forEach(function(q, i){
+    if(i === 10){
+      var h2 = document.createElement("h2");
+      h2.textContent = "Part 2: Historian's Spiral Review (Ratios, Percent, Equations, Map Scales & Mean)";
+      box.appendChild(h2);
+    }
+    var d = document.createElement("div");
+    d.className = "box q"; d.id = "q" + i;
+    d.innerHTML = '<div><span class="qnum">Q'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text" id="in'+i+'" autocomplete="off" aria-label="Answer for question '+(i+1)+'">'+
+      (q.u ? '<span class="unit">'+q.u+'</span>' : '')+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+}
+function checkOne(i){
+  var q = QUESTIONS[i], st = state[i], inp = document.getElementById("in"+i), fb = document.getElementById("fb"+i), card = document.getElementById("q"+i);
+  if(!inp.value.trim()){ fb.className = "fb bad"; fb.textContent = "Type an answer first!"; return; }
+  st.tries++;
+  if(isCorrect(inp.value, q.a)){
+    st.correct = true; card.className = "box q right"; fb.className = "fb good";
+    fb.textContent = "✅ " + PRAISE[i % PRAISE.length];
+    card.querySelector(".sol").style.display = "none";
+    document.getElementById("sol"+i).style.display = "none";
+  } else {
+    st.correct = false; card.className = "box q wrong"; fb.className = "fb bad";
+    fb.textContent = "❌ " + ENCOURAGE[(st.tries - 1) % ENCOURAGE.length];
+    if(st.tries >= 2){
+      document.getElementById("sol"+i).style.display = "block";
+      card.querySelector(".sol").style.display = "none";
+      fb.textContent += " Here is the step-by-step solution below. Read through it, then try a similar question on your own.";
+    }
+  }
+  updateScore();
+}
+function showHint(i){
+  var q = QUESTIONS[i], st = state[i], hbox = document.getElementById("hints"+i);
+  if(st.hints < q.h.length){
+    var p = document.createElement("p"); p.innerHTML = "💡 <strong>Hint "+(st.hints+1)+":</strong> "+q.h[st.hints];
+    hbox.appendChild(p); st.hints++;
+  } else if(!st.correct && document.getElementById("sol"+i).style.display !== "block") {
+    document.getElementById("q"+i).querySelector(".sol").style.display = "inline-block";
+  }
+  updateScore();
+}
+function totalHints(){
+  return state.reduce(function(t, s){ return t + s.hints; }, 0);
+}
+function updateScore(){
+  var n = state.filter(function(s){ return s.correct; }).length;
+  document.getElementById("scoreText").textContent = "Score: " + n + " / " + QUESTIONS.length + " · Hints used: " + totalHints();
+}
+function finish(){
+  QUESTIONS.forEach(function(_, i){ if(document.getElementById("in"+i).value.trim() && !state[i].correct) checkOne(i); });
+  var n = state.filter(function(s){ return s.correct; }).length, pct = Math.round(100 * n / QUESTIONS.length);
+  var hints = totalHints();
+  var msg = pct === 100 ? "🏆 15 out of 15! Perfect score, Dr. Ace! You mastered distance, speed, and time! 🐪🧭" :
+            pct >= 80 ? "🌟 Awesome work, Ace! You think like a true caravan navigator and mathematician!" :
+            pct >= 60 ? "💪 Solid effort, Ace! Review the solutions on the tricky ones and try them again." :
+            "🐪 Good start! Walk through the hints and solutions step by step — you've got this!";
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Score: " + n + " / " + QUESTIONS.length + " (" + pct + "%)</h2>" +
+    "<p><strong>Hints used: " + hints + "</strong></p><p>" + msg + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+
+render();
+document.getElementById("questions").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b) return;
+  var i = +b.getAttribute("data-i");
+  if(b.classList.contains("check")) checkOne(i);
+  else if(b.classList.contains("hint")) showHint(i);
+  else if(b.classList.contains("sol")){ document.getElementById("sol"+i).style.display = "block"; b.style.display = "none"; }
+});
+document.getElementById("questions").addEventListener("keydown", function(e){
+  if(e.key === "Enter" && e.target.tagName === "INPUT"){
+    var i = +e.target.id.replace("in","");
+    checkOne(i);
+  }
+});
+document.getElementById("finishBtn").addEventListener("click", finish);
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your math answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
