@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Math (Dec. 27): Catching the Wind! Wind Turbine Engineer's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:linear-gradient(160deg,#e3f2fd,#e8f5e9);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#0d47a1;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#0d47a1}
+  h2{font-size:1.3em;margin:26px 0 12px;color:#1565c0;border-bottom:3px solid #bbdefb;padding-bottom:4px}
+  .intro{background:#fff;border-radius:16px;padding:18px 22px;margin:14px 0;box-shadow:0 4px 14px rgba(0,0,0,.08);border-left:6px solid #1565c0}
+  .teach{background:#e8f4fd;border:2px solid #64b5f6;border-radius:16px;padding:18px 22px;margin:16px 0}
+  .teach h3{margin:0 0 8px;color:#0d47a1}
+  .formula{display:inline-block;background:#fff;border:2px solid #1565c0;border-radius:10px;padding:6px 14px;font-weight:700;font-size:1.05em;color:#0d47a1;margin:6px 8px 6px 0}
+  .scorebar{position:sticky;top:0;z-index:10;background:#0d47a1;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ef9a9a;color:#7f0000}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  .qnum{font-weight:800;color:#0d47a1;margin-right:6px}
+  .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+  input[type="text"]{font-size:1em;padding:9px 12px;border:2px solid #90a4ae;border-radius:10px;width:150px;font-family:inherit}
+  .unit{font-weight:700;color:#37474f}
+  button.check{background:#1565c0;color:#fff;border:none;border-radius:10px;padding:9px 16px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.hint{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.sol{background:#546e7a;color:#fff;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  .fb{margin-top:10px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .hints p{background:#fffde7;border-left:4px solid #fbc02d;padding:8px 12px;border-radius:8px;margin:8px 0 0;font-size:.95em}
+  .solution{display:none;background:#e8f5e9;border-left:5px solid #2e7d32;padding:10px 14px;border-radius:8px;margin-top:10px;font-size:.95em}
+  #final{display:none;background:#fff;border:4px solid #1565c0;border-radius:18px;padding:22px;margin-top:24px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .svgwrap{text-align:center;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🌬️ Catching the Wind! Wind Turbine Engineer's Math Lab</h1>
+  <div class="intro">
+    <p><strong>Welcome, Ace!</strong> Today you, <strong>Rui</strong>, and <strong>Misha</strong> are wind engineers studying how turbines turn moving air into electricity. (All numbers below are invented for practice.) Your mission: master <strong>weighted averages</strong>, then tackle a 5-question spiral review!</p>
+  </div>
+
+  <div class="teach">
+    <h3>⚖️ New Skill: Weighted Averages</h3>
+    <p>A simple average treats every value as equally important. A <strong>weighted average</strong> gives some values more influence than others. The <strong>weight</strong> tells how much a value counts, such as a number of hours, a number of turbines, or a percentage of a mark.</p>
+    <div>
+      <span class="formula">Weighted average = sum of (each value &times; its weight) &divide; sum of the weights</span>
+    </div>
+    <div class="svgwrap">
+      <svg width="520" height="150" viewBox="0 0 520 150" role="img" aria-label="Four hours: one hour at 10 metres per second and three hours at 6 metres per second; weighted average 7 metres per second">
+        <rect x="20" y="35" width="115" height="45" rx="6" fill="#e65100"/>
+        <rect x="140" y="35" width="115" height="45" rx="6" fill="#1565c0"/>
+        <rect x="260" y="35" width="115" height="45" rx="6" fill="#1565c0"/>
+        <rect x="380" y="35" width="115" height="45" rx="6" fill="#1565c0"/>
+        <g fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">
+          <text x="77" y="63">10 m/s</text><text x="197" y="63">6 m/s</text><text x="317" y="63">6 m/s</text><text x="437" y="63">6 m/s</text>
+        </g>
+        <g fill="#37474f" font-size="14" text-anchor="middle">
+          <text x="77" y="25">Hour 1</text><text x="197" y="25">Hour 2</text><text x="317" y="25">Hour 3</text><text x="437" y="25">Hour 4</text>
+          <text x="260" y="108" font-size="15">(10 &times; 1 + 6 &times; 3) &divide; 4 = 28 &divide; 4 = 7 m/s</text>
+          <text x="260" y="134">The answer is closer to 6 because that speed lasted longer.</text>
+        </g>
+      </svg>
+    </div>
+    <p><strong>Check your answer:</strong> A weighted average always lies between the smallest and largest values. In the example, the simple average of 10 and 6 is 8, but that would ignore how long each wind speed lasted.</p>
+    <p><strong>Percentage weights:</strong> If the weights are percentages that add up to 100%, change them to decimals, multiply, and add. The decimal weights add up to 1.</p>
+    <p><strong>Working backwards:</strong> Multiply the weighted average by the total weight to recover the weighted total. Subtract the parts you know to find a missing part.</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Score: 0 / 15 &middot; Hints used: 0</div>
+    <div>
+      <button type="button" id="finishBtn">Finish &amp; See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <h2>Part 1: Weighted Averages (NEW)</h2>
+  <div id="questions"></div>
+  <div id="final"></div>
+</div>
+
+<script>
+var QUESTIONS = [
+  {
+    "t": "Ace measures a steady wind speed of <strong>4 m/s for 2 hours</strong> and then <strong>7 m/s for 3 hours</strong>. What is the weighted average wind speed over the whole time?",
+    "a": 5.8,
+    "u": "m/s",
+    "h": [
+      "Multiply each wind speed by the number of hours it lasted.",
+      "The total is 8 + 21 = 29. Divide by 2 + 3 hours."
+    ],
+    "s": "Step 1: 4 &times; 2 = 8 and 7 &times; 3 = 21.<br>Step 2: Add: 8 + 21 = 29.<br>Step 3: Total hours = 5. Weighted average = 29 &divide; 5 = <strong>5.8 m/s</strong>."
+  },
+  {
+    "t": "Rui tests <strong>4 small turbines</strong> that each produce <strong>15 watts</strong> and <strong>6 larger turbines</strong> that each produce <strong>25 watts</strong>. What is the average power output per turbine?",
+    "a": 21,
+    "u": "watts",
+    "h": [
+      "Find the total power of all the turbines.",
+      "Total power = 60 + 150 = 210 watts. There are 10 turbines."
+    ],
+    "s": "Step 1: Small turbines: 4 &times; 15 = 60 W.<br>Step 2: Larger turbines: 6 &times; 25 = 150 W.<br>Step 3: Total = 210 W across 10 turbines.<br>Step 4: 210 &divide; 10 = <strong>21 watts</strong>."
+  },
+  {
+    "t": "Misha judges Ace's model turbine. It scores <strong>80</strong> for appearance (weight <strong>1</strong>), <strong>95</strong> for durability (weight <strong>2</strong>), and <strong>70</strong> for electricity produced (weight <strong>2</strong>). What is Ace's weighted average score?",
+    "a": 82,
+    "u": "points",
+    "h": [
+      "Multiply each score by its weight, then add.",
+      "The weighted total is 80 + 190 + 140. The weights add up to 1 + 2 + 2 = 5."
+    ],
+    "s": "Step 1: 80 &times; 1 = 80; 95 &times; 2 = 190; 70 &times; 2 = 140.<br>Step 2: Sum = 80 + 190 + 140 = 410.<br>Step 3: Total weight = 5. Score = 410 &divide; 5 = <strong>82 points</strong>."
+  },
+  {
+    "t": "Ace's wind-energy project mark combines three parts: a report worth <strong>25%</strong>, a model worth <strong>50%</strong>, and a presentation worth <strong>25%</strong>. Ace scores <strong>84</strong> on the report, <strong>92</strong> on the model, and <strong>76</strong> on the presentation. What is his final mark out of 100?",
+    "a": 86,
+    "u": "",
+    "h": [
+      "Change each percentage to a decimal: 25% = 0.25 and 50% = 0.5.",
+      "Find 84 &times; 0.25, 92 &times; 0.5, and 76 &times; 0.25, then add."
+    ],
+    "s": "Step 1: Report: 84 &times; 0.25 = 21.<br>Step 2: Model: 92 &times; 0.5 = 46.<br>Step 3: Presentation: 76 &times; 0.25 = 19.<br>Step 4: Final mark = 21 + 46 + 19 = <strong>86</strong>."
+  },
+  {
+    "t": "The wind at Ace's test site blows at <strong>6 m/s for 3 hours</strong>. For the next <strong>2 hours</strong>, it blows at a different steady speed. The average wind speed over all <strong>5 hours</strong> is <strong>8 m/s</strong>. What was the wind speed during the last 2 hours?",
+    "a": 11,
+    "u": "m/s",
+    "h": [
+      "The weighted total for all 5 hours must be 8 &times; 5.",
+      "Subtract the first 3 hours' contribution, 6 &times; 3, then divide by 2."
+    ],
+    "s": "Step 1: Required weighted total = 8 &times; 5 = 40.<br>Step 2: First 3 hours contribute 6 &times; 3 = 18.<br>Step 3: Remaining = 40 &minus; 18 = 22.<br>Step 4: 22 &divide; 2 = <strong>11 m/s</strong>."
+  },
+  {
+    "t": "Rui combines data from two wind farms. The first has <strong>10 turbines</strong> averaging <strong>40 kilowatts</strong> each. The second has <strong>15 turbines</strong> averaging <strong>60 kilowatts</strong> each. What is the average power output per turbine for both wind farms together?",
+    "a": 52,
+    "u": "kilowatts",
+    "h": [
+      "Weight each farm's average by its number of turbines.",
+      "Total power = 400 + 900 = 1,300 kilowatts. Divide by 25 turbines."
+    ],
+    "s": "Step 1: First farm: 10 &times; 40 = 400 kW.<br>Step 2: Second farm: 15 &times; 60 = 900 kW.<br>Step 3: Total = 1,300 kW from 25 turbines.<br>Step 4: 1,300 &divide; 25 = <strong>52 kilowatts</strong>."
+  },
+  {
+    "t": "Misha records wind speeds of <strong>5 m/s for 6 hours</strong>, <strong>8 m/s for 3 hours</strong>, and <strong>11 m/s for 1 hour</strong>. He first finds the simple average of 5, 8, and 11. How much <strong>greater</strong> is his simple average than the correct time-weighted average?",
+    "a": 1.5,
+    "u": "m/s",
+    "h": [
+      "Find both averages separately.",
+      "Simple average = 24 &divide; 3 = 8. Weighted average = (30 + 24 + 11) &divide; 10."
+    ],
+    "s": "Step 1: Simple average = (5 + 8 + 11) &divide; 3 = 8 m/s.<br>Step 2: Weighted average = (5 &times; 6 + 8 &times; 3 + 11 &times; 1) &divide; 10 = 65 &divide; 10 = 6.5 m/s.<br>Step 3: Difference = 8 &minus; 6.5 = <strong>1.5 m/s</strong>."
+  },
+  {
+    "t": "Ace buys <strong>3 kg</strong> of a lightweight material for <strong>$8 per kg</strong> and <strong>5 kg</strong> of a stronger material for <strong>$12 per kg</strong>. What is the average cost per kilogram of all the material?",
+    "a": 10.5,
+    "u": "dollars per kg",
+    "h": [
+      "Find the total cost and the total mass.",
+      "Total cost = $24 + $60. Total mass = 8 kg."
+    ],
+    "s": "Step 1: Total cost = 3 &times; $8 + 5 &times; $12 = $24 + $60 = $84.<br>Step 2: Total mass = 3 + 5 = 8 kg.<br>Step 3: $84 &divide; 8 = <strong>$10.50 per kg</strong>."
+  },
+  {
+    "t": "A wind farm has <strong>6 turbines</strong> producing <strong>60 kilowatts</strong> each, plus some smaller turbines producing <strong>30 kilowatts</strong> each. The average output of <strong>all</strong> the turbines is <strong>50 kilowatts</strong>. How many smaller turbines are there?",
+    "a": 3,
+    "u": "turbines",
+    "h": [
+      "Let x be the number of smaller turbines. Total power = 360 + 30x.",
+      "Write 360 + 30x = 50 &times; (6 + x)."
+    ],
+    "s": "Step 1: Let x = number of smaller turbines.<br>Step 2: 360 + 30x = 50(6 + x) = 300 + 50x.<br>Step 3: Subtract 300 and 30x from both sides: 60 = 20x.<br>Step 4: x = <strong>3 turbines</strong>. Check: (360 + 90) &divide; 9 = 50."
+  },
+  {
+    "t": "Misha records <strong>4 m/s for 2 hours</strong> and <strong>7 m/s for 4 hours</strong>. He needs the average over these 6 hours <strong>plus 3 more hours</strong> to be exactly <strong>7 m/s</strong>. What steady wind speed would be needed during the last 3 hours?",
+    "a": 9,
+    "u": "m/s",
+    "h": [
+      "There are 9 hours altogether. The required weighted total is 7 &times; 9.",
+      "The first 6 hours contribute 8 + 28 = 36."
+    ],
+    "s": "Step 1: Total hours = 2 + 4 + 3 = 9.<br>Step 2: Required weighted total = 7 &times; 9 = 63.<br>Step 3: Known contribution = 4 &times; 2 + 7 &times; 4 = 36.<br>Step 4: Remaining = 63 &minus; 36 = 27.<br>Step 5: 27 &divide; 3 = <strong>9 m/s</strong>."
+  },
+  {
+    "t": "Ace measures a turbine blade that sweeps out a circle with a radius of <strong>10 m</strong>. What is the area of the circle? Use <strong>&pi; &asymp; 3.14</strong>.",
+    "a": 314,
+    "u": "m&sup2;",
+    "h": [
+      "Area of a circle = &pi; &times; radius &times; radius.",
+      "10 &times; 10 = 100."
+    ],
+    "s": "Step 1: A = &pi;r&sup2;.<br>Step 2: 10&sup2; = 100.<br>Step 3: A &asymp; 3.14 &times; 100 = <strong>314 m&sup2;</strong>."
+  },
+  {
+    "t": "In a model system, Rui's turbine produces <strong>2,400 units</strong> of energy. About <strong>15%</strong> is lost while the energy is stored and transmitted. How many units remain?",
+    "a": 2040,
+    "u": "units",
+    "h": [
+      "Find 15% of 2,400, or find the 85% that remains.",
+      "10% of 2,400 = 240, and 5% = 120."
+    ],
+    "s": "Step 1: 15% of 2,400 = 240 + 120 = 360.<br>Step 2: Remaining = 2,400 &minus; 360 = <strong>2,040 units</strong>."
+  },
+  {
+    "t": "Ace builds <strong>3 identical model turbines</strong> and buys a display stand for <strong>$18</strong>. Everything costs <strong>$75</strong> altogether. How much does each model turbine cost?",
+    "a": 19,
+    "u": "dollars",
+    "h": [
+      "Write 3x + 18 = 75.",
+      "Subtract 18 first, then divide by 3."
+    ],
+    "s": "Step 1: 3x + 18 = 75.<br>Step 2: 3x = 75 &minus; 18 = 57.<br>Step 3: x = 57 &divide; 3 = <strong>$19</strong>."
+  },
+  {
+    "t": "Misha's maintenance boat travels <strong>45 km</strong> to an offshore wind farm in <strong>1.5 hours</strong>. What is its average speed?",
+    "a": 30,
+    "u": "km/h",
+    "h": [
+      "Speed = distance &divide; time.",
+      "Divide 45 by 1.5."
+    ],
+    "s": "Step 1: Speed = distance &divide; time.<br>Step 2: 45 &divide; 1.5 = <strong>30 km/h</strong>. Check: 30 &times; 1.5 = 45."
+  },
+  {
+    "t": "At the top of a wind turbine tower, Ace records a temperature of <strong>&minus;6&deg;C</strong>. The temperature rises by <strong>11&deg;C</strong> and then falls by <strong>8&deg;C</strong>. What is the final temperature?",
+    "a": -3,
+    "u": "&deg;C",
+    "h": [
+      "Start at &minus;6 and move up 11 degrees.",
+      "After rising, the temperature is 5&deg;C. Now subtract 8."
+    ],
+    "s": "Step 1: &minus;6 + 11 = 5&deg;C.<br>Step 2: 5 &minus; 8 = <strong>&minus;3&deg;C</strong>."
+  }
+];
+
+var PRAISE = [
+  "Spot-on, Ace! Sharp wind-turbine math!",
+  "Nailed it! Your weighted-average reasoning is crystal clear!",
+  "Brilliant work, Dr. Ace!",
+  "Exact match! Way to think it through!",
+  "Bullseye! Precision worthy of a master wind engineer!"
+];
+var ENCOURAGE = [
+  "Not quite yet — check your steps or tap Hint!",
+  "Close! Double-check your arithmetic and your weights."
+];
+
+var state = QUESTIONS.map(function(){ return {tries:0, hints:0, correct:false}; });
+
+function parseNum(s){
+  var clean = String(s).replace(/,/g,"").replace(/\s+/g,"").replace(/[°%$]/g,"").replace(/−/g,"-");
+  var v = Number(clean);
+  return isNaN(v) ? null : v;
+}
+function isCorrect(raw, ans){
+  var v = parseNum(raw);
+  if(v === null) return false;
+  return Math.abs(v - ans) < 0.015;
+}
+function render(){
+  var box = document.getElementById("questions");
+  QUESTIONS.forEach(function(q, i){
+    if(i === 10){
+      var h2 = document.createElement("h2");
+      h2.textContent = "Part 2: Wind Engineer's Spiral Review (Circles, Percent, Equations, Speed & Integers)";
+      box.appendChild(h2);
+    }
+    var d = document.createElement("div");
+    d.className = "box q"; d.id = "q" + i;
+    d.innerHTML = '<div><span class="qnum">Q'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text" id="in'+i+'" autocomplete="off" aria-label="Answer for question '+(i+1)+'">'+
+      (q.u ? '<span class="unit">'+q.u+'</span>' : '')+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+}
+function checkOne(i){
+  var q = QUESTIONS[i], st = state[i], inp = document.getElementById("in"+i), fb = document.getElementById("fb"+i), card = document.getElementById("q"+i);
+  if(!inp.value.trim()){ fb.className = "fb bad"; fb.textContent = "Type an answer first!"; return; }
+  st.tries++;
+  if(isCorrect(inp.value, q.a)){
+    st.correct = true; card.className = "box q right"; fb.className = "fb good";
+    fb.textContent = "✅ " + PRAISE[i % PRAISE.length];
+    card.querySelector(".sol").style.display = "none";
+    document.getElementById("sol"+i).style.display = "none";
+  } else {
+    st.correct = false; card.className = "box q wrong"; fb.className = "fb bad";
+    fb.textContent = "❌ " + ENCOURAGE[(st.tries - 1) % ENCOURAGE.length];
+    if(st.tries >= 2){
+      document.getElementById("sol"+i).style.display = "block";
+      card.querySelector(".sol").style.display = "none";
+      fb.textContent += " Here is the step-by-step solution below. Read through it, then try a similar question on your own.";
+    }
+  }
+  updateScore();
+}
+function showHint(i){
+  var q = QUESTIONS[i], st = state[i], hbox = document.getElementById("hints"+i);
+  if(st.hints < q.h.length){
+    var p = document.createElement("p"); p.innerHTML = "💡 <strong>Hint "+(st.hints+1)+":</strong> "+q.h[st.hints];
+    hbox.appendChild(p); st.hints++;
+  } else if(!st.correct && document.getElementById("sol"+i).style.display !== "block") {
+    document.getElementById("q"+i).querySelector(".sol").style.display = "inline-block";
+  }
+  updateScore();
+}
+function totalHints(){
+  return state.reduce(function(t, s){ return t + s.hints; }, 0);
+}
+function updateScore(){
+  var n = state.filter(function(s){ return s.correct; }).length;
+  document.getElementById("scoreText").textContent = "Score: " + n + " / " + QUESTIONS.length + " · Hints used: " + totalHints();
+}
+function finish(){
+  QUESTIONS.forEach(function(_, i){ if(document.getElementById("in"+i).value.trim() && !state[i].correct) checkOne(i); });
+  var n = state.filter(function(s){ return s.correct; }).length, pct = Math.round(100 * n / QUESTIONS.length);
+  var hints = totalHints();
+  var msg = pct === 100 ? "🏆 15 out of 15! Perfect score, Dr. Ace! You mastered weighted averages! 🌬️⚡" :
+            pct >= 80 ? "🌟 Awesome work, Ace! You think like a true wind engineer and mathematician!" :
+            pct >= 60 ? "💪 Solid effort, Ace! Review the solutions on the tricky ones and try them again." :
+            "🌬️ Good start! Walk through the hints and solutions step by step — you've got this!";
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Score: " + n + " / " + QUESTIONS.length + " (" + pct + "%)</h2>" +
+    "<p><strong>Hints used: " + hints + "</strong></p><p>" + msg + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+
+render();
+document.getElementById("questions").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b) return;
+  var i = +b.getAttribute("data-i");
+  if(b.classList.contains("check")) checkOne(i);
+  else if(b.classList.contains("hint")) showHint(i);
+  else if(b.classList.contains("sol")){ document.getElementById("sol"+i).style.display = "block"; b.style.display = "none"; }
+});
+document.getElementById("questions").addEventListener("keydown", function(e){
+  if(e.key === "Enter" && e.target.tagName === "INPUT"){
+    var i = +e.target.id.replace("in","");
+    checkOne(i);
+  }
+});
+document.getElementById("finishBtn").addEventListener("click", finish);
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your math answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

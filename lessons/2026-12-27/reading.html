@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Reading (Dec. 27): Catching the Wind — How Wind Turbines Make Electricity</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:linear-gradient(160deg,#fff3e0,#e3f2fd);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#b71c1c;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#b71c1c}
+  h2{font-size:1.3em;margin:26px 0 10px;color:#c62828;border-bottom:3px solid #ffcdd2;padding-bottom:4px}
+  .skill{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:16px 20px;margin:14px 0}
+  .skill h3{margin:0 0 6px;color:#e65100}
+  .scorebar{position:sticky;top:0;z-index:10;background:#b71c1c;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ffcdd2;color:#7f0000}
+  .article{background:#fff;border-radius:18px;padding:24px 26px;margin:18px 0;box-shadow:0 6px 18px rgba(0,0,0,.09)}
+  .article h3{color:#0d47a1;margin:22px 0 8px;font-size:1.18em}
+  .checkcard{background:#e8f4fd;border:2px solid #64b5f6;border-radius:14px;padding:14px 18px;margin:16px 0}
+  .checkcard strong.tag{color:#0d47a1;display:block;margin-bottom:6px}
+  .opts{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  button.opt{text-align:left;background:#fff;border:2px solid #90a4ae;border-radius:10px;padding:10px 14px;font-size:.95em;font-family:inherit;cursor:pointer}
+  button.opt:hover{background:#f5f9ff;border-color:#1565c0}
+  button.opt.sel-right{background:#e8f5e9;border-color:#2e7d32;font-weight:700}
+  button.opt.sel-wrong{background:#ffebee;border-color:#c62828}
+  .fb{margin-top:8px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07)}
+  textarea{width:100%;box-sizing:border-box;min-height:110px;font-size:.98em;font-family:inherit;padding:12px;border:2px solid #90a4ae;border-radius:12px;margin-top:8px}
+  .vocab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+  .vcard{background:#f5f9ff;border-left:5px solid #1565c0;border-radius:10px;padding:12px 14px}
+  #final{display:none;background:#fff;border:4px solid #b71c1c;border-radius:18px;padding:22px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🌬️ Catching the Wind: How Wind Turbines Make Electricity</h1>
+
+  <div class="skill">
+    <h3>🔎 Today's Reading Skill: Analyzing Tone, Diction &amp; Connotation</h3>
+    <p><strong>Tone</strong> is the writer's or speaker's attitude toward a subject. A tone might be admiring, neutral, humorous, worried, critical, or hopeful. <strong>Diction</strong> means the words an author chooses. <strong>Denotation</strong> is a word's basic dictionary meaning, while <strong>connotation</strong> is the feeling or association that comes with it.</p>
+    <p>Compare <em>"a gentle breeze"</em> with <em>"a violent gust."</em> Both describe moving air, but they create very different feelings. To identify tone, underline emotionally charged words, notice what they suggest, and name the attitude. Tone can <strong>shift</strong> within a text; signal words such as <em>however</em>, <em>unfortunately</em>, and <em>yet</em> often mark a change. Complete the three <strong>Tone Checks</strong> inside the article.</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Quiz Score: 0 / 9</div>
+    <div>
+      <button type="button" id="finishBtn">See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <article class="article">
+    <p>On a breezy afternoon, <strong>Ace</strong>, <strong>Rui</strong>, and <strong>Misha</strong> watched a video of a wind farm. The blades swept across the sky in slow, graceful circles. Ace was astonished. "Those magnificent machines are harvesting something I can't even see!" he exclaimed. The three friends decided to investigate wind turbines for their class newsletter, and to notice how different people described the same technology.</p>
+
+    <h3>1. From Grinding Grain to Making Electricity</h3>
+    <p>Wind forms mainly because the Sun heats Earth's surface unevenly. Differences in air temperature create differences in air pressure, and air moves from areas of higher pressure toward areas of lower pressure. For many centuries, people used windmills to grind grain or pump water. Modern wind turbines perform a different job: they convert the <strong>kinetic energy</strong> of moving air into electrical energy.</p>
+
+    <h3>2. Inside a Modern Wind Turbine</h3>
+    <p>Most large wind turbines have three blades. Each blade is shaped like an airplane wing, so moving air creates a force called <strong>lift</strong> that makes the blades rotate. The blades are attached to a hub, and together they form the <strong>rotor</strong>. The rotor turns a shaft inside a housing at the top of the tower called the <strong>nacelle</strong>. In many turbines, a gearbox increases the speed of rotation before the motion reaches a <strong>generator</strong>, which produces electricity. Some turbines use generators that do not need a gearbox.</p>
+    <p>An instrument called an <strong>anemometer</strong> measures wind speed, while a wind vane measures wind direction. The turbine can rotate its nacelle to face the wind. It can also adjust the angle of its blades. If the wind becomes dangerously strong, the turbine can stop to protect itself. Towers are tall because winds are usually stronger and steadier higher above the ground.</p>
+
+    <div class="checkcard">
+      <strong class="tag">💡 Tone Check 1: What is the tone of the two paragraphs in "Inside a Modern Wind Turbine"?</strong>
+      <div class="opts" id="ec0-opts"></div>
+      <div class="fb" id="ec0-fb"></div>
+    </div>
+
+    <h3>3. A Less-Than-Perfect Experiment</h3>
+    <p>Inspired by the video, Ace built a model turbine from cardboard, a wooden skewer, and a small motor. Rui aimed a fan at it. The blades wobbled, squeaked, and then drooped like tired spaghetti. Misha laughed. "Congratulations, Ace," he said. "You've invented a machine that turns electricity into a very dramatic piece of cardboard." Ace bowed to his audience and reached for the tape.</p>
+    <p>After several tries, Ace reshaped the blades and balanced them more carefully. This time, the model spun smoothly and lit a tiny light. The boys cheered. Ace learned that even real turbines cannot capture all the energy in the wind. In 1919, the German physicist Albert Betz showed that an ideal turbine can capture no more than about 59 percent of the kinetic energy of the wind passing through the area swept by its blades. If a turbine removed all of that energy, the air would stop moving and block the air behind it.</p>
+
+    <div class="checkcard">
+      <strong class="tag">💡 Tone Check 2: How does Misha's comment about Ace's first model sound?</strong>
+      <div class="opts" id="ec1-opts"></div>
+      <div class="fb" id="ec1-fb"></div>
+    </div>
+
+    <h3>4. A Community Weighs the Choices</h3>
+    <p>Next, the friends read about communities deciding whether to build wind farms. Wind is a <strong>renewable</strong> energy source because it is naturally replenished. Operating wind turbines generate electricity without burning fuel. However, manufacturing, transporting, and installing turbines still use energy and materials, and recycling old blades can be difficult.</p>
+    <p>Some residents worry about wildlife. Birds and bats can be injured or killed by collisions with blades. Others dislike the sound or the way turbines change a familiar landscape. In one imaginary letter that Ace wrote for a class debate, a worried resident says: "These enormous towers will loom over our peaceful hills. Their relentless blades threaten the birds that nest here."</p>
+    <p>Rui wrote an imaginary reply from a supporter: "These elegant towers will bring clean energy to our community. With careful planning, we can protect wildlife and give future generations a healthier environment."</p>
+
+    <div class="checkcard">
+      <strong class="tag">💡 Tone Check 3: Compare "loom over" in Ace's imaginary letter with "elegant" in Rui's imaginary reply. What does the comparison show?</strong>
+      <div class="opts" id="ec2-opts"></div>
+      <div class="fb" id="ec2-fb"></div>
+    </div>
+
+    <h3>5. Engineering for a Changing Wind</h3>
+    <p>Wind energy is <strong>intermittent</strong>: it is not available at the same level all the time. When the air is calm, turbines produce little or no electricity. Engineers and electricity-grid operators manage this by combining wind with other energy sources, storing energy in batteries, and connecting distant regions through transmission lines.</p>
+    <p>Turbines can also be built <strong>offshore</strong>, in the sea, where winds are often stronger and steadier than on land. Offshore construction and maintenance are more difficult and expensive, though. To reduce harm to wildlife, planners study where animals travel and avoid important habitats. Some wind farms pause turbines during periods when bats are especially active.</p>
+    <p>For the newsletter, Ace wrote a final paragraph that neither ignored the problems nor gave up on the technology. "Wind turbines are not a perfect solution," he wrote. "Yet every improvement in design, storage, and wildlife protection brings us closer to using the wind wisely. I believe engineers can keep making these machines better." Misha nodded. "And next time," he added, "we'll test Ace's cardboard masterpiece outdoors."</p>
+  </article>
+
+  <h2>📚 Key Vocabulary</h2>
+  <div class="vocab-grid">
+    <div class="vcard"><strong>tone</strong><br>The attitude of a writer or speaker toward a subject.</div>
+    <div class="vcard"><strong>diction</strong><br>An author's choice of words.</div>
+    <div class="vcard"><strong>connotation</strong><br>A feeling or association attached to a word beyond its basic meaning.</div>
+    <div class="vcard"><strong>nacelle</strong><br>The housing at the top of a wind turbine tower that contains machinery such as the generator.</div>
+    <div class="vcard"><strong>anemometer</strong><br>An instrument that measures wind speed.</div>
+    <div class="vcard"><strong>intermittent</strong><br>Stopping and starting, or not available continuously.</div>
+  </div>
+
+  <h2>🧠 Comprehension Quiz (6 Questions)</h2>
+  <div id="quiz"></div>
+
+  <h2>✍️ Short Written Response</h2>
+  <div class="box">
+    <p><strong>Think like Ace the editor:</strong> How does the tone change across the passage? Identify <strong>at least three different tones</strong>, quote words or phrases that reveal each one, and explain how the author's diction helped you recognize them.</p>
+    <textarea id="shortResp" placeholder="Write 4–6 clear sentences. Name each tone and support it with quoted evidence."></textarea>
+  </div>
+  <div id="final"></div>
+</div>
+
+<script>
+var CHECKS = [
+  {
+    "opts": [
+      "Neutral and informative, because they explain how turbines work using technical terms.",
+      "Angry and critical, because they describe turbines as dangerous.",
+      "Humorous, because they make jokes about every part."
+    ],
+    "a": 0,
+    "exp": "The paragraphs describe parts and processes without strong praise or criticism. Words such as rotor, nacelle, and generator are technical and neutral."
+  },
+  {
+    "opts": [
+      "Furious: Misha wants Ace to stop building forever.",
+      "Playfully teasing: he pretends to congratulate Ace while joking about the failed model.",
+      "Frightened: Misha thinks the model is dangerous."
+    ],
+    "a": 1,
+    "exp": "Misha laughs and says \"Congratulations,\" but then describes the model as turning electricity into dramatic cardboard. The exaggeration makes the comment a friendly joke."
+  },
+  {
+    "opts": [
+      "Both phrases have exactly the same connotation.",
+      "Both phrases prove that the turbines are different heights.",
+      "\"Loom over\" suggests something threatening, while \"elegant\" expresses admiration."
+    ],
+    "a": 2,
+    "exp": "The two letters describe similar towers, but their diction reveals opposite attitudes."
+  }
+];
+var QUESTIONS = [
+  {
+    "q": "1. Which words in the opening paragraph best reveal Ace's admiration?",
+    "opts": [
+      "\"watched a video\"",
+      "\"class newsletter\"",
+      "\"magnificent machines\"",
+      "\"On a breezy afternoon\""
+    ],
+    "a": 2,
+    "exp": "\"Magnificent\" is a strongly positive word. The description of \"graceful circles\" also creates an admiring tone."
+  },
+  {
+    "q": "2. What does a generator do in a wind turbine?",
+    "opts": [
+      "Measures wind speed",
+      "Produces electricity from the turning motion",
+      "Changes the direction of the wind",
+      "Stores all electricity permanently"
+    ],
+    "a": 1,
+    "exp": "The generator converts mechanical energy from the rotating shaft into electrical energy."
+  },
+  {
+    "q": "3. What is the effect of comparing Ace's cardboard blades to \"tired spaghetti\"?",
+    "opts": [
+      "It creates a humorous, vivid picture of limp, drooping blades.",
+      "It gives a precise scientific measurement.",
+      "It shows that the blades were made of food.",
+      "It creates a serious and frightening mood."
+    ],
+    "a": 0,
+    "exp": "The silly comparison makes the failed experiment sound funny rather than disastrous."
+  },
+  {
+    "q": "4. In the imaginary worried resident's letter, what is the connotation of \"relentless\"?",
+    "opts": [
+      "Gentle and pleasant",
+      "Occasional and harmless",
+      "Silent and invisible",
+      "Harsh and unceasing"
+    ],
+    "a": 3,
+    "exp": "\"Relentless\" suggests something that keeps going without mercy or rest, which supports the resident's negative tone."
+  },
+  {
+    "q": "5. Which statement best describes the tone of Ace's final newsletter paragraph?",
+    "opts": [
+      "Completely hopeless",
+      "Balanced but hopeful",
+      "Mocking and sarcastic",
+      "Angry and panicked"
+    ],
+    "a": 1,
+    "exp": "Ace admits that wind turbines are not perfect, then uses \"yet\" to shift toward hope that engineers can improve them."
+  },
+  {
+    "q": "6. Which rewrite would make this neutral sentence more negative? \"The turbines stand on the ridge.\"",
+    "opts": [
+      "The turbines are located on the ridge.",
+      "The beautiful turbines crown the ridge.",
+      "The ugly turbines spoil the ridge.",
+      "There are turbines on the ridge."
+    ],
+    "a": 2,
+    "exp": "\"Ugly\" and \"spoil\" have negative connotations. The other choices are neutral or positive."
+  }
+];
+var totalItems = CHECKS.length + QUESTIONS.length;
+var state = [];
+for(var k=0; k<totalItems; k++) state.push({done:false, firstRight:false});
+
+function updateScore(){
+  var n = state.filter(function(s){ return s.firstRight; }).length;
+  document.getElementById("scoreText").textContent = "Quiz Score: " + n + " / " + totalItems;
+}
+
+function buildChecks(){
+  CHECKS.forEach(function(c, idx){
+    var box = document.getElementById("ec"+idx+"-opts");
+    c.opts.forEach(function(txt, j){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt"; b.textContent = txt;
+      b.addEventListener("click", function(){
+        var fb = document.getElementById("ec"+idx+"-fb");
+        if(j === c.a){
+          if(!state[idx].done) state[idx].firstRight = true;
+          state[idx].done = true; b.classList.add("sel-right");
+          fb.className = "fb good"; fb.textContent = "✅ " + c.exp;
+        } else {
+          state[idx].done = true; b.classList.add("sel-wrong");
+          fb.className = "fb bad"; fb.textContent = "❌ Re-read that section carefully and try again!";
+        }
+        updateScore();
+      });
+      box.appendChild(b);
+    });
+  });
+}
+
+function buildQuiz(){
+  var wrap = document.getElementById("quiz");
+  QUESTIONS.forEach(function(q, qi){
+    var idx = CHECKS.length + qi;
+    var card = document.createElement("div");
+    card.className = "box";
+    var h = document.createElement("div"); h.innerHTML = "<strong>" + q.q + "</strong>";
+    var opts = document.createElement("div"); opts.className = "opts";
+    var fb = document.createElement("div"); fb.className = "fb";
+    q.opts.forEach(function(txt, j){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt"; b.textContent = txt;
+      b.addEventListener("click", function(){
+        if(j === q.a){
+          if(!state[idx].done) state[idx].firstRight = true;
+          state[idx].done = true; b.classList.add("sel-right");
+          fb.className = "fb good"; fb.textContent = "✅ " + q.exp;
+        } else {
+          state[idx].done = true; b.classList.add("sel-wrong");
+          fb.className = "fb bad"; fb.textContent = "❌ Not quite — check the evidence in the passage!";
+        }
+        updateScore();
+      });
+      opts.appendChild(b);
+    });
+    card.appendChild(h); card.appendChild(opts); card.appendChild(fb);
+    wrap.appendChild(card);
+  });
+}
+
+document.getElementById("finishBtn").addEventListener("click", function(){
+  var n = state.filter(function(s){ return s.firstRight; }).length;
+  var pct = Math.round(100 * n / totalItems);
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Reading Score (First Try): " + n + " / " + totalItems + " (" + pct + "%)</h2>" +
+    "<p>" + (pct >= 80 ? "🌟 Outstanding reading, Ace! You analyzed tone and word choice like a true editor!" : "💪 Good work, Ace! Review any tricky Tone Checks and re-read those paragraphs.") + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your reading answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+
+buildChecks(); buildQuiz(); updateScore();
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
