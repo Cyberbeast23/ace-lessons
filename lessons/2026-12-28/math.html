@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Math (Dec. 28): Forests Between Land and Sea! Mangrove Ecologist's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:linear-gradient(160deg,#e3f2fd,#e8f5e9);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#0d47a1;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#0d47a1}
+  h2{font-size:1.3em;margin:26px 0 12px;color:#1565c0;border-bottom:3px solid #bbdefb;padding-bottom:4px}
+  .intro{background:#fff;border-radius:16px;padding:18px 22px;margin:14px 0;box-shadow:0 4px 14px rgba(0,0,0,.08);border-left:6px solid #1565c0}
+  .teach{background:#e8f4fd;border:2px solid #64b5f6;border-radius:16px;padding:18px 22px;margin:16px 0}
+  .teach h3{margin:0 0 8px;color:#0d47a1}
+  .formula{display:inline-block;background:#fff;border:2px solid #1565c0;border-radius:10px;padding:6px 14px;font-weight:700;font-size:1.05em;color:#0d47a1;margin:6px 8px 6px 0}
+  .scorebar{position:sticky;top:0;z-index:10;background:#0d47a1;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ef9a9a;color:#7f0000}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  .qnum{font-weight:800;color:#0d47a1;margin-right:6px}
+  .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+  input[type="text"]{font-size:1em;padding:9px 12px;border:2px solid #90a4ae;border-radius:10px;width:150px;font-family:inherit}
+  .unit{font-weight:700;color:#37474f}
+  button.check{background:#1565c0;color:#fff;border:none;border-radius:10px;padding:9px 16px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.hint{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.sol{background:#546e7a;color:#fff;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  .fb{margin-top:10px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .hints p{background:#fffde7;border-left:4px solid #fbc02d;padding:8px 12px;border-radius:8px;margin:8px 0 0;font-size:.95em}
+  .solution{display:none;background:#e8f5e9;border-left:5px solid #2e7d32;padding:10px 14px;border-radius:8px;margin-top:10px;font-size:.95em}
+  #final{display:none;background:#fff;border:4px solid #1565c0;border-radius:18px;padding:22px;margin-top:24px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .svgwrap{text-align:center;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🌿 Forests Between Land and Sea! Mangrove Ecologist's Math Lab</h1>
+  <div class="intro">
+    <p><strong>Welcome, Ace!</strong> Today you, <strong>Rui</strong>, and <strong>Misha</strong> are ecologists mapping a mangrove forest, where trees grow along warm, salty coasts. (All numbers below are invented for practice.) Your mission: master <strong>midpoints on the coordinate plane</strong>, then tackle a 5-question spiral review!</p>
+  </div>
+
+  <div class="teach">
+    <h3>📍 New Skill: Midpoints on the Coordinate Plane</h3>
+    <p>The <strong>midpoint</strong> is the point exactly halfway between two endpoints of a line segment. To find it, calculate the <strong>average of the x-coordinates</strong> and the <strong>average of the y-coordinates</strong>.</p>
+    <div>
+      <span class="formula">Midpoint of (x₁, y₁) and (x₂, y₂) = ((x₁ + x₂) &divide; 2, (y₁ + y₂) &divide; 2)</span>
+    </div>
+    <div class="svgwrap">
+<svg width="520" height="290" viewBox="0 0 520 290" role="img" aria-label="Coordinate grid showing A at negative 4, negative 2; B at 6, 4; and midpoint M at 1, 1"><line x1="10" y1="15" x2="10" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="35" y1="15" x2="35" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="60" y1="15" x2="60" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="85" y1="15" x2="85" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="110" y1="15" x2="110" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="135" y1="15" x2="135" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="160" y1="15" x2="160" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="185" y1="15" x2="185" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="210" y1="15" x2="210" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="235" y1="15" x2="235" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="260" y1="15" x2="260" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="285" y1="15" x2="285" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="310" y1="15" x2="310" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="335" y1="15" x2="335" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="360" y1="15" x2="360" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="385" y1="15" x2="385" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="410" y1="15" x2="410" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="435" y1="15" x2="435" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="460" y1="15" x2="460" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="485" y1="15" x2="485" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="510" y1="15" x2="510" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="10" y1="265" x2="510" y2="265" stroke="#dce5e0" stroke-width="1"/><line x1="10" y1="240" x2="510" y2="240" stroke="#dce5e0" stroke-width="1"/><line x1="10" y1="215" x2="510" y2="215" stroke="#dce5e0" stroke-width="1"/><line x1="10" y1="190" x2="510" y2="190" stroke="#dce5e0" stroke-width="1"/><line x1="10" y1="165" x2="510" y2="165" stroke="#dce5e0" stroke-width="1"/><line x1="10" y1="140" x2="510" y2="140" stroke="#dce5e0" stroke-width="1"/><line x1="10" y1="115" x2="510" y2="115" stroke="#dce5e0" stroke-width="1"/><line x1="10" y1="90" x2="510" y2="90" stroke="#dce5e0" stroke-width="1"/><line x1="10" y1="65" x2="510" y2="65" stroke="#dce5e0" stroke-width="1"/><line x1="10" y1="40" x2="510" y2="40" stroke="#dce5e0" stroke-width="1"/><line x1="10" y1="15" x2="510" y2="15" stroke="#dce5e0" stroke-width="1"/><line x1="10" y1="140" x2="510" y2="140" stroke="#455a64" stroke-width="2"/><line x1="260" y1="15" x2="260" y2="265" stroke="#455a64" stroke-width="2"/><text x="60" y="155" font-size="11" text-anchor="middle" fill="#455a64">-8</text><text x="110" y="155" font-size="11" text-anchor="middle" fill="#455a64">-6</text><text x="160" y="155" font-size="11" text-anchor="middle" fill="#455a64">-4</text><text x="310" y="155" font-size="11" text-anchor="middle" fill="#455a64">2</text><text x="360" y="155" font-size="11" text-anchor="middle" fill="#455a64">4</text><text x="410" y="155" font-size="11" text-anchor="middle" fill="#455a64">6</text><text x="460" y="155" font-size="11" text-anchor="middle" fill="#455a64">8</text><line x1="160" y1="190" x2="410" y2="40" stroke="#1565c0" stroke-width="3"/><circle cx="160" cy="190" r="6" fill="#1565c0"/><text x="150" y="214" font-size="15" font-weight="700" text-anchor="end" fill="#1565c0">A (−4, −2)</text><circle cx="410" cy="40" r="6" fill="#1565c0"/><text x="420" y="30" font-size="15" font-weight="700" text-anchor="start" fill="#1565c0">B (6, 4)</text><circle cx="285" cy="115" r="6" fill="#d84315"/><text x="253" y="85" font-size="15" font-weight="700" text-anchor="end" fill="#d84315">M (1, 1)</text><text x="260" y="285" font-size="14" text-anchor="middle" fill="#37474f">M = ((−4 + 6) ÷ 2, (−2 + 4) ÷ 2) = (1, 1)</text></svg>
+    </div>
+    <p><strong>Watch the signs:</strong> Keep x-coordinates with x-coordinates and y-coordinates with y-coordinates. Each midpoint coordinate must lie between the two coordinates you averaged.</p>
+    <p><strong>Finding a missing endpoint:</strong> If you know one endpoint A and the midpoint M, double each coordinate of M and subtract the matching coordinate of A. For example, if A is (2, 3) and M is (5, 4), then B is (2 &times; 5 &minus; 2, 2 &times; 4 &minus; 3) = (8, 5).</p>
+    <p><strong>Another way to think about it:</strong> The change from A to M is the same as the change from M to B. From A(2, 3) to M(5, 4), you move 3 right and 1 up. Repeat that move to reach B(8, 5).</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Score: 0 / 15 &middot; Hints used: 0</div>
+    <div>
+      <button type="button" id="finishBtn">Finish &amp; See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <h2>Part 1: Midpoints on the Coordinate Plane (NEW)</h2>
+  <div id="questions"></div>
+  <div id="final"></div>
+</div>
+
+<script>
+var QUESTIONS = [
+  {
+    "t": "On Ace's map of a mangrove forest, a straight boardwalk runs from <strong>A(2, 4)</strong> to <strong>B(8, 10)</strong>. What is the <strong>x-coordinate</strong> of the midpoint of the boardwalk?",
+    "a": 5,
+    "u": "",
+    "h": [
+      "Add the two x-coordinates, then divide by 2.",
+      "2 + 8 = 10."
+    ],
+    "s": "Step 1: Take the x-coordinates: 2 and 8.<br>Step 2: Add them: 2 + 8 = 10.<br>Step 3: Divide by 2: 10 &divide; 2 = <strong>5</strong>."
+  },
+  {
+    "t": "Rui marks two mangrove trees at <strong>A(&minus;6, 3)</strong> and <strong>B(4, 9)</strong>. A young fish shelter lies exactly halfway between them. What is the <strong>y-coordinate</strong> of the shelter?",
+    "a": 6,
+    "u": "",
+    "h": [
+      "Use the y-coordinates only.",
+      "Add 3 and 9, then divide by 2."
+    ],
+    "s": "Step 1: Take the y-coordinates: 3 and 9.<br>Step 2: Add them: 3 + 9 = 12.<br>Step 3: Divide by 2: 12 &divide; 2 = <strong>6</strong>."
+  },
+  {
+    "t": "Misha sees two crabs on a mudflat, at <strong>A(&minus;8, &minus;4)</strong> and <strong>B(2, &minus;10)</strong>. What is the <strong>x-coordinate</strong> of the point halfway between the crabs?",
+    "a": -3,
+    "u": "",
+    "h": [
+      "Add the x-coordinates, keeping their signs.",
+      "&minus;8 + 2 = &minus;6."
+    ],
+    "s": "Step 1: Take the x-coordinates: &minus;8 and 2.<br>Step 2: &minus;8 + 2 = &minus;6.<br>Step 3: &minus;6 &divide; 2 = <strong>&minus;3</strong>."
+  },
+  {
+    "t": "Ace plants two seedlings at <strong>A(1, 3)</strong> and <strong>B(6, 8)</strong>. He places a marker at the midpoint. What is the <strong>sum</strong> of the marker's x-coordinate and y-coordinate?",
+    "a": 9,
+    "u": "",
+    "h": [
+      "Midpoints can contain decimals. Find both coordinates.",
+      "The midpoint is (3.5, 5.5)."
+    ],
+    "s": "Step 1: x = (1 + 6) &divide; 2 = 3.5.<br>Step 2: y = (3 + 8) &divide; 2 = 5.5.<br>Step 3: Sum = 3.5 + 5.5 = <strong>9</strong>."
+  },
+  {
+    "t": "A straight kayak route starts at <strong>A(3, 5)</strong>. Its midpoint is <strong>M(7, 8)</strong>, and it ends at <strong>B</strong>. What is the <strong>x-coordinate</strong> of B?",
+    "a": 11,
+    "u": "",
+    "h": [
+      "The x-coordinate of M is the average of the x-coordinates of A and B.",
+      "Solve (3 + x) &divide; 2 = 7."
+    ],
+    "s": "Step 1: (3 + x) &divide; 2 = 7.<br>Step 2: Multiply both sides by 2: 3 + x = 14.<br>Step 3: Subtract 3: x = <strong>11</strong>."
+  },
+  {
+    "t": "Rui draws a straight line from <strong>A(&minus;2, 6)</strong> to <strong>B</strong> across a wetland. The midpoint is <strong>M(1, &minus;3)</strong>. What is the <strong>y-coordinate</strong> of B?",
+    "a": -12,
+    "u": "",
+    "h": [
+      "Double the midpoint's y-coordinate, then subtract A's y-coordinate.",
+      "2 &times; (&minus;3) = &minus;6."
+    ],
+    "s": "Step 1: (6 + y) &divide; 2 = &minus;3.<br>Step 2: 6 + y = &minus;6.<br>Step 3: y = &minus;6 &minus; 6 = <strong>&minus;12</strong>."
+  },
+  {
+    "t": "Misha's rectangular mangrove nursery has opposite corners at <strong>A(&minus;4, &minus;2)</strong> and <strong>C(10, 6)</strong>. The centre of the rectangle is the midpoint of this diagonal. Ace walks from the origin <strong>(0, 0)</strong> to the centre by moving only horizontally and then vertically. How many units does he travel in total?",
+    "a": 5,
+    "u": "units",
+    "h": [
+      "First find the midpoint of A and C.",
+      "The centre is (3, 2). Add the horizontal and vertical distances."
+    ],
+    "s": "Step 1: x = (&minus;4 + 10) &divide; 2 = 3.<br>Step 2: y = (&minus;2 + 6) &divide; 2 = 2.<br>Step 3: From (0, 0) to (3, 2): 3 + 2 = <strong>5 units</strong>."
+  },
+  {
+    "t": "Ace plants mangroves along a straight path from <strong>A(&minus;8, 4)</strong> to <strong>B(8, 20)</strong>. He finds the midpoint <strong>M</strong> of A and B, then the midpoint <strong>N</strong> of A and M. What is the <strong>y-coordinate</strong> of N?",
+    "a": 8,
+    "u": "",
+    "h": [
+      "Find the y-coordinate of M first.",
+      "M has y-coordinate 12. Now find the average of 4 and 12."
+    ],
+    "s": "Step 1: y of M = (4 + 20) &divide; 2 = 12.<br>Step 2: y of N = (4 + 12) &divide; 2 = <strong>8</strong>."
+  },
+  {
+    "t": "Rui places a sign halfway between two trees at <strong>A(x, 2)</strong> and <strong>B(3x, 10)</strong>. The sign's x-coordinate is <strong>12</strong>. What is the value of <strong>x</strong>?",
+    "a": 6,
+    "u": "",
+    "h": [
+      "Write the equation (x + 3x) &divide; 2 = 12.",
+      "4x &divide; 2 = 2x."
+    ],
+    "s": "Step 1: (x + 3x) &divide; 2 = 12.<br>Step 2: 4x = 24.<br>Step 3: x = <strong>6</strong>. Check: the trees are at x = 6 and x = 18, and (6 + 18) &divide; 2 = 12."
+  },
+  {
+    "t": "Misha marks three points on a straight boardwalk: <strong>A(0, &minus;4)</strong>, <strong>B(4, 2)</strong>, and <strong>C</strong>. B is the midpoint of A and C. C is also the midpoint of B and a fourth point <strong>D</strong>. What is the <strong>y-coordinate</strong> of D?",
+    "a": 14,
+    "u": "",
+    "h": [
+      "First find the y-coordinate of C using A and B.",
+      "C has y-coordinate 8. Then use B and C to find D."
+    ],
+    "s": "Step 1: y of C = 2 &times; 2 &minus; (&minus;4) = 4 + 4 = 8.<br>Step 2: y of D = 2 &times; 8 &minus; 2 = <strong>14</strong>."
+  },
+  {
+    "t": "Ace measures a circular viewing platform in a mangrove park. Its <strong>diameter</strong> is <strong>10 m</strong>. Using &pi; &asymp; 3.14, what is its <strong>circumference</strong>?",
+    "a": 31.4,
+    "u": "m",
+    "h": [
+      "Circumference = &pi; &times; diameter.",
+      "Multiply 3.14 by 10."
+    ],
+    "s": "Step 1: C = &pi;d.<br>Step 2: C &asymp; 3.14 &times; 10 = <strong>31.4 m</strong>."
+  },
+  {
+    "t": "Rui and Misha plant <strong>240</strong> mangrove seedlings. <strong>15%</strong> of them need to be replanted later. How many seedlings do <strong>not</strong> need to be replanted?",
+    "a": 204,
+    "u": "seedlings",
+    "h": [
+      "Find 15% of 240.",
+      "10% of 240 = 24, and 5% = 12."
+    ],
+    "s": "Step 1: 10% of 240 = 24; 5% of 240 = 12.<br>Step 2: 15% = 36.<br>Step 3: 240 &minus; 36 = <strong>204 seedlings</strong>."
+  },
+  {
+    "t": "Ace buys <strong>4</strong> identical bags of soil and a <strong>$12</strong> trowel. The total cost is <strong>$46</strong>. How much does one bag of soil cost?",
+    "a": 8.5,
+    "u": "dollars",
+    "h": [
+      "Write the equation 4x + 12 = 46.",
+      "Subtract 12, then divide by 4."
+    ],
+    "s": "Step 1: 4x + 12 = 46.<br>Step 2: 4x = 34.<br>Step 3: x = 34 &divide; 4 = <strong>$8.50</strong>."
+  },
+  {
+    "t": "Misha paddles <strong>6 km</strong> through mangrove channels in <strong>1.5 hours</strong>. What is his average speed?",
+    "a": 4,
+    "u": "km/h",
+    "h": [
+      "Speed = distance &divide; time.",
+      "Divide 6 by 1.5."
+    ],
+    "s": "Step 1: Speed = distance &divide; time.<br>Step 2: 6 &divide; 1.5 = <strong>4 km/h</strong>. Check: 4 &times; 1.5 = 6."
+  },
+  {
+    "t": "The water level at a mangrove site is recorded relative to a marked line. In the morning it is <strong>&minus;35 cm</strong>. It rises by <strong>80 cm</strong>, then falls by <strong>27 cm</strong>. What is the final water level?",
+    "a": 18,
+    "u": "cm",
+    "h": [
+      "Start at &minus;35 and add 80.",
+      "&minus;35 + 80 = 45."
+    ],
+    "s": "Step 1: &minus;35 + 80 = 45.<br>Step 2: 45 &minus; 27 = <strong>18 cm</strong>."
+  }
+];
+
+var PRAISE = [
+  "Spot-on, Ace! Sharp mangrove math!",
+  "Nailed it! Your midpoint reasoning is crystal clear!",
+  "Brilliant work, Dr. Ace!",
+  "Exact match! Way to think it through!",
+  "Bullseye! Precision worthy of a master mangrove ecologist!"
+];
+var ENCOURAGE = [
+  "Not quite yet — check your steps or tap Hint!",
+  "Close! Double-check your arithmetic and your coordinates."
+];
+
+var state = QUESTIONS.map(function(){ return {tries:0, hints:0, correct:false}; });
+
+function parseNum(s){
+  var clean = String(s).replace(/,/g,"").replace(/\s+/g,"").replace(/[°%$]/g,"").replace(/−/g,"-");
+  var v = Number(clean);
+  return isNaN(v) ? null : v;
+}
+function isCorrect(raw, ans){
+  var v = parseNum(raw);
+  if(v === null) return false;
+  return Math.abs(v - ans) < 0.015;
+}
+function render(){
+  var box = document.getElementById("questions");
+  QUESTIONS.forEach(function(q, i){
+    if(i === 10){
+      var h2 = document.createElement("h2");
+      h2.textContent = "Part 2: Mangrove Ecologist's Spiral Review (Circles, Percent, Equations, Speed & Integers)";
+      box.appendChild(h2);
+    }
+    var d = document.createElement("div");
+    d.className = "box q"; d.id = "q" + i;
+    d.innerHTML = '<div><span class="qnum">Q'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text" id="in'+i+'" autocomplete="off" aria-label="Answer for question '+(i+1)+'">'+
+      (q.u ? '<span class="unit">'+q.u+'</span>' : '')+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+}
+function checkOne(i){
+  var q = QUESTIONS[i], st = state[i], inp = document.getElementById("in"+i), fb = document.getElementById("fb"+i), card = document.getElementById("q"+i);
+  if(!inp.value.trim()){ fb.className = "fb bad"; fb.textContent = "Type an answer first!"; return; }
+  st.tries++;
+  if(isCorrect(inp.value, q.a)){
+    st.correct = true; card.className = "box q right"; fb.className = "fb good";
+    fb.textContent = "✅ " + PRAISE[i % PRAISE.length];
+    card.querySelector(".sol").style.display = "none";
+    document.getElementById("sol"+i).style.display = "none";
+  } else {
+    st.correct = false; card.className = "box q wrong"; fb.className = "fb bad";
+    fb.textContent = "❌ " + ENCOURAGE[(st.tries - 1) % ENCOURAGE.length];
+    if(st.tries >= 2){
+      document.getElementById("sol"+i).style.display = "block";
+      card.querySelector(".sol").style.display = "none";
+      fb.textContent += " Here is the step-by-step solution below. Read through it, then try a similar question on your own.";
+    }
+  }
+  updateScore();
+}
+function showHint(i){
+  var q = QUESTIONS[i], st = state[i], hbox = document.getElementById("hints"+i);
+  if(st.hints < q.h.length){
+    var p = document.createElement("p"); p.innerHTML = "💡 <strong>Hint "+(st.hints+1)+":</strong> "+q.h[st.hints];
+    hbox.appendChild(p); st.hints++;
+  } else if(!st.correct && document.getElementById("sol"+i).style.display !== "block") {
+    document.getElementById("q"+i).querySelector(".sol").style.display = "inline-block";
+  }
+  updateScore();
+}
+function totalHints(){
+  return state.reduce(function(t, s){ return t + s.hints; }, 0);
+}
+function updateScore(){
+  var n = state.filter(function(s){ return s.correct; }).length;
+  document.getElementById("scoreText").textContent = "Score: " + n + " / " + QUESTIONS.length + " · Hints used: " + totalHints();
+}
+function finish(){
+  QUESTIONS.forEach(function(_, i){ if(document.getElementById("in"+i).value.trim() && !state[i].correct) checkOne(i); });
+  var n = state.filter(function(s){ return s.correct; }).length, pct = Math.round(100 * n / QUESTIONS.length);
+  var hints = totalHints();
+  var msg = pct === 100 ? "🏆 15 out of 15! Perfect score, Dr. Ace! You mastered midpoints! 🌿🦀" :
+            pct >= 80 ? "🌟 Awesome work, Ace! You think like a true mangrove ecologist and mathematician!" :
+            pct >= 60 ? "💪 Solid effort, Ace! Review the solutions on the tricky ones and try them again." :
+            "🌿 Good start! Walk through the hints and solutions step by step — you've got this!";
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Score: " + n + " / " + QUESTIONS.length + " (" + pct + "%)</h2>" +
+    "<p><strong>Hints used: " + hints + "</strong></p><p>" + msg + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+
+render();
+document.getElementById("questions").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b) return;
+  var i = +b.getAttribute("data-i");
+  if(b.classList.contains("check")) checkOne(i);
+  else if(b.classList.contains("hint")) showHint(i);
+  else if(b.classList.contains("sol")){ document.getElementById("sol"+i).style.display = "block"; b.style.display = "none"; }
+});
+document.getElementById("questions").addEventListener("keydown", function(e){
+  if(e.key === "Enter" && e.target.tagName === "INPUT"){
+    var i = +e.target.id.replace("in","");
+    checkOne(i);
+  }
+});
+document.getElementById("finishBtn").addEventListener("click", finish);
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your math answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

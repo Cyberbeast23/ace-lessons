@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Writing (Dec. 28): Board Game Instructions — Mangrove Forests</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:linear-gradient(160deg,#e8f5e9,#e3f2fd);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#1b5e20;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#1b5e20}
+  h2{font-size:1.3em;margin:26px 0 10px;color:#2e7d32;border-bottom:3px solid #c8e6c9;padding-bottom:4px}
+  .box{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+  .model{background:#f9fbe7;border-left:6px solid #558b2f;border-radius:16px;padding:20px 24px;margin:16px 0}
+  .pullquote{background:#fff;border-left:6px solid #1565c0;padding:12px 16px;margin:14px 0;font-style:italic;font-size:1.08em;color:#0d47a1;border-radius:8px}
+  .qa-q{color:#1b5e20;font-weight:800;margin-top:12px}
+  .qa-a{margin:4px 0 12px}
+  .mini{background:#e8f4fd;border:2px solid #64b5f6;border-radius:16px;padding:18px 22px;margin:16px 0}
+  .opts{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  button.opt{text-align:left;background:#fff;border:2px solid #90a4ae;border-radius:10px;padding:10px 14px;font-size:.95em;font-family:inherit;cursor:pointer}
+  button.opt.sel-right{background:#e8f5e9;border-color:#2e7d32;font-weight:700}
+  button.opt.sel-wrong{background:#ffebee;border-color:#c62828}
+  .fb{margin-top:8px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  input[type="text"], textarea{width:100%;box-sizing:border-box;font-size:.98em;font-family:inherit;padding:11px 13px;border:2px solid #90a4ae;border-radius:10px;margin-top:6px}
+  textarea{min-height:220px}
+  .plan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+  .checklist label{display:block;margin:7px 0;cursor:pointer}
+  .bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:10px}
+  button.reset{background:#ef9a9a;color:#7f0000;border:none;border-radius:10px;padding:9px 16px;font-weight:700;font-size:.95em;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🎲 Writing Workshop: Board Game Instructions</h1>
+
+  <div class="box">
+    <p><strong>New Genre, Ace!</strong> <strong>Board game instructions</strong> teach players how to play a game without anyone else explaining it. Unlike a how-to guide for making an object, game instructions must describe choices, turns, special situations, and a fair way to decide the winner. Every strong set of game instructions includes:</p>
+    <ul>
+      <li><strong>Title &amp; Goal:</strong> The name of the game and what players are trying to achieve.</li>
+      <li><strong>Players &amp; Materials:</strong> How many people can play and everything needed.</li>
+      <li><strong>Set-Up:</strong> How to arrange the game before the first turn.</li>
+      <li><strong>Turn Rules:</strong> Clear, numbered steps that players repeat.</li>
+      <li><strong>Special Rules:</strong> What happens in unusual situations, so players can settle disagreements fairly.</li>
+      <li><strong>Winning:</strong> Exactly when the game ends and who wins, including how to break a tie.</li>
+    </ul>
+  </div>
+
+  <h2>🌿 Model Board Game Instructions</h2>
+  <div class="model">
+    <h3 style="margin-top:0;color:#1b5e20">MANGROVE RACE: SAVE THE SEEDLINGS!</h3>
+    <p><em>(Ace designed this game. Rui and Misha tested it and helped him make the rules clearer.)</em></p>
+
+    <p class="qa-q">GOAL</p>
+    <p class="qa-a">Be the first player to carry three mangrove seedlings to the planting site and return to the centre of the board.</p>
+
+    <p class="qa-q">PLAYERS &amp; MATERIALS</p>
+    <p class="qa-a">2–4 players. You need a track of 20 numbered squares drawn on paper, one game piece for each player, one six-sided die, and three seedling counters for each player.</p>
+
+    <p class="qa-q">SET-UP</p>
+    <p class="qa-a">Place all game pieces on Start, before square 1. Mark squares 5, 10, and 15 as seedling squares and square 20 as the planting site. Each player puts three counters beside the board. The player who rolls the highest number goes first, and play continues clockwise.</p>
+
+    <p class="qa-q">ON YOUR TURN</p>
+    <p class="qa-a">1. Roll the die and move your piece forward that many squares.<br>
+    2. If you land on or pass a seedling square for the first time, pick up one of your counters.<br>
+    3. If you roll a 6, roll once more after moving. You may take only one extra roll per turn.<br>
+    4. When your turn ends, pass the die to the player on your left.</p>
+
+    <p class="qa-q">SPECIAL RULES</p>
+    <p class="qa-a">If a player lands on a square occupied by another player, both pieces stay there; nobody is sent back. You do not need an exact roll to reach square 20. Once you reach it, place all your counters on the planting site and move your piece to the centre of the board.</p>
+
+    <div class="pullquote">WINNING: The first player to deliver three seedlings and reach the centre wins immediately. Only one player can win, because the game stops at that moment.</div>
+  </div>
+
+  <div class="mini">
+    <h3 style="margin-top:0;color:#0d47a1">🔧 Mini-Lesson: Modal Verbs, Precise Quantities &amp; Consistent Terms</h3>
+    <ul>
+      <li><strong>Modal Verbs:</strong> Use <em>must</em> for a required action, <em>may</em> for an allowed action, and <em>cannot</em> for a forbidden one: <em>"You must roll before moving. You may trade one card. You cannot look at another player's cards."</em></li>
+      <li><strong>Precise Quantities:</strong> Replace vague words with exact numbers. <em>"Draw a few cards"</em> is unclear; <em>"Draw two cards"</em> is fair.</li>
+      <li><strong>Consistent Terms:</strong> Use the same name for each game piece throughout. If you call something a <em>counter</em>, do not later call it a <em>token</em> or a <em>chip</em>.</li>
+      <li><strong>Canadian Spelling:</strong> <em>centre, colour, metre, favour, neighbouring, travelling</em>.</li>
+    </ul>
+  </div>
+
+  <h2>🩺 Grammar &amp; Craft Clinic (6 Questions)</h2>
+  <div id="clinic"></div>
+
+  <h2>✍️ Your Turn: Write Board Game Instructions!</h2>
+  <div class="box">
+    <p><strong>Prompt:</strong> You, Rui, and Misha are inventing a board game about mangrove forests for your class. Write instructions of at least 180 words. Include a title and goal, players and materials, set-up, numbered turn rules, at least one special rule, and a clear way to win.</p>
+    <ol>
+      <li><strong>Restore the Coast:</strong> players work together to replant a damaged mangrove forest; <strong>OR</strong></li>
+      <li><strong>Hide and Seek in the Roots:</strong> players guide young fish through mangrove roots while avoiding predators; <strong>OR</strong></li>
+      <li><strong>Tide Travellers:</strong> players float mangrove seeds along the coast and try to grow the largest forest.</li>
+    </ol>
+
+    <h3>Step 1: Quick Game Planner</h3>
+    <div class="plan-grid">
+      <div>
+        <label for="pHead"><strong>Title &amp; Goal:</strong></label>
+        <input type="text" id="pHead" placeholder="e.g. Tide Travellers: grow the largest forest">
+      </div>
+      <div>
+        <label for="pHook"><strong>Players &amp; Materials:</strong></label>
+        <input type="text" id="pHook" placeholder="How many players? What do they need?">
+      </div>
+      <div>
+        <label for="pNumber"><strong>What Happens on a Turn:</strong></label>
+        <input type="text" id="pNumber" placeholder="e.g. roll, move, collect a seed card">
+      </div>
+      <div>
+        <label for="pVisual"><strong>Special Rule &amp; Winning:</strong></label>
+        <input type="text" id="pVisual" placeholder="What unusual thing can happen? Who wins?">
+      </div>
+    </div>
+
+    <h3>Step 2: Draft Your Board Game Instructions</h3>
+    <textarea id="draft" placeholder="TITLE: ...&#10;Goal...&#10;&#10;Players &amp; materials...&#10;Set-up...&#10;&#10;ON YOUR TURN:&#10;1. ...&#10;2. ...&#10;&#10;Special rules...&#10;Winning..."></textarea>
+    <div class="bar">
+      <div id="wc"><strong>Word count:</strong> 0 words (Goal: 180+ words)</div>
+      <button type="button" class="reset" id="resetBtn">Reset Workspace</button>
+    </div>
+
+    <h3>Step 3: Game Designer's Checklist</h3>
+    <div class="checklist">
+      <label><input type="checkbox" id="c1"> Clear title, goal, number of players, and materials</label>
+      <label><input type="checkbox" id="c2"> Complete set-up and numbered turn rules</label>
+      <label><input type="checkbox" id="c3"> At least one special rule and a fair, clear way to win</label>
+      <label><input type="checkbox" id="c4"> Modal verbs, precise quantities, and consistent terms</label>
+      <label><input type="checkbox" id="c5"> Checked Canadian spelling (<em>centre, colour, metre, neighbouring</em>)</label>
+    </div>
+  </div>
+</div>
+
+<script>
+var CLINIC = [
+  {
+    "q": "1. Which section should tell players how many people can play and what objects they need?",
+    "opts": [
+      "Winning",
+      "Players & Materials",
+      "Special Rules",
+      "The back of a storybook"
+    ],
+    "a": 1,
+    "exp": "The Players & Materials section lists who can play and everything required before starting."
+  },
+  {
+    "q": "2. Which word makes this rule a requirement? \"Players ___ shuffle the cards before starting.\"",
+    "opts": [
+      "must",
+      "may",
+      "might",
+      "could"
+    ],
+    "a": 0,
+    "exp": "\"Must\" expresses a requirement. \"May,\" \"might,\" and \"could\" do not make the action required."
+  },
+  {
+    "q": "3. Which rule is the most precise?",
+    "opts": [
+      "Take some counters.",
+      "Take a handful of counters or so.",
+      "Take exactly three counters.",
+      "Take several counters if you feel like it."
+    ],
+    "a": 2,
+    "exp": "\"Exactly three\" tells every player the same thing, which keeps the game fair."
+  },
+  {
+    "q": "4. Which pair of sentences uses consistent terms?",
+    "opts": [
+      "Each player chooses a game piece. Move your token two squares.",
+      "Each player chooses a game piece. Move your figure two squares.",
+      "Each player chooses a game piece. Move your thingy two squares.",
+      "Each player chooses a game piece. Move your game piece two squares."
+    ],
+    "a": 3,
+    "exp": "Repeating \"game piece\" makes it clear that both sentences refer to the same object."
+  },
+  {
+    "q": "5. Why should game instructions explain how to break a tie?",
+    "opts": [
+      "So the game takes as long as possible",
+      "So players can decide the winner fairly without arguing",
+      "So that nobody can ever win",
+      "So the players can skip the set-up"
+    ],
+    "a": 1,
+    "exp": "A tie-breaking rule settles an unusual situation fairly."
+  },
+  {
+    "q": "6. Spot the sentence with correct Canadian spelling:",
+    "opts": [
+      "Place the red piece in the centre and choose your favourite colour.",
+      "Place the red piece in the center and choose your favourite colour.",
+      "Place the red piece in the centre and choose your favorite color.",
+      "Place the red piece in the center and choose your favorite colour."
+    ],
+    "a": 0,
+    "exp": "Canadian spelling uses centre, favourite, and colour."
+  }
+];
+var cWrap = document.getElementById("clinic");
+CLINIC.forEach(function(item){
+  var card = document.createElement("div"); card.className = "box";
+  var qEl = document.createElement("div"); qEl.innerHTML = item.q;
+  var opts = document.createElement("div"); opts.className = "opts";
+  var fb = document.createElement("div"); fb.className = "fb";
+  item.opts.forEach(function(txt, j){
+    var b = document.createElement("button"); b.type = "button"; b.className = "opt"; b.textContent = txt;
+    b.addEventListener("click", function(){
+      if(j === item.a){
+        b.classList.add("sel-right"); fb.className = "fb good"; fb.textContent = "✅ Spot-on, Ace!";
+      } else {
+        b.classList.add("sel-wrong"); fb.className = "fb bad"; fb.textContent = "❌ Try again — check the Mini-Lesson above!";
+      }
+    });
+    opts.appendChild(b);
+  });
+  card.appendChild(qEl); card.appendChild(opts); card.appendChild(fb);
+  cWrap.appendChild(card);
+});
+
+var draft = document.getElementById("draft"), wc = document.getElementById("wc");
+function updateWC(){
+  var words = draft.value.trim() ? draft.value.trim().split(/\s+/).length : 0;
+  wc.innerHTML = "<strong>Word count:</strong> " + words + " words (Goal: 180+ words)";
+}
+draft.addEventListener("input", updateWC);
+setTimeout(updateWC, 150);
+
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear your board game instructions planner and draft?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
