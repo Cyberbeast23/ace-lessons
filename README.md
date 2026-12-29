@@ -1,6 +1,6 @@
 # Learning Lab
 
-Daily practice lessons (math, reading, writing, and sometimes Cantonese). Each file is self-contained HTML with no external dependencies.
+Daily practice lessons (math, reading, writing, Cantonese, and spelling). Each file is self-contained HTML with no external dependencies.
 
 ## Adding a new day
 1. Create `lessons/YYYY-MM-DD/` containing `math.html`, `reading.html`, `writing.html` (and `cantonese.html` when included).
@@ -8,7 +8,21 @@ Daily practice lessons (math, reading, writing, and sometimes Cantonese). Each f
 2. In `index.html`, remove the `latest` class and the `NEWEST` badge from the previous top `<section>`,
    then insert a new `<section class="day latest" id="dYYYY-MM-DD">` block directly below the
    `<!-- LESSONS-START -->` comment (newest first).
-3. Commit and push to `main`; GitHub Pages redeploys automatically.
+3. In that same day's `<div class="links">`, right after the Cantonese card, add a **Spelling** card linking to
+   https://cyberbeast23.github.io/ace-spelling/ and listing that day's 5 spelling words (see below).
+4. Commit and push to `main`; GitHub Pages redeploys automatically.
+
+## Spelling card (required for every day)
+Each day's entry on `index.html` must include a **Spelling** card right alongside Math, Reading, Writing, and Cantonese,
+linking to https://cyberbeast23.github.io/ace-spelling/ and listing that day's 5 spelling words.
+Use the same teal card as the 2026-12-28 entry:
+
+```html
+<a class="spell" href="https://cyberbeast23.github.io/ace-spelling/" style="border-color:#0f766e;background:#f0fdfa"><strong>📝 Spelling</strong><span>Practise with Look, Say, Cover, Write, Check! Today's words: word1, word2, word3, word4, word5</span></a>
+```
+
+Daily spelling is now **5 new Grade 5 words a day** (updated 2026-12-28 from 10).
+Use Canadian spelling and check previous words so none repeat. The 2026-12-28 card lists the 10 words already assigned that day.
 
 ## Math solutions after 2 wrong attempts (required for every math page)
 If Ace gets a math question wrong 2 times, that question's step-by-step solution must appear automatically
