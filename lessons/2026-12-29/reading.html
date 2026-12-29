@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Reading (Dec. 29): Dancing Through Stories — The Art and History of Ballet</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:linear-gradient(160deg,#fff3e0,#e3f2fd);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#b71c1c;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#b71c1c}
+  h2{font-size:1.3em;margin:26px 0 10px;color:#c62828;border-bottom:3px solid #ffcdd2;padding-bottom:4px}
+  .skill{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:16px 20px;margin:14px 0}
+  .skill h3{margin:0 0 6px;color:#e65100}
+  .scorebar{position:sticky;top:0;z-index:10;background:#b71c1c;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ffcdd2;color:#7f0000}
+  .article{background:#fff;border-radius:18px;padding:24px 26px;margin:18px 0;box-shadow:0 6px 18px rgba(0,0,0,.09)}
+  .article h3{color:#0d47a1;margin:22px 0 8px;font-size:1.18em}
+  .checkcard{background:#e8f4fd;border:2px solid #64b5f6;border-radius:14px;padding:14px 18px;margin:16px 0}
+  .checkcard strong.tag{color:#0d47a1;display:block;margin-bottom:6px}
+  .opts{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  button.opt{text-align:left;background:#fff;border:2px solid #90a4ae;border-radius:10px;padding:10px 14px;font-size:.95em;font-family:inherit;cursor:pointer}
+  button.opt:hover{background:#f5f9ff;border-color:#1565c0}
+  button.opt.sel-right{background:#e8f5e9;border-color:#2e7d32;font-weight:700}
+  button.opt.sel-wrong{background:#ffebee;border-color:#c62828}
+  .fb{margin-top:8px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07)}
+  textarea{width:100%;box-sizing:border-box;min-height:110px;font-size:.98em;font-family:inherit;padding:12px;border:2px solid #90a4ae;border-radius:12px;margin-top:8px}
+  .vocab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+  .vcard{background:#f5f9ff;border-left:5px solid #1565c0;border-radius:10px;padding:12px 14px}
+  #final{display:none;background:#fff;border:4px solid #b71c1c;border-radius:18px;padding:22px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🩰 Dancing Through Stories: The Art and History of Ballet</h1>
+
+  <div class="skill">
+    <h3>🔎 Today's Reading Skill: Interpreting Symbolism</h3>
+    <p>A <strong>symbol</strong> is an object, colour, gesture, or character that stands for something beyond its literal meaning. <strong>Symbolism</strong> is an author's or artist's use of symbols to express ideas and feelings indirectly.</p>
+    <ul>
+      <li><strong>Identify the symbol:</strong> Notice details that are repeated, emphasized, or contrasted with other details.</li>
+      <li><strong>Use context:</strong> Look at the surrounding passage. A colour can mean different things in different stories.</li>
+      <li><strong>Explain the deeper meaning:</strong> State the literal detail, then explain the larger idea, supporting your interpretation with evidence.</li>
+    </ul>
+    <p>Not every detail is symbolic; some details simply give information. Complete the three <strong>Symbolism Checks</strong> inside the article.</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Quiz Score: 0 / 9</div>
+    <div>
+      <button type="button" id="finishBtn">See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <article class="article">
+    <p>Ace watched closely as a dancer on the library screen opened his arms and leapt forward. In the recording of the ballet, the dancer held a small golden lamp. At the beginning, the stage had been dark blue and grey. Now warm yellow light spread across the scenery, and the other dancers rose from the floor. "Nobody has said a single word," whispered Rui, "but I think I understand the story." Misha pointed at the lamp. "I bet that lamp means more than just light."</p>
+
+<h3>1. From Royal Courts to Theatres</h3>
+    <p>Ballet began in the courts of Renaissance Italy during the fifteenth century, where wealthy rulers organized grand celebrations with music, costumes, and dancing. The art form spread to France, partly through royal connections between the two countries. In 1581, a French court performance called <em>Ballet Comique de la Reine</em> combined dance, music, and spoken poetry.</p>
+    <p>King Louis XIV of France, who ruled in the seventeenth century, enjoyed performing ballet himself. He sometimes danced the role of the sun, and he became known as the Sun King. By appearing as the sun, around which everything seemed to revolve, he presented himself as the powerful centre of his kingdom. In 1661, he established the Académie Royale de Danse, which helped make ballet training more organized. This French influence explains why dancers around the world still use many French words for ballet movements.</p>
+
+    <div class="checkcard">
+      <strong class="tag">💡 Symbolism Check 1: What did the sun symbolize when Louis XIV danced as the sun?</strong>
+      <div class="opts" id="ec0-opts"></div>
+      <div class="fb" id="ec0-fb"></div>
+    </div>
+
+    <h3>2. A Language of Movement</h3>
+    <p>Classical ballet builds on five basic positions of the feet and arms. From these positions, dancers learn many steps, turns, and jumps. A <strong>pirouette</strong> is a turn on one foot, while a <strong>plié</strong> is a bend of the knees that helps dancers jump, land, and move smoothly. A <strong>choreographer</strong> creates and arranges the movements of a dance.</p>
+    <p>Dancers practise for years to develop strength, balance, and flexibility. Pointed toes and a lifted posture can make a dancer appear tall and proud, while curled shoulders and movements close to the floor can suggest sadness or fear. Some dancers perform certain roles <em>en pointe</em>, rising onto the tips of specially made shoes. Ballet is an art for people of every background and gender; male dancers were especially prominent in its early history.</p>
+
+    <h3>3. Costumes That Tell a Story</h3>
+    <p>Many famous story ballets use costumes and props as symbols. In <em>Swan Lake</em>, with music by Pyotr Ilyich Tchaikovsky, the character Odette is under a spell that turns her into a swan. She is traditionally associated with a white costume, which can suggest innocence and purity. Odile, who resembles Odette, is often shown in black, creating a contrast that can suggest deception or danger. Choreographers and designers may change these traditions, so audiences should pay attention to each individual production.</p>
+    <p>Music and lighting add meaning too. In <em>The Nutcracker</em>, another ballet with music by Tchaikovsky, a toy nutcracker plays an important role in a magical Christmas adventure. The Nutcracker was first performed in 1892.</p>
+
+    <div class="checkcard">
+      <strong class="tag">💡 Symbolism Check 2: In a traditional production of <em>Swan Lake</em>, why might Odette and Odile wear contrasting white and black costumes?</strong>
+      <div class="opts" id="ec1-opts"></div>
+      <div class="fb" id="ec1-fb"></div>
+    </div>
+
+    <h3>4. Practising at the Barre</h3>
+    <p>After watching the recording, the boys visited a community dance demonstration. A teacher showed them a <strong>barre</strong>, a rail that dancers hold for support while practising. At first, Ace gripped the barre tightly with both hands. The teacher explained that dancers begin with support and gradually practise moving away from it.</p>
+    <p>Ace, Rui, and Misha decided to create a short dance for their class about learning to face a difficult task. In their story, the barre represented the help that friends and teachers give us. At the start, Rui held the barre and kept looking down. Misha held out his hand encouragingly. Ace moved across the room with slow, unsteady steps, then returned to offer his own hand. Finally, all three stepped away together and raised their arms.</p>
+
+    <h3>5. The Final Bow</h3>
+    <p>Ballet has continued to change. Some modern choreographers create <strong>abstract ballets</strong>, which do not follow a clear story. Instead, they explore music, patterns, space, and the movement itself. Ballet companies in many countries, including the National Ballet of Canada, founded in 1951, perform both classical and newer works.</p>
+    <p>When the boys presented their dance, the last picture on their slide showed the golden lamp from the recording they had watched. Ace explained to the class that they had chosen it because it stood for the courage and hope that helped their characters continue. Then the three boys bowed together. Even though their dance lasted only two minutes, the audience understood how they had gone from needing help to supporting one another.</p>
+
+    <div class="checkcard">
+      <strong class="tag">💡 Symbolism Check 3: In the boys' dance, what does stepping away from the barre together most likely symbolize?</strong>
+      <div class="opts" id="ec2-opts"></div>
+      <div class="fb" id="ec2-fb"></div>
+    </div>
+  </article>
+
+  <h2>📚 Key Vocabulary</h2>
+  <div class="vocab-grid">
+    <div class="vcard"><strong>symbolism</strong><br>The use of objects, colours, gestures, or characters to represent deeper ideas.</div>
+    <div class="vcard"><strong>choreographer</strong><br>A person who creates and arranges the movements of a dance.</div>
+    <div class="vcard"><strong>pirouette</strong><br>A turn performed on one foot.</div>
+    <div class="vcard"><strong>plié</strong><br>A bending of the knees used in ballet.</div>
+    <div class="vcard"><strong>barre</strong><br>A horizontal rail that dancers hold for support during practice.</div>
+    <div class="vcard"><strong>abstract ballet</strong><br>A ballet that focuses on music, patterns, and movement rather than a clear story.</div>
+  </div>
+
+  <h2>🧠 Comprehension Quiz (6 Questions)</h2>
+  <div id="quiz"></div>
+
+  <h2>✍️ Short Written Response</h2>
+  <div class="box">
+    <p><strong>Think like Ace the detective reader:</strong> Choose three symbols from the passage. For each one, describe what it literally is and explain the deeper idea it represents. Support your explanations with evidence from the passage.</p>
+    <textarea id="shortResp" placeholder="Write 4–6 clear sentences. Identify each symbol, explain its meaning, and use evidence from the passage."></textarea>
+  </div>
+  <div id="final"></div>
+</div>
+
+<script>
+var CHECKS = [
+  {
+    "opts": [
+      "His central position and great power in the kingdom",
+      "His interest in studying astronomy",
+      "His wish to give up his throne"
+    ],
+    "a": 0,
+    "exp": "The passage explains that, by appearing as the sun, Louis XIV presented himself as the powerful centre of his kingdom."
+  },
+  {
+    "opts": [
+      "To show that the two characters are exactly alike in every way",
+      "To help the audience recognize the contrast between innocence and deception or danger",
+      "To show that the ballet takes place during winter"
+    ],
+    "a": 1,
+    "exp": "White is traditionally linked with Odette's innocence, while black can suggest Odile's deceptive nature."
+  },
+  {
+    "opts": [
+      "They are angry with their teacher.",
+      "They have forgotten the rest of their dance.",
+      "They have gained confidence and learned to support one another."
+    ],
+    "a": 2,
+    "exp": "The barre represents help from friends and teachers. At the end, the boys move away together, and the audience sees that they now support one another."
+  }
+];
+var QUESTIONS = [
+  {
+    "q": "1. What does the golden lamp symbolize at the end of the passage?",
+    "opts": [
+      "Courage and hope",
+      "Wealth and expensive costumes",
+      "The invention of electric lights",
+      "A warning to leave the theatre"
+    ],
+    "a": 0,
+    "exp": "Ace explicitly explains that the lamp stood for the courage and hope that helped their characters continue."
+  },
+  {
+    "q": "2. Which detail from the passage is mainly straightforward information rather than symbolism?",
+    "opts": [
+      "Dark blue and grey lighting at the beginning of the recorded dance",
+      "The contrasting black and white costumes in Swan Lake",
+      "The statement that The Nutcracker was first performed in 1892",
+      "The golden lamp on the boys' final slide"
+    ],
+    "a": 2,
+    "exp": "The year 1892 gives a historical fact. The other details carry deeper meanings within the performances."
+  },
+  {
+    "q": "3. Where did ballet begin, according to the passage?",
+    "opts": [
+      "In twentieth-century Canada",
+      "In the courts of Renaissance Italy",
+      "In ancient Egypt",
+      "In nineteenth-century Russia"
+    ],
+    "a": 1,
+    "exp": "Ballet began in the courts of Renaissance Italy during the fifteenth century."
+  },
+  {
+    "q": "4. Which sentence is the best way to check an interpretation of a symbol?",
+    "opts": [
+      "Always assume that each colour has only one meaning.",
+      "Ignore the surrounding details and guess.",
+      "Look for context and evidence in the passage or performance.",
+      "Decide that every object in a text must be a symbol."
+    ],
+    "a": 2,
+    "exp": "A symbol's meaning depends on context, so an interpretation needs supporting evidence."
+  },
+  {
+    "q": "5. How is an abstract ballet usually different from a story ballet?",
+    "opts": [
+      "It is always performed without music.",
+      "It can only be performed by one dancer.",
+      "It focuses on music, patterns, space, and movement instead of a clear story.",
+      "It never requires a choreographer."
+    ],
+    "a": 2,
+    "exp": "The passage states that abstract ballets do not follow a clear story and instead explore music, patterns, space, and movement."
+  },
+  {
+    "q": "6. In the opening paragraph, what is the effect of changing from dark blue and grey light to warm yellow light?",
+    "opts": [
+      "It shows a shift from a gloomy beginning to a brighter, more hopeful moment.",
+      "It proves that the dancers are not wearing costumes.",
+      "It shows that the recording has stopped working.",
+      "It explains who founded the National Ballet of Canada."
+    ],
+    "a": 0,
+    "exp": "As the warm light spreads, the other dancers rise from the floor, suggesting a hopeful change."
+  }
+];
+var totalItems = CHECKS.length + QUESTIONS.length;
+var state = [];
+for(var k=0; k<totalItems; k++) state.push({done:false, firstRight:false});
+
+function updateScore(){
+  var n = state.filter(function(s){ return s.firstRight; }).length;
+  document.getElementById("scoreText").textContent = "Quiz Score: " + n + " / " + totalItems;
+}
+
+function buildChecks(){
+  CHECKS.forEach(function(c, idx){
+    var box = document.getElementById("ec"+idx+"-opts");
+    c.opts.forEach(function(txt, j){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt"; b.textContent = txt;
+      b.addEventListener("click", function(){
+        var fb = document.getElementById("ec"+idx+"-fb");
+        if(j === c.a){
+          if(!state[idx].done) state[idx].firstRight = true;
+          state[idx].done = true; b.classList.add("sel-right");
+          fb.className = "fb good"; fb.textContent = "✅ " + c.exp;
+        } else {
+          state[idx].done = true; b.classList.add("sel-wrong");
+          fb.className = "fb bad"; fb.textContent = "❌ Re-read that section carefully and try again!";
+        }
+        updateScore();
+      });
+      box.appendChild(b);
+    });
+  });
+}
+
+function buildQuiz(){
+  var wrap = document.getElementById("quiz");
+  QUESTIONS.forEach(function(q, qi){
+    var idx = CHECKS.length + qi;
+    var card = document.createElement("div");
+    card.className = "box";
+    var h = document.createElement("div"); h.innerHTML = "<strong>" + q.q + "</strong>";
+    var opts = document.createElement("div"); opts.className = "opts";
+    var fb = document.createElement("div"); fb.className = "fb";
+    q.opts.forEach(function(txt, j){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt"; b.textContent = txt;
+      b.addEventListener("click", function(){
+        if(j === q.a){
+          if(!state[idx].done) state[idx].firstRight = true;
+          state[idx].done = true; b.classList.add("sel-right");
+          fb.className = "fb good"; fb.textContent = "✅ " + q.exp;
+        } else {
+          state[idx].done = true; b.classList.add("sel-wrong");
+          fb.className = "fb bad"; fb.textContent = "❌ Not quite — check the evidence in the passage!";
+        }
+        updateScore();
+      });
+      opts.appendChild(b);
+    });
+    card.appendChild(h); card.appendChild(opts); card.appendChild(fb);
+    wrap.appendChild(card);
+  });
+}
+
+document.getElementById("finishBtn").addEventListener("click", function(){
+  var n = state.filter(function(s){ return s.firstRight; }).length;
+  var pct = Math.round(100 * n / totalItems);
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Reading Score (First Try): " + n + " / " + totalItems + " (" + pct + "%)</h2>" +
+    "<p>" + (pct >= 80 ? "🌟 Outstanding reading, Ace! You interpreted symbols like a true literary detective!" : "💪 Good work, Ace! Review any tricky Symbolism Checks and re-read those paragraphs.") + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your reading answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+
+buildChecks(); buildQuiz(); updateScore();
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

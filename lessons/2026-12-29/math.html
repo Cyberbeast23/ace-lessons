@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Math (Dec. 29): Dancing Through Stories! Ballet Choreographer's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:linear-gradient(160deg,#e3f2fd,#e8f5e9);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#0d47a1;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#0d47a1}
+  h2{font-size:1.3em;margin:26px 0 12px;color:#1565c0;border-bottom:3px solid #bbdefb;padding-bottom:4px}
+  .intro{background:#fff;border-radius:16px;padding:18px 22px;margin:14px 0;box-shadow:0 4px 14px rgba(0,0,0,.08);border-left:6px solid #1565c0}
+  .teach{background:#e8f4fd;border:2px solid #64b5f6;border-radius:16px;padding:18px 22px;margin:16px 0}
+  .teach h3{margin:0 0 8px;color:#0d47a1}
+  .formula{display:inline-block;background:#fff;border:2px solid #1565c0;border-radius:10px;padding:6px 14px;font-weight:700;font-size:1.05em;color:#0d47a1;margin:6px 8px 6px 0}
+  .scorebar{position:sticky;top:0;z-index:10;background:#0d47a1;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ef9a9a;color:#7f0000}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  .qnum{font-weight:800;color:#0d47a1;margin-right:6px}
+  .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+  input[type="text"]{font-size:1em;padding:9px 12px;border:2px solid #90a4ae;border-radius:10px;width:150px;font-family:inherit}
+  .unit{font-weight:700;color:#37474f}
+  button.check{background:#1565c0;color:#fff;border:none;border-radius:10px;padding:9px 16px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.hint{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.sol{background:#546e7a;color:#fff;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  .fb{margin-top:10px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .hints p{background:#fffde7;border-left:4px solid #fbc02d;padding:8px 12px;border-radius:8px;margin:8px 0 0;font-size:.95em}
+  .solution{display:none;background:#e8f5e9;border-left:5px solid #2e7d32;padding:10px 14px;border-radius:8px;margin-top:10px;font-size:.95em}
+  #final{display:none;background:#fff;border:4px solid #1565c0;border-radius:18px;padding:22px;margin-top:24px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .svgwrap{text-align:center;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🩰 Dancing Through Stories! Ballet Choreographer's Math Lab</h1>
+  <div class="intro">
+    <p><strong>Welcome, Ace!</strong> Today you, <strong>Rui</strong>, and <strong>Misha</strong> are choreographers planning a ballet performance full of sweeping curves and turns. (All numbers below are invented for practice.) Your mission: master <strong>arc lengths and sector areas</strong>, then tackle a 5-question spiral review!</p>
+  </div>
+
+  <div class="teach">
+    <h3>🎭 New Skill: Arc Lengths and Areas of Sectors</h3>
+    <p>An <strong>arc</strong> is part of the circumference of a circle. A <strong>sector</strong> is the region between two radii and the arc joining them, like a slice of pizza. The <strong>central angle</strong> sits at the centre of the circle. A full circle has a central angle of 360°.</p>
+    <p>Find the fraction of the whole circle, then take that fraction of the circumference or the area:</p>
+    <div>
+      <span class="formula">Arc length = (central angle &divide; 360°) &times; 2 &times; &pi; &times; r</span>
+    </div>
+    <div style="margin-top:8px">
+      <span class="formula">Sector area = (central angle &divide; 360°) &times; &pi; &times; r²</span>
+    </div>
+    <div class="svgwrap">
+<svg width="420" height="290" style="max-width:100%;height:auto" viewBox="0 0 420 290" role="img" aria-label="Circle with a shaded 90 degree sector; radius 10 m">
+<circle cx="180" cy="140" r="110" fill="#faf5ff" stroke="#6a1b9a" stroke-width="2"/>
+<path d="M180,140 L290,140 A110,110 0 0 0 180,30 Z" fill="#f8bbd0"/>
+<path d="M290,140 A110,110 0 0 0 180,30" fill="none" stroke="#c2185b" stroke-width="5"/>
+<line x1="180" y1="140" x2="290" y2="140" stroke="#6a1b9a" stroke-width="2"/>
+<line x1="180" y1="140" x2="180" y2="30" stroke="#6a1b9a" stroke-width="2"/>
+<path d="M198,140 L198,122 L180,122" fill="none" stroke="#37474f" stroke-width="1.5"/>
+<circle cx="180" cy="140" r="4" fill="#37474f"/>
+<text x="204" y="113" font-size="16" fill="#37474f">90°</text>
+<text x="235" y="160" font-size="15" text-anchor="middle" fill="#37474f">10 m</text>
+<text x="300" y="65" font-size="15" font-weight="700" fill="#c2185b">arc</text>
+<text x="210" y="85" font-size="14" fill="#880e4f">sector</text>
+<text x="210" y="278" font-size="14" text-anchor="middle" fill="#37474f">90° ÷ 360° = 1/4 of the circle</text>
+</svg>
+    </div>
+    <p><strong>Worked example:</strong> In the diagram, r = 10 m and the angle is 90°. Use &pi; &asymp; 3.14. The full circumference is about 62.8 m, so the arc is about 1/4 &times; 62.8 = <strong>15.7 m</strong>. The full area is about 314 m², so the sector area is about 1/4 &times; 314 = <strong>78.5 m²</strong>.</p>
+    <p><strong>Working backwards:</strong> If you know the arc length, the central angle = (arc length &divide; full circumference) &times; 360°. The same idea works with areas.</p>
+    <p><strong>Watch your units:</strong> Length is measured in m or cm; area is measured in m² or cm². If you are given a diameter, divide it by 2 to get the radius. The complete boundary of a sector includes <strong>two radii</strong> as well as the arc.</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Score: 0 / 15 &middot; Hints used: 0</div>
+    <div>
+      <button type="button" id="finishBtn">Finish &amp; See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <h2>Part 1: Arc Lengths and Areas of Sectors (NEW)</h2>
+  <div id="questions"></div>
+  <div id="final"></div>
+</div>
+
+<script>
+var QUESTIONS = [
+  {
+    "t": "Ace is designing a ballet stage. A circular dance area has a <strong>circumference of 36 m</strong>. He walks along an arc whose central angle is <strong>90°</strong>. How far does Ace walk?",
+    "a": 9,
+    "u": "m",
+    "h": [
+      "Find what fraction of the full circle 90° is.",
+      "90° &divide; 360° = 1/4."
+    ],
+    "s": "Step 1: Fraction = 90 &divide; 360 = 1/4.<br>Step 2: Arc length = 1/4 &times; 36 = <strong>9 m</strong>."
+  },
+  {
+    "t": "Rui marks a circular practice area with a <strong>radius of 10 m</strong>. Misha dances along an arc with a central angle of <strong>180°</strong>. Using &pi; &asymp; 3.14, how long is this arc?",
+    "a": 31.4,
+    "u": "m",
+    "h": [
+      "First find the circumference: C = 2 &times; &pi; &times; r.",
+      "180° is half of 360°."
+    ],
+    "s": "Step 1: C &asymp; 2 &times; 3.14 &times; 10 = 62.8 m.<br>Step 2: 180 &divide; 360 = 1/2.<br>Step 3: Arc length &asymp; 62.8 &divide; 2 = <strong>31.4 m</strong>."
+  },
+  {
+    "t": "A circular performance mat has an <strong>area of 120 m²</strong>. Ace covers a sector of the mat with blue fabric. The sector's central angle is <strong>60°</strong>. What is the <strong>area</strong> of the fabric?",
+    "a": 20,
+    "u": "m²",
+    "h": [
+      "The sector is the same fraction of the area as its angle is of 360°.",
+      "60° &divide; 360° = 1/6."
+    ],
+    "s": "Step 1: Fraction = 60 &divide; 360 = 1/6.<br>Step 2: Sector area = 120 &divide; 6 = <strong>20 m²</strong>."
+  },
+  {
+    "t": "Misha designs a fan-shaped stage prop. It is a sector of a circle with a <strong>radius of 60 cm</strong> and a central angle of <strong>90°</strong>. Using &pi; &asymp; 3.14, what is the <strong>area</strong> of the prop?",
+    "a": 2826,
+    "u": "cm²",
+    "h": [
+      "Area of a full circle = &pi; &times; r².",
+      "60² = 3 600. The full area is about 11 304 cm²."
+    ],
+    "s": "Step 1: Full area &asymp; 3.14 &times; 60 &times; 60 = 11 304 cm².<br>Step 2: 90 &divide; 360 = 1/4.<br>Step 3: Sector area &asymp; 11 304 &divide; 4 = <strong>2 826 cm²</strong>."
+  },
+  {
+    "t": "Ace walks along an arc <strong>7.5 m</strong> long around a circular stage. The full circumference of the stage is <strong>30 m</strong>. What is the <strong>central angle</strong> of the arc?",
+    "a": 90,
+    "u": "degrees",
+    "h": [
+      "Find what fraction of the circumference Ace walked.",
+      "7.5 &divide; 30 = 1/4."
+    ],
+    "s": "Step 1: Fraction = 7.5 &divide; 30 = 1/4.<br>Step 2: Central angle = 1/4 &times; 360° = <strong>90°</strong>."
+  },
+  {
+    "t": "Rui builds a sector-shaped platform with a <strong>radius of 10 m</strong> and a central angle of <strong>36°</strong>. He puts a ribbon around its <strong>entire boundary</strong>: the curved arc and both straight edges. Using &pi; &asymp; 3.14, how much ribbon does he need?",
+    "a": 26.28,
+    "u": "m",
+    "h": [
+      "Find the arc length first. 36° is 1/10 of 360°.",
+      "Add the two radii to the arc length."
+    ],
+    "s": "Step 1: C &asymp; 2 &times; 3.14 &times; 10 = 62.8 m.<br>Step 2: Arc &asymp; 36/360 &times; 62.8 = 6.28 m.<br>Step 3: Boundary &asymp; 6.28 + 10 + 10 = <strong>26.28 m</strong>."
+  },
+  {
+    "t": "A circular stage floor has a <strong>diameter of 12 m</strong>. Ace paints a sector with a central angle of <strong>120°</strong>. Using &pi; &asymp; 3.14, what <strong>area remains unpainted</strong>?",
+    "a": 75.36,
+    "u": "m²",
+    "h": [
+      "The radius is half the diameter: 6 m.",
+      "The unpainted angle is 360° &minus; 120° = 240°, which is 2/3 of the circle."
+    ],
+    "s": "Step 1: Radius = 12 &divide; 2 = 6 m.<br>Step 2: Full area &asymp; 3.14 &times; 36 = 113.04 m².<br>Step 3: Unpainted fraction = 240/360 = 2/3.<br>Step 4: Unpainted area &asymp; 2/3 &times; 113.04 = <strong>75.36 m²</strong>."
+  },
+  {
+    "t": "Misha carries the end of a ribbon in a circle around a fixed point. The end moves along an arc with a central angle of <strong>270°</strong>, travelling <strong>47.1 cm</strong>. Using &pi; &asymp; 3.14, how long is the <strong>radius</strong> of this circle?",
+    "a": 10,
+    "u": "cm",
+    "h": [
+      "270° is 3/4 of a full circle.",
+      "Find the full circumference by dividing 47.1 by 3 and multiplying by 4."
+    ],
+    "s": "Step 1: Full circumference &asymp; 47.1 &divide; 3 &times; 4 = 62.8 cm.<br>Step 2: C = 2 &times; &pi; &times; r, so 62.8 &asymp; 6.28 &times; r.<br>Step 3: r &asymp; 62.8 &divide; 6.28 = <strong>10 cm</strong>."
+  },
+  {
+    "t": "Ace and Rui move around the same centre. Ace moves along a 90° arc with a radius of <strong>4 m</strong>. Rui moves along a 90° arc with a radius of <strong>2 m</strong>. Using &pi; &asymp; 3.14, how much <strong>farther</strong> does Ace travel than Rui?",
+    "a": 3.14,
+    "u": "m",
+    "h": [
+      "Calculate each arc separately.",
+      "Ace's full circumference is about 25.12 m; Rui's is about 12.56 m."
+    ],
+    "s": "Step 1: Ace's arc &asymp; 1/4 &times; 2 &times; 3.14 &times; 4 = 6.28 m.<br>Step 2: Rui's arc &asymp; 1/4 &times; 2 &times; 3.14 &times; 2 = 3.14 m.<br>Step 3: Difference &asymp; 6.28 &minus; 3.14 = <strong>3.14 m</strong>."
+  },
+  {
+    "t": "Two fan-shaped decorations are designed by Ace. Both have the same radius of <strong>5 m</strong>. One has a central angle of <strong>72°</strong>, and its area is equal to the second decoration's area multiplied by 2. The second decoration is also a sector. What is the <strong>area of the second decoration</strong>? Use &pi; &asymp; 3.14.",
+    "a": 7.85,
+    "u": "m²",
+    "h": [
+      "Find the area of the first sector.",
+      "72° &divide; 360° = 1/5. Then divide the first area by 2."
+    ],
+    "s": "Step 1: Full circle area &asymp; 3.14 &times; 5 &times; 5 = 78.5 m².<br>Step 2: First sector &asymp; 72/360 &times; 78.5 = 15.7 m².<br>Step 3: Second sector &asymp; 15.7 &divide; 2 = <strong>7.85 m²</strong>."
+  },
+  {
+    "t": "On Ace's stage map, a ballet barre starts at <strong>A(&minus;5, 2)</strong> and ends at <strong>B(9, 8)</strong>. What is the <strong>x-coordinate</strong> of the midpoint of the barre?",
+    "a": 2,
+    "u": "",
+    "h": [
+      "Average the two x-coordinates.",
+      "&minus;5 + 9 = 4."
+    ],
+    "s": "Step 1: x = (&minus;5 + 9) &divide; 2.<br>Step 2: x = 4 &divide; 2 = <strong>2</strong>."
+  },
+  {
+    "t": "A ballet show has <strong>350</strong> seats. <strong>84%</strong> of the seats are sold. How many seats are <strong>still unsold</strong>?",
+    "a": 56,
+    "u": "seats",
+    "h": [
+      "100% &minus; 84% = 16% unsold.",
+      "10% of 350 = 35, and 1% = 3.5."
+    ],
+    "s": "Step 1: Unsold percentage = 100% &minus; 84% = 16%.<br>Step 2: 10% of 350 = 35; 6% of 350 = 21.<br>Step 3: 35 + 21 = <strong>56 seats</strong>."
+  },
+  {
+    "t": "Rui buys <strong>3</strong> identical pairs of ballet shoes for $54 in total. Misha buys <strong>2</strong> pairs of the same shoes and a <strong>$9</strong> bag. How much does Misha spend?",
+    "a": 45,
+    "u": "dollars",
+    "h": [
+      "Find the cost of one pair first.",
+      "One pair costs $54 &divide; 3 = $18."
+    ],
+    "s": "Step 1: One pair = $54 &divide; 3 = $18.<br>Step 2: Two pairs = 2 &times; $18 = $36.<br>Step 3: Total = $36 + $9 = <strong>$45</strong>."
+  },
+  {
+    "t": "Ace rehearses four dances. The first three last <strong>4 min</strong>, <strong>6 min</strong>, and <strong>5 min</strong>. The four dances have a mean length of <strong>5.5 min</strong>. How long does the fourth dance last?",
+    "a": 7,
+    "u": "min",
+    "h": [
+      "Total time = mean &times; number of dances.",
+      "The four dances last 22 minutes in total."
+    ],
+    "s": "Step 1: Total = 4 &times; 5.5 = 22 min.<br>Step 2: First three = 4 + 6 + 5 = 15 min.<br>Step 3: Fourth = 22 &minus; 15 = <strong>7 min</strong>."
+  },
+  {
+    "t": "A stage backdrop is a rectangle <strong>8 m</strong> wide and <strong>6 m</strong> tall. How long is the <strong>diagonal</strong> from one corner to the opposite corner?",
+    "a": 10,
+    "u": "m",
+    "h": [
+      "The width, height, and diagonal form a right triangle.",
+      "Use c² = 8² + 6²."
+    ],
+    "s": "Step 1: c² = 8² + 6² = 64 + 36 = 100.<br>Step 2: c = &radic;100 = <strong>10 m</strong>."
+  }
+];
+
+var PRAISE = [
+  "Spot-on, Ace! Sharp ballet math!",
+  "Nailed it! Your reasoning about sectors and arcs is crystal clear!",
+  "Brilliant work, Dr. Ace!",
+  "Exact match! Way to think it through!",
+  "Bullseye! Precision worthy of a master choreographer!"
+];
+var ENCOURAGE = [
+  "Not quite yet — check your steps or tap Hint!",
+  "Close! Double-check your arithmetic and your fraction of the circle."
+];
+
+var state = QUESTIONS.map(function(){ return {tries:0, hints:0, correct:false}; });
+
+function parseNum(s){
+  var clean = String(s).replace(/,/g,"").replace(/\s+/g,"").replace(/[°%$]/g,"").replace(/−/g,"-");
+  var v = Number(clean);
+  return isNaN(v) ? null : v;
+}
+function isCorrect(raw, ans){
+  var v = parseNum(raw);
+  if(v === null) return false;
+  return Math.abs(v - ans) < 0.015;
+}
+function render(){
+  var box = document.getElementById("questions");
+  QUESTIONS.forEach(function(q, i){
+    if(i === 10){
+      var h2 = document.createElement("h2");
+      h2.textContent = "Part 2: Choreographer's Spiral Review (Midpoints, Percent, Money, Mean & Pythagoras)";
+      box.appendChild(h2);
+    }
+    var d = document.createElement("div");
+    d.className = "box q"; d.id = "q" + i;
+    d.innerHTML = '<div><span class="qnum">Q'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text" id="in'+i+'" autocomplete="off" aria-label="Answer for question '+(i+1)+'">'+
+      (q.u ? '<span class="unit">'+q.u+'</span>' : '')+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+}
+function checkOne(i){
+  var q = QUESTIONS[i], st = state[i], inp = document.getElementById("in"+i), fb = document.getElementById("fb"+i), card = document.getElementById("q"+i);
+  if(!inp.value.trim()){ fb.className = "fb bad"; fb.textContent = "Type an answer first!"; return; }
+  st.tries++;
+  if(isCorrect(inp.value, q.a)){
+    st.correct = true; card.className = "box q right"; fb.className = "fb good";
+    fb.textContent = "✅ " + PRAISE[i % PRAISE.length];
+    card.querySelector(".sol").style.display = "none";
+    document.getElementById("sol"+i).style.display = "none";
+  } else {
+    st.correct = false; card.className = "box q wrong"; fb.className = "fb bad";
+    fb.textContent = "❌ " + ENCOURAGE[(st.tries - 1) % ENCOURAGE.length];
+    if(st.tries >= 2){
+      document.getElementById("sol"+i).style.display = "block";
+      card.querySelector(".sol").style.display = "none";
+      fb.textContent += " Here is the step-by-step solution below. Read through it, then try a similar question on your own.";
+    }
+  }
+  updateScore();
+}
+function showHint(i){
+  var q = QUESTIONS[i], st = state[i], hbox = document.getElementById("hints"+i);
+  if(st.hints < q.h.length){
+    var p = document.createElement("p"); p.innerHTML = "💡 <strong>Hint "+(st.hints+1)+":</strong> "+q.h[st.hints];
+    hbox.appendChild(p); st.hints++;
+  } else if(!st.correct && document.getElementById("sol"+i).style.display !== "block") {
+    document.getElementById("q"+i).querySelector(".sol").style.display = "inline-block";
+  }
+  updateScore();
+}
+function totalHints(){
+  return state.reduce(function(t, s){ return t + s.hints; }, 0);
+}
+function updateScore(){
+  var n = state.filter(function(s){ return s.correct; }).length;
+  document.getElementById("scoreText").textContent = "Score: " + n + " / " + QUESTIONS.length + " · Hints used: " + totalHints();
+}
+function finish(){
+  QUESTIONS.forEach(function(_, i){ if(document.getElementById("in"+i).value.trim() && !state[i].correct) checkOne(i); });
+  var n = state.filter(function(s){ return s.correct; }).length, pct = Math.round(100 * n / QUESTIONS.length);
+  var hints = totalHints();
+  var msg = pct === 100 ? "🏆 15 out of 15! Perfect score, Dr. Ace! You mastered arcs and sectors! 🩰🎭" :
+            pct >= 80 ? "🌟 Awesome work, Ace! You think like a true choreographer and mathematician!" :
+            pct >= 60 ? "💪 Solid effort, Ace! Review the solutions on the tricky ones and try them again." :
+            "🩰 Good start! Walk through the hints and solutions step by step — you've got this!";
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Score: " + n + " / " + QUESTIONS.length + " (" + pct + "%)</h2>" +
+    "<p><strong>Hints used: " + hints + "</strong></p><p>" + msg + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+
+render();
+document.getElementById("questions").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b) return;
+  var i = +b.getAttribute("data-i");
+  if(b.classList.contains("check")) checkOne(i);
+  else if(b.classList.contains("hint")) showHint(i);
+  else if(b.classList.contains("sol")){ document.getElementById("sol"+i).style.display = "block"; b.style.display = "none"; }
+});
+document.getElementById("questions").addEventListener("keydown", function(e){
+  if(e.key === "Enter" && e.target.tagName === "INPUT"){
+    var i = +e.target.id.replace("in","");
+    checkOne(i);
+  }
+});
+document.getElementById("finishBtn").addEventListener("click", finish);
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your math answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
