@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Math (Dec. 30): Towers of Stone! Angkor Wat Builder's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:linear-gradient(160deg,#e3f2fd,#e8f5e9);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#0d47a1;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#0d47a1}
+  h2{font-size:1.3em;margin:26px 0 12px;color:#1565c0;border-bottom:3px solid #bbdefb;padding-bottom:4px}
+  .intro{background:#fff;border-radius:16px;padding:18px 22px;margin:14px 0;box-shadow:0 4px 14px rgba(0,0,0,.08);border-left:6px solid #1565c0}
+  .teach{background:#e8f4fd;border:2px solid #64b5f6;border-radius:16px;padding:18px 22px;margin:16px 0}
+  .teach h3{margin:0 0 8px;color:#0d47a1}
+  .formula{display:inline-block;background:#fff;border:2px solid #1565c0;border-radius:10px;padding:6px 14px;font-weight:700;font-size:1.05em;color:#0d47a1;margin:6px 8px 6px 0}
+  .scorebar{position:sticky;top:0;z-index:10;background:#0d47a1;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ef9a9a;color:#7f0000}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  .qnum{font-weight:800;color:#0d47a1;margin-right:6px}
+  .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+  input[type="text"]{font-size:1em;padding:9px 12px;border:2px solid #90a4ae;border-radius:10px;width:150px;font-family:inherit}
+  .unit{font-weight:700;color:#37474f}
+  button.check{background:#1565c0;color:#fff;border:none;border-radius:10px;padding:9px 16px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.hint{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.sol{background:#546e7a;color:#fff;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  .fb{margin-top:10px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .hints p{background:#fffde7;border-left:4px solid #fbc02d;padding:8px 12px;border-radius:8px;margin:8px 0 0;font-size:.95em}
+  .solution{display:none;background:#e8f5e9;border-left:5px solid #2e7d32;padding:10px 14px;border-radius:8px;margin-top:10px;font-size:.95em}
+  #final{display:none;background:#fff;border:4px solid #1565c0;border-radius:18px;padding:22px;margin-top:24px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .svgwrap{text-align:center;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🏛️ Towers of Stone! Angkor Wat Builder's Math Lab</h1>
+  <div class="intro">
+    <p><strong>Welcome, Ace!</strong> Today you, <strong>Rui</strong>, and <strong>Misha</strong> are building models inspired by Angkor Wat, a magnificent temple in Cambodia. (All numbers below are invented for practice.) Your mission: master <strong>arithmetic sequences and their sums</strong>, then tackle a 5-question spiral review!</p>
+  </div>
+
+  <div class="teach">
+    <h3>📐 New Skill: Arithmetic Sequences and Their Sums</h3>
+    <p>A <strong>sequence</strong> is an ordered list of numbers. Each number is a <strong>term</strong>. In an <strong>arithmetic sequence</strong>, you add the same amount every time to get from one term to the next. This amount is called the <strong>common difference</strong>, <em>d</em>. If the sequence decreases, <em>d</em> is negative.</p>
+    <div class="svgwrap">
+<svg width="450" height="215" style="max-width:100%;height:auto" viewBox="0 0 450 215" role="img" aria-label="Four layers of a model temple with 3, 5, 7 and 9 blocks"><text x="12" y="41" font-size="15" fill="#37474f">Layer 1</text><rect x="180.0" y="18" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="210.0" y="18" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="240.0" y="18" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><text x="375" y="41" font-size="15" fill="#37474f">3 blocks</text><text x="12" y="83" font-size="15" fill="#37474f">Layer 2</text><rect x="150.0" y="60" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="180.0" y="60" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="210.0" y="60" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="240.0" y="60" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="270.0" y="60" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><text x="375" y="83" font-size="15" fill="#37474f">5 blocks</text><text x="12" y="125" font-size="15" fill="#37474f">Layer 3</text><rect x="120.0" y="102" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="150.0" y="102" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="180.0" y="102" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="210.0" y="102" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="240.0" y="102" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="270.0" y="102" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="300.0" y="102" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><text x="375" y="125" font-size="15" fill="#37474f">7 blocks</text><text x="12" y="167" font-size="15" fill="#37474f">Layer 4</text><rect x="90.0" y="144" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="120.0" y="144" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="150.0" y="144" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="180.0" y="144" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="210.0" y="144" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="240.0" y="144" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="270.0" y="144" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="300.0" y="144" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><rect x="330.0" y="144" width="28" height="34" rx="4" fill="#e8c9a0" stroke="#8d5a2b"/><text x="375" y="167" font-size="15" fill="#37474f">9 blocks</text><text x="225" y="207" text-anchor="middle" font-size="16" fill="#6d4c41">Each layer adds 2 blocks: common difference = 2</text></svg>
+    </div>
+    <p>To reach term number <em>n</em>, you make <em>n</em> &minus; 1 steps from the first term, <em>a</em>. For example, getting from Layer 1 to Layer 4 takes only 3 steps.</p>
+    <div><span class="formula">nth term = <em>a</em> + (<em>n</em> &minus; 1) &times; <em>d</em></span></div>
+    <p style="margin-top:12px"><strong>Worked example:</strong> In the diagram, <em>a</em> = 3 and <em>d</em> = 2. Layer 20 would have 3 + 19 &times; 2 = <strong>41 blocks</strong>.</p>
+    <p><strong>Adding many terms quickly:</strong> In the diagram, Layer 1 and Layer 4 add to 3 + 9 = 12. Layer 2 and Layer 3 add to 5 + 7 = 12. Pairing terms from opposite ends gives equal sums. If <em>L</em> is the last term:</p>
+    <div><span class="formula">Sum = <em>n</em> &times; (<em>a</em> + <em>L</em>) &divide; 2</span></div>
+    <p style="margin-top:12px">For the diagram, the sum is 4 &times; (3 + 9) &divide; 2 = <strong>24 blocks</strong>. The formula also works when there is an odd number of terms.</p>
+    <p><strong>Working backwards:</strong> Number of steps = (term &minus; first term) &divide; <em>d</em>. Add 1 to the number of steps to find the term's position.</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Score: 0 / 15 &middot; Hints used: 0</div>
+    <div>
+      <button type="button" id="finishBtn">Finish &amp; See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <h2>Part 1: Arithmetic Sequences and Their Sums (NEW)</h2>
+  <div id="questions"></div>
+  <div id="final"></div>
+</div>
+
+<script>
+var QUESTIONS = [
+  {
+    "t": "Ace is building a model temple with stacked platforms. The top platform has <strong>5 carvings</strong>, and each platform below has <strong>3 more carvings</strong> than the one above it. How many carvings are on the <strong>8th platform</strong>?",
+    "a": 26,
+    "u": "carvings",
+    "h": [
+      "From the 1st platform to the 8th platform, there are 7 increases.",
+      "Each increase adds 3 carvings."
+    ],
+    "s": "Step 1: Number of increases = 8 &minus; 1 = 7.<br>Step 2: 7 &times; 3 = 21.<br>Step 3: 8th term = 5 + 21 = <strong>26 carvings</strong>."
+  },
+  {
+    "t": "Rui records the number of stone blocks in rows of a model temple wall: <strong>8, 12, 16, 20, 24, ...</strong>. What is the <strong>12th term</strong> of this sequence?",
+    "a": 52,
+    "u": "blocks",
+    "h": [
+      "Find the common difference.",
+      "Use 8 + (12 &minus; 1) &times; common difference."
+    ],
+    "s": "Step 1: Common difference = 12 &minus; 8 = 4.<br>Step 2: There are 11 steps from term 1 to term 12.<br>Step 3: 8 + 11 &times; 4 = 8 + 44 = <strong>52 blocks</strong>."
+  },
+  {
+    "t": "Misha's model garden has <strong>60 lotus flowers</strong> in the first row. Every following row has <strong>4 fewer</strong> lotus flowers than the row before. How many lotus flowers are in the <strong>10th row</strong>?",
+    "a": 24,
+    "u": "flowers",
+    "h": [
+      "This sequence decreases, so the common difference is negative.",
+      "Subtract 4 nine times."
+    ],
+    "s": "Step 1: Common difference = &minus;4.<br>Step 2: 9 &times; (&minus;4) = &minus;36.<br>Step 3: 10th term = 60 &minus; 36 = <strong>24 flowers</strong>."
+  },
+  {
+    "t": "Ace paints <strong>2</strong> small model pillars on Day 1, <strong>4</strong> on Day 2, <strong>6</strong> on Day 3, and continues in this pattern. In total, how many pillars does he paint <strong>in the first 10 days</strong>?",
+    "a": 110,
+    "u": "pillars",
+    "h": [
+      "Find the number of pillars painted on Day 10.",
+      "Pair the first and last days: Day 1 + Day 10. There are 5 such pairs."
+    ],
+    "s": "Step 1: Day 10 = 2 + 9 &times; 2 = 20.<br>Step 2: Each pair from opposite ends adds to 2 + 20 = 22.<br>Step 3: 10 days make 5 pairs, so 5 &times; 22 = <strong>110 pillars</strong>."
+  },
+  {
+    "t": "A stepped platform on Rui's model has <strong>7 layers</strong>. From top to bottom, the layers contain <strong>3, 5, 7, 9, 11, 13, 15</strong> blocks. How many blocks are on the platform <strong>altogether</strong>?",
+    "a": 63,
+    "u": "blocks",
+    "h": [
+      "Use sum = number of terms &times; (first term + last term) &divide; 2.",
+      "This formula works even when the number of terms is odd."
+    ],
+    "s": "Step 1: First + last = 3 + 15 = 18.<br>Step 2: 7 &times; 18 = 126.<br>Step 3: 126 &divide; 2 = <strong>63 blocks</strong>."
+  },
+  {
+    "t": "Ace places groups of markers along a model causeway. The numbers of markers form the sequence <strong>6, 11, 16, 21, ...</strong>. In which <strong>position</strong> is the group with <strong>81 markers</strong>?",
+    "a": 16,
+    "u": "",
+    "h": [
+      "81 is 75 more than the first term, 6.",
+      "Each step adds 5. Remember to add 1 to convert steps into a position."
+    ],
+    "s": "Step 1: 81 &minus; 6 = 75.<br>Step 2: 75 &divide; 5 = 15 steps.<br>Step 3: Position = 15 + 1 = <strong>16</strong>. Check: 6 + 15 &times; 5 = 81."
+  },
+  {
+    "t": "For the boys' Angkor exhibit, Misha stacks <strong>14 books</strong> in the first display pile. Every pile has the same number of books more than the previous pile. The <strong>6th pile</strong> has <strong>29 books</strong>. What is the <strong>common difference</strong>?",
+    "a": 3,
+    "u": "books",
+    "h": [
+      "From pile 1 to pile 6 there are 5 steps.",
+      "Divide the total increase by the number of steps."
+    ],
+    "s": "Step 1: Total increase = 29 &minus; 14 = 15.<br>Step 2: Number of steps = 6 &minus; 1 = 5.<br>Step 3: Common difference = 15 &divide; 5 = <strong>3 books</strong>."
+  },
+  {
+    "t": "In an arithmetic sequence, Ace knows that the <strong>4th term is 23</strong> and the <strong>9th term is 53</strong>. What is the <strong>first term</strong>?",
+    "a": 5,
+    "u": "",
+    "h": [
+      "Between the 4th and 9th terms there are 5 steps.",
+      "Find the common difference, then go back 3 steps from the 4th term."
+    ],
+    "s": "Step 1: Common difference = (53 &minus; 23) &divide; (9 &minus; 4) = 30 &divide; 5 = 6.<br>Step 2: From term 4 back to term 1 is 3 steps.<br>Step 3: First term = 23 &minus; 3 &times; 6 = <strong>5</strong>."
+  },
+  {
+    "t": "Rui makes information cards about Angkor. On the first day he makes <strong>4</strong> cards. Each day he makes <strong>3 more cards than the day before</strong>. He works for <strong>6 days</strong>. How many cards does he make <strong>in total</strong>?",
+    "a": 69,
+    "u": "cards",
+    "h": [
+      "Find how many cards he made on Day 6.",
+      "Then use the sum formula."
+    ],
+    "s": "Step 1: Day 6 = 4 + 5 &times; 3 = 19.<br>Step 2: Sum = 6 &times; (4 + 19) &divide; 2.<br>Step 3: 6 &times; 23 &divide; 2 = <strong>69 cards</strong>."
+  },
+  {
+    "t": "Ace has <strong>100 blocks</strong> to build a model staircase. He puts <strong>3</strong> blocks on the first step, <strong>6</strong> on the second, <strong>9</strong> on the third, and continues adding 3. What is the <strong>greatest number of complete steps</strong> he can build?",
+    "a": 7,
+    "u": "steps",
+    "h": [
+      "For n steps, the last step uses 3 &times; n blocks.",
+      "Try 7 steps and 8 steps using the sum formula."
+    ],
+    "s": "Step 1: For 7 steps, the last step uses 21 blocks. Total = 7 &times; (3 + 21) &divide; 2 = 84.<br>Step 2: For 8 steps, the last step uses 24 blocks. Total = 8 &times; (3 + 24) &divide; 2 = 108, which is more than 100.<br>Step 3: Ace can build <strong>7 complete steps</strong> and has 16 blocks left."
+  },
+  {
+    "t": "On a coordinate map of Angkor, Ace marks one point at <strong>(&minus;4, 8)</strong> and another at <strong>(10, 8)</strong>. Misha wants to know the <strong>x-coordinate of the midpoint</strong>. What is it?",
+    "a": 3,
+    "u": "",
+    "h": [
+      "Average the two x-coordinates.",
+      "&minus;4 + 10 = 6."
+    ],
+    "s": "Step 1: x = (&minus;4 + 10) &divide; 2.<br>Step 2: x = 6 &divide; 2 = <strong>3</strong>."
+  },
+  {
+    "t": "Rui makes a circular fountain model. The fountain's outer edge has a <strong>circumference of 80 cm</strong>. He paints an arc with a central angle of <strong>135°</strong>. How long is the painted arc?",
+    "a": 30,
+    "u": "cm",
+    "h": [
+      "Find what fraction of 360° the angle 135° represents.",
+      "135 &divide; 360 = 3/8."
+    ],
+    "s": "Step 1: 135 &divide; 360 = 3/8.<br>Step 2: 80 &divide; 8 = 10.<br>Step 3: 3 &times; 10 = <strong>30 cm</strong>."
+  },
+  {
+    "t": "Ace buys souvenir postcards at a museum. A pack of <strong>4 postcards</strong> costs <strong>$6.00</strong>. After Ace uses a <strong>$1.50</strong> discount on the whole purchase, he pays for <strong>3 packs</strong>. How much does Ace pay, in dollars?",
+    "a": 16.5,
+    "u": "dollars",
+    "h": [
+      "Find the cost of 3 packs before the discount.",
+      "Subtract the discount once."
+    ],
+    "s": "Step 1: 3 &times; $6.00 = $18.00.<br>Step 2: $18.00 &minus; $1.50 = <strong>$16.50</strong>."
+  },
+  {
+    "t": "A model reservoir holds water. On four days, its water depths were <strong>12 cm, 15 cm, 11 cm,</strong> and an unknown depth. The <strong>mean</strong> depth over the four days was <strong>14 cm</strong>. What was the unknown depth?",
+    "a": 18,
+    "u": "cm",
+    "h": [
+      "Total of all four depths = mean &times; 4.",
+      "Subtract the three known depths."
+    ],
+    "s": "Step 1: Total = 4 &times; 14 = 56 cm.<br>Step 2: Known depths = 12 + 15 + 11 = 38 cm.<br>Step 3: Unknown depth = 56 &minus; 38 = <strong>18 cm</strong>."
+  },
+  {
+    "t": "Ace walks <strong>9 m</strong> east and then <strong>12 m</strong> north across a courtyard. Misha walks straight from Ace's starting point to his ending point. How far does Misha walk?",
+    "a": 15,
+    "u": "m",
+    "h": [
+      "The two paths and the straight line form a right triangle.",
+      "Use c² = 9² + 12²."
+    ],
+    "s": "Step 1: c² = 81 + 144 = 225.<br>Step 2: c = &radic;225 = <strong>15 m</strong>. Misha's straight path is the shortest."
+  }
+];
+
+var PRAISE = [
+  "Spot-on, Ace! Sharp Angkor math!",
+  "Nailed it! Your reasoning about sequences is spot on!",
+  "Brilliant work, Dr. Ace!",
+  "Exact match! Way to think it through!",
+  "Bullseye! Precision worthy of a master builder!"
+];
+var ENCOURAGE = [
+  "Not quite yet — check your steps or tap Hint!",
+  "Close! Double-check your arithmetic and your position in the sequence."
+];
+
+var state = QUESTIONS.map(function(){ return {tries:0, hints:0, correct:false}; });
+
+function parseNum(s){
+  var clean = String(s).replace(/,/g,"").replace(/\s+/g,"").replace(/[°%$]/g,"").replace(/−/g,"-");
+  var v = Number(clean);
+  return isNaN(v) ? null : v;
+}
+function isCorrect(raw, ans){
+  var v = parseNum(raw);
+  if(v === null) return false;
+  return Math.abs(v - ans) < 0.015;
+}
+function render(){
+  var box = document.getElementById("questions");
+  QUESTIONS.forEach(function(q, i){
+    if(i === 10){
+      var h2 = document.createElement("h2");
+      h2.textContent = "Part 2: Temple Builder's Spiral Review (Midpoints, Arcs, Money, Mean & Pythagoras)";
+      box.appendChild(h2);
+    }
+    var d = document.createElement("div");
+    d.className = "box q"; d.id = "q" + i;
+    d.innerHTML = '<div><span class="qnum">Q'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text" id="in'+i+'" autocomplete="off" aria-label="Answer for question '+(i+1)+'">'+
+      (q.u ? '<span class="unit">'+q.u+'</span>' : '')+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+}
+function checkOne(i){
+  var q = QUESTIONS[i], st = state[i], inp = document.getElementById("in"+i), fb = document.getElementById("fb"+i), card = document.getElementById("q"+i);
+  if(!inp.value.trim()){ fb.className = "fb bad"; fb.textContent = "Type an answer first!"; return; }
+  st.tries++;
+  if(isCorrect(inp.value, q.a)){
+    st.correct = true; card.className = "box q right"; fb.className = "fb good";
+    fb.textContent = "✅ " + PRAISE[i % PRAISE.length];
+    card.querySelector(".sol").style.display = "none";
+    document.getElementById("sol"+i).style.display = "none";
+  } else {
+    st.correct = false; card.className = "box q wrong"; fb.className = "fb bad";
+    fb.textContent = "❌ " + ENCOURAGE[(st.tries - 1) % ENCOURAGE.length];
+    if(st.tries >= 2){
+      document.getElementById("sol"+i).style.display = "block";
+      card.querySelector(".sol").style.display = "none";
+      fb.textContent += " Here is the step-by-step solution below. Read through it, then try a similar question on your own.";
+    }
+  }
+  updateScore();
+}
+function showHint(i){
+  var q = QUESTIONS[i], st = state[i], hbox = document.getElementById("hints"+i);
+  if(st.hints < q.h.length){
+    var p = document.createElement("p"); p.innerHTML = "💡 <strong>Hint "+(st.hints+1)+":</strong> "+q.h[st.hints];
+    hbox.appendChild(p); st.hints++;
+  } else if(!st.correct && document.getElementById("sol"+i).style.display !== "block") {
+    document.getElementById("q"+i).querySelector(".sol").style.display = "inline-block";
+  }
+  updateScore();
+}
+function totalHints(){
+  return state.reduce(function(t, s){ return t + s.hints; }, 0);
+}
+function updateScore(){
+  var n = state.filter(function(s){ return s.correct; }).length;
+  document.getElementById("scoreText").textContent = "Score: " + n + " / " + QUESTIONS.length + " · Hints used: " + totalHints();
+}
+function finish(){
+  QUESTIONS.forEach(function(_, i){ if(document.getElementById("in"+i).value.trim() && !state[i].correct) checkOne(i); });
+  var n = state.filter(function(s){ return s.correct; }).length, pct = Math.round(100 * n / QUESTIONS.length);
+  var hints = totalHints();
+  var msg = pct === 100 ? "🏆 15 out of 15! Perfect score, Dr. Ace! You mastered arithmetic sequences! 🏛️🪷" :
+            pct >= 80 ? "🌟 Awesome work, Ace! You think like a true temple builder and mathematician!" :
+            pct >= 60 ? "💪 Solid effort, Ace! Review the solutions on the tricky ones and try them again." :
+            "🏛️ Good start! Walk through the hints and solutions step by step — you've got this!";
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Score: " + n + " / " + QUESTIONS.length + " (" + pct + "%)</h2>" +
+    "<p><strong>Hints used: " + hints + "</strong></p><p>" + msg + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+
+render();
+document.getElementById("questions").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b) return;
+  var i = +b.getAttribute("data-i");
+  if(b.classList.contains("check")) checkOne(i);
+  else if(b.classList.contains("hint")) showHint(i);
+  else if(b.classList.contains("sol")){ document.getElementById("sol"+i).style.display = "block"; b.style.display = "none"; }
+});
+document.getElementById("questions").addEventListener("keydown", function(e){
+  if(e.key === "Enter" && e.target.tagName === "INPUT"){
+    var i = +e.target.id.replace("in","");
+    checkOne(i);
+  }
+});
+document.getElementById("finishBtn").addEventListener("click", finish);
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your math answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

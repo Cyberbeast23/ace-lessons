@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Cantonese (Dec. 30): Angkor Wat (吳哥窟)</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:linear-gradient(160deg,#f3e5f5,#e3f2fd);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#6a1b9a;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#6a1b9a}
+  h2{font-size:1.3em;margin:26px 0 12px;color:#7b1fa2;border-bottom:3px solid #e1bee7;padding-bottom:4px}
+  .intro{background:#fff;border-radius:16px;padding:18px 22px;margin:14px 0;box-shadow:0 4px 12px rgba(0,0,0,.08);border-left:6px solid #8e24aa}
+  .toolbar{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+  .toolbar button{background:#8e24aa;color:#fff;border:none;border-radius:10px;padding:10px 16px;font-size:.95em;font-weight:700;cursor:pointer}
+  .toolbar button.stop{background:#546e7a}
+  .scorebar{position:sticky;top:0;z-index:10;background:#6a1b9a;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#f8bbd0;color:#880e4f}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:16px}
+  .card{background:#fff;border-radius:16px;padding:18px;box-shadow:0 4px 12px rgba(0,0,0,.08);border-top:6px solid #8e24aa}
+  .zh{font-size:2em;font-weight:800;color:#4a148c;line-height:1.25}
+  .jp{font-size:1.05em;font-weight:700;color:#1565c0;margin:4px 0}
+  .en{font-weight:700;color:#2e7d32;margin-bottom:8px}
+  .ex{font-size:.92em;background:#faf5ff;padding:10px;border-radius:10px;margin-top:8px}
+  .practice{margin-top:10px}
+  .dialogue{background:#fff;border-radius:16px;padding:18px 22px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.08);border-left:6px solid #1565c0}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:14px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  .opts{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+  button.opt{background:#f5f9ff;border:2px solid #90a4ae;border-radius:10px;padding:9px 14px;font-size:.95em;font-family:inherit;cursor:pointer}
+  button.opt.sel-right{background:#e8f5e9;border-color:#2e7d32;font-weight:700}
+  button.opt.sel-wrong{background:#ffebee;border-color:#c62828}
+  .match-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .match-btn{background:#fff;border:2px solid #8e24aa;border-radius:10px;padding:10px;font-size:1em;cursor:pointer;font-family:inherit}
+  .match-btn.picked{background:#ffe082}
+  .match-btn.done{background:#c8e6c9;border-color:#2e7d32;cursor:default}
+  input[type="text"]{font-size:1em;padding:9px 12px;border:2px solid #90a4ae;border-radius:10px;width:210px;font-family:inherit}
+  button.check{background:#8e24aa;color:#fff;border:none;border-radius:10px;padding:9px 15px;font-size:.95em;font-weight:700;cursor:pointer;margin-left:8px}
+  .fb{margin-top:8px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  #final{display:none;background:#fff;border:4px solid #6a1b9a;border-radius:18px;padding:22px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>🗣️ Cantonese Practice (Dec. 30): Angkor Wat (吳哥窟)</h1>
+  <div class="intro">
+    <p><strong>你好呀，Ace!</strong> Today you will learn <strong>8 useful Cantonese words</strong> for visiting ancient temples and historic sites. Tap <strong>Hear model</strong> on each card to listen, then tap <strong>Record</strong> to practise your tones and compare.</p>
+    <div class="toolbar">
+      <button type="button" id="playAll">▶️ Play All 8 Words</button>
+      <button type="button" class="stop" id="stopAudio">⏹️ Stop Audio</button>
+    </div>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Quiz Score: 0 / 8</div>
+    <div>
+      <button type="button" id="finishBtn">See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <h2>1. Today's 8 Cantonese Words</h2>
+  <div class="cards" id="cards"></div>
+
+  <h2>2. Mini Angkor Wat Dialogue (Ace, Rui &amp; Misha)</h2>
+  <div class="dialogue">
+    <p><strong>Ace:</strong> Rui，我哋一齊<strong>參觀</strong> (caam1 gun1) 呢個<strong>古蹟</strong> (gu2 zik1) 啦！<br>
+    <em>Rui, let's visit this historic site together!</em></p>
+    <p><strong>Rui:</strong> 好呀！你睇呢啲<strong>石柱</strong> (sek6 cyu5)！<br>
+    <em>Okay! Look at these stone pillars!</em></p>
+    <p><strong>Misha:</strong> 石柱上面有<strong>蓮花</strong> (lin4 faa1) <strong>雕刻</strong> (diu1 haak1)。<br>
+    <em>There are lotus carvings on the stone pillars.</em></p>
+    <p><strong>Ace:</strong> 好多<strong>遊客</strong> (jau4 haak3) 喺度<strong>影相</strong> (jing2 soeng2)。<br>
+    <em>Lots of tourists are taking photos here.</em></p>
+    <p><strong>Rui:</strong> 工人而家<strong>修復</strong> (sau1 fuk6) 舊牆壁。<br>
+    <em>The workers are restoring an old wall now.</em></p>
+  </div>
+
+  <h2>3. Multiple-Choice Quiz (4 Questions)</h2>
+  <div id="mc"></div>
+
+  <h2>4. Match the Pairs</h2>
+  <div class="box">
+    <p>Tap one Cantonese word on the left, then its matching English meaning on the right!</p>
+    <div class="match-grid" id="match"></div>
+    <div class="fb" id="matchFb"></div>
+  </div>
+
+  <h2>5. Jyutping Typing Challenge (4 Questions)</h2>
+  <div id="fill"></div>
+
+  <div id="final"></div>
+</div>
+
+<script>
+var WORDS = [
+  {
+    "zh": "古蹟",
+    "jp": "gu2 zik1",
+    "en": "historic site",
+    "exZh": "呢個古蹟有幾百年歷史。",
+    "exJp": "ni1 go3 gu2 zik1 jau5 gei2 baak3 nin4 lik6 si2.",
+    "exEn": "This historic site has hundreds of years of history.",
+    "audio": "734-gu2-zik1-historic-site.mp3"
+  },
+  {
+    "zh": "參觀",
+    "jp": "caam1 gun1",
+    "en": "to visit (a place)",
+    "exZh": "Ace 同 Rui 今日去參觀古蹟。",
+    "exJp": "Ace tung4 Rui gam1 jat6 heoi3 caam1 gun1 gu2 zik1.",
+    "exEn": "Ace and Rui are going to visit a historic site today.",
+    "audio": "735-caam1-gun1-visit.mp3"
+  },
+  {
+    "zh": "石柱",
+    "jp": "sek6 cyu5",
+    "en": "stone pillar",
+    "exZh": "Ace 企喺大石柱隔籬。",
+    "exJp": "Ace kei5 hai2 daai6 sek6 cyu5 gaak3 lei4.",
+    "exEn": "Ace stands beside a large stone pillar.",
+    "audio": "736-sek6-cyu5-stone-pillar.mp3"
+  },
+  {
+    "zh": "雕刻",
+    "jp": "diu1 haak1",
+    "en": "to carve; carving",
+    "exZh": "Ace 喺木頭上面雕刻蓮花。",
+    "exJp": "Ace hai2 muk6 tau4 soeng6 min6 diu1 haak1 lin4 faa1.",
+    "exEn": "Ace carves a lotus on a piece of wood.",
+    "audio": "737-diu1-haak1-carving.mp3"
+  },
+  {
+    "zh": "蓮花",
+    "jp": "lin4 faa1",
+    "en": "lotus",
+    "exZh": "水入面有好靚嘅蓮花。",
+    "exJp": "seoi2 jap6 min6 jau5 hou2 leng3 ge3 lin4 faa1.",
+    "exEn": "There are beautiful lotus flowers in the water.",
+    "audio": "738-lin4-faa1-lotus.mp3"
+  },
+  {
+    "zh": "遊客",
+    "jp": "jau4 haak3",
+    "en": "tourist; visitor",
+    "exZh": "好多遊客嚟睇呢個古蹟。",
+    "exJp": "hou2 do1 jau4 haak3 lai4 tai2 ni1 go3 gu2 zik1.",
+    "exEn": "Many tourists come to see this historic site.",
+    "audio": "739-jau4-haak3-tourist.mp3"
+  },
+  {
+    "zh": "影相",
+    "jp": "jing2 soeng2",
+    "en": "to take a photo",
+    "exZh": "Ace 喺石柱前面影相。",
+    "exJp": "Ace hai2 sek6 cyu5 cin4 min6 jing2 soeng2.",
+    "exEn": "Ace takes a photo in front of a stone pillar.",
+    "audio": "740-jing2-soeng2-take-a-photo.mp3"
+  },
+  {
+    "zh": "修復",
+    "jp": "sau1 fuk6",
+    "en": "to restore; to repair",
+    "exZh": "工人幫我哋修復呢啲石柱。",
+    "exJp": "gung1 jan4 bong1 ngo5 dei6 sau1 fuk6 ni1 di1 sek6 cyu5.",
+    "exEn": "The workers restore these stone pillars for us.",
+    "audio": "741-sau1-fuk6-restore.mp3"
+  }
+];
+
+var MC = [
+  {
+    "q": "1. What does <strong>古蹟 (gu2 zik1)</strong> mean?",
+    "opts": [
+      "lotus",
+      "stone pillar",
+      "historic site",
+      "tourist"
+    ],
+    "a": 2
+  },
+  {
+    "q": "2. Which word means <strong>to take a photo</strong>?",
+    "opts": [
+      "修復 (sau1 fuk6)",
+      "影相 (jing2 soeng2)",
+      "參觀 (caam1 gun1)",
+      "雕刻 (diu1 haak1)"
+    ],
+    "a": 1
+  },
+  {
+    "q": "3. What does <strong>蓮花 (lin4 faa1)</strong> mean?",
+    "opts": [
+      "lotus",
+      "stone pillar",
+      "historic site",
+      "to restore"
+    ],
+    "a": 0
+  },
+  {
+    "q": "4. Which word means <strong>tourist</strong>?",
+    "opts": [
+      "石柱 (sek6 cyu5)",
+      "古蹟 (gu2 zik1)",
+      "蓮花 (lin4 faa1)",
+      "遊客 (jau4 haak3)"
+    ],
+    "a": 3
+  }
+];
+
+var FILL = [
+  {
+    "prompt": "Type the Jyutping for <strong>古蹟</strong> (historic site):",
+    "ans": "gu2 zik1"
+  },
+  {
+    "prompt": "Type the Jyutping for <strong>參觀</strong> (to visit (a place)):",
+    "ans": "caam1 gun1"
+  },
+  {
+    "prompt": "Type the Jyutping for <strong>雕刻</strong> (to carve; carving):",
+    "ans": "diu1 haak1"
+  },
+  {
+    "prompt": "Type the Jyutping for <strong>修復</strong> (to restore; to repair):",
+    "ans": "sau1 fuk6"
+  }
+];
+
+var mcState = MC.map(function(){ return {done:false, firstRight:false}; });
+var fillState = FILL.map(function(){ return {correct:false}; });
+
+function buildCards(){
+  var wrap = document.getElementById("cards");
+  WORDS.forEach(function(w){
+    var c = document.createElement("div");
+    c.className = "card";
+    c.setAttribute("data-audio", w.audio);
+    c.innerHTML = '<div class="zh">'+w.zh+'</div>'+
+      '<div class="jp">'+w.jp+'</div>'+
+      '<div class="en">'+w.en+'</div>'+
+      '<div class="ex"><strong>'+w.exZh+'</strong><br><em>'+w.exJp+'</em><br>'+w.exEn+'</div>'+
+      '<div class="practice"></div>';
+    wrap.appendChild(c);
+  });
+}
+
+function buildMC(){
+  var wrap = document.getElementById("mc");
+  MC.forEach(function(q, i){
+    var d = document.createElement("div"); d.className = "box";
+    var h = document.createElement("div"); h.innerHTML = q.q;
+    var opts = document.createElement("div"); opts.className = "opts";
+    var fb = document.createElement("div"); fb.className = "fb";
+    q.opts.forEach(function(txt, j){
+      var b = document.createElement("button"); b.type = "button"; b.className = "opt"; b.textContent = txt;
+      b.addEventListener("click", function(){
+        if(j === q.a){
+          if(!mcState[i].done) mcState[i].firstRight = true;
+          mcState[i].done = true; b.classList.add("sel-right");
+          fb.className = "fb good"; fb.textContent = "✅ 好叻呀! (Hou2 lek1 aa3 — great job!)";
+        } else {
+          mcState[i].done = true; b.classList.add("sel-wrong");
+          fb.className = "fb bad"; fb.textContent = "❌ Try again — check the cards above!";
+        }
+        updateScore();
+      });
+      opts.appendChild(b);
+    });
+    d.appendChild(h); d.appendChild(opts); d.appendChild(fb);
+    wrap.appendChild(d);
+  });
+}
+
+function buildMatch(){
+  var pairs = [{"zh": "石柱 (sek6 cyu5)", "en": "stone pillar"}, {"zh": "雕刻 (diu1 haak1)", "en": "to carve; carving"}, {"zh": "蓮花 (lin4 faa1)", "en": "lotus"}, {"zh": "修復 (sau1 fuk6)", "en": "to restore; to repair"}];
+  var rightOrder = [2, 0, 3, 1];
+  var wrap = document.getElementById("match"), fb = document.getElementById("matchFb");
+  var pickedL = null, matched = 0;
+  var leftCol = document.createElement("div"), rightCol = document.createElement("div");
+  leftCol.style.display = rightCol.style.display = "flex";
+  leftCol.style.flexDirection = rightCol.style.flexDirection = "column";
+  leftCol.style.gap = rightCol.style.gap = "8px";
+
+  pairs.forEach(function(p, i){
+    var b = document.createElement("button"); b.type = "button"; b.className = "match-btn"; b.textContent = p.zh; b.dataset.i = i;
+    b.addEventListener("click", function(){
+      if(b.classList.contains("done")) return;
+      leftCol.querySelectorAll(".match-btn").forEach(function(x){ x.classList.remove("picked"); });
+      b.classList.add("picked"); pickedL = {idx:i, btn:b};
+    });
+    leftCol.appendChild(b);
+  });
+  rightOrder.forEach(function(idx){
+    var b = document.createElement("button"); b.type = "button"; b.className = "match-btn"; b.textContent = pairs[idx].en;
+    b.addEventListener("click", function(){
+      if(b.classList.contains("done") || !pickedL) return;
+      if(pickedL.idx === idx){
+        pickedL.btn.classList.remove("picked"); pickedL.btn.classList.add("done"); b.classList.add("done");
+        pickedL = null; matched++;
+        fb.className = "fb good";
+        fb.textContent = matched === pairs.length ? "🎉 All 4 pairs matched!" : "✅ Nice match!";
+      } else {
+        fb.className = "fb bad"; fb.textContent = "❌ Not a match — try another pair!";
+      }
+    });
+    rightCol.appendChild(b);
+  });
+  wrap.appendChild(leftCol); wrap.appendChild(rightCol);
+}
+
+function buildFill(){
+  var wrap = document.getElementById("fill");
+  FILL.forEach(function(item, i){
+    var d = document.createElement("div"); d.className = "box"; d.id = "f"+i;
+    d.innerHTML = '<div>'+item.prompt+'</div>'+
+      '<div style="margin-top:10px"><input type="text" id="fi'+i+'" autocomplete="off" placeholder="e.g. gu2 zik1">'+
+      '<button type="button" class="check" data-i="'+i+'">Check</button></div>'+
+      '<div class="fb" id="ffb'+i+'"></div>';
+    wrap.appendChild(d);
+  });
+  wrap.addEventListener("click", function(e){
+    var b = e.target.closest("button.check"); if(!b) return;
+    fillCheck(+b.getAttribute("data-i"));
+  });
+}
+
+function normJp(s){ return String(s).trim().toLowerCase().replace(/\s+/g, " "); }
+function fillCheck(i){
+  var st = fillState[i], v = normJp(document.getElementById("fi"+i).value), fb = document.getElementById("ffb"+i);
+  if(v === FILL[i].ans){
+    st.correct = true; document.getElementById("f"+i).className = "box right";
+    fb.className = "fb good"; fb.textContent = "✅ Exact Jyutping and tones!";
+  } else {
+    st.correct = false; document.getElementById("f"+i).className = "box wrong";
+    fb.className = "fb bad"; fb.textContent = "❌ Not quite. Check letters, spaces, and tone numbers (e.g. gim2 caa4).";
+  }
+  updateScore();
+}
+
+function scores(){
+  var mc = 0; mcState.forEach(function(s){ if(s.firstRight) mc++; });
+  var f = 0; fillState.forEach(function(s){ if(s.correct) f++; });
+  return {mc:mc, f:f, total:mc+f, max:MC.length+FILL.length};
+}
+function updateScore(){
+  var s = scores();
+  document.getElementById("scoreText").textContent = "Quiz Score: " + s.total + " / " + s.max;
+}
+document.getElementById("finishBtn").addEventListener("click", function(){
+  FILL.forEach(function(_, i){ if(document.getElementById("fi"+i).value.trim() && !fillState[i].correct) fillCheck(i); });
+  var s = scores(), pct = Math.round(100 * s.total / s.max);
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Cantonese Score: "+s.total+" / "+s.max+" ("+pct+"%)</h2>"+
+    "<p>Multiple Choice (first try): "+s.mc+" / "+MC.length+" &middot; Jyutping Typing: "+s.f+" / "+FILL.length+"</p>"+
+    "<p>"+(pct>=80 ? "🌟 好叻呀，Ace! You are an Angkor Wat Cantonese superstar!" : "💪 Keep practising with the audio player and try again!")+"</p>";
+  f.scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear your Cantonese quiz answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+
+buildCards(); buildMC(); buildMatch(); buildFill(); updateScore();
+</script>
+<script src="../../audio/cantonese/player.js"></script>
+<script>
+if(window.AceCantoneseAudio){
+  AceCantoneseAudio.wireLesson({playAllBtn:"#playAll", stopBtn:"#stopAudio"});
+}
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
