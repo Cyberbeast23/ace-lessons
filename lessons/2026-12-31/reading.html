@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Reading (Dec. 31): Tick-Tock — How Clocks Measure Time</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.65;margin:0;background:linear-gradient(160deg,#fff3e0,#e3f2fd);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#b71c1c;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#b71c1c}
+  h2{font-size:1.3em;margin:26px 0 10px;color:#c62828;border-bottom:3px solid #ffcdd2;padding-bottom:4px}
+  .skill{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:16px 20px;margin:14px 0}
+  .skill h3{margin:0 0 6px;color:#e65100}
+  .scorebar{position:sticky;top:0;z-index:10;background:#b71c1c;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ffcdd2;color:#7f0000}
+  .article{background:#fff;border-radius:18px;padding:24px 26px;margin:18px 0;box-shadow:0 6px 18px rgba(0,0,0,.09)}
+  .article h3{color:#0d47a1;margin:22px 0 8px;font-size:1.18em}
+  .checkcard{background:#e8f4fd;border:2px solid #64b5f6;border-radius:14px;padding:14px 18px;margin:16px 0}
+  .checkcard strong.tag{color:#0d47a1;display:block;margin-bottom:6px}
+  .opts{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  button.opt{text-align:left;background:#fff;border:2px solid #90a4ae;border-radius:10px;padding:10px 14px;font-size:.95em;font-family:inherit;cursor:pointer}
+  button.opt:hover{background:#f5f9ff;border-color:#1565c0}
+  button.opt.sel-right{background:#e8f5e9;border-color:#2e7d32;font-weight:700}
+  button.opt.sel-wrong{background:#ffebee;border-color:#c62828}
+  .fb{margin-top:8px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07)}
+  textarea{width:100%;box-sizing:border-box;min-height:110px;font-size:.98em;font-family:inherit;padding:12px;border:2px solid #90a4ae;border-radius:12px;margin-top:8px}
+  .vocab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+  .vcard{background:#f5f9ff;border-left:5px solid #1565c0;border-radius:10px;padding:12px 14px}
+  #final{display:none;background:#fff;border:4px solid #b71c1c;border-radius:18px;padding:22px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>⏰ Tick-Tock: How Clocks Measure Time</h1>
+
+  <div class="skill">
+    <h3>🔎 Today's Reading Skill: Unstated Assumptions and Faulty Reasoning</h3>
+    <p>An <strong>assumption</strong> is an idea that someone treats as true without actually stating or proving it. Careful readers look for these hidden ideas and ask whether they hold up.</p>
+    <ul>
+      <li><strong>Unstated assumption:</strong> If Rui says, "Let's use the sundial this afternoon," he assumes that sunlight will cast a visible shadow.</li>
+      <li><strong>Hasty generalization:</strong> Reaching a broad conclusion from too little evidence. One broken clock does not mean that every clock is broken.</li>
+      <li><strong>False cause:</strong> Deciding that one event caused another just because it happened first.</li>
+      <li><strong>Either/or fallacy:</strong> Presenting only two choices when other choices exist.</li>
+    </ul>
+    <p>Complete the three <strong>Logic Checks</strong> inside the passage.</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Quiz Score: 0 / 9</div>
+    <div>
+      <button type="button" id="finishBtn">See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <article class="article">
+    <p><em>The conversation with Ace and his friends is fictional; the information about clocks is based on science and history.</em></p>
+    <h3>1. Following the Sun and the Sand</h3>
+    <p>On the morning of New Year's Eve, Ace, Rui, and Misha visited a science centre to arrange models of timekeeping devices in chronological order. Tonight, people around the world would count down to 2027. Ace tapped his watch. "What is a clock actually counting?" he asked.</p>
+    <p>Every clock relies on a process that repeats or progresses in a predictable way. Long ago, people used the changing position of the Sun. A <strong>sundial</strong> has a raised part, called a gnomon, that casts a shadow onto a marked surface. As Earth turns, the shadow moves. Water clocks measured time by the flow of water, and hourglasses measured an interval by letting sand fall from one glass chamber into another.</p>
+    <p>Rui examined the water clock. "If water flows faster, my water clock will measure a shorter interval," he said. Ace nodded and explained that a water clock would work properly only if the water flowed at a steady, known rate. Changes in the amount of water could affect the flow.</p>
+
+    <div class="checkcard">
+      <strong class="tag">💡 Logic Check 1: A person says, "We can tell the time outdoors today with this sundial whenever we want." What are they assuming?</strong>
+      <div class="opts" id="ec0-opts"></div>
+      <div class="fb" id="ec0-fb"></div>
+    </div>
+
+    <h3>2. The Swinging Pendulum</h3>
+    <p>Next, the boys stopped at a tall pendulum clock. In the sixteenth century, Galileo Galilei studied pendulums. For small swings, a pendulum's time for each swing is nearly constant and depends mainly on its length, not on the weight at its end. In 1656, the Dutch scientist Christiaan Huygens invented the pendulum clock, which connected a pendulum to gears.</p>
+    <p>In a pendulum clock, a falling weight or a wound spring supplies energy. A mechanism called an <strong>escapement</strong> allows the gears to advance a little at a time. It also gives the pendulum tiny pushes to replace energy lost to friction and air resistance. Each release contributes to the familiar tick-tock.</p>
+    <p>Misha gently set a display pendulum swinging as far as its markings allowed. The first stroke seemed slow. He wore a red sweater that day and announced, "Ever since I put on this red sweater, pendulums swing slowly. My sweater must be affecting them!" Ace laughed and asked whether a longer pendulum or a change in temperature could explain a difference. Most metal rods become slightly longer when they warm up, which makes a metal pendulum swing a little more slowly.</p>
+
+    <div class="checkcard">
+      <strong class="tag">💡 Logic Check 2: What is wrong with Misha's conclusion about his sweater?</strong>
+      <div class="opts" id="ec1-opts"></div>
+      <div class="fb" id="ec1-fb"></div>
+    </div>
+
+    <h3>3. Crystals That Count</h3>
+    <p>At the next table, Ace held up a small quartz watch. Many quartz watches contain a tiny piece of quartz shaped like a tuning fork. A battery supplies electricity, and the quartz vibrates 32 768 times every second. This happens because quartz changes shape slightly when an electric voltage is applied to it.</p>
+    <p>Electronic circuits divide this frequency in half again and again. After fifteen divisions, 32 768 vibrations per second become one pulse per second. The watch uses these pulses to move its hands or update its display. Quartz watches are small and portable, unlike large pendulum clocks, which usually need to remain upright and still.</p>
+    <p>Rui compared the quartz watch with a pendulum clock. "This one quartz watch kept better time than this pendulum clock," he said. "Therefore, every electronic device is more accurate than every mechanical device ever made." Ace pointed to a nearby inexpensive electronic toy whose flashing lights sped up and slowed down.</p>
+
+    <h3>4. Atoms Keep Extraordinary Time</h3>
+    <p>The final exhibit explained <strong>atomic clocks</strong>. These clocks do not need to split atoms. Instead, they use the fact that particular atoms respond to electromagnetic radiation at extremely specific frequencies. Caesium atomic clocks use radiation called microwaves. A circuit adjusts the microwave frequency until the caesium atoms respond most strongly.</p>
+    <p>Scientists define one second by counting exactly 9 192 631 770 cycles of the microwave radiation associated with a particular transition in the caesium-133 atom. Modern atomic clocks are so accurate that some would take millions of years or much longer to gain or lose a second.</p>
+    <p>Why does such accuracy matter? Satellites in the Global Positioning System, or GPS, carry atomic clocks and broadcast precisely timed radio signals. A receiver uses the time taken by these signals to arrive to calculate distances to the satellites. Radio signals travel at about 300 000 kilometres per second, so even a timing error of one millionth of a second corresponds to about 300 metres. Accurate time is also indispensable for computer networks and communication systems, which must coordinate events.</p>
+
+    <div class="checkcard">
+      <strong class="tag">💡 Logic Check 3: Rui says, "Either we put a laboratory atomic clock in every house, or nobody can ever know the correct time." Which faulty reasoning does he use?</strong>
+      <div class="opts" id="ec2-opts"></div>
+      <div class="fb" id="ec2-fb"></div>
+    </div>
+
+    <h3>5. Ready for the Countdown</h3>
+    <p>Before leaving, the boys noticed a discrepancy between two clocks in the lobby. One was a minute ahead of the other. Instead of immediately guessing which was correct, Ace compared both with the time shown by a phone that received its time from a network.</p>
+    <p>Misha looked back toward the sundial model. "Old clocks still help us understand new ones," he said. Ace agreed. Sundials, pendulums, quartz crystals, and atoms are very different, but engineers use each of them to solve the same problem: finding a regular change that can be counted. That night, Ace stood beside the family clock with his friends and began counting down. Ten, nine, eight...</p>
+  </article>
+
+  <h2>📚 Key Vocabulary</h2>
+  <div class="vocab-grid">
+    <div class="vcard"><strong>assumption</strong><br>An idea accepted as true without being stated or proved.</div>
+    <div class="vcard"><strong>gnomon</strong><br>The raised part of a sundial that casts a shadow.</div>
+    <div class="vcard"><strong>escapement</strong><br>A clock mechanism that releases gears in small, regular steps.</div>
+    <div class="vcard"><strong>frequency</strong><br>The number of times a repeating event happens in a given unit of time.</div>
+    <div class="vcard"><strong>discrepancy</strong><br>A difference between things that are expected to agree.</div>
+    <div class="vcard"><strong>caesium</strong><br>A chemical element; caesium-133 atoms are used to define the second.</div>
+  </div>
+
+  <h2>🧠 Comprehension Quiz (6 Questions)</h2>
+  <div id="quiz"></div>
+
+  <h2>✍️ Short Written Response</h2>
+  <div class="box">
+    <p><strong>Think like Ace the detective reader:</strong> Choose two examples of faulty reasoning from the passage. Name each type, explain why the reasoning is weak, and rewrite each statement so that it is better supported. Use evidence from the passage.</p>
+    <textarea id="shortResp" placeholder="Write 4–6 clear sentences about assumptions or faulty reasoning, using evidence from the passage."></textarea>
+  </div>
+  <div id="final"></div>
+</div>
+
+<script>
+var CHECKS = [
+  {
+    "opts": [
+      "The sundial will be in darkness all day.",
+      "Sunlight will make a visible shadow throughout the day.",
+      "Sand will flow through the sundial.",
+      "The sundial contains a battery."
+    ],
+    "a": 1,
+    "exp": "A sundial needs sunlight to cast a visible shadow. Clouds or darkness would prevent it from working well."
+  },
+  {
+    "opts": [
+      "He blames his sweater for an event that happened afterwards, without showing a connection.",
+      "He performed many carefully controlled experiments.",
+      "He correctly measured the length of every pendulum.",
+      "He concluded that no pendulum ever moves."
+    ],
+    "a": 0,
+    "exp": "This is a false cause: wearing the sweater happened before observing the pendulum, but that does not show that the sweater changed its motion."
+  },
+  {
+    "opts": [
+      "A false cause based on the colour of a sweater",
+      "A fair comparison supported by measurements",
+      "An either/or fallacy, because other ways of learning the correct time exist",
+      "A description of how quartz vibrates"
+    ],
+    "a": 2,
+    "exp": "Rui ignores other possibilities, such as phones and ordinary clocks receiving time from atomic clocks through networks."
+  }
+];
+var QUESTIONS = [
+  {
+    "q": "1. Which statement best describes Rui's conclusion that every electronic device is more accurate than every mechanical device?",
+    "opts": [
+      "A hasty generalization based on comparing only two clocks",
+      "A conclusion proven by testing thousands of devices",
+      "An either/or choice between two dinner options",
+      "A fact stated by the science centre"
+    ],
+    "a": 0,
+    "exp": "Rui compares one quartz watch with one pendulum clock and then makes a claim about all electronic and mechanical devices."
+  },
+  {
+    "q": "2. What does an escapement do in a pendulum clock?",
+    "opts": [
+      "It sends radio signals to GPS satellites.",
+      "It melts the pendulum when the room gets warm.",
+      "It turns sand into water.",
+      "It lets the gears advance step by step and gives the pendulum small pushes."
+    ],
+    "a": 3,
+    "exp": "The escapement releases the gears a little at a time and replaces energy lost to friction and air resistance."
+  },
+  {
+    "q": "3. For small swings, what mainly determines the period of a simple pendulum?",
+    "opts": [
+      "The colour of its weight",
+      "Its length, for a given strength of gravity",
+      "The day of the week",
+      "The material on the clock's face"
+    ],
+    "a": 1,
+    "exp": "The passage says the time of a small swing depends mainly on the pendulum's length, not on the weight at its end."
+  },
+  {
+    "q": "4. How does a quartz watch produce one pulse per second?",
+    "opts": [
+      "By dividing the quartz crystal's vibration frequency repeatedly",
+      "By melting quartz inside the watch",
+      "By measuring the shadow of its hands",
+      "By splitting atoms every second"
+    ],
+    "a": 0,
+    "exp": "Electronic circuits divide 32 768 in half fifteen times to produce one pulse per second."
+  },
+  {
+    "q": "5. Why do GPS satellites carry atomic clocks?",
+    "opts": [
+      "To make the satellites heavier so they stay in space",
+      "To change the length of a day",
+      "To measure wind speed on Earth",
+      "To send precisely timed signals that receivers use to calculate distances"
+    ],
+    "a": 3,
+    "exp": "GPS receivers calculate distances from the arrival times of precisely timed radio signals."
+  },
+  {
+    "q": "6. What does Ace assume when he compares the lobby clocks with his network-connected phone?",
+    "opts": [
+      "That both lobby clocks show exactly the same time",
+      "That phones never need electricity",
+      "That the time from the network is a reliable reference",
+      "That sundials work indoors at night"
+    ],
+    "a": 2,
+    "exp": "Using the phone as a reference assumes that the network time is reliable enough to judge the lobby clocks."
+  }
+];
+var totalItems = CHECKS.length + QUESTIONS.length;
+var state = [];
+for(var k=0; k<totalItems; k++) state.push({done:false, firstRight:false});
+
+function updateScore(){
+  var n = state.filter(function(s){ return s.firstRight; }).length;
+  document.getElementById("scoreText").textContent = "Quiz Score: " + n + " / " + totalItems;
+}
+
+function buildChecks(){
+  CHECKS.forEach(function(c, idx){
+    var box = document.getElementById("ec"+idx+"-opts");
+    c.opts.forEach(function(txt, j){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt"; b.textContent = txt;
+      b.addEventListener("click", function(){
+        var fb = document.getElementById("ec"+idx+"-fb");
+        if(j === c.a){
+          if(!state[idx].done) state[idx].firstRight = true;
+          state[idx].done = true; b.classList.add("sel-right");
+          fb.className = "fb good"; fb.textContent = "✅ " + c.exp;
+        } else {
+          state[idx].done = true; b.classList.add("sel-wrong");
+          fb.className = "fb bad"; fb.textContent = "❌ Re-read that section carefully and try again!";
+        }
+        updateScore();
+      });
+      box.appendChild(b);
+    });
+  });
+}
+
+function buildQuiz(){
+  var wrap = document.getElementById("quiz");
+  QUESTIONS.forEach(function(q, qi){
+    var idx = CHECKS.length + qi;
+    var card = document.createElement("div");
+    card.className = "box";
+    var h = document.createElement("div"); h.innerHTML = "<strong>" + q.q + "</strong>";
+    var opts = document.createElement("div"); opts.className = "opts";
+    var fb = document.createElement("div"); fb.className = "fb";
+    q.opts.forEach(function(txt, j){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt"; b.textContent = txt;
+      b.addEventListener("click", function(){
+        if(j === q.a){
+          if(!state[idx].done) state[idx].firstRight = true;
+          state[idx].done = true; b.classList.add("sel-right");
+          fb.className = "fb good"; fb.textContent = "✅ " + q.exp;
+        } else {
+          state[idx].done = true; b.classList.add("sel-wrong");
+          fb.className = "fb bad"; fb.textContent = "❌ Not quite — check the evidence in the passage!";
+        }
+        updateScore();
+      });
+      opts.appendChild(b);
+    });
+    card.appendChild(h); card.appendChild(opts); card.appendChild(fb);
+    wrap.appendChild(card);
+  });
+}
+
+document.getElementById("finishBtn").addEventListener("click", function(){
+  var n = state.filter(function(s){ return s.firstRight; }).length;
+  var pct = Math.round(100 * n / totalItems);
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Reading Score (First Try): " + n + " / " + totalItems + " (" + pct + "%)</h2>" +
+    "<p>" + (pct >= 80 ? "🌟 Outstanding reading, Ace! You found assumptions and faulty reasoning like a true critical thinker!" : "💪 Good work, Ace! Review any tricky Logic Checks and re-read those paragraphs.") + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your reading answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+
+buildChecks(); buildQuiz(); updateScore();
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Math (Dec. 31): Tick-Tock! Clock Engineer's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:linear-gradient(160deg,#e3f2fd,#e8f5e9);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#0d47a1;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#0d47a1}
+  h2{font-size:1.3em;margin:26px 0 12px;color:#1565c0;border-bottom:3px solid #bbdefb;padding-bottom:4px}
+  .intro{background:#fff;border-radius:16px;padding:18px 22px;margin:14px 0;box-shadow:0 4px 14px rgba(0,0,0,.08);border-left:6px solid #1565c0}
+  .teach{background:#e8f4fd;border:2px solid #64b5f6;border-radius:16px;padding:18px 22px;margin:16px 0}
+  .teach h3{margin:0 0 8px;color:#0d47a1}
+  .formula{display:inline-block;background:#fff;border:2px solid #1565c0;border-radius:10px;padding:6px 14px;font-weight:700;font-size:1.05em;color:#0d47a1;margin:6px 8px 6px 0}
+  .scorebar{position:sticky;top:0;z-index:10;background:#0d47a1;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ef9a9a;color:#7f0000}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  .qnum{font-weight:800;color:#0d47a1;margin-right:6px}
+  .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+  input[type="text"]{font-size:1em;padding:9px 12px;border:2px solid #90a4ae;border-radius:10px;width:150px;font-family:inherit}
+  .unit{font-weight:700;color:#37474f}
+  button.check{background:#1565c0;color:#fff;border:none;border-radius:10px;padding:9px 16px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.hint{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.sol{background:#546e7a;color:#fff;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  .fb{margin-top:10px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .hints p{background:#fffde7;border-left:4px solid #fbc02d;padding:8px 12px;border-radius:8px;margin:8px 0 0;font-size:.95em}
+  .solution{display:none;background:#e8f5e9;border-left:5px solid #2e7d32;padding:10px 14px;border-radius:8px;margin-top:10px;font-size:.95em}
+  #final{display:none;background:#fff;border:4px solid #1565c0;border-radius:18px;padding:22px;margin-top:24px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .svgwrap{text-align:center;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>⏰ Tick-Tock! Clock Engineer's Math Lab</h1>
+  <div class="intro">
+    <p><strong>Welcome, Ace!</strong> Today you, <strong>Rui</strong>, and <strong>Misha</strong> are investigating how clocks, watches, and pendulums measure time. (Most numbers below are invented for practice.) Yesterday you learned arithmetic sequences. Today, master <strong>geometric sequences and their sums</strong>, then tackle a 5-question spiral review!</p>
+  </div>
+
+  <div class="teach">
+    <h3>📐 New Skill: Geometric Sequences and Their Sums</h3>
+    <p>In an arithmetic sequence, you <strong>add</strong> the same amount each time. In a <strong>geometric sequence</strong>, you <strong>multiply by the same number</strong> each time. This number is the <strong>common ratio</strong>, <em>r</em>. Find it by dividing a term by the term before it.</p>
+    <div class="svgwrap">
+<svg width="460" height="145" style="max-width:100%;height:auto" viewBox="0 0 460 145" role="img" aria-label="Geometric sequence showing 2, 4, 8 and 16; each term is twice the previous term"><rect x="20" y="102" width="76" height="8" rx="4" fill="#b9d7f0" stroke="#245a81"/><text x="58" y="95" text-anchor="middle" font-size="17" fill="#173a56">2</text><text x="58" y="132" text-anchor="middle" font-size="15" fill="#37474f">Term 1</text><text x="114" y="80" text-anchor="middle" font-size="14" fill="#245a81">×2</text><rect x="132" y="94" width="76" height="16" rx="4" fill="#b9d7f0" stroke="#245a81"/><text x="170" y="87" text-anchor="middle" font-size="17" fill="#173a56">4</text><text x="170" y="132" text-anchor="middle" font-size="15" fill="#37474f">Term 2</text><text x="226" y="80" text-anchor="middle" font-size="14" fill="#245a81">×2</text><rect x="244" y="78" width="76" height="32" rx="4" fill="#b9d7f0" stroke="#245a81"/><text x="282" y="71" text-anchor="middle" font-size="17" fill="#173a56">8</text><text x="282" y="132" text-anchor="middle" font-size="15" fill="#37474f">Term 3</text><text x="338" y="80" text-anchor="middle" font-size="14" fill="#245a81">×2</text><rect x="356" y="46" width="76" height="64" rx="4" fill="#b9d7f0" stroke="#245a81"/><text x="394" y="39" text-anchor="middle" font-size="17" fill="#173a56">16</text><text x="394" y="132" text-anchor="middle" font-size="15" fill="#37474f">Term 4</text></svg>
+    </div>
+    <p>If the first term is <em>a</em>, reaching term number <em>n</em> takes <em>n</em> &minus; 1 multiplications.</p>
+    <div><span class="formula">nth term = <em>a</em> &times; <em>r</em><sup><em>n</em> &minus; 1</sup></span></div>
+    <p style="margin-top:12px"><strong>Worked example:</strong> In the diagram, <em>a</em> = 2 and <em>r</em> = 2. Term 8 = 2 &times; 2<sup>7</sup> = 2 &times; 128 = <strong>256</strong>.</p>
+    <p><strong>Shrinking sequences:</strong> If a positive term is multiplied by a fraction between 0 and 1, the terms get smaller. For example, 64, 32, 16, 8, ... has common ratio 1/2.</p>
+    <p><strong>Working backwards:</strong> Divide by the common ratio to find the previous term.</p>
+    <p><strong>Adding many terms:</strong> To add the first <em>n</em> terms of a geometric sequence when <em>r</em> is not 1:</p>
+    <div><span class="formula">Sum = <em>a</em> &times; (<em>r</em><sup><em>n</em></sup> &minus; 1) &divide; (<em>r</em> &minus; 1)</span></div>
+    <p style="margin-top:12px">For the diagram, the sum is 2 &times; (2<sup>4</sup> &minus; 1) &divide; (2 &minus; 1) = 2 &times; 15 = <strong>30</strong>. Check: 2 + 4 + 8 + 16 = 30. If every term is the same because <em>r</em> = 1, simply multiply <em>a</em> by <em>n</em>.</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Score: 0 / 15 &middot; Hints used: 0</div>
+    <div>
+      <button type="button" id="finishBtn">Finish &amp; See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <h2>Part 1: Geometric Sequences and Their Sums (NEW)</h2>
+  <div id="questions"></div>
+  <div id="final"></div>
+</div>
+
+<script>
+var QUESTIONS = [
+  {
+    "t": "Ace records these light-pulse frequencies in a clock display: <strong>3, 6, 12, 24, 48, ...</strong> hertz. What is the <strong>common ratio</strong> of this geometric sequence?",
+    "a": 2,
+    "u": "",
+    "h": [
+      "Divide any term by the term just before it.",
+      "Calculate 12 &divide; 6."
+    ],
+    "s": "Step 1: Take two neighbouring terms, such as 6 and 12.<br>Step 2: Divide the later term by the earlier term: 12 &divide; 6 = <strong>2</strong>.<br>Step 3: Check: 24 &divide; 12 = 2 and 48 &divide; 24 = 2."
+  },
+  {
+    "t": "A geometric sequence begins <strong>4, 12, 36, ...</strong>. Rui uses it to count light pulses in a clock display. What is the <strong>6th term</strong>?",
+    "a": 972,
+    "u": "pulses",
+    "h": [
+      "The common ratio is 12 &divide; 4 = 3.",
+      "The 6th term is 4 &times; 3<sup>5</sup>."
+    ],
+    "s": "Step 1: Common ratio = 12 &divide; 4 = 3.<br>Step 2: There are 6 &minus; 1 = 5 steps to the 6th term.<br>Step 3: 3<sup>5</sup> = 243, so 4 &times; 243 = <strong>972 pulses</strong>."
+  },
+  {
+    "t": "Ace swings a model pendulum. The width of its first swing is <strong>80 cm</strong>. Each swing is <strong>half as wide</strong> as the previous one. How wide is the <strong>5th swing</strong>?",
+    "a": 5,
+    "u": "cm",
+    "h": [
+      "Halving means multiplying by the common ratio 1/2.",
+      "From the 1st swing to the 5th swing, there are 4 steps."
+    ],
+    "s": "Step 1: Swing 1 = 80 cm.<br>Step 2: Swing 2 = 40 cm, swing 3 = 20 cm, swing 4 = 10 cm.<br>Step 3: Swing 5 = 10 &divide; 2 = <strong>5 cm</strong>."
+  },
+  {
+    "t": "A quartz crystal in a watch vibrates <strong>32 768 times per second</strong>. A circuit repeatedly divides this frequency by 2. Write the sequence of frequencies, with the <strong>first term</strong> equal to 32 768. What is the <strong>4th term</strong>?",
+    "a": 4096,
+    "u": "Hz",
+    "h": [
+      "Do not divide four times: the first term itself has not been divided.",
+      "Three divisions are needed to reach the 4th term."
+    ],
+    "s": "Step 1: Term 1 = 32 768 Hz.<br>Step 2: Term 2 = 16 384 Hz; term 3 = 8 192 Hz.<br>Step 3: Term 4 = 8 192 &divide; 2 = <strong>4 096 Hz</strong>."
+  },
+  {
+    "t": "Misha's countdown display uses a geometric sequence. The <strong>first term is 5</strong>, the <strong>second term is 20</strong>, and the <strong>third term is 80</strong>. What is the <strong>sum of the first 5 terms</strong>?",
+    "a": 1705,
+    "u": "",
+    "h": [
+      "The common ratio is 4. Write out the first five terms.",
+      "Use the sum formula or add the five terms."
+    ],
+    "s": "Step 1: The terms are 5, 20, 80, 320, 1 280.<br>Step 2: Sum = 5 &times; (4<sup>5</sup> &minus; 1) &divide; (4 &minus; 1) = 5 &times; 1 023 &divide; 3.<br>Step 3: 1 023 &divide; 3 = 341; 5 &times; 341 = <strong>1 705</strong>."
+  },
+  {
+    "t": "A workshop sends a time signal to <strong>2 clocks</strong> in round 1. Each round, it sends the signal to <strong>3 times as many clocks</strong> as in the previous round. In which <strong>round</strong> does it first send the signal to <strong>486 clocks</strong>?",
+    "a": 6,
+    "u": "",
+    "h": [
+      "Start at 2 and keep multiplying by 3.",
+      "Count every round, including the first."
+    ],
+    "s": "Step 1: Round 1: 2; round 2: 6; round 3: 18.<br>Step 2: Round 4: 54; round 5: 162; round 6: 486.<br>Step 3: The signal reaches 486 clocks in <strong>round 6</strong>."
+  },
+  {
+    "t": "Ace makes a sequence of timer lengths: <strong>3, ?, 48, ...</strong> seconds. It is a geometric sequence, and all its terms are <strong>positive</strong>. What is the <strong>second term</strong>?",
+    "a": 12,
+    "u": "s",
+    "h": [
+      "Multiply by the same positive number twice to go from 3 to 48.",
+      "48 &divide; 3 = 16. Which positive number multiplied by itself equals 16?"
+    ],
+    "s": "Step 1: 48 &divide; 3 = 16, so the common ratio squared is 16.<br>Step 2: 4 &times; 4 = 16. The positive common ratio is 4.<br>Step 3: Second term = 3 &times; 4 = <strong>12 s</strong>. Check: 12 &times; 4 = 48."
+  },
+  {
+    "t": "The <strong>3rd term</strong> of a geometric sequence is <strong>36</strong>, and its common ratio is <strong>3</strong>. Rui wants to use the whole sequence for a clock puzzle. What is the <strong>first term</strong>?",
+    "a": 4,
+    "u": "",
+    "h": [
+      "To move backward, divide by the common ratio.",
+      "Move backward two steps from the 3rd term."
+    ],
+    "s": "Step 1: Second term = 36 &divide; 3 = 12.<br>Step 2: First term = 12 &divide; 3 = <strong>4</strong>.<br>Step 3: Check: 4 &times; 3 &times; 3 = 36."
+  },
+  {
+    "t": "Ace collects stickers for a clock chart. On Day 1 he collects <strong>2</strong> stickers. On each following day, he collects <strong>twice as many</strong> as on the day before. He collects stickers for <strong>6 days</strong>. How many stickers does he collect <strong>altogether</strong>?",
+    "a": 126,
+    "u": "stickers",
+    "h": [
+      "The first term is 2 and the common ratio is 2.",
+      "Use sum = a &times; (r<sup>n</sup> &minus; 1) &divide; (r &minus; 1)."
+    ],
+    "s": "Step 1: a = 2, r = 2, n = 6.<br>Step 2: 2<sup>6</sup> = 64.<br>Step 3: Sum = 2 &times; (64 &minus; 1) &divide; (2 &minus; 1) = <strong>126 stickers</strong>."
+  },
+  {
+    "t": "Two clock displays record numbers. Display A shows <strong>10, 20, 30, 40, ...</strong>. Display B shows <strong>3, 6, 12, 24, ...</strong>. Only Display B is geometric. How much <strong>greater</strong> is Display B's number than Display A's number in the <strong>8th position</strong>?",
+    "a": 304,
+    "u": "",
+    "h": [
+      "Display A adds 10 each time; Display B multiplies by 2 each time.",
+      "Find the 8th term of each sequence, then subtract."
+    ],
+    "s": "Step 1: Display A, term 8 = 10 + 7 &times; 10 = 80.<br>Step 2: Display B, term 8 = 3 &times; 2<sup>7</sup> = 3 &times; 128 = 384.<br>Step 3: 384 &minus; 80 = <strong>304</strong>."
+  },
+  {
+    "t": "Ace builds a row of model clocks. The first clock has <strong>4 gears</strong>, and each following clock has <strong>2 more gears</strong> than the previous one. Using an arithmetic sequence, how many gears does the <strong>9th clock</strong> have?",
+    "a": 20,
+    "u": "gears",
+    "h": [
+      "This is yesterday's arithmetic sequence: add the same amount each time.",
+      "Use 4 + (9 &minus; 1) &times; 2."
+    ],
+    "s": "Step 1: First term = 4; common difference = 2.<br>Step 2: Number of steps = 9 &minus; 1 = 8.<br>Step 3: 4 + 8 &times; 2 = <strong>20 gears</strong>."
+  },
+  {
+    "t": "On a grid, Misha marks two clock drawings at <strong>(&minus;6, 3)</strong> and <strong>(8, 3)</strong>. What is the <strong>x-coordinate of the midpoint</strong> between them?",
+    "a": 1,
+    "u": "",
+    "h": [
+      "Average the two x-coordinates.",
+      "Add &minus;6 and 8, then divide by 2."
+    ],
+    "s": "Step 1: &minus;6 + 8 = 2.<br>Step 2: 2 &divide; 2 = <strong>1</strong>."
+  },
+  {
+    "t": "The circular edge of Ace's paper clock is <strong>60 cm</strong> long. The minute hand's tip travels through <strong>120°</strong> around the edge. How far does the tip travel along this arc?",
+    "a": 20,
+    "u": "cm",
+    "h": [
+      "A full circle is 360°.",
+      "120° is 120/360 = 1/3 of a circle."
+    ],
+    "s": "Step 1: 120 &divide; 360 = 1/3.<br>Step 2: 1/3 &times; 60 = <strong>20 cm</strong>."
+  },
+  {
+    "t": "Rui tests a timer five times. Four timing errors are <strong>3, 5, 4,</strong> and <strong>6</strong> milliseconds. The <strong>mean</strong> error of all five tests is <strong>5 milliseconds</strong>. What is the fifth error?",
+    "a": 7,
+    "u": "ms",
+    "h": [
+      "Total of five errors = mean &times; 5.",
+      "Subtract the four known errors from the total."
+    ],
+    "s": "Step 1: Total = 5 &times; 5 = 25 ms.<br>Step 2: Known errors = 3 + 5 + 4 + 6 = 18 ms.<br>Step 3: Fifth error = 25 &minus; 18 = <strong>7 ms</strong>."
+  },
+  {
+    "t": "A wooden clock stand has a right-angled corner. Its two shorter sides measure <strong>8 cm</strong> and <strong>15 cm</strong>. How long is the straight diagonal side that joins their ends?",
+    "a": 17,
+    "u": "cm",
+    "h": [
+      "The diagonal is the hypotenuse of a right triangle.",
+      "Use c² = 8² + 15²."
+    ],
+    "s": "Step 1: 8² = 64 and 15² = 225.<br>Step 2: c² = 64 + 225 = 289.<br>Step 3: 17 &times; 17 = 289, so c = <strong>17 cm</strong>."
+  }
+];
+
+var PRAISE = [
+  "Spot-on, Ace! Perfectly timed math!",
+  "Nailed it! Your reasoning about geometric sequences is spot on!",
+  "Brilliant work, Dr. Ace!",
+  "Exact match! Way to think it through!",
+  "Bullseye! Precision worthy of a master clock engineer!"
+];
+var ENCOURAGE = [
+  "Not quite yet — check your steps or tap Hint!",
+  "Close! Double-check your arithmetic and your common ratio."
+];
+
+var state = QUESTIONS.map(function(){ return {tries:0, hints:0, correct:false}; });
+
+function parseNum(s){
+  var clean = String(s).replace(/,/g,"").replace(/\s+/g,"").replace(/[°%$]/g,"").replace(/−/g,"-");
+  var v = Number(clean);
+  return isNaN(v) ? null : v;
+}
+function isCorrect(raw, ans){
+  var v = parseNum(raw);
+  if(v === null) return false;
+  return Math.abs(v - ans) < 0.015;
+}
+function render(){
+  var box = document.getElementById("questions");
+  QUESTIONS.forEach(function(q, i){
+    if(i === 10){
+      var h2 = document.createElement("h2");
+      h2.textContent = "Part 2: Clock Engineer's Spiral Review (Arithmetic Sequences, Midpoints, Arcs, Mean & Pythagoras)";
+      box.appendChild(h2);
+    }
+    var d = document.createElement("div");
+    d.className = "box q"; d.id = "q" + i;
+    d.innerHTML = '<div><span class="qnum">Q'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text" id="in'+i+'" autocomplete="off" aria-label="Answer for question '+(i+1)+'">'+
+      (q.u ? '<span class="unit">'+q.u+'</span>' : '')+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+}
+function checkOne(i){
+  var q = QUESTIONS[i], st = state[i], inp = document.getElementById("in"+i), fb = document.getElementById("fb"+i), card = document.getElementById("q"+i);
+  if(!inp.value.trim()){ fb.className = "fb bad"; fb.textContent = "Type an answer first!"; return; }
+  st.tries++;
+  if(isCorrect(inp.value, q.a)){
+    st.correct = true; card.className = "box q right"; fb.className = "fb good";
+    fb.textContent = "✅ " + PRAISE[i % PRAISE.length];
+    card.querySelector(".sol").style.display = "none";
+    document.getElementById("sol"+i).style.display = "none";
+  } else {
+    st.correct = false; card.className = "box q wrong"; fb.className = "fb bad";
+    fb.textContent = "❌ " + ENCOURAGE[(st.tries - 1) % ENCOURAGE.length];
+    if(st.tries >= 2){
+      document.getElementById("sol"+i).style.display = "block";
+      card.querySelector(".sol").style.display = "none";
+      fb.textContent += " Here is the step-by-step solution below. Read through it, then try a similar question on your own.";
+    }
+  }
+  updateScore();
+}
+function showHint(i){
+  var q = QUESTIONS[i], st = state[i], hbox = document.getElementById("hints"+i);
+  if(st.hints < q.h.length){
+    var p = document.createElement("p"); p.innerHTML = "💡 <strong>Hint "+(st.hints+1)+":</strong> "+q.h[st.hints];
+    hbox.appendChild(p); st.hints++;
+  } else if(!st.correct && document.getElementById("sol"+i).style.display !== "block") {
+    document.getElementById("q"+i).querySelector(".sol").style.display = "inline-block";
+  }
+  updateScore();
+}
+function totalHints(){
+  return state.reduce(function(t, s){ return t + s.hints; }, 0);
+}
+function updateScore(){
+  var n = state.filter(function(s){ return s.correct; }).length;
+  document.getElementById("scoreText").textContent = "Score: " + n + " / " + QUESTIONS.length + " · Hints used: " + totalHints();
+}
+function finish(){
+  QUESTIONS.forEach(function(_, i){ if(document.getElementById("in"+i).value.trim() && !state[i].correct) checkOne(i); });
+  var n = state.filter(function(s){ return s.correct; }).length, pct = Math.round(100 * n / QUESTIONS.length);
+  var hints = totalHints();
+  var msg = pct === 100 ? "🏆 15 out of 15! Perfect score, Dr. Ace! You mastered geometric sequences! ⏰🕰️" :
+            pct >= 80 ? "🌟 Awesome work, Ace! You think like a true clock engineer and mathematician!" :
+            pct >= 60 ? "💪 Solid effort, Ace! Review the solutions on the tricky ones and try them again." :
+            "⏰ Good start! Walk through the hints and solutions step by step — you've got this!";
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Score: " + n + " / " + QUESTIONS.length + " (" + pct + "%)</h2>" +
+    "<p><strong>Hints used: " + hints + "</strong></p><p>" + msg + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+
+render();
+document.getElementById("questions").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b) return;
+  var i = +b.getAttribute("data-i");
+  if(b.classList.contains("check")) checkOne(i);
+  else if(b.classList.contains("hint")) showHint(i);
+  else if(b.classList.contains("sol")){ document.getElementById("sol"+i).style.display = "block"; b.style.display = "none"; }
+});
+document.getElementById("questions").addEventListener("keydown", function(e){
+  if(e.key === "Enter" && e.target.tagName === "INPUT"){
+    var i = +e.target.id.replace("in","");
+    checkOne(i);
+  }
+});
+document.getElementById("finishBtn").addEventListener("click", finish);
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your math answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
