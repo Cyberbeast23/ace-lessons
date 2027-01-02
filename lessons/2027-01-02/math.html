@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Math (Jan. 2): Invisible Messengers! Smell Scientist's Math Lab</title>
+<style>
+  body{font-family:"Segoe UI",Verdana,Arial,sans-serif;font-size:20px;line-height:1.6;margin:0;background:linear-gradient(160deg,#e3f2fd,#e8f5e9);color:#1d2a3a;min-height:100vh}
+  .wrap{max-width:900px;margin:0 auto;padding:22px 18px 64px}
+  a.back{display:inline-block;margin-bottom:14px;color:#0d47a1;text-decoration:none;font-weight:700;background:#fff;padding:8px 14px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+  h1{font-size:1.85em;margin:8px 0 6px;color:#0d47a1}
+  h2{font-size:1.3em;margin:26px 0 12px;color:#1565c0;border-bottom:3px solid #bbdefb;padding-bottom:4px}
+  .intro{background:#fff;border-radius:16px;padding:18px 22px;margin:14px 0;box-shadow:0 4px 14px rgba(0,0,0,.08);border-left:6px solid #1565c0}
+  .teach{background:#e8f4fd;border:2px solid #64b5f6;border-radius:16px;padding:18px 22px;margin:16px 0}
+  .teach h3{margin:0 0 8px;color:#0d47a1}
+  .formula{display:inline-block;background:#fff;border:2px solid #1565c0;border-radius:10px;padding:6px 14px;font-weight:700;font-size:1.05em;color:#0d47a1;margin:6px 8px 6px 0}
+  .scorebar{position:sticky;top:0;z-index:10;background:#0d47a1;color:#fff;padding:12px 18px;border-radius:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;box-shadow:0 4px 12px rgba(0,0,0,.18);margin:14px 0}
+  .scorebar button{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:.95em;cursor:pointer}
+  .scorebar button.reset{background:#ef9a9a;color:#7f0000}
+  .box{background:#fff;border-radius:16px;padding:18px 20px;margin:16px 0;box-shadow:0 4px 12px rgba(0,0,0,.07);border:3px solid transparent}
+  .box.right{border-color:#2e7d32;background:#f1f8e9}
+  .box.wrong{border-color:#c62828;background:#ffebee}
+  .qnum{font-weight:800;color:#0d47a1;margin-right:6px}
+  .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+  input[type="text"]{font-size:1em;padding:9px 12px;border:2px solid #90a4ae;border-radius:10px;width:150px;font-family:inherit}
+  .unit{font-weight:700;color:#37474f}
+  button.check{background:#1565c0;color:#fff;border:none;border-radius:10px;padding:9px 16px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.hint{background:#ffb300;color:#1d2a3a;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  button.sol{background:#546e7a;color:#fff;border:none;border-radius:10px;padding:9px 14px;font-size:.95em;font-weight:700;cursor:pointer}
+  .fb{margin-top:10px;font-weight:700}
+  .fb.good{color:#1b5e20}
+  .fb.bad{color:#b71c1c}
+  .hints p{background:#fffde7;border-left:4px solid #fbc02d;padding:8px 12px;border-radius:8px;margin:8px 0 0;font-size:.95em}
+  .solution{display:none;background:#e8f5e9;border-left:5px solid #2e7d32;padding:10px 14px;border-radius:8px;margin-top:10px;font-size:.95em}
+  #final{display:none;background:#fff;border:4px solid #1565c0;border-radius:18px;padding:22px;margin-top:24px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+  .svgwrap{text-align:center;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">&larr; Back to Ace's Learning Lab</a>
+  <h1>👃 Invisible Messengers! Smell Scientist's Math Lab</h1>
+  <div class="intro">
+    <p><strong>Welcome, Ace!</strong> Today you, <strong>Rui</strong>, and <strong>Misha</strong> are investigating scents. Tiny amounts of some substances can produce a smell, so scientists need ways to write very small numbers. (The measurements below are invented for practice.) Learn <strong>zero and negative exponents</strong>, then tackle a 5-question spiral review!</p>
+  </div>
+
+  <div class="teach">
+    <h3>📐 New Skill: Zero and Negative Exponents</h3>
+    <p>You know that 10<sup>3</sup> = 10 &times; 10 &times; 10 = 1,000. Each time the exponent decreases by 1, divide the value by the base. Continuing this pattern gives meaning to exponents of zero and below.</p>
+    <div class="svgwrap">
+<svg width="480" height="118" style="max-width:100%;height:auto" viewBox="0 0 480 118" role="img" aria-label="Powers of ten decreasing from 1000 to 100, 10, 1, 0.1, 0.01 and 0.001; each value is one tenth of the previous value"><rect x="4" y="12" width="62" height="62" rx="8" fill="#e0f2fe" stroke="#475569"/><text x="35" y="35" text-anchor="middle" font-size="16">10<tspan baseline-shift="super" font-size="11">3</tspan></text><text x="35" y="61" text-anchor="middle" font-size="16" font-weight="bold">1,000</text><rect x="72" y="12" width="62" height="62" rx="8" fill="#e0f2fe" stroke="#475569"/><text x="103" y="35" text-anchor="middle" font-size="16">10<tspan baseline-shift="super" font-size="11">2</tspan></text><text x="103" y="61" text-anchor="middle" font-size="16" font-weight="bold">100</text><rect x="140" y="12" width="62" height="62" rx="8" fill="#e0f2fe" stroke="#475569"/><text x="171" y="35" text-anchor="middle" font-size="16">10<tspan baseline-shift="super" font-size="11">1</tspan></text><text x="171" y="61" text-anchor="middle" font-size="16" font-weight="bold">10</text><rect x="208" y="12" width="62" height="62" rx="8" fill="#fef3c7" stroke="#475569"/><text x="239" y="35" text-anchor="middle" font-size="16">10<tspan baseline-shift="super" font-size="11">0</tspan></text><text x="239" y="61" text-anchor="middle" font-size="16" font-weight="bold">1</text><rect x="276" y="12" width="62" height="62" rx="8" fill="#dcfce7" stroke="#475569"/><text x="307" y="35" text-anchor="middle" font-size="16">10<tspan baseline-shift="super" font-size="11">−1</tspan></text><text x="307" y="61" text-anchor="middle" font-size="16" font-weight="bold">0.1</text><rect x="344" y="12" width="62" height="62" rx="8" fill="#dcfce7" stroke="#475569"/><text x="375" y="35" text-anchor="middle" font-size="16">10<tspan baseline-shift="super" font-size="11">−2</tspan></text><text x="375" y="61" text-anchor="middle" font-size="16" font-weight="bold">0.01</text><rect x="412" y="12" width="62" height="62" rx="8" fill="#dcfce7" stroke="#475569"/><text x="443" y="35" text-anchor="middle" font-size="16">10<tspan baseline-shift="super" font-size="11">−3</tspan></text><text x="443" y="61" text-anchor="middle" font-size="16" font-weight="bold">0.001</text><text x="240" y="103" text-anchor="middle" font-size="16">Each step to the right: divide by 10 →</text></svg>
+    </div>
+    <ul>
+      <li><strong>Zero exponent:</strong> For any nonzero base, a<sup>0</sup> = 1. The expression 0<sup>0</sup> is not defined in this lesson.</li>
+      <li><strong>Negative exponent:</strong> For any nonzero base, a<sup>&minus;n</sup> = 1 &divide; a<sup>n</sup>.</li>
+    </ul>
+    <p><strong>Worked example:</strong> Ace's model contains <strong>160 &times; 2<sup>&minus;3</sup></strong> mg of a scent substance. First rewrite 2<sup>&minus;3</sup> as 1 &divide; 2<sup>3</sup> = 1/8. Then calculate 160 &divide; 8 = <strong>20 mg</strong>.</p>
+    <p><strong>Watch out!</strong> A negative exponent tells you to take a reciprocal. It does <em>not</em> automatically make the answer negative. For example, 3<sup>&minus;2</sup> = 1/9, not &minus;9 or &minus;6.</p>
+    <p><strong>The exponent laws still work</strong> for nonzero bases:</p>
+    <ul>
+      <li>Multiply: add exponents. 10<sup>4</sup> &times; 10<sup>&minus;3</sup> = 10<sup>1</sup>.</li>
+      <li>Divide: subtract exponents. 10<sup>2</sup> &divide; 10<sup>&minus;2</sup> = 10<sup>4</sup>.</li>
+      <li>Raise a power to a power: multiply exponents. (10<sup>&minus;2</sup>)<sup>3</sup> = 10<sup>&minus;6</sup>.</li>
+    </ul>
+    <p>Enter each answer as a whole number or a decimal, such as 0.5. Include a minus sign if the answer itself is negative.</p>
+  </div>
+
+  <div class="scorebar">
+    <div id="scoreText">Score: 0 / 15 &middot; Hints used: 0</div>
+    <div>
+      <button type="button" id="finishBtn">Finish &amp; See Final Score</button>
+      <button type="button" class="reset" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <h2>Part 1: Zero and Negative Exponents (NEW)</h2>
+  <div id="questions"></div>
+  <div id="final"></div>
+</div>
+
+<script>
+var QUESTIONS = [
+  {
+    "t": "Ace measures a tiny drop of mint oil. Its volume is <strong>10<sup>&minus;2</sup> mL</strong>. Write this volume as a <strong>decimal</strong>.",
+    "a": 0.01,
+    "u": "mL",
+    "h": [
+      "10<sup>&minus;2</sup> = 1 &divide; 10<sup>2</sup>.",
+      "10<sup>2</sup> = 100."
+    ],
+    "s": "Step 1: 10<sup>&minus;2</sup> = 1 &divide; 10<sup>2</sup>.<br>Step 2: 10<sup>2</sup> = 100.<br>Step 3: 1 &divide; 100 = <strong>0.01 mL</strong>."
+  },
+  {
+    "t": "Rui puts <strong>7<sup>0</sup></strong> scent samples on his first tray. Ace adds <strong>3<sup>2</sup></strong> more samples. How many samples are on the tray now?",
+    "a": 10,
+    "u": "samples",
+    "h": [
+      "Any nonzero number raised to the power 0 equals 1.",
+      "3<sup>2</sup> = 9."
+    ],
+    "s": "Step 1: 7<sup>0</sup> = 1.<br>Step 2: 3<sup>2</sup> = 3 &times; 3 = 9.<br>Step 3: 1 + 9 = <strong>10 samples</strong>."
+  },
+  {
+    "t": "Misha pours <strong>4<sup>&minus;1</sup> L</strong> of water into a container for a scent display. What volume is this, written as a <strong>decimal</strong>?",
+    "a": 0.25,
+    "u": "L",
+    "h": [
+      "4<sup>&minus;1</sup> is the reciprocal of 4.",
+      "A negative exponent does not make the value negative."
+    ],
+    "s": "Step 1: 4<sup>&minus;1</sup> = 1 &divide; 4.<br>Step 2: 1 &divide; 4 = <strong>0.25 L</strong>."
+  },
+  {
+    "t": "In a model, Ace changes the concentration of a scent mixture by multiplying it by <strong>2<sup>&minus;3</sup></strong>. The original concentration is <strong>64 mg/L</strong>. What is the <strong>new concentration</strong>?",
+    "a": 8,
+    "u": "mg/L",
+    "h": [
+      "Multiplying by 2<sup>&minus;3</sup> is the same as dividing by 2<sup>3</sup>.",
+      "2<sup>3</sup> = 8."
+    ],
+    "s": "Step 1: 2<sup>&minus;3</sup> = 1 &divide; 2<sup>3</sup> = 1/8.<br>Step 2: 64 &times; 1/8 = 64 &divide; 8 = <strong>8 mg/L</strong>."
+  },
+  {
+    "t": "A lab model contains <strong>0.0001 g</strong> of a fragrant substance. Ace writes this mass as <strong>10<sup>n</sup> g</strong>. What is the value of <strong>n</strong>?",
+    "a": -4,
+    "u": "",
+    "h": [
+      "0.0001 = 1/10,000.",
+      "10,000 = 10 to the power 4. The reciprocal uses a negative exponent."
+    ],
+    "s": "Step 1: 0.0001 = 1/10,000.<br>Step 2: 10,000 = 10<sup>4</sup>, so 0.0001 = 10<sup>&minus;4</sup>.<br>Step 3: n = <strong>&minus;4</strong>."
+  },
+  {
+    "t": "Ace changes an imaginary scent concentration by multiplying it first by <strong>10<sup>&minus;5</sup></strong> and then by <strong>10<sup>2</sup></strong>. What is this combined multiplier as a <strong>decimal</strong>?",
+    "a": 0.001,
+    "u": "",
+    "h": [
+      "When multiplying powers with the same base, add the exponents.",
+      "&minus;5 + 2 = &minus;3."
+    ],
+    "s": "Step 1: Add the exponents: &minus;5 + 2 = &minus;3.<br>Step 2: 10<sup>&minus;5</sup> &times; 10<sup>2</sup> = 10<sup>&minus;3</sup>.<br>Step 3: 10<sup>&minus;3</sup> = 1/1,000 = <strong>0.001</strong>."
+  },
+  {
+    "t": "Sample A has a concentration of <strong>3<sup>3</sup> mg/L</strong>. Sample B has a concentration of <strong>3<sup>&minus;1</sup> mg/L</strong>. How many times as concentrated is Sample A as Sample B?",
+    "a": 81,
+    "u": "times",
+    "h": [
+      "Divide Sample A's concentration by Sample B's concentration.",
+      "Subtract the exponents: 3 &minus; (&minus;1)."
+    ],
+    "s": "Step 1: 3<sup>3</sup> &divide; 3<sup>&minus;1</sup> = 3<sup>3 &minus; (&minus;1)</sup>.<br>Step 2: 3 &minus; (&minus;1) = 4.<br>Step 3: 3<sup>4</sup> = 3 &times; 3 &times; 3 &times; 3 = <strong>81 times</strong>."
+  },
+  {
+    "t": "Rui claims that the sum <strong>2<sup>&minus;2</sup> + 5<sup>&minus;1</sup></strong> is negative because both exponents are negative. What is the <strong>actual sum</strong>, written as a decimal?",
+    "a": 0.45,
+    "u": "",
+    "h": [
+      "Rewrite each power as a reciprocal of a positive power.",
+      "Find 1/4 and 1/5, then add."
+    ],
+    "s": "Step 1: 2<sup>&minus;2</sup> = 1/4 = 0.25.<br>Step 2: 5<sup>&minus;1</sup> = 1/5 = 0.20.<br>Step 3: 0.25 + 0.20 = <strong>0.45</strong>, which is positive."
+  },
+  {
+    "t": "Misha makes a model scent timer. The fraction of scent remaining is <strong>(2<sup>&minus;2</sup>)<sup>2</sup></strong>. Write this fraction as a <strong>decimal</strong>.",
+    "a": 0.0625,
+    "u": "",
+    "h": [
+      "When raising a power to another power, multiply the exponents.",
+      "(&minus;2) &times; 2 = &minus;4. Now calculate 2<sup>&minus;4</sup>."
+    ],
+    "s": "Step 1: Multiply the exponents: (&minus;2) &times; 2 = &minus;4.<br>Step 2: 2<sup>&minus;4</sup> = 1 &divide; 2<sup>4</sup> = 1/16.<br>Step 3: 1/16 = <strong>0.0625</strong>."
+  },
+  {
+    "t": "Ace solves the equation <strong>48 &times; 2<sup>n</sup> = 6</strong>. The number 48 is the original amount, in milligrams, of a scent substance in a model. What is <strong>n</strong>?",
+    "a": -3,
+    "u": "",
+    "h": [
+      "Divide both sides by 48 to find 2<sup>n</sup>.",
+      "2<sup>n</sup> = 6/48 = 1/8."
+    ],
+    "s": "Step 1: 2<sup>n</sup> = 6 &divide; 48 = 1/8.<br>Step 2: 1/8 = 1 &divide; 2<sup>3</sup> = 2<sup>&minus;3</sup>.<br>Step 3: n = <strong>&minus;3</strong>. Check: 48 &divide; 8 = 6."
+  },
+  {
+    "t": "Ace records the time, in seconds, that he takes to identify four scents: <strong>4, 6, 8, 10</strong>. What is the <strong>mean absolute deviation</strong> of these times?",
+    "a": 2,
+    "u": "seconds",
+    "h": [
+      "Find the mean first.",
+      "The mean is 7. Find the average of the distances from 7."
+    ],
+    "s": "Step 1: Mean = (4 + 6 + 8 + 10) &divide; 4 = 28 &divide; 4 = 7.<br>Step 2: Absolute deviations: 3, 1, 1, 3.<br>Step 3: MAD = (3 + 1 + 1 + 3) &divide; 4 = <strong>2 seconds</strong>."
+  },
+  {
+    "t": "Rui arranges scent cards in rows. The first row has <strong>5</strong> cards, and each row has twice as many cards as the row before. How many cards are in the <strong>4th row</strong>?",
+    "a": 40,
+    "u": "cards",
+    "h": [
+      "This is a geometric sequence with common ratio 2.",
+      "There are 3 steps from row 1 to row 4."
+    ],
+    "s": "Step 1: Common ratio = 2.<br>Step 2: Fourth row = 5 &times; 2<sup>3</sup>.<br>Step 3: 5 &times; 8 = <strong>40 cards</strong>."
+  },
+  {
+    "t": "Misha makes scent cards. On Monday he makes <strong>6</strong> cards, and each day after that he makes <strong>3 more</strong> than on the previous day. What is the <strong>total number of cards</strong> he makes in the first <strong>5 days</strong>?",
+    "a": 60,
+    "u": "cards",
+    "h": [
+      "This is an arithmetic sequence. Find the number of cards on the fifth day.",
+      "Day 5 has 18 cards. Use 5 &times; (first + last) &divide; 2."
+    ],
+    "s": "Step 1: Daily amounts: 6, 9, 12, 15, 18.<br>Step 2: Sum = 5 &times; (6 + 18) &divide; 2.<br>Step 3: 5 &times; 24 &divide; 2 = <strong>60 cards</strong>."
+  },
+  {
+    "t": "On a map of a scented garden, Ace marks a mint plant at <strong>(&minus;6, 2)</strong> and a flower at <strong>(10, 8)</strong>. What is the <strong>x-coordinate of the midpoint</strong>?",
+    "a": 2,
+    "u": "",
+    "h": [
+      "Average the two x-coordinates.",
+      "Add &minus;6 and 10, then divide by 2."
+    ],
+    "s": "Step 1: &minus;6 + 10 = 4.<br>Step 2: 4 &divide; 2 = <strong>2</strong>."
+  },
+  {
+    "t": "A circular flower bed has a radius of <strong>6 m</strong>. Misha plants lavender in a sector with an angle of <strong>120°</strong>. Using <strong>&pi; = 3.14</strong>, what is the <strong>area of the lavender sector</strong>?",
+    "a": 37.68,
+    "u": "m&sup2;",
+    "h": [
+      "Find the area of the whole circle: &pi; &times; radius &times; radius.",
+      "Take 120/360 of the whole area."
+    ],
+    "s": "Step 1: Whole area = 3.14 &times; 6 &times; 6 = 113.04 m&sup2;.<br>Step 2: 120/360 = 1/3.<br>Step 3: 113.04 &divide; 3 = <strong>37.68 m&sup2;</strong>."
+  }
+];
+
+var PRAISE = [
+  "Spot-on, Ace! You tracked those tiny numbers perfectly!",
+  "Nailed it! Your reasoning about exponents is spot on!",
+  "Brilliant work, Dr. Ace!",
+  "Exact match! Way to think it through!",
+  "Bullseye! Precision worthy of a master smell detective!"
+];
+var ENCOURAGE = [
+  "Not quite yet — check your steps or tap Hint!",
+  "Close! Double-check your arithmetic, your exponents, and your signs."
+];
+
+var state = QUESTIONS.map(function(){ return {tries:0, hints:0, correct:false}; });
+
+function parseNum(s){
+  var clean = String(s).replace(/,/g,"").replace(/\s+/g,"").replace(/[°%$]/g,"").replace(/−/g,"-");
+  var v = Number(clean);
+  return isNaN(v) ? null : v;
+}
+function isCorrect(raw, ans){
+  var v = parseNum(raw);
+  if(v === null) return false;
+  return Math.abs(v - ans) < (Math.abs(ans) < 1 ? 0.0000001 : 0.015);
+}
+function render(){
+  var box = document.getElementById("questions");
+  QUESTIONS.forEach(function(q, i){
+    if(i === 10){
+      var h2 = document.createElement("h2");
+      h2.textContent = "Part 2: Smell Science Spiral Review (MAD, Sequences, Midpoints & Sectors)";
+      box.appendChild(h2);
+    }
+    var d = document.createElement("div");
+    d.className = "box q"; d.id = "q" + i;
+    d.innerHTML = '<div><span class="qnum">Q'+(i+1)+'.</span> '+q.t+'</div>'+
+      '<div class="row"><input type="text" id="in'+i+'" autocomplete="off" aria-label="Answer for question '+(i+1)+'">'+
+      (q.u ? '<span class="unit">'+q.u+'</span>' : '')+
+      '<button type="button" class="check" data-i="'+i+'">Check</button>'+
+      '<button type="button" class="hint" data-i="'+i+'">Hint 💡</button>'+
+      '<button type="button" class="sol" data-i="'+i+'" style="display:none">Show solution</button></div>'+
+      '<div class="fb" id="fb'+i+'"></div><div class="hints" id="hints'+i+'"></div>'+
+      '<div class="solution" id="sol'+i+'"><strong>Solution:</strong> '+q.s+'</div>';
+    box.appendChild(d);
+  });
+}
+function checkOne(i){
+  var q = QUESTIONS[i], st = state[i], inp = document.getElementById("in"+i), fb = document.getElementById("fb"+i), card = document.getElementById("q"+i);
+  if(!inp.value.trim()){ fb.className = "fb bad"; fb.textContent = "Type an answer first!"; return; }
+  st.tries++;
+  if(isCorrect(inp.value, q.a)){
+    st.correct = true; card.className = "box q right"; fb.className = "fb good";
+    fb.textContent = "✅ " + PRAISE[i % PRAISE.length];
+    card.querySelector(".sol").style.display = "none";
+    document.getElementById("sol"+i).style.display = "none";
+  } else {
+    st.correct = false; card.className = "box q wrong"; fb.className = "fb bad";
+    fb.textContent = "❌ " + ENCOURAGE[(st.tries - 1) % ENCOURAGE.length];
+    if(st.tries >= 2){
+      document.getElementById("sol"+i).style.display = "block";
+      card.querySelector(".sol").style.display = "none";
+      fb.textContent += " Here is the step-by-step solution below. Read through it, then try a similar question on your own.";
+    }
+  }
+  updateScore();
+}
+function showHint(i){
+  var q = QUESTIONS[i], st = state[i], hbox = document.getElementById("hints"+i);
+  if(st.hints < q.h.length){
+    var p = document.createElement("p"); p.innerHTML = "💡 <strong>Hint "+(st.hints+1)+":</strong> "+q.h[st.hints];
+    hbox.appendChild(p); st.hints++;
+  } else if(!st.correct && document.getElementById("sol"+i).style.display !== "block") {
+    document.getElementById("q"+i).querySelector(".sol").style.display = "inline-block";
+  }
+  updateScore();
+}
+function totalHints(){
+  return state.reduce(function(t, s){ return t + s.hints; }, 0);
+}
+function updateScore(){
+  var n = state.filter(function(s){ return s.correct; }).length;
+  document.getElementById("scoreText").textContent = "Score: " + n + " / " + QUESTIONS.length + " · Hints used: " + totalHints();
+}
+function finish(){
+  QUESTIONS.forEach(function(_, i){ if(document.getElementById("in"+i).value.trim() && !state[i].correct) checkOne(i); });
+  var n = state.filter(function(s){ return s.correct; }).length, pct = Math.round(100 * n / QUESTIONS.length);
+  var hints = totalHints();
+  var msg = pct === 100 ? "🏆 15 out of 15! Perfect score, Dr. Ace! You mastered zero and negative exponents! 👃🍋" :
+            pct >= 80 ? "🌟 Awesome work, Ace! You think like a true sensory scientist and mathematician!" :
+            pct >= 60 ? "💪 Solid effort, Ace! Review the solutions on the tricky ones and try them again." :
+            "🍋 Good start! Walk through the hints and solutions step by step — you've got this!";
+  var f = document.getElementById("final"); f.style.display = "block";
+  f.innerHTML = "<h2 style='border:none;margin-top:0'>Final Score: " + n + " / " + QUESTIONS.length + " (" + pct + "%)</h2>" +
+    "<p><strong>Hints used: " + hints + "</strong></p><p>" + msg + "</p>";
+  f.scrollIntoView({behavior:"smooth"});
+}
+
+render();
+document.getElementById("questions").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b) return;
+  var i = +b.getAttribute("data-i");
+  if(b.classList.contains("check")) checkOne(i);
+  else if(b.classList.contains("hint")) showHint(i);
+  else if(b.classList.contains("sol")){ document.getElementById("sol"+i).style.display = "block"; b.style.display = "none"; }
+});
+document.getElementById("questions").addEventListener("keydown", function(e){
+  if(e.key === "Enter" && e.target.tagName === "INPUT"){
+    var i = +e.target.id.replace("in","");
+    checkOne(i);
+  }
+});
+document.getElementById("finishBtn").addEventListener("click", finish);
+document.getElementById("resetBtn").addEventListener("click", function(){
+  if(!confirm("Start over and clear all your math answers?")) return;
+  if(window.AceAutosave && window.AceAutosave.clear) window.AceAutosave.clear();
+  location.reload();
+});
+</script>
+<script src="../../assets/autosave.js"></script>
+</body>
+</html>
